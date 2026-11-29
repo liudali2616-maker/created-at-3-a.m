@@ -1,0 +1,11 @@
+{
+  "user_requirement": [
+    "1 清亮自然、咬字利落的成年男声",
+    "2 温和松弛、有生活感的成年男声"
+  ],
+  "rejected_reference": "Kokoro zm_010 synthetic reference used by CosyVoice3 v1-v3",
+  "comparison_text": "我打了六次电话。退件也交回去了。到底哪一步违规？",
+  "status": "casting",
+  "final_voice_locked": false,
+  "phoneme_sync_started": false
+}

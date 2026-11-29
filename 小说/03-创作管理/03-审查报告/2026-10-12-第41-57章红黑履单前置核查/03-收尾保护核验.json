@@ -1,0 +1,125 @@
+{
+  "schema": "codex-write-after-protection-audit-v1",
+  "createdUtc": "2026-10-12T15:49:28.8772940Z",
+  "baselineManifest": "03-创作管理\\03-审查报告\\2026-10-12-第41-57章红黑履单前置核查\\00-写前保护清单.json",
+  "baselineFileCount": 948,
+  "currentFileCountExcludingAuditDirectory": 963,
+  "missingOriginalCount": 0,
+  "changedOriginalCount": 0,
+  "addedOutsideAuditCount": 15,
+  "missingOriginals": [],
+  "changedOriginals": [],
+  "addedOutsideAudit": [
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\00-源字节副本\\03-创作管理\\02-创作记忆台账.md",
+      "bytes": 159929,
+      "sha256": "C6EC6D8C1FB1EA3593CA0EDAD7BA22B4D6C60CEDEEB938C59C2B809B880FB277",
+      "lastWriteTimeUtc": "2026-10-11T06:34:21.0602976Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\02-逐章Diff\\第104章.diff",
+      "bytes": 5584,
+      "sha256": "B81DC78D8E3867F0735A4164C64BFCB2DC33D02E64A9CADACF3B06EE39C15CD7",
+      "lastWriteTimeUtc": "2026-10-12T15:48:32.5046787Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\00-源字节副本\\04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第101章-真相房间的位置.md",
+      "bytes": 5571,
+      "sha256": "F2600A7A1091D7CF728684F5DB818F7AB32733F770E09964D606F0AA920AC7D7",
+      "lastWriteTimeUtc": "2026-09-27T15:02:11.0626290Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\01-完整局部候选\\第108章-第7号父亲重新归位-完整候选-v1.md",
+      "bytes": 6949,
+      "sha256": "C36367DEE30078B93D15E66FB3E1405194317CB0FC3F94BC92E185440F8D2AFE",
+      "lastWriteTimeUtc": "2026-10-12T15:47:47.1968580Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\01-完整局部候选\\第103章-白先生的动摇-完整候选-v1.md",
+      "bytes": 6019,
+      "sha256": "397DCC4C4B2CA99D141DCA6E93E0126E91FE5EDBA5B218D9358321DA9D5206D9",
+      "lastWriteTimeUtc": "2026-10-12T15:47:47.1946549Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\00-源字节副本\\03-创作管理\\05-正史设定与连续性基准.md",
+      "bytes": 53718,
+      "sha256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1",
+      "lastWriteTimeUtc": "2026-10-11T06:41:28.8829685Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\02-逐章Diff\\第103章.diff",
+      "bytes": 5455,
+      "sha256": "AB5590321B9A9F169615A4186DD226F73A7CDEE5947EA7683FEF3FDDA377DA22",
+      "lastWriteTimeUtc": "2026-10-12T15:48:32.4003327Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\01-完整局部候选\\第104章-12个守护者计划-完整候选-v1.md",
+      "bytes": 2973,
+      "sha256": "DC180A93A2D455F2F4D559BA20ABE9EDC8C0117BFBF575AF68273F5B994AE5F4",
+      "lastWriteTimeUtc": "2026-10-12T15:47:47.1955993Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\00-源字节副本\\04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第104章-12个守护者计划.md",
+      "bytes": 2770,
+      "sha256": "2DB270CC7F54B86B2510F2F95FCB1612ACAB50EDCB3C237CF9B1E4BF76767127",
+      "lastWriteTimeUtc": "2026-09-27T14:54:41.3981170Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第97-108章工牌跨批衔接准备\\04-先前报告的保管措辞补记.md",
+      "bytes": 559,
+      "sha256": "69093BEB04682CCED8B1B30B1E90D6405893F10640405C5E1BE808F42CFE6AD5",
+      "lastWriteTimeUtc": "2026-10-12T15:46:10.4573851Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\00-源字节副本\\04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第103章-白先生的动摇.md",
+      "bytes": 5603,
+      "sha256": "1C86E6C011436F28D60075D9DA1C1CD150154CB68BDC2B3F7AE90D31C38F7583",
+      "lastWriteTimeUtc": "2026-09-27T15:02:11.0646453Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\00-源字节副本\\04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第108章-第7号父亲重新归位.md",
+      "bytes": 6793,
+      "sha256": "DF5C556EBB3A60479B779A12E57E4007178AB6C92D9D318D6FFA66642C09363C",
+      "lastWriteTimeUtc": "2026-10-02T12:02:22.5627232Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\00-源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复97-100局部候选\\12-第100章-完整候选-v3.md",
+      "bytes": 6367,
+      "sha256": "39843141273FED174DB51310E32149541E210C036A3751D0F2CD4920430EB10B",
+      "lastWriteTimeUtc": "2026-10-12T14:47:35.2284318Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\02-逐章Diff\\第108章.diff",
+      "bytes": 4166,
+      "sha256": "FF5EAED64DC56244DF6C373CAAB0DACC40A24ECD0AFC3A40E79D5D28731BE6FF",
+      "lastWriteTimeUtc": "2026-10-12T15:48:32.5983502Z",
+      "author": "unknown; outside this audit scope"
+    },
+    {
+      "relativePath": "03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\00-写前全项目SHA256清单.json",
+      "bytes": 255959,
+      "sha256": "5CCD4E67A6AB7EA3B0ACA262945FAD026785E009D8D16BC83234A44780E0B9BC",
+      "lastWriteTimeUtc": "2026-10-12T15:46:45.0050384Z",
+      "author": "unknown; outside this audit scope"
+    }
+  ],
+  "sourceCopyCount": 35,
+  "allSourceCopiesStillByteIdentical": true,
+  "mismatchedSourceCopies": [],
+  "frozen58to78IndexUnchanged": true,
+  "frozenIndexSha256Current": "89A6D8BE32E5E75FE03376BBBE547B78B5A4908A52F265F5A507F676F584E29D",
+  "frozenIndexSha256Recorded": "89A6D8BE32E5E75FE03376BBBE547B78B5A4908A52F265F5A507F676F584E29D"
+}

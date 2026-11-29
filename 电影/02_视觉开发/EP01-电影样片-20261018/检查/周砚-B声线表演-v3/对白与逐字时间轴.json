@@ -1,0 +1,203 @@
+{
+  "track": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\检查\\周砚-B声线表演-v3\\周砚-B声线-对白独立轨.wav",
+  "source_voice": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\配音\\周砚-声线选角-v4\\B-温和松弛-试听.wav",
+  "source_voice_sha256": "0e087ae039b69415cef408fb3af95938d23beaf9ffdac0c6bced4444d988a279",
+  "duration": 6.0,
+  "lead_silence": 0.35,
+  "tail_silence": 0.953125,
+  "voice_pitch_and_pace_changed": false,
+  "characters": [
+    {
+      "index": 0,
+      "text": "我",
+      "asr_text": "我",
+      "start": 0.35,
+      "end": 0.51,
+      "viseme": "O"
+    },
+    {
+      "index": 1,
+      "text": "打",
+      "asr_text": "打",
+      "start": 0.51,
+      "end": 0.59,
+      "viseme": "A"
+    },
+    {
+      "index": 2,
+      "text": "了",
+      "asr_text": "了",
+      "start": 0.59,
+      "end": 0.75,
+      "viseme": "EI"
+    },
+    {
+      "index": 3,
+      "text": "六",
+      "asr_text": "六",
+      "start": 0.75,
+      "end": 0.91,
+      "viseme": "U"
+    },
+    {
+      "index": 4,
+      "text": "次",
+      "asr_text": "次",
+      "start": 0.91,
+      "end": 1.0699999999999998,
+      "viseme": "EI"
+    },
+    {
+      "index": 5,
+      "text": "电",
+      "asr_text": "电",
+      "start": 1.0699999999999998,
+      "end": 1.31,
+      "viseme": "EI"
+    },
+    {
+      "index": 6,
+      "text": "话",
+      "asr_text": "话",
+      "start": 1.31,
+      "end": 1.63,
+      "viseme": "A"
+    },
+    {
+      "index": 7,
+      "text": "退",
+      "asr_text": "推",
+      "start": 2.35,
+      "end": 2.5100000000000002,
+      "viseme": "U"
+    },
+    {
+      "index": 8,
+      "text": "件",
+      "asr_text": "荐",
+      "start": 2.5100000000000002,
+      "end": 2.67,
+      "viseme": "EI"
+    },
+    {
+      "index": 9,
+      "text": "也",
+      "asr_text": "也",
+      "start": 2.67,
+      "end": 2.75,
+      "viseme": "EI"
+    },
+    {
+      "index": 10,
+      "text": "交",
+      "asr_text": "交",
+      "start": 2.75,
+      "end": 2.91,
+      "viseme": "A"
+    },
+    {
+      "index": 11,
+      "text": "回",
+      "asr_text": "回",
+      "start": 2.91,
+      "end": 3.0700000000000003,
+      "viseme": "U"
+    },
+    {
+      "index": 12,
+      "text": "去",
+      "asr_text": "去",
+      "start": 3.0700000000000003,
+      "end": 3.15,
+      "viseme": "U"
+    },
+    {
+      "index": 13,
+      "text": "了",
+      "asr_text": "了",
+      "start": 3.15,
+      "end": 3.47,
+      "viseme": "EI"
+    },
+    {
+      "index": 14,
+      "text": "到",
+      "asr_text": "到",
+      "start": 3.87,
+      "end": 4.03,
+      "viseme": "A"
+    },
+    {
+      "index": 15,
+      "text": "底",
+      "asr_text": "底",
+      "start": 4.03,
+      "end": 4.1899999999999995,
+      "viseme": "EI"
+    },
+    {
+      "index": 16,
+      "text": "哪",
+      "asr_text": "哪",
+      "start": 4.1899999999999995,
+      "end": 4.31,
+      "viseme": "A"
+    },
+    {
+      "index": 17,
+      "text": "一",
+      "asr_text": "一",
+      "start": 4.31,
+      "end": 4.35,
+      "viseme": "EI"
+    },
+    {
+      "index": 18,
+      "text": "步",
+      "asr_text": "步",
+      "start": 4.35,
+      "end": 4.51,
+      "viseme": "U"
+    },
+    {
+      "index": 19,
+      "text": "违",
+      "asr_text": "违",
+      "start": 4.51,
+      "end": 4.67,
+      "viseme": "EI"
+    },
+    {
+      "index": 20,
+      "text": "规",
+      "asr_text": "规",
+      "start": 4.67,
+      "end": 4.83,
+      "viseme": "U"
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.35,
+      "end": 1.63,
+      "text": "我打了六次电话。"
+    },
+    {
+      "start": 2.35,
+      "end": 3.47,
+      "text": "退件也交回去了。"
+    },
+    {
+      "start": 3.87,
+      "end": 4.83,
+      "text": "到底哪一步违规？"
+    }
+  ],
+  "alignment_source": "Qwen3-ASR official demo with Qwen3-ForcedAligner-0.6B character timings",
+  "alignment_review": [
+    "ASR wrote 推荐 for scripted 退件; preserve the source script, possible homophone recognition ambiguity remains for listening review.",
+    "Zero-duration 一 was bounded to 3.96–4.00 s in the original take.",
+    "Character timings are not verified internal phoneme timings."
+  ],
+  "approved_scope": "User selected B timbre; acting and sync are still review candidates."
+}

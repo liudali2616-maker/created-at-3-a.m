@@ -1,0 +1,64 @@
+{
+  "shot": "配送站_对白镜头01",
+  "version": "v2",
+  "date": "2026-11-03",
+  "output": {
+    "video": "配送站_对白镜头01_v2.mp4",
+    "audio": "音轨_对白镜头01_v2.wav",
+    "frames_dir": "frames_shot01",
+    "frame_count": 144,
+    "resolution": [1920, 1080],
+    "fps": 24,
+    "duration_s": 6.0,
+    "video_codec": "h264 high",
+    "pix_fmt": "yuv420p",
+    "audio_codec": "aac",
+    "audio": {"sample_rate": 48000, "channels": 2},
+    "integrated_loudness_lufs": -15.7,
+    "true_peak_dbfs": -2.9,
+    "lra_lu": 2.2,
+    "file_size_mb": 31.9
+  },
+  "source_assets": {
+    "character_atlas": "EP01-全片重制/素材/周砚-蒙皮.png",
+    "head_layers": "EP01-全片重制/动画工程/角色图层/head_*.png",
+    "mouths": "EP01-全片重制/动画工程/角色图层/mouth_0..5.png",
+    "background": "制作工程/03_场景/配送站/配送站_空场.png",
+    "voice": "制作工程/05_配音/周砚_B/配送站_对白_6秒.wav"
+  },
+  "technique": {
+    "character_source": "2D 图集 + 脸部补丁注册（沿用旧工程 face_m 三对基准点）",
+    "deformation": "40x28 四边形网格，呼吸/重心/头部微动，位移场按区域权重衰减",
+    "camera": "缓推 1.020 -> 0.986 -> 0.994，双频手持抖动 ±3px，滚转 ±0.10deg",
+    "parallax": "背景深度 0.35、角色深度 1.0，缩放与位移按深度衰减",
+    "depth_of_field": "背景高斯模糊半径 2.6px，角色保持锐利",
+    "post": ["光源包裹", "高光泛光", "暗角 0.34", "冷调分离", "径向色差 0.8px", "随时间变化的颗粒"],
+    "lip_sync": "WAV 逐帧 RMS 绝对分档 + 频谱重心定口型 + 频谱通量标记辅音",
+    "blink": "第 45、104 帧"
+  },
+  "qa": {
+    "character_coverage_of_frame": 0.287,
+    "character_bbox_frame0": [631, 61, 1733, 990],
+    "headroom_px": 61,
+    "bottom_margin_px": 89,
+    "char_luminance_mean": 0.305,
+    "char_clipped_highlights": 0.0,
+    "char_crushed_shadows": 0.0047,
+    "halo_ring_delta_vs_bg": 0.087,
+    "mouth_area_diff_speaking_vs_silent": [11.8, 14.6],
+    "mouth_variety_frames": {"0": 41, "1": 17, "2": 56, "3": 27, "4": 3},
+    "blink_area_diff": 5.28,
+    "frame_to_frame_delta": {"mean": 1.486, "max": 1.83, "min": 1.308},
+    "black_frames": 0
+  },
+  "known_limits": [
+    "角色来源是已通过的二维图集，不是三维模型；本镜头不产生三维可绑定资产。",
+    "脸部补丁沿用旧工程注册坐标，若图集被替换需重新标定。",
+    "无法自动判断画风与背景融合度，最终观感需人工看片确认。",
+    "口型由音频包络推导，不是音素对齐，闭唇音可能不完全准确。"
+  ],
+  "next": [
+    "按同一模板生成出租屋余额镜头、接单镜头、桂花巷取件镜头",
+    "若本镜头人物质感可接受，再决定是否恢复三维化投入"
+  ]
+}

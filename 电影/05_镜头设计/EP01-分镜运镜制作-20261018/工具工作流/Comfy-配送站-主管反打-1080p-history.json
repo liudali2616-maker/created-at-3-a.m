@@ -1,0 +1,100 @@
+{
+  "prompt": [
+    2,
+    "f14fc5a3-2978-4e79-8074-ef14790dc63d",
+    {
+      "1": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "ep01_e9858de98081e7ab992de4b8bbe7aea1e58f8de68993.png"
+        },
+        "_meta": {
+          "title": "Reusable scene master"
+        }
+      },
+      "2": {
+        "class_type": "ImageScale",
+        "inputs": {
+          "image": [
+            "1",
+            0
+          ],
+          "upscale_method": "lanczos",
+          "width": 1920,
+          "height": 1080,
+          "crop": "disabled"
+        },
+        "_meta": {
+          "title": "Cache exact render dimensions"
+        }
+      },
+      "3": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "2",
+            0
+          ],
+          "filename_prefix": "EP01_cache/配送站-主管反打-1080p"
+        },
+        "_meta": {
+          "title": "EP01 cached asset"
+        }
+      }
+    },
+    {
+      "client_id": "ep01_asset_pipeline",
+      "create_time": 1792303102647
+    },
+    [
+      "3"
+    ]
+  ],
+  "outputs": {
+    "3": {
+      "images": [
+        {
+          "filename": "配送站-主管反打-1080p_00001_.png",
+          "subfolder": "EP01_cache",
+          "type": "output"
+        }
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "f14fc5a3-2978-4e79-8074-ef14790dc63d",
+          "timestamp": 1792303102649
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "f14fc5a3-2978-4e79-8074-ef14790dc63d",
+          "timestamp": 1792303102650
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "f14fc5a3-2978-4e79-8074-ef14790dc63d",
+          "timestamp": 1792303103353
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "3": {
+      "node_id": "3",
+      "display_node": "3",
+      "parent_node": null,
+      "real_node_id": "3"
+    }
+  }
+}

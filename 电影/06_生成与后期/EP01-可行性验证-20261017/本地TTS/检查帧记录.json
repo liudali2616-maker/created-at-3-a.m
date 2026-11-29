@@ -1,0 +1,922 @@
+{
+  "scene": "配送站",
+  "source": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\配送站-半写实风格测试-01.png",
+  "sourceSha256": "82e9d2a4382e20cb2efd419b71e29f8b4fc348615c40dc29897fc1bb1a1bf228",
+  "durationSeconds": 12,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "expectedFrames": 288,
+  "style": "两镜头控制性面部绑定验证：母版原唇控制点、暗部内腔、眼睑局部补丁、衣料轻呼吸、宽景转中近景",
+  "shots": [
+    {
+      "start": 0,
+      "end": 2.8,
+      "camera": "wide establishing",
+      "scale": [
+        1.015,
+        1.02
+      ]
+    },
+    {
+      "start": 2.8,
+      "end": 12,
+      "camera": "medium closeup",
+      "center": [
+        950,
+        392
+      ],
+      "scale": [
+        1.58,
+        1.615
+      ]
+    }
+  ],
+  "sourceFaceBox": [
+    810,
+    150,
+    1082,
+    456
+  ],
+  "acceptedLocalFaceStates": {
+    "blink": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-可行性验证-20261017\\本地生成\\角色测试\\state_blink.png"
+  },
+  "controlledMouthStates": [
+    "closed",
+    "small",
+    "open",
+    "round",
+    "wide",
+    "pressed"
+  ],
+  "mouthAssetMethod": "deterministic_master_lip_controls",
+  "localDiffusionMouthProductionPassed": false,
+  "acceptedDiffusionUsage": "blink lower eyelid mask only; generated mouth/thinking states rejected",
+  "dialogue": [
+    {
+      "start": 0.3,
+      "file": "对白-主管.wav",
+      "duration": 2.41,
+      "voice": "zm_020",
+      "onScreenMouth": false
+    },
+    {
+      "start": 2.981,
+      "file": "对白-周砚.wav",
+      "duration": 7.777,
+      "voice": "zm_010",
+      "onScreenMouth": true
+    }
+  ],
+  "visemeCalibration": {
+    "audioActivity": {
+      "duration": 7.777,
+      "activeStart": 0.060000000000000005,
+      "activeEnd": 7.409999999999999,
+      "thresholdPcm": 71.98871151379684,
+      "windowSeconds": 0.01,
+      "pauses": [
+        [
+          1.825,
+          2.735
+        ],
+        [
+          4.615,
+          5.5649999999999995
+        ],
+        [
+          7.415,
+          7.755
+        ]
+      ]
+    },
+    "source": "SAPI viseme events mapped separately to each Kokoro phrase active interval",
+    "lines": [
+      {
+        "text": "我打了六次电话。",
+        "sourceFirst": 0.1370625,
+        "sourceLastEnd": 2.154,
+        "scale": 0.8775680951938273,
+        "start": 0.049999999999999996,
+        "end": 1.82,
+        "eventCount": 22,
+        "audioActivity": {
+          "duration": 2.12,
+          "activeStart": 0.049999999999999996,
+          "activeEnd": 1.82,
+          "thresholdPcm": 53.67903011962244,
+          "windowSeconds": 0.01,
+          "pauses": [
+            [
+              1.825,
+              2.095
+            ]
+          ]
+        }
+      },
+      {
+        "text": "退件也交回去了。",
+        "sourceFirst": 3.6570625,
+        "sourceLastEnd": 6.045,
+        "scale": 0.7914780014133536,
+        "start": 2.744,
+        "end": 4.634,
+        "eventCount": 22,
+        "audioActivity": {
+          "duration": 2.22,
+          "activeStart": 0.060000000000000005,
+          "activeEnd": 1.95,
+          "thresholdPcm": 53.38967360751203,
+          "windowSeconds": 0.01,
+          "pauses": [
+            [
+              1.9549999999999998,
+              2.1950000000000003
+            ]
+          ]
+        }
+      },
+      {
+        "text": "到底哪一步违规？",
+        "sourceFirst": 7.58425,
+        "sourceLastEnd": 9.618187500000001,
+        "scale": 0.9046492333220656,
+        "start": 5.577,
+        "end": 7.417,
+        "eventCount": 22,
+        "audioActivity": {
+          "duration": 2.13,
+          "activeStart": 0.049999999999999996,
+          "activeEnd": 1.8900000000000001,
+          "thresholdPcm": 66.44976954437088,
+          "windowSeconds": 0.01,
+          "pauses": [
+            [
+              1.895,
+              2.105
+            ]
+          ]
+        }
+      }
+    ],
+    "eventCount": 66,
+    "rawEvents": [
+      {
+        "offset": 0.0,
+        "duration": 0.1,
+        "viseme": 0
+      },
+      {
+        "offset": 0.1370625,
+        "duration": 0.08,
+        "viseme": 7
+      },
+      {
+        "offset": 0.24725,
+        "duration": 0.035,
+        "viseme": 8
+      },
+      {
+        "offset": 0.2954375,
+        "duration": 0.06,
+        "viseme": 8
+      },
+      {
+        "offset": 0.3780625,
+        "duration": 0.055,
+        "viseme": 19
+      },
+      {
+        "offset": 0.4538125,
+        "duration": 0.075,
+        "viseme": 2
+      },
+      {
+        "offset": 0.557125,
+        "duration": 0.035,
+        "viseme": 2
+      },
+      {
+        "offset": 0.6053125,
+        "duration": 0.05,
+        "viseme": 14
+      },
+      {
+        "offset": 0.6741875,
+        "duration": 0.045,
+        "viseme": 1
+      },
+      {
+        "offset": 0.7361875,
+        "duration": 0.055,
+        "viseme": 1
+      },
+      {
+        "offset": 0.8119375,
+        "duration": 0.035,
+        "viseme": 14
+      },
+      {
+        "offset": 0.8119375,
+        "duration": 0.035,
+        "viseme": 6
+      },
+      {
+        "offset": 0.9083125,
+        "duration": 0.07,
+        "viseme": 8
+      },
+      {
+        "offset": 1.0046875,
+        "duration": 0.06,
+        "viseme": 7
+      },
+      {
+        "offset": 1.0873125,
+        "duration": 0.125,
+        "viseme": 15
+      },
+      {
+        "offset": 1.2595625,
+        "duration": 0.045,
+        "viseme": 6
+      },
+      {
+        "offset": 1.3215625,
+        "duration": 0.045,
+        "viseme": 6
+      },
+      {
+        "offset": 1.3835,
+        "duration": 0.035,
+        "viseme": 19
+      },
+      {
+        "offset": 1.3835,
+        "duration": 0.035,
+        "viseme": 6
+      },
+      {
+        "offset": 1.4799375,
+        "duration": 0.085,
+        "viseme": 2
+      },
+      {
+        "offset": 1.5970625,
+        "duration": 0.085,
+        "viseme": 19
+      },
+      {
+        "offset": 1.714125,
+        "duration": 0.055,
+        "viseme": 12
+      },
+      {
+        "offset": 1.714125,
+        "duration": 0.055,
+        "viseme": 7
+      },
+      {
+        "offset": 1.8656875,
+        "duration": 0.075,
+        "viseme": 2
+      },
+      {
+        "offset": 1.969,
+        "duration": 0.185,
+        "viseme": 2
+      },
+      {
+        "offset": 2.2239375,
+        "duration": 0.75,
+        "viseme": 0
+      },
+      {
+        "offset": 3.2575,
+        "duration": 0.186,
+        "viseme": 0
+      },
+      {
+        "offset": 3.514375,
+        "duration": 0.103,
+        "viseme": 0
+      },
+      {
+        "offset": 3.6570625,
+        "duration": 0.062,
+        "viseme": 19
+      },
+      {
+        "offset": 3.6570625,
+        "duration": 0.062,
+        "viseme": 7
+      },
+      {
+        "offset": 3.8295625,
+        "duration": 0.065,
+        "viseme": 4
+      },
+      {
+        "offset": 3.9195,
+        "duration": 0.06,
+        "viseme": 6
+      },
+      {
+        "offset": 4.002125,
+        "duration": 0.04,
+        "viseme": 16
+      },
+      {
+        "offset": 4.002125,
+        "duration": 0.04,
+        "viseme": 6
+      },
+      {
+        "offset": 4.1123125,
+        "duration": 0.145,
+        "viseme": 2
+      },
+      {
+        "offset": 4.3120625,
+        "duration": 0.08,
+        "viseme": 19
+      },
+      {
+        "offset": 4.42225,
+        "duration": 0.095,
+        "viseme": 6
+      },
+      {
+        "offset": 4.553125,
+        "duration": 0.055,
+        "viseme": 4
+      },
+      {
+        "offset": 4.628875,
+        "duration": 0.065,
+        "viseme": 4
+      },
+      {
+        "offset": 4.7184375,
+        "duration": 0.042,
+        "viseme": 16
+      },
+      {
+        "offset": 4.7184375,
+        "duration": 0.042,
+        "viseme": 6
+      },
+      {
+        "offset": 4.8355,
+        "duration": 0.11,
+        "viseme": 2
+      },
+      {
+        "offset": 4.9870625,
+        "duration": 0.085,
+        "viseme": 8
+      },
+      {
+        "offset": 5.1041875,
+        "duration": 0.052,
+        "viseme": 12
+      },
+      {
+        "offset": 5.1041875,
+        "duration": 0.052,
+        "viseme": 7
+      },
+      {
+        "offset": 5.248875,
+        "duration": 0.06,
+        "viseme": 4
+      },
+      {
+        "offset": 5.3315,
+        "duration": 0.06,
+        "viseme": 6
+      },
+      {
+        "offset": 5.414125,
+        "duration": 0.065,
+        "viseme": 16
+      },
+      {
+        "offset": 5.414125,
+        "duration": 0.065,
+        "viseme": 7
+      },
+      {
+        "offset": 5.5931875,
+        "duration": 0.035,
+        "viseme": 4
+      },
+      {
+        "offset": 5.641375,
+        "duration": 0.045,
+        "viseme": 4
+      },
+      {
+        "offset": 5.703375,
+        "duration": 0.085,
+        "viseme": 14
+      },
+      {
+        "offset": 5.8205,
+        "duration": 0.065,
+        "viseme": 1
+      },
+      {
+        "offset": 5.91,
+        "duration": 0.135,
+        "viseme": 1
+      },
+      {
+        "offset": 6.096,
+        "duration": 0.75,
+        "viseme": 0
+      },
+      {
+        "offset": 7.1295625,
+        "duration": 0.226,
+        "viseme": 0
+      },
+      {
+        "offset": 7.4421875,
+        "duration": 0.103,
+        "viseme": 0
+      },
+      {
+        "offset": 7.58425,
+        "duration": 0.069,
+        "viseme": 19
+      },
+      {
+        "offset": 7.6805625,
+        "duration": 0.059,
+        "viseme": 2
+      },
+      {
+        "offset": 7.762,
+        "duration": 0.091,
+        "viseme": 8
+      },
+      {
+        "offset": 7.8879375,
+        "duration": 0.037,
+        "viseme": 19
+      },
+      {
+        "offset": 7.8879375,
+        "duration": 0.037,
+        "viseme": 6
+      },
+      {
+        "offset": 7.99125,
+        "duration": 0.095,
+        "viseme": 6
+      },
+      {
+        "offset": 8.122125,
+        "duration": 0.07,
+        "viseme": 6
+      },
+      {
+        "offset": 8.2185,
+        "duration": 0.085,
+        "viseme": 19
+      },
+      {
+        "offset": 8.3355625,
+        "duration": 0.06,
+        "viseme": 4
+      },
+      {
+        "offset": 8.4181875,
+        "duration": 0.055,
+        "viseme": 6
+      },
+      {
+        "offset": 8.4939375,
+        "duration": 0.06,
+        "viseme": 6
+      },
+      {
+        "offset": 8.5765625,
+        "duration": 0.04,
+        "viseme": 6
+      },
+      {
+        "offset": 8.631625,
+        "duration": 0.05,
+        "viseme": 6
+      },
+      {
+        "offset": 8.7005,
+        "duration": 0.035,
+        "viseme": 21
+      },
+      {
+        "offset": 8.7005,
+        "duration": 0.035,
+        "viseme": 7
+      },
+      {
+        "offset": 8.7969375,
+        "duration": 0.045,
+        "viseme": 7
+      },
+      {
+        "offset": 8.8589375,
+        "duration": 0.045,
+        "viseme": 7
+      },
+      {
+        "offset": 8.9209375,
+        "duration": 0.06,
+        "viseme": 7
+      },
+      {
+        "offset": 9.0035625,
+        "duration": 0.07,
+        "viseme": 4
+      },
+      {
+        "offset": 9.0999375,
+        "duration": 0.065,
+        "viseme": 6
+      },
+      {
+        "offset": 9.1895,
+        "duration": 0.045,
+        "viseme": 20
+      },
+      {
+        "offset": 9.1895,
+        "duration": 0.045,
+        "viseme": 7
+      },
+      {
+        "offset": 9.3134375,
+        "duration": 0.145,
+        "viseme": 4
+      },
+      {
+        "offset": 9.5131875,
+        "duration": 0.105,
+        "viseme": 6
+      },
+      {
+        "offset": 9.6578125,
+        "duration": 0.75,
+        "viseme": 0
+      }
+    ],
+    "calibratedEvents": [
+      {
+        "start": 0.049999999999999996,
+        "state": "round",
+        "viseme": 7
+      },
+      {
+        "start": 0.14669703448916985,
+        "state": "round",
+        "viseme": 8
+      },
+      {
+        "start": 0.1889848470763224,
+        "state": "round",
+        "viseme": 8
+      },
+      {
+        "start": 0.26149391094171237,
+        "state": "small",
+        "viseme": 19
+      },
+      {
+        "start": 0.32796969415264476,
+        "state": "open",
+        "viseme": 2
+      },
+      {
+        "start": 0.4186334479873571,
+        "state": "open",
+        "viseme": 2
+      },
+      {
+        "start": 0.46092126057450966,
+        "state": "small",
+        "viseme": 14
+      },
+      {
+        "start": 0.5213637631309845,
+        "state": "open",
+        "viseme": 1
+      },
+      {
+        "start": 0.5757729850330018,
+        "state": "open",
+        "viseme": 1
+      },
+      {
+        "start": 0.6422487682439343,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 0.7268243934182393,
+        "state": "round",
+        "viseme": 8
+      },
+      {
+        "start": 0.8114000185925444,
+        "state": "round",
+        "viseme": 7
+      },
+      {
+        "start": 0.8839090824579343,
+        "state": "small",
+        "viseme": 15
+      },
+      {
+        "start": 1.035070186855071,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 1.0894794087570883,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 1.143833782653156,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 1.2284642558334107,
+        "state": "open",
+        "viseme": 2
+      },
+      {
+        "start": 1.3312494189829878,
+        "state": "small",
+        "viseme": 19
+      },
+      {
+        "start": 1.4339797341266152,
+        "state": "round",
+        "viseme": 7
+      },
+      {
+        "start": 1.5669861485544296,
+        "state": "open",
+        "viseme": 2
+      },
+      {
+        "start": 1.657649902389142,
+        "state": "open",
+        "viseme": 2
+      },
+      {
+        "start": 1.82,
+        "state": "closed",
+        "viseme": 0
+      },
+      {
+        "start": 2.744,
+        "state": "round",
+        "viseme": 7
+      },
+      {
+        "start": 2.880529955243804,
+        "state": "small",
+        "viseme": 4
+      },
+      {
+        "start": 2.9517135079959176,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 3.017109377862696,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 3.1043203601434293,
+        "state": "open",
+        "viseme": 2
+      },
+      {
+        "start": 3.2624180909257467,
+        "state": "small",
+        "viseme": 19
+      },
+      {
+        "start": 3.349629073206481,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 3.4532137566414534,
+        "state": "small",
+        "viseme": 4
+      },
+      {
+        "start": 3.513168215248515,
+        "state": "small",
+        "viseme": 4
+      },
+      {
+        "start": 3.5840549637500985,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 3.6767073572905487,
+        "state": "open",
+        "viseme": 2
+      },
+      {
+        "start": 3.796665741879761,
+        "state": "round",
+        "viseme": 8
+      },
+      {
+        "start": 3.8893676027953,
+        "state": "round",
+        "viseme": 7
+      },
+      {
+        "start": 4.003884576124794,
+        "state": "small",
+        "viseme": 4
+      },
+      {
+        "start": 4.069280445991573,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 4.134676315858351,
+        "state": "round",
+        "viseme": 7
+      },
+      {
+        "start": 4.276400345486429,
+        "state": "small",
+        "viseme": 4
+      },
+      {
+        "start": 4.314539691679536,
+        "state": "small",
+        "viseme": 4
+      },
+      {
+        "start": 4.363611327767163,
+        "state": "small",
+        "viseme": 14
+      },
+      {
+        "start": 4.456313188682702,
+        "state": "open",
+        "viseme": 1
+      },
+      {
+        "start": 4.5271504698091976,
+        "state": "open",
+        "viseme": 1
+      },
+      {
+        "start": 4.634,
+        "state": "closed",
+        "viseme": 0
+      },
+      {
+        "start": 5.577,
+        "state": "small",
+        "viseme": 19
+      },
+      {
+        "start": 5.664129029284331,
+        "state": "open",
+        "viseme": 2
+      },
+      {
+        "start": 5.737801401222997,
+        "state": "round",
+        "viseme": 8
+      },
+      {
+        "start": 5.851730664044495,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 5.945192237962081,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 6.063588206373106,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 6.15077377623452,
+        "state": "small",
+        "viseme": 19
+      },
+      {
+        "start": 6.256674277110284,
+        "state": "small",
+        "viseme": 4
+      },
+      {
+        "start": 6.33142092001352,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 6.399948099437666,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 6.474694742340902,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 6.524506990750698,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 6.586814706695756,
+        "state": "pressed",
+        "viseme": 21
+      },
+      {
+        "start": 6.674056817134253,
+        "state": "round",
+        "viseme": 7
+      },
+      {
+        "start": 6.73014506960022,
+        "state": "round",
+        "viseme": 7
+      },
+      {
+        "start": 6.786233322066189,
+        "state": "round",
+        "viseme": 7
+      },
+      {
+        "start": 6.860979964969424,
+        "state": "small",
+        "viseme": 4
+      },
+      {
+        "start": 6.948165534830838,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 7.029188181790246,
+        "state": "round",
+        "viseme": 7
+      },
+      {
+        "start": 7.141308146145098,
+        "state": "small",
+        "viseme": 4
+      },
+      {
+        "start": 7.322011830501182,
+        "state": "wide",
+        "viseme": 6
+      },
+      {
+        "start": 7.417,
+        "state": "closed",
+        "viseme": 0
+      }
+    ],
+    "policy": "10ms RMS activity; 10ms/20ms guards; phrase-wise endpoint mapping; true audio pauses close mouth; same timestamp closure viseme21 has priority"
+  },
+  "backgroundRegenerated": false,
+  "handsPhoneAnimated": false,
+  "rendererUsesGPU": false,
+  "ffmpegThreads": 2,
+  "characterExposureFps": 12,
+  "cameraFps": 24,
+  "voiceEngine": "Kokoro-82M-v1.1-zh local neural TTS; male voices zm_010/zm_020; CPU",
+  "limitations": [
+    "静态合成稿尚未分离透明人物；只做局部嘴眼和衣料表演",
+    "没有独立头/手臂/手指骨骼，不验证行走或抬手机",
+    "声音为本地神经TTS试听版，不等同真人配音；嘴型来自SAPI viseme并按句映射，未逐音素人工精修",
+    "输出1080p来自1672x941母版，不增加原画细节"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "REPROJECTED_SD_INPUT_READY",
+  "source_art": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\专项方案_角色还原\\验证输出\\静帧02_保真与姿态\\输入_原画保真底图.png",
+  "source_camera_deg": 30,
+  "target_camera_deg": 42,
+  "coordinate_roundtrip_p95_px": 0.0134415989741683,
+  "valid_geometry_fraction": 0.488885498046875,
+  "newly_exposed_geometry_fraction": 0.03284098307291667,
+  "init_image": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\专项方案_角色还原\\验证输出\\静帧03_对应关系\\输入_三维预变形原画.png",
+  "repair_mask": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\专项方案_角色还原\\验证输出\\静帧03_对应关系\\输入_局部修复遮罩.png",
+  "repair_mask_fraction": 0.43984578450520834,
+  "method": "Actual Blender surface-to-canonical-camera UV, visibility check, nearest-field extension, cv2.remap. No new image model.",
+  "limitations": [
+    "Canonical illustration is only approximately registered to the imperfect geometry.",
+    "Newly exposed areas and perspective-dependent drawing still require review and SD/art correction.",
+    "This is an input preprocessing test, not an accepted animation frame."
+  ]
+}

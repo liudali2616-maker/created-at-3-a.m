@@ -1,0 +1,68 @@
+{
+  "status": "COMPLETED_CLOUD_TEST_NOT_PRODUCTION_APPROVED",
+  "task_id": "16710784",
+  "generation_count": 1,
+  "request": {
+    "duration": 15,
+    "resolution": "768P",
+    "ratio": "16:9",
+    "apiId": "467",
+    "model": "MiniMax-H3",
+    "mode": "text-to-video"
+  },
+  "input_reference_image_submitted": false,
+  "scope": "第1章开头余额与催租；没有改写小说原件；主3D+SD路线保留",
+  "raw": {
+    "path": "输出/EP01_开场15秒_京东云H3_v1.mp4",
+    "sha256": "7bb21e51681fd23b5bd48e2ec441a65866469432d80a4d10b178c74e031ecb75",
+    "duration": 15.083333,
+    "width": 1344,
+    "height": 768,
+    "fps": 24,
+    "frames": 362,
+    "audio_track": true
+  },
+  "review_export": {
+    "path": "输出/EP01_开场15秒_审片版_16x9_v1.mp4",
+    "sha256": "1045472ce8dfb077130bcf90c144a9b58fb4e7d2a2f9e52cc01142553e447bf2",
+    "duration": 15,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 360,
+    "source_resolution_unchanged_in_archive": true,
+    "processing": "裁去源画面上下各6像素以获得16:9；等比例放大到1920×1080作审片交付；截取前15秒；保留云端音轨并重编码AAC。放大不代表增加原生细节。"
+  },
+  "inspection": {
+    "method": "人工查看9个抽帧；FFmpeg场景变化检测；ffprobe媒体信息",
+    "independent_review": false,
+    "cuts_seconds": [
+      3.958333,
+      10.375
+    ],
+    "findings": [
+      "三个镜头分别为手机特写、出租屋中景和人物近景，主要切镜节拍与提示词接近",
+      "余额287.30清晰；手机状态栏时间重复显示，中文催租文字有叠字/字形问题",
+      "近景与中景人物可对应，但与已选周砚设定图脸型、发型及眼神有明显差距；本次没有输入角色图",
+      "抽帧中头颈、手臂和躯干未发现此前分层拼接式断开；手机握持与手部细节仍须视频审阅",
+      "帧间可见拇指及手机角度、眉间变化；动作较保守；一次眨眼及完整呼吸节拍没有由这组抽帧完全确认"
+    ],
+    "audio": "云端原片有音轨；未添加已选B声线。视频音画分析MCP返回fetch failed，因此未宣称听觉验收通过。"
+  },
+  "source_protection": {
+    "path": "G:/document/nternet literature/凌晨三点项目/04-正文存稿/第一卷-最后一单没有收货人/00-卷首+黄金三章/第1-3章-黄金三章.md",
+    "before_sha256": "9e1867751dc7fcc0796f4555d1caa64d997d44f9016de3f911205e9d59a660bf",
+    "after_sha256": "9e1867751dc7fcc0796f4555d1caa64d997d44f9016de3f911205e9d59a660bf",
+    "unchanged": true
+  },
+  "prompt": {
+    "path": "提示词/EP01_开场15秒_v1.txt",
+    "chars": 1375,
+    "sha256": "573e8f230ff4861fbe9daad892fac4e6d76fe6511c2109c048b3cda60bc65dba"
+  },
+  "next_quality_work": [
+    "恢复首帧/参考图上传后，用既定周砚人设约束人物一致性",
+    "手机UI使用精确排版素材进行镜头内合成",
+    "对白镜头另以B男声锁定配音、口型和表演节拍"
+  ]
+}

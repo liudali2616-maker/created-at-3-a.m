@@ -1,0 +1,65 @@
+{
+  "project": "凌晨三点漫剧",
+  "pipeline": "Blender motion/camera guides + SD hand-drawn keyframes + candidate temporal propagation + independent background composite",
+  "current_stage": "HYBRID_STATIC_LIKENESS_REWORK",
+  "entry": "02_资产/角色/周砚/在制/周砚_头部重建工作稿_v020.blend",
+  "retired_entry": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\动画工程\\周砚-二维分层绑定初检-v1-Blender54.blend",
+  "retired_reason": "用户否定头、手臂、身体拼接；不可作为新的角色生产入口",
+  "copies": [
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\美术基准\\02-周砚-前倾追问-v2-手绘.png",
+      "copy": "01_参考\\周砚_手绘造型基准.png",
+      "sha256": "91909e07c3c91060484818c74fa3cc536ea5d5d38d14d1480cb51a23ac7b532f"
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\生产素材\\Blender54-角色绑定\\配送站-可复用空场-v1.png",
+      "copy": "03_场景\\配送站\\配送站_空场.png",
+      "sha256": "a0d93e3ae3a24dc410d46c3a450c9673952c9ea586582717fa2420c7b4b809d2"
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\检查\\周砚-B声线表演-v3\\周砚-B声线-对白独立轨.wav",
+      "copy": "05_配音\\周砚_B\\配送站_对白_6秒.wav",
+      "sha256": "b144f79982551c9c8f5841aa6d2e08a986f62cdd02c4bbf5158c2b53752636e0"
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\打开周砚绑定工程-Blender54.bat",
+      "copy": "90_历史入口\\旧启动入口_二维分层_v1.bat.txt",
+      "sha256": "d56ec315861a52acbb2ac8ea75353dcd3f2b299666c4008e6606d19a022cb230"
+    }
+  ],
+  "voice_locked": "B 温和松弛男声",
+  "script_source": "小说正式正文与台账只读，本轮不改写剧情",
+  "asset_version": "v020_GUIDE_WIP",
+  "updated_at": "2026-10-19T01:30:03.2303834+08:00",
+  "asset_sha256": "83fccdb2941c14d7cb0d5efda7151b3f5f163239df7e33bd950fc8cd0148482b",
+  "native_audio_packed": true,
+  "technical_check": "07_检查/当前工作稿_原生工程复核.json",
+  "art_review": "专项方案_角色还原/日志/换角度_IPAdapter_质量复核_v001.json",
+  "gates": {
+    "reference_direction": "ACCEPTED_AS_DIRECTION",
+    "native_file": "REOPENED",
+    "native_character_look": "USER_REJECTED_REWORK",
+    "sd_static_likeness": "AGENT_REWORK_NOT_APPROVED",
+    "depth_guidance": "CONDITION_RUN_ANGLE_IMPROVED_QUALITATIVELY",
+    "temporal_propagation": "CORE_CALL_ONLY_SEQUENCE_NOT_VALIDATED",
+    "full_pose_and_facial_motion": "NOT_REVALIDATED",
+    "delivery_depot_story_shots": "WAIT_FOR_CHARACTER_AND_MOTION"
+  },
+  "gui_state": "用户已有Blender窗口未重载；启动文件仅更新路径，不自动打开窗口。",
+  "previous_entry": "02_资产/角色/周砚/周砚_角色主资产_v010.blend",
+  "entry_role": "geometry and motion guide WIP, not an approved final actor",
+  "production_asset": null,
+  "production_approved": false,
+  "user_choice": "先验证原画还原：3D动作＋SD手绘关键帧",
+  "legacy_technical_check": "07_检查/角色结构与动作检查_v010.json",
+  "workflow": "专项方案_角色还原/workflow.json",
+  "plan": "专项方案_角色还原/周砚_3D动作与SD原画验证方案.md",
+  "reference": {
+    "path": "01_参考/周砚_建模三视图_v015.png",
+    "sha256": "deac303610aace8cb02cd6a6fcb5a573bf43cd872f082bd5740767fb3a11ca5a",
+    "type": "2D illustration reference",
+    "user_feedback": "三视图接近，三维模型还差很多",
+    "acceptance_scope": "visual direction only; not 3D or animation approval"
+  },
+  "character_sheet_candidate": "../../../../../漫剧/角色资料/周砚改绘-v1/05-周砚-角色设定-改绘-v1.png"
+}

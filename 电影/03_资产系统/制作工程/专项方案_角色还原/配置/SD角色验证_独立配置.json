@@ -1,0 +1,30 @@
+{
+  "outdir_samples": "G:\\创作\\凌晨三点\\电影\\03_资产系统\\制作工程\\专项方案_角色还原\\验证输出",
+  "sd_vae": "Automatic",
+  "disabled_extensions": [
+    "a1111-sd-webui-tagcomplete",
+    "multidiffusion-upscaler-for-automatic1111",
+    "sd-infinity-grid-generator-script",
+    "sd-webui-additional-networks",
+    "sd-webui-agent-scheduler",
+    "SD-WebUI-BatchCheckpointPrompt",
+    "sd-webui-chatgpt",
+    "sd-webui-inpaint-anything",
+    "sd-webui-model-converter",
+    "sd-webui-segment-anything",
+    "sd-webui-txt-img-to-3d-model",
+    "Stable-Diffusion-Webui-Civitai-Helper",
+    "stable-diffusion-webui-images-browser",
+    "stable-diffusion-webui-localization-zh_CN",
+    "stable-diffusion-webui-localization-zh_Hans",
+    "stable-diffusion-webui-wd14-tagger",
+    "TemporalKit"
+  ],
+  "sd_model_checkpoint": "meinamix_meinaV8.safetensors",
+  "grid_save": false,
+  "samples_save": true,
+  "CLIP_stop_at_last_layers": 2,
+  "outdir_grids": "G:\\创作\\凌晨三点\\电影\\03_资产系统\\制作工程\\专项方案_角色还原\\验证输出",
+  "control_net_unit_count": 2,
+  "disable_all_extensions": "none"
+}

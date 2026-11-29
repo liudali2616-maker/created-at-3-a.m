@@ -1,0 +1,135 @@
+{
+  "date": "2026-10-11",
+  "root": "C:/Users/29207/Documents/Codex/2026-10-12/w/outputs/凌晨三点/小说",
+  "baselineFiles": 563,
+  "changedFiles": [
+    {
+      "path": "02-大纲体系/02-首卷大纲.md",
+      "beforeBytes": 31114,
+      "afterBytes": 32552,
+      "beforeSha256": "6179DFD39136E5026B1312AFF0E146A3CB495FFF2BFE45E30D02889FFB4066E3",
+      "afterSha256": "E5B024F3EFAD3D2F5C4F7D2A8E08C255798C59F9C77DF3274630122377032F59"
+    },
+    {
+      "path": "03-创作管理/01-伏笔台账.md",
+      "beforeBytes": 59167,
+      "afterBytes": 60132,
+      "beforeSha256": "C2686EE696D5F5161D454C2B9022ED447A9B74C31D90BA656DB17F75FBF84E58",
+      "afterSha256": "B14D31431CDD0757ED679E58F8BAD02139567B711083F8B29F4C563A42021BBF"
+    },
+    {
+      "path": "03-创作管理/02-创作记忆台账.md",
+      "beforeBytes": 157838,
+      "afterBytes": 159929,
+      "beforeSha256": "1D6CF633D95FB4D54323D8336E5C97920D9FF4F9D6D06D92CCE9A6754510157F",
+      "afterSha256": "C6EC6D8C1FB1EA3593CA0EDAD7BA22B4D6C60CEDEEB938C59C2B809B880FB277"
+    },
+    {
+      "path": "03-创作管理/04-时间线真源.md",
+      "beforeBytes": 33381,
+      "afterBytes": 34393,
+      "beforeSha256": "DE92E135764245FC980E8F77E5517FD6433E8813A30EB7D21E55063C12AA828B",
+      "afterSha256": "87E768A105C9806494B195A275F7C27766A709193EB9F0360ADE2B08E06F4378"
+    },
+    {
+      "path": "03-创作管理/05-正史设定与连续性基准.md",
+      "beforeBytes": 52231,
+      "afterBytes": 53718,
+      "beforeSha256": "734CFADDB6FABFC52FD8D3CA57955760B1D2134B404191EEA0348B3F20BFA19F",
+      "afterSha256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1"
+    },
+    {
+      "path": "03-创作管理/06-人物关系台账.md",
+      "beforeBytes": 30999,
+      "afterBytes": 32105,
+      "beforeSha256": "6A7DD975484107355A1C51460018A19DD940FB7E15243BDBC4325EC90004D440",
+      "afterSha256": "342CA7D20A712EED031EC3E685B5E8FE864B8AE9721DAB80838BFEFB750C2641"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第32章-七年前的包裹.md",
+      "beforeBytes": 2840,
+      "afterBytes": 6211,
+      "beforeSha256": "14139DA49436E55444B4B7E1878531C28B7E86B94DCFB2EF533A2638D5153559",
+      "afterSha256": "CEE5D84B765EFBF0AFB4184AE0B3BFC6C904B7C78AB6974A34CB4884904E4D3F"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第33章-11号宿舍楼.md",
+      "beforeBytes": 7411,
+      "afterBytes": 6380,
+      "beforeSha256": "CD1F63343C6A92E96A5A1346CE68C0D300C6BCA8F01B3189E909AD5C403FA2C7",
+      "afterSha256": "AB06525C1F575B01645770B006F013D79B55E7D619B1C10DE22F79411EAA2C36"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第34章-6楼天台.md",
+      "beforeBytes": 8258,
+      "afterBytes": 6212,
+      "beforeSha256": "28212798B10402F9E7450C78D65443A360AD14882C37C35F228D79C6C9D2643C",
+      "afterSha256": "08102ED249C71B9CA1428DEAFAA252C7129AE9FD33CC0D92020653D544CA3F9B"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第35章-守夜人的回复.md",
+      "beforeBytes": 6246,
+      "afterBytes": 6207,
+      "beforeSha256": "AB3C870B53A00B4080AA23D1675D41F0D88BB488F7E1639E5DD0FD35F367E5A2",
+      "afterSha256": "868DF3523C071840DEEAD58EC30B47D5FA39DE97E89FF3D9D8A41E73755A532B"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第36章-4个女生的回家路.md",
+      "beforeBytes": 3862,
+      "afterBytes": 6584,
+      "beforeSha256": "7EA133601BF4E4046BE46D3A5818603F3003268AE7E36494B36D4D892689EF52",
+      "afterSha256": "00BDC3F28FBAAD2B0A7359476F11FDCA99498E9A3003D097AC71B254B2469452"
+    }
+  ],
+  "unchangedExistingFiles": 552,
+  "missingFiles": [],
+  "unexpectedChangedFiles": [],
+  "bodyStats": [
+    {
+      "chapter": 32,
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第32章-七年前的包裹.md",
+      "bodyNonWhitespace": 2029,
+      "longestParagraphCharacters": 81.0,
+      "sha256": "CEE5D84B765EFBF0AFB4184AE0B3BFC6C904B7C78AB6974A34CB4884904E4D3F",
+      "beforeBackupMatches": true,
+      "afterSnapshotMatches": true
+    },
+    {
+      "chapter": 33,
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第33章-11号宿舍楼.md",
+      "bodyNonWhitespace": 2057,
+      "longestParagraphCharacters": 66.0,
+      "sha256": "AB06525C1F575B01645770B006F013D79B55E7D619B1C10DE22F79411EAA2C36",
+      "beforeBackupMatches": true,
+      "afterSnapshotMatches": true
+    },
+    {
+      "chapter": 34,
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第34章-6楼天台.md",
+      "bodyNonWhitespace": 2020,
+      "longestParagraphCharacters": 68.0,
+      "sha256": "08102ED249C71B9CA1428DEAFAA252C7129AE9FD33CC0D92020653D544CA3F9B",
+      "beforeBackupMatches": true,
+      "afterSnapshotMatches": true
+    },
+    {
+      "chapter": 35,
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第35章-守夜人的回复.md",
+      "bodyNonWhitespace": 2017,
+      "longestParagraphCharacters": 58.0,
+      "sha256": "868DF3523C071840DEEAD58EC30B47D5FA39DE97E89FF3D9D8A41E73755A532B",
+      "beforeBackupMatches": true,
+      "afterSnapshotMatches": true
+    },
+    {
+      "chapter": 36,
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第36章-4个女生的回家路.md",
+      "bodyNonWhitespace": 2142,
+      "longestParagraphCharacters": 62.0,
+      "sha256": "00BDC3F28FBAAD2B0A7359476F11FDCA99498E9A3003D097AC71B254B2469452",
+      "beforeBackupMatches": true,
+      "afterSnapshotMatches": true
+    }
+  ],
+  "status": "工作稿自检；独立复核未进行，发布分章尚未定稿"
+}

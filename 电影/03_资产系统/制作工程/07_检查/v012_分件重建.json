@@ -1,0 +1,19 @@
+{
+  "file": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\02_资产\\角色\\周砚\\分件精修_v012\\周砚_皮肤头发服装分件_v012.blend",
+  "costume": {
+    "outer": "SHIRT_主体裁片",
+    "collar": "flared stand plus two curved leaves",
+    "buttons": 5,
+    "pocket": true,
+    "double_rolled_cuffs": 2,
+    "inner": "TEE_独立圆领内搭",
+    "costume_component": "04_COSTUME_服装"
+  },
+  "source": "VRoid HairSample_Male (CC0), original MPFB body and original clothing development",
+  "pending": [
+    "head-neck seam must be welded before production",
+    "pose and expression visual review",
+    "art direction likeness review"
+  ],
+  "status": "WORKING_CANDIDATE"
+}

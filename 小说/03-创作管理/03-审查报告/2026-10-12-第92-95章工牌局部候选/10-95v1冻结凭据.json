@@ -1,0 +1,11 @@
+{
+  "title": "第95章v1冻结凭据",
+  "status": "v1 retained unchanged; v2 is a separate candidate",
+  "frozenAt": "2026-10-12T23:07:06.3417535+08:00",
+  "v1Path": "03-第95章-完整局修候选-v1.md",
+  "v1Sha256": "7EE7500883F6AF3E787A97FE7C01D036F1976BD5BE8D6860E2395A35F44C0822",
+  "v1Bytes": 6435,
+  "baselineProtectionReportPath": "08-写后计数哈希与保护核验.json",
+  "baselineProtectionReportSha256": "3DD10FD0BD2B11D2744DC0220419BD50D7E243D2E99D68921C60627DBB31AB64",
+  "v2CreationRule": "Copy v1 and insert one ordinary pickup action after the node acknowledgment; do not edit formal source, ledgers, chapter 92, or frozen chapters 99/100."
+}

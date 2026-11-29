@@ -1,0 +1,33 @@
+{
+  "http": 200,
+  "response": {
+    "requestId": "88289a43-bd8d-4aaf-a009-02fab9c9827b",
+    "error": {
+      "code": 21,
+      "message": "task_not_exist"
+    },
+    "result": {
+      "result": {
+        "id": 0,
+        "pin": null,
+        "sceneCode": null,
+        "modelCode": null,
+        "reqParam": null,
+        "taskStatus": null,
+        "billingItemKey": null,
+        "billingItemValue": null,
+        "createTime": null,
+        "updateTime": null,
+        "finishedTime": null,
+        "taskResults": null,
+        "resultNum": null,
+        "targetNum": null,
+        "appId": null,
+        "error": "TASK_NOT_EXIST",
+        "errorParamName": null,
+        "success": false,
+        "errMsg": null
+      }
+    }
+  }
+}

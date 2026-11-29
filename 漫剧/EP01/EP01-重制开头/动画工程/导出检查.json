@@ -1,0 +1,20 @@
+{
+  "status": "technical_pass",
+  "durationSeconds": 30,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "decodedFrames": 720,
+  "audioHz": 48000,
+  "audioChannels": 2,
+  "sourceMixPeakDbFS": -6.03,
+  "dialogueCues": 2,
+  "innerThoughtCues": 2,
+  "mouthEvents": 73,
+  "reusedBackgroundSha256": "7230444cfda59b0abd4d3290953d7a034e1ad2b28b706024e6d086238b729797",
+  "videoSha256": "4f1d462ae047e2f0538c623db291f9e47448ec31f5a6f613979d24fe44887379",
+  "editorDraftRegistered": false,
+  "formalActingVoiceComplete": false,
+  "fullEpisodeRemade": false,
+  "visualReview": "关键帧检查；整集未审片"
+}

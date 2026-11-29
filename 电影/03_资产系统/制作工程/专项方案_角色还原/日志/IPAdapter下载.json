@@ -1,0 +1,18 @@
+{
+  "source": "https://huggingface.co/h94/IP-Adapter",
+  "official_code": "https://github.com/tencent-ailab/IP-Adapter",
+  "revision": "018e402774aeeddd60609b4ecdb7e298259dc729",
+  "status": "RUNNING",
+  "files": [
+    {
+      "source_path": "models/ip-adapter-plus_sd15.safetensors",
+      "target": "E:\\AI_Train\\sd-webui-aki-v4\\models\\ControlNet\\ip-adapter-plus_sd15.safetensors",
+      "expected_size": 98183288,
+      "expected_sha256": "a1c250be40455cc61a43da1201ec3f1edaea71214865fb47f57927e06cbe4996",
+      "status": "DOWNLOADING",
+      "bytes": 26835150,
+      "percent": 27.3,
+      "elapsed_seconds": 273.9
+    }
+  ]
+}

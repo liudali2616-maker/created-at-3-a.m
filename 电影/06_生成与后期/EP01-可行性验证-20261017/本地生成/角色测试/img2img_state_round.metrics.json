@@ -1,0 +1,8 @@
+{
+  "state": "round",
+  "prompt_id": "3b6a9d1c-4239-4f74-b57e-fce9e84a0d67",
+  "elapsed_seconds": 18.16,
+  "outside_mask_max_error": 0,
+  "outside_mask_pixels_changed_over_1": 0,
+  "inside_mask_mean_error": 16.661
+}

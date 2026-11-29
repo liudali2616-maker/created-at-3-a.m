@@ -1,0 +1,55 @@
+{
+  "file": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\02_资产\\角色\\周砚\\头部定型研究_v019\\周砚_按确认三视图校形_v019.blend",
+  "blender_version": "5.4.0 Alpha",
+  "reopened": true,
+  "default_pose": "REST",
+  "skin_topology": {
+    "vertices": 10131,
+    "faces": 11000,
+    "connected_components": [
+      10131
+    ],
+    "nonmanifold_edges": 80,
+    "zero_area_faces": 0
+  },
+  "weights": {
+    "vertices_without_deform_weight": 0,
+    "vertices_not_normalized": 0,
+    "min_sum": 0.9999999520368874,
+    "max_sum": 1.0000000465661287,
+    "pose_deformation_approved": false
+  },
+  "invalid_or_missing_expression_drivers": [],
+  "hair_mesh_objects": 128,
+  "costume_mesh_objects": 23,
+  "body_shape_keys": [
+    "Basis",
+    "ACT_A",
+    "ACT_EI",
+    "ACT_O",
+    "ACT_U",
+    "ACT_MBP",
+    "ACT_blink.L",
+    "ACT_blink.R",
+    "ACT_brow.L",
+    "ACT_brow.R"
+  ],
+  "reference_planes_hidden_from_render": true,
+  "packed_images": 9,
+  "missing_unpacked_images": [],
+  "packed_sounds": [
+    "周砚-B声线-对白独立轨.wav"
+  ],
+  "user_reference_status": "ACCEPTED_AS_MODELING_BASIS",
+  "art_status": "REWORK_NOT_APPROVED",
+  "full_animation_checked": false,
+  "remaining": [
+    "hair silhouette and finer strand direction",
+    "side face and ear modeling",
+    "neck and collar geometry",
+    "costume silhouette and cloth folds",
+    "closed lids and lip-sync paint under deformation",
+    "full rig deformation and weight recheck"
+  ],
+  "sha256": "8196143b2851be5f59193f317d309593691aa8222bc86d6e41611950d9935f53"
+}

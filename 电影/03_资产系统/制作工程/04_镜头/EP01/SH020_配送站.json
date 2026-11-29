@@ -1,0 +1,25 @@
+{
+  "id": "EP01_SH020",
+  "location": "配送站",
+  "stage": "WAIT_FOR_HYBRID_CHARACTER_AND_MOTION",
+  "character": "ZHOUYAN",
+  "asset": null,
+  "background": "03_场景/配送站/配送站_空场.png",
+  "voice": "05_配音/周砚_B/配送站_对白_6秒.wav",
+  "fps": 24,
+  "frames": [
+    1,
+    144
+  ],
+  "dialogue": [
+    "我打了六次电话。",
+    "退件也交回去了。",
+    "到底哪一步违规？"
+  ],
+  "camera_intent": "保留原画的柜台位置和视线方向；造型通过后制作中景陈述与近景追问。",
+  "gate": "单帧原画还原、2秒动作传播、6秒B声线试镜依次通过后，才进入配送站剧情镜头。",
+  "asset_sha256": null,
+  "asset_usage": "三维工作稿只负责结构、动作和机位引导；SD最终关键帧与传播尚未验收。",
+  "previous_asset": "02_资产/角色/周砚/周砚_角色主资产_v010.blend",
+  "geometry_guide": "02_资产/角色/周砚/在制/周砚_头部重建工作稿_v020.blend"
+}

@@ -1,0 +1,9 @@
+{
+  "resize_mode": 0,
+  "show_extras_results": true,
+  "upscaling_resize": 2,
+  "upscaler_1": "ESRGAN_4x",
+  "upscaler_2": "None",
+  "gfpgan_visibility": 0,
+  "codeformer_visibility": 0
+}

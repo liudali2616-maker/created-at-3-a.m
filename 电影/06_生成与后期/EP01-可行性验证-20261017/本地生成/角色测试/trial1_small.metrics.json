@@ -1,0 +1,8 @@
+{
+  "state": "small",
+  "prompt_id": "67c64ea3-cc58-4990-bdce-fe5477d665bc",
+  "elapsed_seconds": 20.23,
+  "outside_mask_max_error": 0,
+  "outside_mask_pixels_changed_over_1": 0,
+  "inside_mask_mean_error": 16.249
+}

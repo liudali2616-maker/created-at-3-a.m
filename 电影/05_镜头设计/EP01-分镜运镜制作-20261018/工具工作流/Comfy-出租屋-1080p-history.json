@@ -1,0 +1,100 @@
+{
+  "prompt": [
+    0,
+    "9a962e91-7432-4542-b8ab-b2c88e99f81c",
+    {
+      "1": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "ep01_e587bae7a79fe5b18b2de591a8e7a09a2de58d8ae58699e5ae9ee6af8de78988.png"
+        },
+        "_meta": {
+          "title": "Reusable scene master"
+        }
+      },
+      "2": {
+        "class_type": "ImageScale",
+        "inputs": {
+          "image": [
+            "1",
+            0
+          ],
+          "upscale_method": "lanczos",
+          "width": 1920,
+          "height": 1080,
+          "crop": "disabled"
+        },
+        "_meta": {
+          "title": "Cache exact render dimensions"
+        }
+      },
+      "3": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "2",
+            0
+          ],
+          "filename_prefix": "EP01_cache/出租屋-1080p"
+        },
+        "_meta": {
+          "title": "EP01 cached asset"
+        }
+      }
+    },
+    {
+      "client_id": "ep01_asset_pipeline",
+      "create_time": 1792303099615
+    },
+    [
+      "3"
+    ]
+  ],
+  "outputs": {
+    "3": {
+      "images": [
+        {
+          "filename": "出租屋-1080p_00001_.png",
+          "subfolder": "EP01_cache",
+          "type": "output"
+        }
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "9a962e91-7432-4542-b8ab-b2c88e99f81c",
+          "timestamp": 1792303099624
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "9a962e91-7432-4542-b8ab-b2c88e99f81c",
+          "timestamp": 1792303099633
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "9a962e91-7432-4542-b8ab-b2c88e99f81c",
+          "timestamp": 1792303100394
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "3": {
+      "node_id": "3",
+      "display_node": "3",
+      "parent_node": null,
+      "real_node_id": "3"
+    }
+  }
+}

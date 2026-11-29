@@ -1,0 +1,54 @@
+{
+  "status": "TECHNICALLY_PROBED_VISUAL_REVIEW_PENDING",
+  "task_id": "16710784",
+  "video": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-京东云15秒测试-20261019\\输出\\EP01_开场15秒_京东云H3_v1.mp4",
+  "sha256": "7bb21e51681fd23b5bd48e2ec441a65866469432d80a4d10b178c74e031ecb75",
+  "duration": 15.083333,
+  "duration_ok": true,
+  "width": 1344,
+  "height": 768,
+  "ratio_16_9_ok": false,
+  "avg_frame_rate": "24/1",
+  "frames": "362",
+  "has_audio": true,
+  "watermarked": false,
+  "frames_for_review": [
+    {
+      "time": 0.3,
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-京东云15秒测试-20261019\\检查帧\\v1\\00.3s.png"
+    },
+    {
+      "time": 2,
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-京东云15秒测试-20261019\\检查帧\\v1\\02.0s.png"
+    },
+    {
+      "time": 3.8,
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-京东云15秒测试-20261019\\检查帧\\v1\\03.8s.png"
+    },
+    {
+      "time": 4.3,
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-京东云15秒测试-20261019\\检查帧\\v1\\04.3s.png"
+    },
+    {
+      "time": 7,
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-京东云15秒测试-20261019\\检查帧\\v1\\07.0s.png"
+    },
+    {
+      "time": 9.8,
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-京东云15秒测试-20261019\\检查帧\\v1\\09.8s.png"
+    },
+    {
+      "time": 10.3,
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-京东云15秒测试-20261019\\检查帧\\v1\\10.3s.png"
+    },
+    {
+      "time": 12.5,
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-京东云15秒测试-20261019\\检查帧\\v1\\12.5s.png"
+    },
+    {
+      "time": 14.5,
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-京东云15秒测试-20261019\\检查帧\\v1\\14.5s.png"
+    }
+  ],
+  "art_approved": false
+}

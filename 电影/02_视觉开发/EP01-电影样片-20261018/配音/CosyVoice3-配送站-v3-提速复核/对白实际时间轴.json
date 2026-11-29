@@ -1,0 +1,49 @@
+{
+  "track": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v3-提速复核\\周砚-提速三句-试听.wav",
+  "sample_rate": 24000,
+  "duration": 5.782125,
+  "native_model_speed": 1.1,
+  "post_speech_speed_changed": true,
+  "post_tempo_factor": 1.12,
+  "pitch_shift": 0,
+  "pauses_changed": false,
+  "processing": "Pitch-preserving tempo change on speech only; original silence gaps retained; track loudness normalized.",
+  "voice_approval": "pending listening",
+  "quality_approved": false,
+  "alignment": "Measured utterance boundaries; internal phoneme alignment is an animation draft.",
+  "segments": [
+    {
+      "index": 0,
+      "text": "我打了六次电话。",
+      "start": 0.35,
+      "end": 1.6697083333333333,
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v3-提速复核\\01-六次电话-提速.wav",
+      "duration": 1.3197083333333333,
+      "characters_per_second": 5.304202317431251,
+      "source_instruction": "You are a helpful assistant. 请非常生气地说一句话。<|endofprompt|>",
+      "source_duration": 1.47
+    },
+    {
+      "index": 1,
+      "text": "退件也交回去了。",
+      "start": 2.009708333333333,
+      "end": 3.2884583333333333,
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v3-提速复核\\02-退件证据-提速.wav",
+      "duration": 1.27875,
+      "characters_per_second": 5.474095796676441,
+      "source_instruction": "You are a helpful assistant. 请生气地说一句话。<|endofprompt|>",
+      "source_duration": 1.42
+    },
+    {
+      "index": 2,
+      "text": "到底哪一步违规？",
+      "start": 3.5484583333333335,
+      "end": 4.882125,
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v3-提速复核\\03-要求解释-提速.wav",
+      "duration": 1.3336666666666666,
+      "characters_per_second": 5.24868782804299,
+      "source_instruction": "You are a helpful assistant. 请非常生气地说一句话。<|endofprompt|>",
+      "source_duration": 1.49
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-10-12T14:47:55.964135+00:00",
+  "approval": "审阅会话独立阅读99v1/100v2后认可主体修复并限定返修材料表现；本文件仅按其意见核验该唯一局修",
+  "candidate": {
+    "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复97-100局部候选\\12-第100章-完整候选-v3.md",
+    "bytes": 6367,
+    "sha256": "39843141273FED174DB51310E32149541E210C036A3751D0F2CD4920430EB10B",
+    "nonwhite": 2150,
+    "han": 1770
+  },
+  "frozen_v2": {
+    "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复97-100局部候选\\03-第100章-完整候选-v2.md",
+    "bytes": 6526,
+    "sha256": "924C41732DE0EB2AE90156BF24F7F1B2500DA1782253C899F93D98C2013D3F0D"
+  },
+  "v2_to_v3_patch": {
+    "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复97-100局部候选\\14-第100章-v2至v3唯一局修差异.patch",
+    "sha256": "4A23485D0C11B78DECFBD7A5270A6426B786F9863FEE8D644FB4064C73869B03"
+  },
+  "checks": {
+    "removed_unsupported_ink_effects": true,
+    "ordinary_text_and_crosschecks_preserved": true,
+    "receipt_before_completion": true,
+    "time_and_counts_kept": true,
+    "source_copy_count": 12,
+    "all_copies_match": true,
+    "frozen_deliverable_count": 27,
+    "all_frozen_deliverables_match": true
+  },
+  "preexisting_project_snapshot": {
+    "captured": 679,
+    "unchanged": 677,
+    "missing": 0,
+    "changed": [
+      {
+        "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第65章-姜迟的觉醒-候选v1.md",
+        "relative": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第65章-姜迟的觉醒-候选v1.md",
+        "bytes": 6487,
+        "sha256": "CC35F2B80997E8B51393D7999AB5AD40312044CA373FCF9046BBA04C31174A2D",
+        "current_bytes": 6495,
+        "current_sha256": "72ED03C71FE9EB3A61CEB734669750806E54400DC3F56D9FBECCC807102B3B85"
+      },
+      {
+        "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第66章-小满的警告-候选v1.md",
+        "relative": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第66章-小满的警告-候选v1.md",
+        "bytes": 6067,
+        "sha256": "CADD363D9918DC0DA3CCB31C31C731DF9E29F0474FD21819919061366F43ECAF",
+        "current_bytes": 5938,
+        "current_sha256": "A12927B35CC3C5B8E88A7E79E4F09AC8FA6FC6CEA3E4E0F344C835C414A8122D"
+      }
+    ]
+  },
+  "status": "仅100v3送审；99v1、100v2及既有证据冻结；正文/台账未合并"
+}

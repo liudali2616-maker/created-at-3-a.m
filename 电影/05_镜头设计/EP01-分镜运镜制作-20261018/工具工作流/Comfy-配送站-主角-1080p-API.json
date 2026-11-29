@@ -1,0 +1,40 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "ep01_e9858de98081e7ab992de591a8e7a09ae68aace79cbce8bfbde997ae.png"
+    },
+    "_meta": {
+      "title": "Reusable scene master"
+    }
+  },
+  "2": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "1",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 1920,
+      "height": 1080,
+      "crop": "disabled"
+    },
+    "_meta": {
+      "title": "Cache exact render dimensions"
+    }
+  },
+  "3": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "2",
+        0
+      ],
+      "filename_prefix": "EP01_cache/配送站-主角-1080p"
+    },
+    "_meta": {
+      "title": "EP01 cached asset"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "prompt": [
+    3,
+    "eff29f83-97d0-4f1f-ac74-7aef918d38cd",
+    {
+      "1": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "ep01_e9858de98081e7ab992de591a8e7a09ae68aace79cbce8bfbde997ae.png"
+        },
+        "_meta": {
+          "title": "Reusable scene master"
+        }
+      },
+      "2": {
+        "class_type": "ImageScale",
+        "inputs": {
+          "image": [
+            "1",
+            0
+          ],
+          "upscale_method": "lanczos",
+          "width": 1920,
+          "height": 1080,
+          "crop": "disabled"
+        },
+        "_meta": {
+          "title": "Cache exact render dimensions"
+        }
+      },
+      "3": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "2",
+            0
+          ],
+          "filename_prefix": "EP01_cache/配送站-主角-1080p"
+        },
+        "_meta": {
+          "title": "EP01 cached asset"
+        }
+      }
+    },
+    {
+      "client_id": "ep01_asset_pipeline",
+      "create_time": 1792303103757
+    },
+    [
+      "3"
+    ]
+  ],
+  "outputs": {
+    "3": {
+      "images": [
+        {
+          "filename": "配送站-主角-1080p_00001_.png",
+          "subfolder": "EP01_cache",
+          "type": "output"
+        }
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "eff29f83-97d0-4f1f-ac74-7aef918d38cd",
+          "timestamp": 1792303103758
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "eff29f83-97d0-4f1f-ac74-7aef918d38cd",
+          "timestamp": 1792303103759
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "eff29f83-97d0-4f1f-ac74-7aef918d38cd",
+          "timestamp": 1792303104433
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "3": {
+      "node_id": "3",
+      "display_node": "3",
+      "parent_node": null,
+      "real_node_id": "3"
+    }
+  }
+}

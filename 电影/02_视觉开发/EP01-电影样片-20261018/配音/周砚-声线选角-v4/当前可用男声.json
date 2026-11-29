@@ -1,0 +1,81 @@
+{
+  "proxy": "http://127.0.0.1:10808",
+  "voices": [
+    {
+      "Name": "Microsoft Server Speech Text to Speech Voice (zh-CN, YunjianNeural)",
+      "ShortName": "zh-CN-YunjianNeural",
+      "Gender": "Male",
+      "Locale": "zh-CN",
+      "LocaleName": "Chinese (Mandarin, Simplified)",
+      "SuggestedCodec": "audio-24khz-48kbitrate-mono-mp3",
+      "FriendlyName": "Microsoft Yunjian Online (Natural) - Chinese (Mainland)",
+      "Status": "GA",
+      "VoiceTag": {
+        "ContentCategories": [
+          "Sports",
+          " Novel"
+        ],
+        "VoicePersonalities": [
+          "Passion"
+        ]
+      }
+    },
+    {
+      "Name": "Microsoft Server Speech Text to Speech Voice (zh-CN, YunxiNeural)",
+      "ShortName": "zh-CN-YunxiNeural",
+      "Gender": "Male",
+      "Locale": "zh-CN",
+      "LocaleName": "Chinese (Mandarin, Simplified)",
+      "SuggestedCodec": "audio-24khz-48kbitrate-mono-mp3",
+      "FriendlyName": "Microsoft Yunxi Online (Natural) - Chinese (Mainland)",
+      "Status": "GA",
+      "VoiceTag": {
+        "ContentCategories": [
+          "Novel"
+        ],
+        "VoicePersonalities": [
+          "Lively",
+          "Sunshine"
+        ]
+      }
+    },
+    {
+      "Name": "Microsoft Server Speech Text to Speech Voice (zh-CN, YunxiaNeural)",
+      "ShortName": "zh-CN-YunxiaNeural",
+      "Gender": "Male",
+      "Locale": "zh-CN",
+      "LocaleName": "Chinese (Mandarin, Simplified)",
+      "SuggestedCodec": "audio-24khz-48kbitrate-mono-mp3",
+      "FriendlyName": "Microsoft Yunxia Online (Natural) - Chinese (Mainland)",
+      "Status": "GA",
+      "VoiceTag": {
+        "ContentCategories": [
+          "Cartoon",
+          "Novel"
+        ],
+        "VoicePersonalities": [
+          "Cute"
+        ]
+      }
+    },
+    {
+      "Name": "Microsoft Server Speech Text to Speech Voice (zh-CN, YunyangNeural)",
+      "ShortName": "zh-CN-YunyangNeural",
+      "Gender": "Male",
+      "Locale": "zh-CN",
+      "LocaleName": "Chinese (Mandarin, Simplified)",
+      "SuggestedCodec": "audio-24khz-48kbitrate-mono-mp3",
+      "FriendlyName": "Microsoft Yunyang Online (Natural) - Chinese (Mainland)",
+      "Status": "GA",
+      "VoiceTag": {
+        "ContentCategories": [
+          "News"
+        ],
+        "VoicePersonalities": [
+          "Professional",
+          "Reliable"
+        ]
+      }
+    }
+  ]
+}

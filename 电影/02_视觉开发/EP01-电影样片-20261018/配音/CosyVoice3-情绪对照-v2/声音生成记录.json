@@ -1,0 +1,31 @@
+{
+  "engine": "Fun-CosyVoice3-0.5B",
+  "device": "CPU",
+  "threads": 2,
+  "voice_reference": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v1\\男声音色参考-合成素材.wav",
+  "voice_reference_origin": "Existing project synthetic Kokoro zm_010 male voice, not a real-person recording",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "load_seconds": 24.4253933429718,
+  "quality_approved": false,
+  "lines": [
+    {
+      "name": "01-直接生气指令",
+      "text": "到底哪一步违规？",
+      "instruction": "You are a helpful assistant. 请非常生气地说一句话。<|endofprompt|>",
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-情绪对照-v2\\01-直接生气指令.wav",
+      "duration_seconds": 1.48,
+      "render_seconds": 50.97273802757263,
+      "peak": 0.6777295470237732
+    },
+    {
+      "name": "02-直接低声指令",
+      "text": "到底哪一步违规？",
+      "instruction": "You are a helpful assistant. Please say a sentence in a very soft voice.<|endofprompt|>",
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-情绪对照-v2\\02-直接低声指令.wav",
+      "duration_seconds": 1.88,
+      "render_seconds": 58.46383881568909,
+      "peak": 0.21699422597885132
+    }
+  ]
+}

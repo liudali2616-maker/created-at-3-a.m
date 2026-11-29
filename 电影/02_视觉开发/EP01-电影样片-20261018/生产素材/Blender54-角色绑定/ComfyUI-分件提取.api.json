@@ -1,0 +1,302 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "zhouyan-rig-atlas-v1.png"
+    }
+  },
+  "10": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "x": 0,
+      "y": 0,
+      "width": 625,
+      "height": 565,
+      "image": [
+        "1",
+        0
+      ]
+    }
+  },
+  "11": {
+    "class_type": "CropMask",
+    "inputs": {
+      "x": 0,
+      "y": 0,
+      "width": 625,
+      "height": 565,
+      "mask": [
+        "1",
+        1
+      ]
+    }
+  },
+  "12": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "10",
+        0
+      ],
+      "alpha": [
+        "11",
+        0
+      ]
+    }
+  },
+  "13": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "12",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/parts/torso"
+    }
+  },
+  "14": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "x": 625,
+      "y": 0,
+      "width": 470,
+      "height": 565,
+      "image": [
+        "1",
+        0
+      ]
+    }
+  },
+  "15": {
+    "class_type": "CropMask",
+    "inputs": {
+      "x": 625,
+      "y": 0,
+      "width": 470,
+      "height": 565,
+      "mask": [
+        "1",
+        1
+      ]
+    }
+  },
+  "16": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "14",
+        0
+      ],
+      "alpha": [
+        "15",
+        0
+      ]
+    }
+  },
+  "17": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "16",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/parts/head"
+    }
+  },
+  "18": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "x": 1095,
+      "y": 0,
+      "width": 441,
+      "height": 565,
+      "image": [
+        "1",
+        0
+      ]
+    }
+  },
+  "19": {
+    "class_type": "CropMask",
+    "inputs": {
+      "x": 1095,
+      "y": 0,
+      "width": 441,
+      "height": 565,
+      "mask": [
+        "1",
+        1
+      ]
+    }
+  },
+  "20": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "18",
+        0
+      ],
+      "alpha": [
+        "19",
+        0
+      ]
+    }
+  },
+  "21": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "20",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/parts/upper_arm_R"
+    }
+  },
+  "22": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "x": 0,
+      "y": 565,
+      "width": 625,
+      "height": 459,
+      "image": [
+        "1",
+        0
+      ]
+    }
+  },
+  "23": {
+    "class_type": "CropMask",
+    "inputs": {
+      "x": 0,
+      "y": 565,
+      "width": 625,
+      "height": 459,
+      "mask": [
+        "1",
+        1
+      ]
+    }
+  },
+  "24": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "22",
+        0
+      ],
+      "alpha": [
+        "23",
+        0
+      ]
+    }
+  },
+  "25": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "24",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/parts/forearm_hand_R"
+    }
+  },
+  "26": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "x": 625,
+      "y": 565,
+      "width": 415,
+      "height": 459,
+      "image": [
+        "1",
+        0
+      ]
+    }
+  },
+  "27": {
+    "class_type": "CropMask",
+    "inputs": {
+      "x": 625,
+      "y": 565,
+      "width": 415,
+      "height": 459,
+      "mask": [
+        "1",
+        1
+      ]
+    }
+  },
+  "28": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "26",
+        0
+      ],
+      "alpha": [
+        "27",
+        0
+      ]
+    }
+  },
+  "29": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "28",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/parts/upper_arm_L"
+    }
+  },
+  "30": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "x": 1040,
+      "y": 565,
+      "width": 496,
+      "height": 459,
+      "image": [
+        "1",
+        0
+      ]
+    }
+  },
+  "31": {
+    "class_type": "CropMask",
+    "inputs": {
+      "x": 1040,
+      "y": 565,
+      "width": 496,
+      "height": 459,
+      "mask": [
+        "1",
+        1
+      ]
+    }
+  },
+  "32": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "30",
+        0
+      ],
+      "alpha": [
+        "31",
+        0
+      ]
+    }
+  },
+  "33": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "32",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/parts/forearm_hand_L"
+    }
+  }
+}

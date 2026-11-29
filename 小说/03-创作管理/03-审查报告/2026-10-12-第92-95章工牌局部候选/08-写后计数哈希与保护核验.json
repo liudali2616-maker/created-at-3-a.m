@@ -1,0 +1,179 @@
+{
+  "title": "第92—95章工牌局部候选写后核验",
+  "verificationAt": "2026-10-12T23:05:27.6009624+08:00",
+  "baselineCapturedAt": "2026-10-12T22:54:27.5939659+08:00",
+  "baselineFileCount": 776,
+  "unchangedPreexistingCount": 771,
+  "changedPreexistingFileDetails": [
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第65章-姜迟的觉醒-候选v2.md",
+      "baselineSha256": "61A9512D609796010870C8C7DCB9FF1F762252DC704ED81F5B4F387A5727D425",
+      "currentSha256": "AD1C8D61CA3B390E135327C453145543495BAAD51E1F4203A1D70044EDA05AF3",
+      "bytes": 3445,
+      "lastWriteTime": "2026-10-12T22:58:17.7474995+08:00"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第65章-姜迟的觉醒-源稿对候选v2.diff",
+      "baselineSha256": "BE64B133314D94F9F93EBD281A258CCE65AE90A8CB5461B773B8A976B5B898B8",
+      "currentSha256": "96CAFAB5851F1930831899B4B1AFF66743B85C5029975885F6E7FC2082A06088",
+      "bytes": 12153,
+      "lastWriteTime": "2026-10-12T22:59:10.0714837+08:00"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第66章-小满的警告-候选v2.md",
+      "baselineSha256": "7A93C82AA5EFFA96B32CB3046844F9EF8B4160E487217AEBAD6BCCF6C5F21463",
+      "currentSha256": "CBDE0E5FD68EE05E6BA677DF7190A1F767024F2DDD9E5BE8AB51A85D51C7AEC5",
+      "bytes": 2567,
+      "lastWriteTime": "2026-10-12T22:56:39.2482368+08:00"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第66章-小满的警告-源稿对候选v2.diff",
+      "baselineSha256": "361A6673DBD6586657C71AA8ED6E66C261A3D634135BAA0F064D9E67B77D7D88",
+      "currentSha256": "48126BEEB482D84647E437C4403DB7725795CBCC992FED28E57CF9F55B7A24F7",
+      "bytes": 11758,
+      "lastWriteTime": "2026-10-12T22:59:10.0834837+08:00"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-工作单元40回访候选\\02-工作单元40候选短场景.md",
+      "baselineSha256": "A9960EA7060EB0BA7DC18B34EEC10117B3380B2F60BF6C5EACA1720E8BCACEEE",
+      "currentSha256": "2BF448B16D01C82FB5EA00298F899B8D1D839A14978345D93350727AC2FC087B",
+      "bytes": 3025,
+      "lastWriteTime": "2026-10-12T22:56:08.5837469+08:00"
+    }
+  ],
+  "missingPreexistingFiles": [],
+  "newFilesOutsideCandidateDirectory": [
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\中断前快照-67v1.md",
+      "sha256": "9B80FC4FB853B34A015AF293D6A90F27D71867E90001F62DD220D49E210295D2",
+      "bytes": 6756
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\02-后续版本链与完成核验.md",
+      "sha256": "04F05973CB8859199F880E3E2EFB8F9FBC5CA124371B34E92B7999F75B71E868",
+      "bytes": 2838
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\中断前快照-66v2.md",
+      "sha256": "CBDE0E5FD68EE05E6BA677DF7190A1F767024F2DDD9E5BE8AB51A85D51C7AEC5",
+      "bytes": 2567
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-工作单元40回访候选\\03-候选短场景精确差异.patch",
+      "sha256": "A3B1CD6B1E176C22855298AEF45A398B1FD7346FA2F2F5E32A8F179641CD1904",
+      "bytes": 4224
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-工作单元40回访候选\\04-写后保护核验.json",
+      "sha256": "E9F4477E858B5F9099326BFA5C3267DE2BAD2AA971FB896A0AE4DA150D40C519",
+      "bytes": 14547
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\01-来源字节校验.json",
+      "sha256": "666C2A49A13B1E218123E93528BA343EC5707710E28707581C2756CF15355F45",
+      "bytes": 1518
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\02-修订范围与差异说明.md",
+      "sha256": "A11D587699AD9B1510C29127BE1234A0E8052558806E5029B5456E8E0D0B1C52",
+      "bytes": 2478
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\03-第81章逐行差异.patch",
+      "sha256": "7C4C02E2D940CFDCA017AF3A695B04017E1A446E9C8367453EB2D2D5365FD4FB",
+      "bytes": 8333
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\04-第82章逐行差异.patch",
+      "sha256": "084160348E38F3BC0E8ACACE04408CBCF488FD9926BC2CF9A62D995361A7BFE1",
+      "bytes": 9712
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\05-保护清单收尾核验.md",
+      "sha256": "E43B88E098B2032EFFD4DAEBBC5974EFED547A0B107DEB5319FB6FF36658321E",
+      "bytes": 2274
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\第81章-归档者的来信-候选-v2.md",
+      "sha256": "0100A3A86F1D9F5BECE91FAA48349DDA4D4E6C51FB56BAE8F71E684BA90852DA",
+      "bytes": 3111
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\第81章-归档者的来信-候选.md",
+      "sha256": "59BF24A73CB003CF5D9C0AE29476B3BCB95351B08135F831117BA60DB5AA2121",
+      "bytes": 3004
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\第82章-冲突升级到顶点-候选-v2.md",
+      "sha256": "6F8D80EBE3DFFBCF521B39972186E7D10AB6E49E9030E74931C878FA7B26A9FD",
+      "bytes": 3461
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\第82章-冲突升级到顶点-候选.md",
+      "sha256": "767ABC9FBDE931D4102648C3C6EB2EE6E5A0FC7FF12BCC605DAC60CAADB9A19B",
+      "bytes": 3457
+    }
+  ],
+  "candidateChecks": {
+    "ch92ExactEdit": true,
+    "ch95ExactEdits": true,
+    "oldSpansEachAppearOnce": true,
+    "sameLineCounts": true
+  },
+  "ch92Source": {
+    "path": "04-正文存稿/第二卷-地图上消失的街区/05-第三单-城市租金/第92章-城市的接受.md",
+    "sha256": "655D841403D7317759A5CA0B89EED48673D24AF13CD3B21F6BA394E83C828726",
+    "bytes": 6249,
+    "lines": 86,
+    "nonWhitespaceChars": 2124,
+    "hanChars": 1756
+  },
+  "ch92Candidate": {
+    "path": "03-创作管理/03-审查报告/2026-10-12-第92-95章工牌局部候选/02-第92章-完整局修候选-v1.md",
+    "sha256": "4B9DA0F05B80603F95B972B23F785C1D825493524A879FC9516863AEA97D7449",
+    "bytes": 6242,
+    "lines": 86,
+    "nonWhitespaceChars": 2122,
+    "hanChars": 1752
+  },
+  "ch95Source": {
+    "path": "04-正文存稿/第二卷-地图上消失的街区/05-第三单-城市租金/第95章-周远山回家.md",
+    "sha256": "C11053BF678F72459B35AF4851C53F9B628878DF143D2CB06E48BB5DE8143D94",
+    "bytes": 6381,
+    "lines": 107,
+    "nonWhitespaceChars": 2157,
+    "hanChars": 1793
+  },
+  "ch95Candidate": {
+    "path": "03-创作管理/03-审查报告/2026-10-12-第92-95章工牌局部候选/03-第95章-完整局修候选-v1.md",
+    "sha256": "7EE7500883F6AF3E787A97FE7C01D036F1976BD5BE8D6860E2395A35F44C0822",
+    "bytes": 6435,
+    "lines": 107,
+    "nonWhitespaceChars": 2175,
+    "hanChars": 1808
+  },
+  "protectedRefs": {
+    "frozenSourceCopyCount": 18,
+    "frozenSourceCopyMismatches": [],
+    "old99v1": {
+      "sha256": "9B233C6CBEDB72125E979702E90394DD1BADB571C5B77CF69B3185CF3ADD163F",
+      "copyMatches": true
+    },
+    "old100v3": {
+      "sha256": "39843141273FED174DB51310E32149541E210C036A3751D0F2CD4920430EB10B",
+      "copyMatches": true
+    }
+  },
+  "diffPatchFiles": [
+    {
+      "path": "06-第92章-源到候选精确差异-v1.patch",
+      "sha256": "EE5FE302E8BA022CC380AECE9AADA2B3B4C6AEF7CA06D294F436F03D7652DFE2",
+      "bytes": 1048
+    },
+    {
+      "path": "06-第95章-源到候选精确差异-v1.patch",
+      "sha256": "2EE54BDA4551925DAFAC414715C2B1E2B5E736F638A1DB84A501CADF2BF44499",
+      "bytes": 2626
+    }
+  ]
+}

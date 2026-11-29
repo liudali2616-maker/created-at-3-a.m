@@ -1,0 +1,100 @@
+{
+  "prompt": [
+    1,
+    "c4616f3a-3d5e-4425-8edf-a38049d21a2f",
+    {
+      "1": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "ep01_e6a182e88ab1e5b7b72de697a0e7aeb1e8838ce699af.png"
+        },
+        "_meta": {
+          "title": "Reusable scene master"
+        }
+      },
+      "2": {
+        "class_type": "ImageScale",
+        "inputs": {
+          "image": [
+            "1",
+            0
+          ],
+          "upscale_method": "lanczos",
+          "width": 1920,
+          "height": 1080,
+          "crop": "disabled"
+        },
+        "_meta": {
+          "title": "Cache exact render dimensions"
+        }
+      },
+      "3": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "2",
+            0
+          ],
+          "filename_prefix": "EP01_cache/桂花巷-1080p"
+        },
+        "_meta": {
+          "title": "EP01 cached asset"
+        }
+      }
+    },
+    {
+      "client_id": "ep01_asset_pipeline",
+      "create_time": 1792303101569
+    },
+    [
+      "3"
+    ]
+  ],
+  "outputs": {
+    "3": {
+      "images": [
+        {
+          "filename": "桂花巷-1080p_00001_.png",
+          "subfolder": "EP01_cache",
+          "type": "output"
+        }
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "c4616f3a-3d5e-4425-8edf-a38049d21a2f",
+          "timestamp": 1792303101570
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "c4616f3a-3d5e-4425-8edf-a38049d21a2f",
+          "timestamp": 1792303101571
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "c4616f3a-3d5e-4425-8edf-a38049d21a2f",
+          "timestamp": 1792303102362
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "3": {
+      "node_id": "3",
+      "display_node": "3",
+      "parent_node": null,
+      "real_node_id": "3"
+    }
+  }
+}

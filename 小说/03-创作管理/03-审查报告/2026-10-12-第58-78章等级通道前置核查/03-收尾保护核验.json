@@ -1,0 +1,13 @@
+{
+  "schema": "codex-write-after-protection-audit-v1",
+  "createdUtc": "2026-10-12T15:26:41.594Z",
+  "baselineManifest": "03-创作管理\\03-审查报告\\2026-10-12-第58-78章等级通道前置核查\\00-写前保护清单.json",
+  "baselineFileCount": 879,
+  "currentFileCountExcludingAuditDirectory": 879,
+  "missingOriginalCount": 0,
+  "changedOriginalCount": 0,
+  "addedOutsideAuditCount": 0,
+  "missingOriginals": [],
+  "changedOriginals": [],
+  "addedOutsideAudit": []
+}

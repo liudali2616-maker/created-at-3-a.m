@@ -1,0 +1,115 @@
+{
+  "date": "2026-10-17",
+  "purpose": "配送站12秒局部表演可行性验证",
+  "comfyui": {
+    "model": "majicmixRealistic_betterV2V25.safetensors",
+    "controlnet": "control_canny-fp16.safetensors",
+    "input_face_box": [
+      810,
+      150,
+      1082,
+      456
+    ],
+    "processing_size": [
+      512,
+      576
+    ],
+    "unique_trials": 10,
+    "runs": [
+      {
+        "state": "round",
+        "prompt_id": "3b6a9d1c-4239-4f74-b57e-fce9e84a0d67",
+        "elapsed_seconds": 18.16,
+        "outside_mask_max_error": 0,
+        "outside_mask_pixels_changed_over_1": 0,
+        "inside_mask_mean_error": 16.661
+      },
+      {
+        "state": "small",
+        "prompt_id": "67c64ea3-cc58-4990-bdce-fe5477d665bc",
+        "elapsed_seconds": 20.23,
+        "outside_mask_max_error": 0,
+        "outside_mask_pixels_changed_over_1": 0,
+        "inside_mask_mean_error": 16.249
+      },
+      {
+        "state": "open",
+        "prompt_id": "d4fc391b-cf99-47b3-890e-1d797b2c80e8",
+        "elapsed_seconds": 18.2,
+        "outside_mask_max_error": 0,
+        "outside_mask_pixels_changed_over_1": 0,
+        "inside_mask_mean_error": 22.044
+      },
+      {
+        "state": "blink",
+        "prompt_id": "0303a54d-5edf-486d-8bf4-38f7dcea2d26",
+        "elapsed_seconds": 18.22,
+        "outside_mask_max_error": 0,
+        "outside_mask_pixels_changed_over_1": 0,
+        "inside_mask_mean_error": 31.766
+      },
+      {
+        "state": "round",
+        "prompt_id": "339541e5-a2f8-40bc-bd5a-5e11f3f43527",
+        "elapsed_seconds": 18.22,
+        "outside_mask_max_error": 0,
+        "outside_mask_pixels_changed_over_1": 0,
+        "inside_mask_mean_error": 21.621
+      },
+      {
+        "state": "small",
+        "prompt_id": "84a35bac-b674-428e-9f04-493b94ac22b3",
+        "elapsed_seconds": 18.2,
+        "outside_mask_max_error": 0,
+        "outside_mask_pixels_changed_over_1": 0,
+        "inside_mask_mean_error": 16.013
+      },
+      {
+        "state": "thinking",
+        "prompt_id": "61a4a516-6ecf-4698-a667-a9c4d78b961f",
+        "elapsed_seconds": 16.19,
+        "outside_mask_max_error": 0,
+        "outside_mask_pixels_changed_over_1": 0,
+        "inside_mask_mean_error": 16.273
+      },
+      {
+        "state": "thinking",
+        "prompt_id": "b9d6fffe-c59e-47dd-9571-14bab19dbe99",
+        "elapsed_seconds": 20.33,
+        "outside_mask_max_error": 0,
+        "outside_mask_pixels_changed_over_1": 0,
+        "inside_mask_mean_error": 29.632
+      },
+      {
+        "state": "blink",
+        "prompt_id": "caa59ca6-82a0-4778-ac00-e1108371bcd3",
+        "elapsed_seconds": 18.19,
+        "outside_mask_max_error": 0,
+        "outside_mask_pixels_changed_over_1": 0,
+        "inside_mask_mean_error": 22.761
+      },
+      {
+        "state": "open",
+        "prompt_id": "9f556bb3-7674-482e-81ec-dbfd5f2e0194",
+        "elapsed_seconds": 18.2,
+        "outside_mask_max_error": 0,
+        "outside_mask_pixels_changed_over_1": 0,
+        "inside_mask_mean_error": 16.194
+      }
+    ],
+    "outside_mask_pixels_changed_over_one": 0,
+    "mouth_semantic_quality": "未通过：A/O区分弱、唇色漂移、局部污斑",
+    "eyelid_result": "第二轮闭眼可用，仅采用下眼睑区域，排除新增眉毛重影",
+    "thinking_result": "未采用：眼型变化过大"
+  },
+  "aki": {
+    "workflow": "img2img full resolution inpaint",
+    "mask_padding": 48,
+    "elapsed_seconds": 23.12,
+    "steps": 24,
+    "result": "能生成张口，但红唇与下牙不符合原画，未采用"
+  },
+  "animation_strategy": "原画局部绑定：六嘴型、时轴校准、真实静音闭口、局部眉眼及衣料呼吸；背景与手持道具锁定",
+  "accepted_scope": "技术与局部表演试验，尚未等同最终动画制作标准验收",
+  "source_assets_overwritten": false
+}

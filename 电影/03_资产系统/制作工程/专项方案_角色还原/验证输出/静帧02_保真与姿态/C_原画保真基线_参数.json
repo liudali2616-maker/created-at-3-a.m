@@ -1,0 +1,281 @@
+{
+  "prompt": "one adult man, three-quarter portrait facing left, alert narrow brown eyes, straight dark eyebrows, lean angular jaw, short messy layered black hair, fitted open navy collared shirt over an ivory crew-neck t-shirt, hand drawn illustration, fine restrained ink lines, simple warm cel shading, plain empty cream background, closed mouth",
+  "negative_prompt": "child, round face, sleepy eyes, female, extra eyes, distorted face, long hair, plastic, 3d render, glossy skin, thick contour, blue, cyan, flames, water, swirls, ornate background, pattern, glowing, stand collar, mandarin collar, text, watermark, signature",
+  "seed": 213003,
+  "sampler_name": "DPM++ 2M",
+  "scheduler": "Karras",
+  "steps": 30,
+  "cfg_scale": 4.5,
+  "width": 640,
+  "height": 768,
+  "denoising_strength": 0.3,
+  "batch_size": 1,
+  "n_iter": 1,
+  "resize_mode": 0,
+  "restore_faces": false,
+  "include_init_images": false,
+  "save_images": false,
+  "init_image": "输入_原画保真底图.png",
+  "source_reference": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\01_参考\\周砚_建模三视图_v015.png",
+  "source_reference_sha256": "deac303610aace8cb02cd6a6fcb5a573bf43cd872f082bd5740767fb3a11ca5a",
+  "scope": "reference-preservation baseline, not pose transfer",
+  "camera_angle": 30,
+  "art_status": "PENDING_REVIEW",
+  "controlnet": [
+    {
+      "enabled": true,
+      "module": "none",
+      "model": "control_depth-fp16 [400750f6]",
+      "image": "输入_深度_30deg.png",
+      "weight": 0.25,
+      "resize_mode": "Just Resize",
+      "low_vram": true,
+      "guidance_start": 0,
+      "guidance_end": 0.4,
+      "control_mode": "Balanced",
+      "save_detected_map": false
+    }
+  ],
+  "status": "GENERATED_NOT_APPROVED",
+  "output": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\专项方案_角色还原\\验证输出\\静帧02_保真与姿态\\C_原画保真基线.png",
+  "output_sha256": "4402e8555190a98e6d491dab1720134900b4a39cf81d15fac5243377e340a665",
+  "elapsed_seconds": 82.38,
+  "gpu_monitor_scope": "whole GPU usage including other applications; sampled every 2 seconds",
+  "gpu_peak_MiB": 3796,
+  "gpu_samples": [
+    {
+      "t": 0.13,
+      "gpu_used_MiB": 3487,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 14
+    },
+    {
+      "t": 2.26,
+      "gpu_used_MiB": 3682,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 4.38,
+      "gpu_used_MiB": 3684,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 6.5,
+      "gpu_used_MiB": 3681,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 8.61,
+      "gpu_used_MiB": 3043,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 7
+    },
+    {
+      "t": 10.78,
+      "gpu_used_MiB": 3721,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 45
+    },
+    {
+      "t": 12.93,
+      "gpu_used_MiB": 3758,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 36
+    },
+    {
+      "t": 15.1,
+      "gpu_used_MiB": 3761,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 50
+    },
+    {
+      "t": 17.26,
+      "gpu_used_MiB": 3757,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 5
+    },
+    {
+      "t": 19.39,
+      "gpu_used_MiB": 3762,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 55
+    },
+    {
+      "t": 21.49,
+      "gpu_used_MiB": 3759,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 23.63,
+      "gpu_used_MiB": 3777,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 27
+    },
+    {
+      "t": 25.74,
+      "gpu_used_MiB": 3761,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 49
+    },
+    {
+      "t": 27.88,
+      "gpu_used_MiB": 3712,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 29.98,
+      "gpu_used_MiB": 3708,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 32.15,
+      "gpu_used_MiB": 3712,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 34.28,
+      "gpu_used_MiB": 3712,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 78
+    },
+    {
+      "t": 36.4,
+      "gpu_used_MiB": 3712,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 38.52,
+      "gpu_used_MiB": 3712,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 40.64,
+      "gpu_used_MiB": 3761,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 42.77,
+      "gpu_used_MiB": 3713,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 87
+    },
+    {
+      "t": 44.88,
+      "gpu_used_MiB": 3713,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 46.97,
+      "gpu_used_MiB": 3778,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 49.08,
+      "gpu_used_MiB": 3796,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 51.22,
+      "gpu_used_MiB": 3729,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 83
+    },
+    {
+      "t": 53.36,
+      "gpu_used_MiB": 3714,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 55.45,
+      "gpu_used_MiB": 3687,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 57.55,
+      "gpu_used_MiB": 3687,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 59.65,
+      "gpu_used_MiB": 3687,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 85
+    },
+    {
+      "t": 61.75,
+      "gpu_used_MiB": 3686,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 95
+    },
+    {
+      "t": 63.84,
+      "gpu_used_MiB": 3686,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 65.96,
+      "gpu_used_MiB": 3686,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 88
+    },
+    {
+      "t": 68.06,
+      "gpu_used_MiB": 3716,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 94
+    },
+    {
+      "t": 70.19,
+      "gpu_used_MiB": 3716,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 72.3,
+      "gpu_used_MiB": 3717,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 90
+    },
+    {
+      "t": 74.45,
+      "gpu_used_MiB": 3676,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 76.64,
+      "gpu_used_MiB": 3695,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 78.76,
+      "gpu_used_MiB": 3688,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 80.87,
+      "gpu_used_MiB": 3688,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    }
+  ]
+}

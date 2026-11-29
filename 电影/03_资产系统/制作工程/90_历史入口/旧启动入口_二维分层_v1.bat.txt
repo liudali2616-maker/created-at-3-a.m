@@ -1,0 +1,9 @@
+@echo off
+chcp 65001 >nul
+set "BLENDER54_BIN=F:\BaiduNetdiskDownload\blender-5.4.0-alpha+main.3f4216e1bad1-windows.amd64-release\blender.exe"
+if not exist "%BLENDER54_BIN%" (
+  echo Blender 5.4 executable not found. Update BLENDER54_BIN in this launcher.
+  pause
+  exit /b 1
+)
+"%BLENDER54_BIN%" "%~dp0动画工程\周砚-二维分层绑定初检-v1-Blender54.blend"

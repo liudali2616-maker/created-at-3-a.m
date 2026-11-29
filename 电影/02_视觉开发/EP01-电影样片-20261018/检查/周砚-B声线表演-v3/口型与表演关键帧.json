@@ -1,0 +1,637 @@
+{
+  "beats": [
+    [
+      3,
+      "目光先找对方"
+    ],
+    [
+      7,
+      "头部跟随"
+    ],
+    [
+      19,
+      "六次：小幅抬掌"
+    ],
+    [
+      47,
+      "停顿眨眼"
+    ],
+    [
+      69,
+      "交回：说明证据"
+    ],
+    [
+      91,
+      "切近景"
+    ],
+    [
+      101,
+      "哪一步：掌心摊开"
+    ],
+    [
+      119,
+      "闭口等待"
+    ],
+    [
+      131,
+      "眨眼收势"
+    ]
+  ],
+  "mouth": [
+    {
+      "frame": 1,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 3,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 5,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 7,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 9,
+      "viseme": "O",
+      "jaw": 0.31
+    },
+    {
+      "frame": 11,
+      "viseme": "O",
+      "jaw": 0.31
+    },
+    {
+      "frame": 13,
+      "viseme": "A",
+      "jaw": 0.44
+    },
+    {
+      "frame": 15,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 17,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 19,
+      "viseme": "U",
+      "jaw": 0.32
+    },
+    {
+      "frame": 21,
+      "viseme": "U",
+      "jaw": 0.32
+    },
+    {
+      "frame": 23,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 25,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 27,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 29,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 31,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 33,
+      "viseme": "A",
+      "jaw": 0.44
+    },
+    {
+      "frame": 35,
+      "viseme": "A",
+      "jaw": 0.44
+    },
+    {
+      "frame": 37,
+      "viseme": "A",
+      "jaw": 0.44
+    },
+    {
+      "frame": 39,
+      "viseme": "A",
+      "jaw": 0.44
+    },
+    {
+      "frame": 41,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 43,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 45,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 47,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 49,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 51,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 53,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 55,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 57,
+      "viseme": "U",
+      "jaw": 0.16
+    },
+    {
+      "frame": 59,
+      "viseme": "U",
+      "jaw": 0.16
+    },
+    {
+      "frame": 61,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 63,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 65,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 67,
+      "viseme": "A",
+      "jaw": 0.44
+    },
+    {
+      "frame": 69,
+      "viseme": "A",
+      "jaw": 0.44
+    },
+    {
+      "frame": 71,
+      "viseme": "U",
+      "jaw": 0.16
+    },
+    {
+      "frame": 73,
+      "viseme": "U",
+      "jaw": 0.16
+    },
+    {
+      "frame": 75,
+      "viseme": "U",
+      "jaw": 0.16
+    },
+    {
+      "frame": 77,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 79,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 81,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 83,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 85,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 87,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 89,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 91,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 93,
+      "viseme": "A",
+      "jaw": 0.44
+    },
+    {
+      "frame": 95,
+      "viseme": "A",
+      "jaw": 0.44
+    },
+    {
+      "frame": 97,
+      "viseme": "A",
+      "jaw": 0.44
+    },
+    {
+      "frame": 99,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 101,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 103,
+      "viseme": "A",
+      "jaw": 0.6
+    },
+    {
+      "frame": 105,
+      "viseme": "MBP",
+      "jaw": 0.0
+    },
+    {
+      "frame": 107,
+      "viseme": "U",
+      "jaw": 0.16
+    },
+    {
+      "frame": 109,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 111,
+      "viseme": "EI",
+      "jaw": 0.17
+    },
+    {
+      "frame": 113,
+      "viseme": "U",
+      "jaw": 0.16
+    },
+    {
+      "frame": 115,
+      "viseme": "U",
+      "jaw": 0.16
+    },
+    {
+      "frame": 117,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 119,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 121,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 123,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 125,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 127,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 129,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 131,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 133,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 135,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 137,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 139,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 141,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 143,
+      "viseme": "REST",
+      "jaw": 0.0
+    },
+    {
+      "frame": 144,
+      "viseme": "REST",
+      "jaw": 0.0
+    }
+  ],
+  "body_rotation_degrees": {
+    "CTRL_chest": [
+      [
+        1,
+        0
+      ],
+      [
+        19,
+        -0.3
+      ],
+      [
+        33,
+        -0.45
+      ],
+      [
+        57,
+        -0.4
+      ],
+      [
+        75,
+        -0.65
+      ],
+      [
+        89,
+        -0.5
+      ],
+      [
+        99,
+        -1.15
+      ],
+      [
+        117,
+        -1.05
+      ],
+      [
+        139,
+        -0.7
+      ]
+    ],
+    "CTRL_head": [
+      [
+        1,
+        -0.9
+      ],
+      [
+        5,
+        -0.9
+      ],
+      [
+        13,
+        0.4
+      ],
+      [
+        31,
+        0.6
+      ],
+      [
+        49,
+        0.1
+      ],
+      [
+        67,
+        -0.35
+      ],
+      [
+        85,
+        -0.1
+      ],
+      [
+        99,
+        1.35
+      ],
+      [
+        117,
+        0.9
+      ],
+      [
+        139,
+        0.25
+      ]
+    ],
+    "CTRL_clavicle.L": [
+      [
+        1,
+        0
+      ],
+      [
+        15,
+        0.1
+      ],
+      [
+        23,
+        0.5
+      ],
+      [
+        41,
+        0.4
+      ],
+      [
+        65,
+        0.8
+      ],
+      [
+        81,
+        0.7
+      ],
+      [
+        93,
+        0.9
+      ],
+      [
+        101,
+        2.0
+      ],
+      [
+        119,
+        1.75
+      ],
+      [
+        139,
+        1.0
+      ]
+    ],
+    "CTRL_clavicle.R": [
+      [
+        1,
+        0
+      ],
+      [
+        19,
+        -0.1
+      ],
+      [
+        69,
+        -0.18
+      ],
+      [
+        99,
+        -0.35
+      ],
+      [
+        139,
+        -0.18
+      ]
+    ],
+    "CTRL_upper_arm.L": [
+      [
+        1,
+        0
+      ],
+      [
+        19,
+        0.5
+      ],
+      [
+        41,
+        0.4
+      ],
+      [
+        69,
+        0.9
+      ],
+      [
+        87,
+        0.7
+      ],
+      [
+        99,
+        2.5
+      ],
+      [
+        119,
+        2.2
+      ],
+      [
+        139,
+        1.1
+      ]
+    ],
+    "CTRL_forearm.L": [
+      [
+        1,
+        26
+      ],
+      [
+        13,
+        26
+      ],
+      [
+        23,
+        18
+      ],
+      [
+        37,
+        19
+      ],
+      [
+        57,
+        18
+      ],
+      [
+        71,
+        12
+      ],
+      [
+        83,
+        15
+      ],
+      [
+        91,
+        14
+      ],
+      [
+        101,
+        -6
+      ],
+      [
+        109,
+        -4
+      ],
+      [
+        119,
+        -4
+      ],
+      [
+        139,
+        8
+      ]
+    ]
+  }
+}

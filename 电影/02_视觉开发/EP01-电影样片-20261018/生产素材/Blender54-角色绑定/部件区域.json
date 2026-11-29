@@ -1,0 +1,70 @@
+{
+  "source": "周砚-绑定分件图集-v1.png",
+  "parts": {
+    "torso": [
+      0,
+      0,
+      625,
+      565
+    ],
+    "head": [
+      625,
+      0,
+      470,
+      565
+    ],
+    "upper_arm_R": [
+      1095,
+      0,
+      441,
+      565
+    ],
+    "forearm_hand_R": [
+      0,
+      565,
+      625,
+      459
+    ],
+    "upper_arm_L": [
+      625,
+      565,
+      415,
+      459
+    ],
+    "forearm_hand_L": [
+      1040,
+      565,
+      496,
+      459
+    ]
+  },
+  "prompt_id": "4421c637-baea-4296-b40a-0396182ca8f8",
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "4421c637-baea-4296-b40a-0396182ca8f8",
+          "timestamp": 1792315573600
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "4421c637-baea-4296-b40a-0396182ca8f8",
+          "timestamp": 1792315573601
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "4421c637-baea-4296-b40a-0396182ca8f8",
+          "timestamp": 1792315574243
+        }
+      ]
+    ]
+  }
+}

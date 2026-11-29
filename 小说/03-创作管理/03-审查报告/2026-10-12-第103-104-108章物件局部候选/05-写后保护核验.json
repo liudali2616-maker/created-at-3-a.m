@@ -1,0 +1,403 @@
+{
+  "schema": "candidate-worktree-protection-v1",
+  "observedAt": "2026-10-12T23:57:43.4048844+08:00",
+  "scope": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说",
+  "baseline": {
+    "capturedAt": "2026-10-12T23:46:44.9577048+08:00",
+    "captureStartedAt": "2026-10-12T23:46:42.8469042+08:00",
+    "fileCount": 988,
+    "manifestPath": "00-写前全项目SHA256清单.json",
+    "manifestSha256": "5CCD4E67A6AB7EA3B0ACA262945FAD026785E009D8D16BC83234A44780E0B9BC",
+    "comparedCount": 988,
+    "changedCount": 2,
+    "missingCount": 0
+  },
+  "protectedSourceCount": 7,
+  "protectedSourcesUnchanged": true,
+  "protectedSources": [
+    {
+      "sourcePath": "04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第103章-白先生的动摇.md",
+      "baselineSha256": "1C86E6C011436F28D60075D9DA1C1CD150154CB68BDC2B3F7AE90D31C38F7583",
+      "currentSourceSha256": "1C86E6C011436F28D60075D9DA1C1CD150154CB68BDC2B3F7AE90D31C38F7583",
+      "byteCopySha256": "1C86E6C011436F28D60075D9DA1C1CD150154CB68BDC2B3F7AE90D31C38F7583",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    },
+    {
+      "sourcePath": "04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第104章-12个守护者计划.md",
+      "baselineSha256": "2DB270CC7F54B86B2510F2F95FCB1612ACAB50EDCB3C237CF9B1E4BF76767127",
+      "currentSourceSha256": "2DB270CC7F54B86B2510F2F95FCB1612ACAB50EDCB3C237CF9B1E4BF76767127",
+      "byteCopySha256": "2DB270CC7F54B86B2510F2F95FCB1612ACAB50EDCB3C237CF9B1E4BF76767127",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    },
+    {
+      "sourcePath": "04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第108章-第7号父亲重新归位.md",
+      "baselineSha256": "DF5C556EBB3A60479B779A12E57E4007178AB6C92D9D318D6FFA66642C09363C",
+      "currentSourceSha256": "DF5C556EBB3A60479B779A12E57E4007178AB6C92D9D318D6FFA66642C09363C",
+      "byteCopySha256": "DF5C556EBB3A60479B779A12E57E4007178AB6C92D9D318D6FFA66642C09363C",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    },
+    {
+      "sourcePath": "03-创作管理\\03-审查报告\\2026-10-11-并行修复97-100局部候选\\12-第100章-完整候选-v3.md",
+      "baselineSha256": "39843141273FED174DB51310E32149541E210C036A3751D0F2CD4920430EB10B",
+      "currentSourceSha256": "39843141273FED174DB51310E32149541E210C036A3751D0F2CD4920430EB10B",
+      "byteCopySha256": "39843141273FED174DB51310E32149541E210C036A3751D0F2CD4920430EB10B",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    },
+    {
+      "sourcePath": "04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第101章-真相房间的位置.md",
+      "baselineSha256": "F2600A7A1091D7CF728684F5DB818F7AB32733F770E09964D606F0AA920AC7D7",
+      "currentSourceSha256": "F2600A7A1091D7CF728684F5DB818F7AB32733F770E09964D606F0AA920AC7D7",
+      "byteCopySha256": "F2600A7A1091D7CF728684F5DB818F7AB32733F770E09964D606F0AA920AC7D7",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    },
+    {
+      "sourcePath": "03-创作管理\\05-正史设定与连续性基准.md",
+      "baselineSha256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1",
+      "currentSourceSha256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1",
+      "byteCopySha256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    },
+    {
+      "sourcePath": "03-创作管理\\02-创作记忆台账.md",
+      "baselineSha256": "C6EC6D8C1FB1EA3593CA0EDAD7BA22B4D6C60CEDEEB938C59C2B809B880FB277",
+      "currentSourceSha256": "C6EC6D8C1FB1EA3593CA0EDAD7BA22B4D6C60CEDEEB938C59C2B809B880FB277",
+      "byteCopySha256": "C6EC6D8C1FB1EA3593CA0EDAD7BA22B4D6C60CEDEEB938C59C2B809B880FB277",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    }
+  ],
+  "allThreeCandidatesMatchDeclaredEdits": true,
+  "candidateCount": 3,
+  "candidates": [
+    {
+      "chapter": "103",
+      "path": "01-完整局部候选\\第103章-白先生的动摇-完整候选-v1.md",
+      "matchesOnlyDeclaredEdits": true,
+      "sourceLines": 76,
+      "candidateLines": 76,
+      "candidateSha256": "BB4652F94CE29A4D9ED448B27C34F7DDB4C7CE73E1618DDA33F2D29600029CDA"
+    },
+    {
+      "chapter": "104",
+      "path": "01-完整局部候选\\第104章-12个守护者计划-完整候选-v1.md",
+      "matchesOnlyDeclaredEdits": true,
+      "sourceLines": 40,
+      "candidateLines": 40,
+      "candidateSha256": "DC180A93A2D455F2F4D559BA20ABE9EDC8C0117BFBF575AF68273F5B994AE5F4"
+    },
+    {
+      "chapter": "108",
+      "path": "01-完整局部候选\\第108章-第7号父亲重新归位-完整候选-v1.md",
+      "matchesOnlyDeclaredEdits": true,
+      "sourceLines": 144,
+      "candidateLines": 144,
+      "candidateSha256": "C36367DEE30078B93D15E66FB3E1405194317CB0FC3F94BC92E185440F8D2AFE"
+    }
+  ],
+  "diffCount": 3,
+  "diffs": [
+    {
+      "path": "02-逐章Diff\\第103章.diff",
+      "bytes": 3628,
+      "sha256": "045BDCD81087D4DFB362A042F75E070B3EBED0CCBE6B2DEFB1C47900D0BC5F46",
+      "hunks": 2,
+      "addedParagraphs": 3,
+      "removedParagraphs": 3
+    },
+    {
+      "path": "02-逐章Diff\\第104章.diff",
+      "bytes": 3150,
+      "sha256": "B9FB2A715A498141C79D6B6AE15B9C8139CDB9E68982A0E82AE31B5F419A763C",
+      "hunks": 2,
+      "addedParagraphs": 2,
+      "removedParagraphs": 2
+    },
+    {
+      "path": "02-逐章Diff\\第108章.diff",
+      "bytes": 1650,
+      "sha256": "1FB358E18D46C2052E6CCB46F888E0500916559D1585A22AC65C4D341E0871F4",
+      "hunks": 1,
+      "addedParagraphs": 1,
+      "removedParagraphs": 1
+    }
+  ],
+  "changesSinceBaseline": {
+    "changedExistingFiles": [
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第41-57章红黑履单前置核查\\02-红黑订单履行链核查与前置修复建议.md",
+        "baselineSha256": "FE7CC80D592C10881A6B39087EC4FA78F5E6511F4A027CCCC656145274E98C31",
+        "currentSha256": "9315901FC2FE1ECBFA15F7C0FCF2A69EC08B97E7408136F656637DF92928B5B7",
+        "bytes": 6148,
+        "lastWriteTime": "2026-10-12T23:49:28.8760006+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第41-57章红黑履单前置核查\\03-收尾保护核验.json",
+        "baselineSha256": "870CADCDA01B0ECBFEF607657B2B95C7519BE457CEA1D17FCAAA609F14F83B75",
+        "currentSha256": "2FDE8E6597972B86890C96BA1AFA47C78322DAF9537CCFE34F2BE900A8B0B2DF",
+        "bytes": 7194,
+        "lastWriteTime": "2026-10-12T23:49:28.8979992+08:00"
+      }
+    ],
+    "missingExistingFiles": [],
+    "newFilesOutsidePreparationDirectory": [
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-写前保护清单.json",
+        "bytes": 315494,
+        "sha256": "C956E851BBFB8520AB63F6615F7CFEC3D8AAD09389309C702647A38B60B5E5E8",
+        "lastWriteTime": "2026-10-12T23:54:10.2911364+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\01-实际源副本散列清单.json",
+        "bytes": 13809,
+        "sha256": "F9322E061973648BAA481DB36CCDE21925823C66EBD4F60F5E01FFD53162E295",
+        "lastWriteTime": "2026-10-12T23:54:10.4854780+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\01-核心设定\\01-世界观设定.md",
+        "bytes": 14554,
+        "sha256": "5A7E45227D68A66B1274DE2917BE831DB10BFA87F82D13572B54B47189B58174",
+        "lastWriteTime": "2026-10-08T23:34:18.5069091+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\02-大纲体系\\03-第二卷大纲.md",
+        "bytes": 81571,
+        "sha256": "F8EC2BD45E3BB3C3B664C612F90768DEDFA50BFB000989C80E6C166E523B73D9",
+        "lastWriteTime": "2026-09-27T01:05:52.6295175+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\01-伏笔台账.md",
+        "bytes": 60132,
+        "sha256": "B14D31431CDD0757ED679E58F8BAD02139567B711083F8B29F4C563A42021BBF",
+        "lastWriteTime": "2026-10-11T14:34:21.0612974+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\02-创作记忆台账.md",
+        "bytes": 159929,
+        "sha256": "C6EC6D8C1FB1EA3593CA0EDAD7BA22B4D6C60CEDEEB938C59C2B809B880FB277",
+        "lastWriteTime": "2026-10-11T14:34:21.0602976+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\04-时间线真源.md",
+        "bytes": 34393,
+        "sha256": "87E768A105C9806494B195A275F7C27766A709193EB9F0360ADE2B08E06F4378",
+        "lastWriteTime": "2026-10-11T14:34:21.0643000+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\05-正史设定与连续性基准.md",
+        "bytes": 53718,
+        "sha256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1",
+        "lastWriteTime": "2026-10-11T14:41:28.8829685+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\06-人物关系台账.md",
+        "bytes": 32105,
+        "sha256": "342CA7D20A712EED031EC3E685B5E8FE864B8AE9721DAB80838BFEFB750C2641",
+        "lastWriteTime": "2026-10-11T14:34:21.0633000+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-第64-72章独立审读.md",
+        "bytes": 9215,
+        "sha256": "1EB4DB3AF8B715176E23912BCA420748BE462354E0FC2BDA9ADA53846D7D21FD",
+        "lastWriteTime": "2026-10-11T19:37:27.6979450+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\01-写前边界与关联核查.md",
+        "bytes": 3085,
+        "sha256": "75AEF76DA5C71614B212AC438F66DA932833A44F99C2D5C23439C632B13722E2",
+        "lastWriteTime": "2026-10-11T22:20:42.3380404+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\03-候选v1交付与待定项.md",
+        "bytes": 6489,
+        "sha256": "0C937AC92859F2C24CB0D699E3AD0EA05DB9814DEAC582B1272E7241BA2E2DAD",
+        "lastWriteTime": "2026-10-11T22:30:34.1028876+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\第64章-赵嘉树的加入-候选v1.md",
+        "bytes": 6121,
+        "sha256": "6BC7FE5B08D8AFF0CA3411037D7916126DAD7BDA18A8F70E1E172A400237DB19",
+        "lastWriteTime": "2026-10-11T22:25:30.1240313+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\第67章-核心小队成型-候选v2.md",
+        "bytes": 6759,
+        "sha256": "22E49AF36A01B1ADACB53F618AF8CDE225516F29D5C6E3BF91D7A95736818281",
+        "lastWriteTime": "2026-10-12T23:09:38.3981194+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\01-写前边界与关联核查.md",
+        "bytes": 2903,
+        "sha256": "0E21167F1955D2FE186E4A019050A6B3CC7474DA5FC528C2CF8E713985556FA3",
+        "lastWriteTime": "2026-10-11T22:35:22.8329446+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\02-后续版本链与完成核验.md",
+        "bytes": 2838,
+        "sha256": "04F05973CB8859199F880E3E2EFB8F9FBC5CA124371B34E92B7999F75B71E868",
+        "lastWriteTime": "2026-10-12T23:00:05.5772374+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第65章-姜迟的觉醒-候选v2.md",
+        "bytes": 3445,
+        "sha256": "AD1C8D61CA3B390E135327C453145543495BAAD51E1F4203A1D70044EDA05AF3",
+        "lastWriteTime": "2026-10-12T22:58:17.7474995+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第66章-小满的警告-候选v3.md",
+        "bytes": 2651,
+        "sha256": "B56E12C467BAA2FECBE614B82C073DD18A880BD56BC145BB8F0906055EE8AC18",
+        "lastWriteTime": "2026-10-12T23:09:38.3981194+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-12-第58-78章等级通道前置核查\\03-边界补记-撤销旧39入口候选.md",
+        "bytes": 2710,
+        "sha256": "E85D91EA0BDB4888A814B600495B8ED6CF77D7ADCEEF92DEC6532541E23CA142",
+        "lastWriteTime": "2026-10-12T23:45:16.5007831+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\04-正文存稿\\第二卷-地图上消失的街区\\01-卷首+第一单-遗失层入口\\第61章-白先生第二次现身.md",
+        "bytes": 8330,
+        "sha256": "49DA6CB4CFA27A1F90FE06B4C44DFC2BA10B48748B36758BD946AFDCE003EB73",
+        "lastWriteTime": "2026-09-27T01:20:42.9726962+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\04-正文存稿\\第二卷-地图上消失的街区\\01-卷首+第一单-遗失层入口\\第62章-赵嘉树的回归.md",
+        "bytes": 8799,
+        "sha256": "197C74CEC34AA9C593826119D4145E494497145E0EB91D316181C7F760A0913B",
+        "lastWriteTime": "2026-09-27T01:04:00.0008737+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\04-正文存稿\\第二卷-地图上消失的街区\\01-卷首+第一单-遗失层入口\\第63章-第一单完成.md",
+        "bytes": 3220,
+        "sha256": "1D5AFC7617CD806B0D498ADB6E5E9EE10A6302B34882429EB001BD9B3A856C1F",
+        "lastWriteTime": "2026-09-27T01:20:44.4645710+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\04-正文存稿\\第二卷-地图上消失的街区\\02-过渡-小队成型\\第64章-赵嘉树的加入.md",
+        "bytes": 7535,
+        "sha256": "78CE1648B152C3A07E2171C0F4765C0AD1701ADE6841599F73F18B30D57D9ECD",
+        "lastWriteTime": "2026-09-27T02:34:00.3162636+08:00"
+      },
+      {
+        "path": "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\05-本项目专属Skill\\SKILL.md",
+        "bytes": 2179,
+        "sha256": "4C58B0DD2153343E34F57D27D2350AD13337C26E406677A6833B7DD2B2236BBA",
+        "lastWriteTime": "2026-09-27T01:11:24.5523140+08:00"
+      }
+    ],
+    "newFilesOutsidePreparationCount": 24
+  },
+  "priorReportNotes": [
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第97-108章工牌跨批衔接准备\\01-只读衔接核查报告与最小补点方案.md",
+      "sha256": "5446C754368A2314CAB20DE18697F0002A611E58EB3984ED86BC2B234B2574E6"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第97-108章工牌跨批衔接准备\\03-写后保护核验.json",
+      "sha256": "EA58239358E2F2FDB0E8048FF52B70120157E5441D34BA777CCFDFAEC2891747"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第97-108章工牌跨批衔接准备\\04-先前报告的保管措辞补记.md",
+      "sha256": "69093BEB04682CCED8B1B30B1E90D6405893F10640405C5E1BE808F42CFE6AD5"
+    }
+  ],
+  "preparationArtifactsBeforeFinalProtection": [
+    {
+      "path": "00-写前全项目SHA256清单.json",
+      "bytes": 255959,
+      "sha256": "5CCD4E67A6AB7EA3B0ACA262945FAD026785E009D8D16BC83234A44780E0B9BC"
+    },
+    {
+      "path": "01-候选修改说明.md",
+      "bytes": 2572,
+      "sha256": "604BC31168210AEB3B6E9F8CC8CBA78ED44CCE68A8BFB5ABDEDD81170773D814"
+    },
+    {
+      "path": "02-交付说明.md",
+      "bytes": 853,
+      "sha256": "9D7E01DCE8210A95062571FC8B869170C0F0E117E82DB9CA69BEDBB46F7FBC43"
+    },
+    {
+      "path": "04-候选哈希核验.json",
+      "bytes": 5632,
+      "sha256": "3264A1EA442852609842777D43D07F468E3F51069EDB8E12D1D88C3B04EB17EA"
+    },
+    {
+      "path": "00-源字节副本\\03-创作管理\\02-创作记忆台账.md",
+      "bytes": 159929,
+      "sha256": "C6EC6D8C1FB1EA3593CA0EDAD7BA22B4D6C60CEDEEB938C59C2B809B880FB277"
+    },
+    {
+      "path": "00-源字节副本\\03-创作管理\\05-正史设定与连续性基准.md",
+      "bytes": 53718,
+      "sha256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1"
+    },
+    {
+      "path": "00-源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复97-100局部候选\\12-第100章-完整候选-v3.md",
+      "bytes": 6367,
+      "sha256": "39843141273FED174DB51310E32149541E210C036A3751D0F2CD4920430EB10B"
+    },
+    {
+      "path": "00-源字节副本\\04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第101章-真相房间的位置.md",
+      "bytes": 5571,
+      "sha256": "F2600A7A1091D7CF728684F5DB818F7AB32733F770E09964D606F0AA920AC7D7"
+    },
+    {
+      "path": "00-源字节副本\\04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第103章-白先生的动摇.md",
+      "bytes": 5603,
+      "sha256": "1C86E6C011436F28D60075D9DA1C1CD150154CB68BDC2B3F7AE90D31C38F7583"
+    },
+    {
+      "path": "00-源字节副本\\04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第104章-12个守护者计划.md",
+      "bytes": 2770,
+      "sha256": "2DB270CC7F54B86B2510F2F95FCB1612ACAB50EDCB3C237CF9B1E4BF76767127"
+    },
+    {
+      "path": "00-源字节副本\\04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第108章-第7号父亲重新归位.md",
+      "bytes": 6793,
+      "sha256": "DF5C556EBB3A60479B779A12E57E4007178AB6C92D9D318D6FFA66642C09363C"
+    },
+    {
+      "path": "01-完整局部候选\\第103章-白先生的动摇-完整候选-v1.md",
+      "bytes": 6120,
+      "sha256": "BB4652F94CE29A4D9ED448B27C34F7DDB4C7CE73E1618DDA33F2D29600029CDA"
+    },
+    {
+      "path": "01-完整局部候选\\第104章-12个守护者计划-完整候选-v1.md",
+      "bytes": 2973,
+      "sha256": "DC180A93A2D455F2F4D559BA20ABE9EDC8C0117BFBF575AF68273F5B994AE5F4"
+    },
+    {
+      "path": "01-完整局部候选\\第108章-第7号父亲重新归位-完整候选-v1.md",
+      "bytes": 6949,
+      "sha256": "C36367DEE30078B93D15E66FB3E1405194317CB0FC3F94BC92E185440F8D2AFE"
+    },
+    {
+      "path": "02-逐章Diff\\第103章.diff",
+      "bytes": 3628,
+      "sha256": "045BDCD81087D4DFB362A042F75E070B3EBED0CCBE6B2DEFB1C47900D0BC5F46"
+    },
+    {
+      "path": "02-逐章Diff\\第104章.diff",
+      "bytes": 3150,
+      "sha256": "B9FB2A715A498141C79D6B6AE15B9C8139CDB9E68982A0E82AE31B5F419A763C"
+    },
+    {
+      "path": "02-逐章Diff\\第108章.diff",
+      "bytes": 1650,
+      "sha256": "1FB358E18D46C2052E6CCB46F888E0500916559D1585A22AC65C4D341E0871F4"
+    }
+  ],
+  "notes": [
+    "The formal source chapters, accepted chapter 100 candidate, current chapter 101, and copied canon/memory sources remain byte-identical to the 988-file preparation baseline.",
+    "All three candidate changes are isolated in this new folder; no chapter or ledger was merged.",
+    "External additions and edits are recorded with path, SHA-256 and observed last-write time, and were left untouched.",
+    "This protection file is a point-in-time snapshot; its own hash is not embedded in itself."
+  ]
+}

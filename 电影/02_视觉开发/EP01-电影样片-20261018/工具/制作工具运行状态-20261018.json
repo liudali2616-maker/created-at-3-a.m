@@ -1,0 +1,14 @@
+{
+  "blender": "F:\\BaiduNetdiskDownload\\blender-5.4.0-alpha+main.3f4216e1bad1-windows.amd64-release\\blender.exe",
+  "current_project": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\动画工程\\周砚-二维分层绑定初检-v1-Blender54.blend",
+  "comfy": "http://127.0.0.1:8188",
+  "verified_on": "2026-10-18T17:35:51.6494080+08:00",
+  "sd": "http://127.0.0.1:7860",
+  "source_commit": "2c03822b33152cebe2f8fce2dded39de4ad8265c",
+  "own_service_pids": {
+    "comfy": 2632,
+    "sd": 27224
+  },
+  "stable_fallback": "E:\\AI_Train\\Blender\\blender-4.5.14-windows-x64\\blender.exe",
+  "version": "5.4.0 Alpha"
+}

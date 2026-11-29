@@ -1,0 +1,936 @@
+{
+  "sha": "2c03822b33152cebe2f8fce2dded39de4ad8265c",
+  "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/2c03822b33152cebe2f8fce2dded39de4ad8265c",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca549a03372b14bed8d826c4b168f6a947ad5ab9",
+      "size": 40,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/ca549a03372b14bed8d826c4b168f6a947ad5ab9"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e35a0dc728c07029c38e196e6032aa259a792f6",
+      "size": 1386,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/1e35a0dc728c07029c38e196e6032aa259a792f6"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea7bfdaf0b9cab32601c27751379447796d515b2",
+      "size": 2067,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/ea7bfdaf0b9cab32601c27751379447796d515b2"
+    },
+    {
+      "path": "_SKILL_WRITING_BRIEF.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1668e3eccf72e6820e73fc3097bf6b9bb631cc7c",
+      "size": 5172,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/1668e3eccf72e6820e73fc3097bf6b9bb631cc7c"
+    },
+    {
+      "path": "blender-animation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "953c8daaaf5c9b88d9823a90a943d8a1b2a1a441",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/953c8daaaf5c9b88d9823a90a943d8a1b2a1a441"
+    },
+    {
+      "path": "blender-animation/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "958b2da5616b6909264946044126a25d81eaa5ee",
+      "size": 14743,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/958b2da5616b6909264946044126a25d81eaa5ee"
+    },
+    {
+      "path": "blender-animation/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c3122da213f75c43f79ac897a4fcab17a2aed837",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/c3122da213f75c43f79ac897a4fcab17a2aed837"
+    },
+    {
+      "path": "blender-animation/references/critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6637ad0352049369666321dcffb7fb309065b142",
+      "size": 14837,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/6637ad0352049369666321dcffb7fb309065b142"
+    },
+    {
+      "path": "blender-animation/references/expert-notes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e05c0b53f950e5e151553f333af15964d77aef3",
+      "size": 24633,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/6e05c0b53f950e5e151553f333af15964d77aef3"
+    },
+    {
+      "path": "blender-animation/references/procedures.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b1ad408eed7382bb21ada7fd6e8a53dbb943cfb",
+      "size": 33856,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/4b1ad408eed7382bb21ada7fd6e8a53dbb943cfb"
+    },
+    {
+      "path": "blender-animation/references/sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "440658469045f43b7b8fe96586cf4a42f300e6b7",
+      "size": 5769,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/440658469045f43b7b8fe96586cf4a42f300e6b7"
+    },
+    {
+      "path": "blender-animation/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7c55d94314241d2b88e75fa8bdce65acaa50beb5",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/7c55d94314241d2b88e75fa8bdce65acaa50beb5"
+    },
+    {
+      "path": "blender-animation/scripts/bx_anim.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a222b52013109cfdd788cd4750ef1017e98063be",
+      "size": 103311,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/a222b52013109cfdd788cd4750ef1017e98063be"
+    },
+    {
+      "path": "blender-expert",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "26ed9172bcec7923fd11566a4954a078fa4313e0",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/26ed9172bcec7923fd11566a4954a078fa4313e0"
+    },
+    {
+      "path": "blender-expert/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42f663b2788f957477c466d9bcee7e464469bdcf",
+      "size": 8369,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/42f663b2788f957477c466d9bcee7e464469bdcf"
+    },
+    {
+      "path": "blender-expert/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "da642a7d7ffa8df488be6b549ae03253f73cb068",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/da642a7d7ffa8df488be6b549ae03253f73cb068"
+    },
+    {
+      "path": "blender-expert/references/blender-5.2-deltas.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7115d266b0a5138cd371945b67f2efff1ab28012",
+      "size": 89811,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/7115d266b0a5138cd371945b67f2efff1ab28012"
+    },
+    {
+      "path": "blender-expert/references/bpy-reliability.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6b9af3d204c47b0bb3aaee2066ca70ac6ea53bc",
+      "size": 22768,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/c6b9af3d204c47b0bb3aaee2066ca70ac6ea53bc"
+    },
+    {
+      "path": "blender-expert/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cba323abf36b876b77c44e5d217dc443175257a1",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/cba323abf36b876b77c44e5d217dc443175257a1"
+    },
+    {
+      "path": "blender-expert/scripts/bx_audit.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cc4c8ad880999a8228d51b07e6b4a96f5e1a2ad",
+      "size": 9810,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/6cc4c8ad880999a8228d51b07e6b4a96f5e1a2ad"
+    },
+    {
+      "path": "blender-expert/scripts/bx_gui.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16f962c0669a18549fe7bd4116c987846c656d31",
+      "size": 8933,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/16f962c0669a18549fe7bd4116c987846c656d31"
+    },
+    {
+      "path": "blender-expert/scripts/bx_review.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "297ba63ec8c11bde2fec8f97331c540b1da31a5f",
+      "size": 14914,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/297ba63ec8c11bde2fec8f97331c540b1da31a5f"
+    },
+    {
+      "path": "blender-geometry-nodes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ac34d0caff3e57f94551942f54ae8ea6e5720e80",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/ac34d0caff3e57f94551942f54ae8ea6e5720e80"
+    },
+    {
+      "path": "blender-geometry-nodes/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "291c262c3d60d72ac55e7ea87e9732cdd6d45426",
+      "size": 13009,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/291c262c3d60d72ac55e7ea87e9732cdd6d45426"
+    },
+    {
+      "path": "blender-geometry-nodes/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b599718beebcc0f4475d40f9a7c3e24288f2b986",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/b599718beebcc0f4475d40f9a7c3e24288f2b986"
+    },
+    {
+      "path": "blender-geometry-nodes/references/critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8281dd2370a464bcbf9898c682dde994ff7b347c",
+      "size": 6327,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/8281dd2370a464bcbf9898c682dde994ff7b347c"
+    },
+    {
+      "path": "blender-geometry-nodes/references/expert-notes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83dae9c3bf78e8101b4920ec27f0c91845d21a31",
+      "size": 16751,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/83dae9c3bf78e8101b4920ec27f0c91845d21a31"
+    },
+    {
+      "path": "blender-geometry-nodes/references/procedures.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd589ed0a93479ee1d34a58d47f7b3876b80a786",
+      "size": 55028,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/bd589ed0a93479ee1d34a58d47f7b3876b80a786"
+    },
+    {
+      "path": "blender-geometry-nodes/references/sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28e4a317d00db422266898862e7befb7c5144539",
+      "size": 4979,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/28e4a317d00db422266898862e7befb7c5144539"
+    },
+    {
+      "path": "blender-geometry-nodes/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "04fb9907cb5a643c115889d6481a7f4a8f52be0a",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/04fb9907cb5a643c115889d6481a7f4a8f52be0a"
+    },
+    {
+      "path": "blender-geometry-nodes/scripts/bx_gn.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "350c4839da0792b053a1e3033b7a0756bc175624",
+      "size": 57106,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/350c4839da0792b053a1e3033b7a0756bc175624"
+    },
+    {
+      "path": "blender-grease-pencil",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a968573a5569c1f7657e244cde3bd7741daabd23",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/a968573a5569c1f7657e244cde3bd7741daabd23"
+    },
+    {
+      "path": "blender-grease-pencil/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e50a4588c6ce77179bf644f68637d6439ddee67",
+      "size": 14208,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/9e50a4588c6ce77179bf644f68637d6439ddee67"
+    },
+    {
+      "path": "blender-grease-pencil/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "12e1c81300a489717c55073ee775fab5574ae555",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/12e1c81300a489717c55073ee775fab5574ae555"
+    },
+    {
+      "path": "blender-grease-pencil/references/critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c48badf2384b1ddb20ad3bbb2f33ef68a669bbc",
+      "size": 7011,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/5c48badf2384b1ddb20ad3bbb2f33ef68a669bbc"
+    },
+    {
+      "path": "blender-grease-pencil/references/expert-notes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f69df1fb4f60b59bd3f2d06943128b82a7bf820",
+      "size": 15921,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/4f69df1fb4f60b59bd3f2d06943128b82a7bf820"
+    },
+    {
+      "path": "blender-grease-pencil/references/procedures.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25bb2be5e521f61081b569a88bf0217095e6e855",
+      "size": 19785,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/25bb2be5e521f61081b569a88bf0217095e6e855"
+    },
+    {
+      "path": "blender-grease-pencil/references/sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "710f406ad3834e30b14cfc166063f7128bab7db0",
+      "size": 4435,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/710f406ad3834e30b14cfc166063f7128bab7db0"
+    },
+    {
+      "path": "blender-grease-pencil/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bba5a92240ac1e544c4738a17cd9f5a484369665",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/bba5a92240ac1e544c4738a17cd9f5a484369665"
+    },
+    {
+      "path": "blender-grease-pencil/scripts/bx_gp.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0edb771ecb204d1b9e44348889e1cc905a27dc9b",
+      "size": 47183,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/0edb771ecb204d1b9e44348889e1cc905a27dc9b"
+    },
+    {
+      "path": "blender-hair",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "812c48d474e7b52ecd2a38bfa2d043a037d9f2c6",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/812c48d474e7b52ecd2a38bfa2d043a037d9f2c6"
+    },
+    {
+      "path": "blender-hair/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "109edf996f2d528c2af37b398e53788da9ed90f5",
+      "size": 14303,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/109edf996f2d528c2af37b398e53788da9ed90f5"
+    },
+    {
+      "path": "blender-hair/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7e79c02a12f4b19088935599c374893308acc9d8",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/7e79c02a12f4b19088935599c374893308acc9d8"
+    },
+    {
+      "path": "blender-hair/references/critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "397c2af576a0e0e326ca45f330684fb76cf137a6",
+      "size": 7585,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/397c2af576a0e0e326ca45f330684fb76cf137a6"
+    },
+    {
+      "path": "blender-hair/references/expert-notes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e54537abbb8391bbad3c8a9fadf50e9e2fe5760",
+      "size": 21690,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/1e54537abbb8391bbad3c8a9fadf50e9e2fe5760"
+    },
+    {
+      "path": "blender-hair/references/procedures.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83022b89bed6a92a0bc855d29bf257ea4206bd85",
+      "size": 27936,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/83022b89bed6a92a0bc855d29bf257ea4206bd85"
+    },
+    {
+      "path": "blender-hair/references/sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df5361bc32c21b0297504c5c9de32c0f21cb1f92",
+      "size": 5492,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/df5361bc32c21b0297504c5c9de32c0f21cb1f92"
+    },
+    {
+      "path": "blender-hair/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5c30dd60fd564093449ada36bca796b930668462",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/5c30dd60fd564093449ada36bca796b930668462"
+    },
+    {
+      "path": "blender-hair/scripts/bx_hair.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bafca779fc60a68c2decf4cf34a0783a93c536c8",
+      "size": 55116,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/bafca779fc60a68c2decf4cf34a0783a93c536c8"
+    },
+    {
+      "path": "blender-hard-surface",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "555a0117df5aa6762120f758231a4d051d67bdb4",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/555a0117df5aa6762120f758231a4d051d67bdb4"
+    },
+    {
+      "path": "blender-hard-surface/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b27df4bf5a35abf5f8c5c6f6cfb95017ec704f23",
+      "size": 14647,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/b27df4bf5a35abf5f8c5c6f6cfb95017ec704f23"
+    },
+    {
+      "path": "blender-hard-surface/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "42ad3b8326281b7562bba38aa08371aa0260f65c",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/42ad3b8326281b7562bba38aa08371aa0260f65c"
+    },
+    {
+      "path": "blender-hard-surface/references/critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea1c1a60eed57d84ba07a4852579003fce5ab7d6",
+      "size": 7633,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/ea1c1a60eed57d84ba07a4852579003fce5ab7d6"
+    },
+    {
+      "path": "blender-hard-surface/references/expert-notes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35ede72f45ec80de0baeace28b9bf9e6fdadf0b0",
+      "size": 14348,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/35ede72f45ec80de0baeace28b9bf9e6fdadf0b0"
+    },
+    {
+      "path": "blender-hard-surface/references/procedures.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e24bbccc013931ab33470968144b9ce5328a0448",
+      "size": 23464,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/e24bbccc013931ab33470968144b9ce5328a0448"
+    },
+    {
+      "path": "blender-hard-surface/references/sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e537c4f2967dd4f6103c9b7fe71e23352451618",
+      "size": 5254,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/9e537c4f2967dd4f6103c9b7fe71e23352451618"
+    },
+    {
+      "path": "blender-hard-surface/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bd8e1c98bbc585dd0333a27d5ad4ba10175a8ec7",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/bd8e1c98bbc585dd0333a27d5ad4ba10175a8ec7"
+    },
+    {
+      "path": "blender-hard-surface/scripts/bx_hardsurface.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bdb83e67a450308594fbfcf8aec6a29c1ca95eb",
+      "size": 69619,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/8bdb83e67a450308594fbfcf8aec6a29c1ca95eb"
+    },
+    {
+      "path": "blender-lighting-rendering",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a16dcb05d82fc4ad662a2a552c38e30c5df15098",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/a16dcb05d82fc4ad662a2a552c38e30c5df15098"
+    },
+    {
+      "path": "blender-lighting-rendering/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83d27d63b1b3c067b40fc1e218b7badc79871559",
+      "size": 14793,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/83d27d63b1b3c067b40fc1e218b7badc79871559"
+    },
+    {
+      "path": "blender-lighting-rendering/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "916f6c4e9d62f5cd6fb680c8ef20642d24cab8e9",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/916f6c4e9d62f5cd6fb680c8ef20642d24cab8e9"
+    },
+    {
+      "path": "blender-lighting-rendering/references/critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb5a01f975d857d93a7f39ae795ad22c1e88b6b5",
+      "size": 8025,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/eb5a01f975d857d93a7f39ae795ad22c1e88b6b5"
+    },
+    {
+      "path": "blender-lighting-rendering/references/expert-notes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "067c5d21086010f731f9925984e6373f83374fe4",
+      "size": 18671,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/067c5d21086010f731f9925984e6373f83374fe4"
+    },
+    {
+      "path": "blender-lighting-rendering/references/procedures.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d930203172438fcba1376ec0a6b1d788f36e0e3d",
+      "size": 28503,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/d930203172438fcba1376ec0a6b1d788f36e0e3d"
+    },
+    {
+      "path": "blender-lighting-rendering/references/sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca00c58a559e42ed7781be6da4d7f080e209335f",
+      "size": 9112,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/ca00c58a559e42ed7781be6da4d7f080e209335f"
+    },
+    {
+      "path": "blender-lighting-rendering/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "78c2975d579ade4de395d2145b19a2b8414bbfd7",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/78c2975d579ade4de395d2145b19a2b8414bbfd7"
+    },
+    {
+      "path": "blender-lighting-rendering/scripts/bx_light.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f75d0d036b8feda0e55669a2b686d1bbbe7d451e",
+      "size": 103035,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/f75d0d036b8feda0e55669a2b686d1bbbe7d451e"
+    },
+    {
+      "path": "blender-previs-storyboard",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "56bca504ec6521ee9ea535cd42467add328894cb",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/56bca504ec6521ee9ea535cd42467add328894cb"
+    },
+    {
+      "path": "blender-previs-storyboard/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65be60ccf97c9eed4bd9eca32b30f8eb19ee39c4",
+      "size": 14189,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/65be60ccf97c9eed4bd9eca32b30f8eb19ee39c4"
+    },
+    {
+      "path": "blender-previs-storyboard/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cf349a0136a3a94ecbe1e2115c53d5748854c790",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/cf349a0136a3a94ecbe1e2115c53d5748854c790"
+    },
+    {
+      "path": "blender-previs-storyboard/references/critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f78a072910443763f7112a4f9d911ee505b458ff",
+      "size": 8847,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/f78a072910443763f7112a4f9d911ee505b458ff"
+    },
+    {
+      "path": "blender-previs-storyboard/references/expert-notes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "541611eaf40f73b3838d0899a852c6ae6c1518d7",
+      "size": 21982,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/541611eaf40f73b3838d0899a852c6ae6c1518d7"
+    },
+    {
+      "path": "blender-previs-storyboard/references/procedures.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca40c51805bb787dfdf896ffde7b228da4d539b6",
+      "size": 29065,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/ca40c51805bb787dfdf896ffde7b228da4d539b6"
+    },
+    {
+      "path": "blender-previs-storyboard/references/sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8faf8eccb0b129fee1d3cd7d48dc587b79c009cf",
+      "size": 4206,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/8faf8eccb0b129fee1d3cd7d48dc587b79c009cf"
+    },
+    {
+      "path": "blender-previs-storyboard/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "011334cce524ab481d31af39dffd3a78c1766e04",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/011334cce524ab481d31af39dffd3a78c1766e04"
+    },
+    {
+      "path": "blender-previs-storyboard/scripts/bx_previs.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71ec801c1c3e7c4f4291a682c895a4db4b81a63b",
+      "size": 69566,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/71ec801c1c3e7c4f4291a682c895a4db4b81a63b"
+    },
+    {
+      "path": "blender-retopology",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "58e2e7c144d40e96eeb6573603be779b01dfbab4",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/58e2e7c144d40e96eeb6573603be779b01dfbab4"
+    },
+    {
+      "path": "blender-retopology/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8afbfa51412cb870f67e810a09430b2b83b7fe60",
+      "size": 14338,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/8afbfa51412cb870f67e810a09430b2b83b7fe60"
+    },
+    {
+      "path": "blender-retopology/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "234a41cdc0e47b73e11a70dd970e16a8d8d7a48d",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/234a41cdc0e47b73e11a70dd970e16a8d8d7a48d"
+    },
+    {
+      "path": "blender-retopology/references/critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d5f7ece9fe54736116b197bdab597567a2082ed",
+      "size": 8260,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/8d5f7ece9fe54736116b197bdab597567a2082ed"
+    },
+    {
+      "path": "blender-retopology/references/expert-notes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "662cdbfa9a1f450f992513f029dd1deb95938636",
+      "size": 32039,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/662cdbfa9a1f450f992513f029dd1deb95938636"
+    },
+    {
+      "path": "blender-retopology/references/procedures.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e489223f4ab822bde7b50f8c9744511bf5f468ff",
+      "size": 32705,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/e489223f4ab822bde7b50f8c9744511bf5f468ff"
+    },
+    {
+      "path": "blender-retopology/references/sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c71669c570f74a83ef8b2de4a755347d8fa192b",
+      "size": 9396,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/5c71669c570f74a83ef8b2de4a755347d8fa192b"
+    },
+    {
+      "path": "blender-retopology/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3e1ac77c6363c0cb2634bcc2b6d99936bdd61912",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/3e1ac77c6363c0cb2634bcc2b6d99936bdd61912"
+    },
+    {
+      "path": "blender-retopology/scripts/bx_retopo.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5c64068e02d1077fcab8b4884ce03df398fb7e4",
+      "size": 128796,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/f5c64068e02d1077fcab8b4884ce03df398fb7e4"
+    },
+    {
+      "path": "blender-rigging",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "caa75dfb12cb6da2c1621db18a88f1578bed8c14",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/caa75dfb12cb6da2c1621db18a88f1578bed8c14"
+    },
+    {
+      "path": "blender-rigging/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd846d3f210833a8ac9e435611f9a3ae89fa0f99",
+      "size": 13642,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/bd846d3f210833a8ac9e435611f9a3ae89fa0f99"
+    },
+    {
+      "path": "blender-rigging/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a68cacbc05befffb81897cdfd3fd7a7b0d5a2f9c",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/a68cacbc05befffb81897cdfd3fd7a7b0d5a2f9c"
+    },
+    {
+      "path": "blender-rigging/references/critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9436e2735c0d922e4c1eeaf5410d1fc551df22d9",
+      "size": 6962,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/9436e2735c0d922e4c1eeaf5410d1fc551df22d9"
+    },
+    {
+      "path": "blender-rigging/references/expert-notes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2398aad8c1c43b6aac8201eda2500c4626ae46b",
+      "size": 26335,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/c2398aad8c1c43b6aac8201eda2500c4626ae46b"
+    },
+    {
+      "path": "blender-rigging/references/procedures.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee8b126da930697b29cc405558636af6a9af4b6d",
+      "size": 21220,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/ee8b126da930697b29cc405558636af6a9af4b6d"
+    },
+    {
+      "path": "blender-rigging/references/sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0d9b659cc833761c4d32ceefbe760ae1facad70",
+      "size": 19708,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/e0d9b659cc833761c4d32ceefbe760ae1facad70"
+    },
+    {
+      "path": "blender-rigging/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f67177532b3a07a76403b55ed1ec6538cc972900",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/f67177532b3a07a76403b55ed1ec6538cc972900"
+    },
+    {
+      "path": "blender-rigging/scripts/bx_rig.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86d5bed38327104b61e3146a08d843d1769f8666",
+      "size": 134779,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/86d5bed38327104b61e3146a08d843d1769f8666"
+    },
+    {
+      "path": "blender-sculpting",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8a873631d759a7dc7db8eff708235e52cc2bea34",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/8a873631d759a7dc7db8eff708235e52cc2bea34"
+    },
+    {
+      "path": "blender-sculpting/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bfebd8ec059a59c9186d185712c1a0a58ce8862",
+      "size": 13914,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/4bfebd8ec059a59c9186d185712c1a0a58ce8862"
+    },
+    {
+      "path": "blender-sculpting/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "af352bed13de5d391d9e95520243519edc4d13ef",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/af352bed13de5d391d9e95520243519edc4d13ef"
+    },
+    {
+      "path": "blender-sculpting/references/critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "569ca303bfb1f660164896ce1827ca7e6cde3d83",
+      "size": 10469,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/569ca303bfb1f660164896ce1827ca7e6cde3d83"
+    },
+    {
+      "path": "blender-sculpting/references/expert-notes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c950f85e96e5cf948db2d80384494ff031d06a2d",
+      "size": 31288,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/c950f85e96e5cf948db2d80384494ff031d06a2d"
+    },
+    {
+      "path": "blender-sculpting/references/procedures.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23647053df581573202837d556eb3f3cddc1019a",
+      "size": 24460,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/23647053df581573202837d556eb3f3cddc1019a"
+    },
+    {
+      "path": "blender-sculpting/references/sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09b86c032220138382bb3a81610484e1af7dcb3e",
+      "size": 9318,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/09b86c032220138382bb3a81610484e1af7dcb3e"
+    },
+    {
+      "path": "blender-sculpting/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4f93d46e8f4fa0467564ef1a57a3856e6f991e7f",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/4f93d46e8f4fa0467564ef1a57a3856e6f991e7f"
+    },
+    {
+      "path": "blender-sculpting/scripts/bx_sculpt.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "457e896bc07be3d4fbabfe9e07e68a68d572eff9",
+      "size": 79328,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/457e896bc07be3d4fbabfe9e07e68a68d572eff9"
+    },
+    {
+      "path": "blender-texturing-shading",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bf41d641572e44c99e6f4d2d5d2f0a4d83fb9a19",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/bf41d641572e44c99e6f4d2d5d2f0a4d83fb9a19"
+    },
+    {
+      "path": "blender-texturing-shading/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c48327084caba57f19d6aac3911bfa36c6b84df3",
+      "size": 12566,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/c48327084caba57f19d6aac3911bfa36c6b84df3"
+    },
+    {
+      "path": "blender-texturing-shading/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3ad95817a1b1ded391f19e77c57a107aa378a695",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/3ad95817a1b1ded391f19e77c57a107aa378a695"
+    },
+    {
+      "path": "blender-texturing-shading/references/critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1e58d8c5c3081492a96c1c0887b2e90374edb93",
+      "size": 5825,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/a1e58d8c5c3081492a96c1c0887b2e90374edb93"
+    },
+    {
+      "path": "blender-texturing-shading/references/expert-notes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f96fb8488f36bb83969e71824c9cd3c4d63a3d0c",
+      "size": 26770,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/f96fb8488f36bb83969e71824c9cd3c4d63a3d0c"
+    },
+    {
+      "path": "blender-texturing-shading/references/procedures.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a23866918610f1998639a5eb08056bc3313b7971",
+      "size": 31665,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/a23866918610f1998639a5eb08056bc3313b7971"
+    },
+    {
+      "path": "blender-texturing-shading/references/sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd236b6d4079eba763d1b57e7a8cfef4c3038bbd",
+      "size": 6233,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/cd236b6d4079eba763d1b57e7a8cfef4c3038bbd"
+    },
+    {
+      "path": "blender-texturing-shading/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f15b16c55e6b60df866c5d4c2cdd3aa0ebf262df",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/f15b16c55e6b60df866c5d4c2cdd3aa0ebf262df"
+    },
+    {
+      "path": "blender-texturing-shading/scripts/bx_materials.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aea969945c641ef8a1be22c4e66ae44a8831bb45",
+      "size": 87253,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/aea969945c641ef8a1be22c4e66ae44a8831bb45"
+    },
+    {
+      "path": "blender-uv-baking",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ecfaded0fc3ad60b2f30393376d6fffc4e1a0a46",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/ecfaded0fc3ad60b2f30393376d6fffc4e1a0a46"
+    },
+    {
+      "path": "blender-uv-baking/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b29a26438e4602917c82eb40002c9c197d70d57",
+      "size": 13406,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/3b29a26438e4602917c82eb40002c9c197d70d57"
+    },
+    {
+      "path": "blender-uv-baking/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "50dd7b6f1a07664ff05853a0cb46ecc3dc722865",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/50dd7b6f1a07664ff05853a0cb46ecc3dc722865"
+    },
+    {
+      "path": "blender-uv-baking/references/critique.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c9471ea77ed0f5981b3de0625a65d6773c5c346",
+      "size": 8503,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/8c9471ea77ed0f5981b3de0625a65d6773c5c346"
+    },
+    {
+      "path": "blender-uv-baking/references/expert-notes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4581ba1187bdc8a736c11e69967bdd416ed6f0b1",
+      "size": 18756,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/4581ba1187bdc8a736c11e69967bdd416ed6f0b1"
+    },
+    {
+      "path": "blender-uv-baking/references/procedures.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8729da2bb408157e215c732ff388ddd10f3cee82",
+      "size": 18144,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/8729da2bb408157e215c732ff388ddd10f3cee82"
+    },
+    {
+      "path": "blender-uv-baking/references/sources.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7b78df2a92e56ca202870b0eb8715fa07c285b0",
+      "size": 8302,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/c7b78df2a92e56ca202870b0eb8715fa07c285b0"
+    },
+    {
+      "path": "blender-uv-baking/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f37a374ee8155d5bade113a6c6b617d50f171ead",
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/trees/f37a374ee8155d5bade113a6c6b617d50f171ead"
+    },
+    {
+      "path": "blender-uv-baking/scripts/bx_uvbake.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eca1aa0ff6f2e7bc6e6e51c1f83b7833ab0ffe88",
+      "size": 107612,
+      "url": "https://api.github.com/repos/edemaistre/blender-expert-skills/git/blobs/eca1aa0ff6f2e7bc6e6e51c1f83b7833ab0ffe88"
+    }
+  ],
+  "truncated": false
+}

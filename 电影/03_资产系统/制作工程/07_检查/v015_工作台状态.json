@@ -1,0 +1,15 @@
+{
+  "file": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\02_资产\\角色\\周砚\\造型重建_v015\\周砚_按参考重建工作台_v015.blend",
+  "reference": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\01_参考\\周砚_建模三视图_v015.png",
+  "reference_type": "imagegen-derived 2D modeling guide, not 3D render",
+  "reference_not_user_approved": true,
+  "geometry_type": "native 3D",
+  "hair_base_locks": 315,
+  "additional_directed_locks": 40,
+  "default_pose": "REST",
+  "status": "REWORK_NOT_APPROVED",
+  "pending": [
+    "character identity and hand-painted style still require review",
+    "pose and expression integration not yet revalidated"
+  ]
+}

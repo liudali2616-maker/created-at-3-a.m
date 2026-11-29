@@ -1,0 +1,292 @@
+﻿[
+    {
+        "Ch":  4,
+        "Old":  "第4章-门牌向左值班表说谎.md",
+        "New":  "第4章-门牌向左，值班表说谎.md",
+        "RelativePath":  "第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第4章-门牌向左，值班表说谎.md",
+        "Chars":  2357,
+        "SHA256":  "2BA84C9469419289AB9241552230954A70314BED68D66BF447CC9CC3E9CCCEB2",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  22,
+        "Old":  "第22章-第一次封门.md",
+        "New":  "第22章-信要交到手里.md",
+        "RelativePath":  "第一卷-最后一单没有收货人\\03-第三单-十三层公寓\\第22章-信要交到手里.md",
+        "Chars":  2002,
+        "SHA256":  "CDC7C90DAC2E43862D2363AF95B46A9B6FD939B05A33B882747BB2A4B49DD4C9",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  23,
+        "Old":  "第23章-第三单完成.md",
+        "New":  "第23章-第一次封门.md",
+        "RelativePath":  "第一卷-最后一单没有收货人\\03-第三单-十三层公寓\\第23章-第一次封门.md",
+        "Chars":  2127,
+        "SHA256":  "C92B6251F18B3B681F0B46310D31C880A3B9D8D5FAEAA9DDF410CB32209E2412",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  24,
+        "Old":  "第24章-名字的代价.md",
+        "New":  "第24章-订单上的名字.md",
+        "RelativePath":  "第一卷-最后一单没有收货人\\04-第四单-纸扎街\\第24章-订单上的名字.md",
+        "Chars":  1883,
+        "SHA256":  "EAA1BF824219DBC83607082BBD41C0353CA12934393546FE9809A0B963524974",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  25,
+        "Old":  "第25章-名字的代价（后部分）.md",
+        "New":  "第25章-纸扎街口.md",
+        "RelativePath":  "第一卷-最后一单没有收货人\\04-第四单-纸扎街\\第25章-纸扎街口.md",
+        "Chars":  1504,
+        "SHA256":  "4FFBF8AFC3E0FC35E826899694D0724367BB24BD340A777FA7FEAC8366222E5D",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  26,
+        "Old":  "第26章-名字的代价（收尾）.md",
+        "New":  "第26章-烧掉哪一个.md",
+        "RelativePath":  "第一卷-最后一单没有收货人\\04-第四单-纸扎街\\第26章-烧掉哪一个.md",
+        "Chars":  1503,
+        "SHA256":  "807E37321E2261FAF01F488C4C669128137272ABC8628F49A95A668E7AB20D7B",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  62,
+        "Old":  "第62章-赵嘉树的回归.md",
+        "New":  "第62章-屏幕上的十二行.md",
+        "RelativePath":  "第二卷-地图上消失的街区\\01-卷首+第一单-遗失层入口\\第62章-屏幕上的十二行.md",
+        "Chars":  1517,
+        "SHA256":  "1DAF660CEE4CA7694D505DB84DF62F1BDAADD24249D98BA5711009669B954649",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  63,
+        "Old":  "第63章-第一单完成.md",
+        "New":  "第63章-没有送出的订单.md",
+        "RelativePath":  "第二卷-地图上消失的街区\\01-卷首+第一单-遗失层入口\\第63章-没有送出的订单.md",
+        "Chars":  1631,
+        "SHA256":  "EE205544280452381B7C1BA3EF157D35BE130360742D96E1C7A96B573B978075",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  70,
+        "Old":  "第70章-战术规划.md",
+        "New":  "第70章-外婆的最后一道菜.md",
+        "RelativePath":  "第二卷-地图上消失的街区\\03-第二单-血脉追杀\\第70章-外婆的最后一道菜.md",
+        "Chars":  1627,
+        "SHA256":  "F80B12EE908F8E1CF63F49C91BDBF5F12967929AFD62286BDE83F4DAF0EB07F3",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  81,
+        "Old":  "第81章-归档者的出现.md",
+        "New":  "第81章-归档者的来信.md",
+        "RelativePath":  "第二卷-地图上消失的街区\\04-核心冲突升级\\第81章-归档者的来信.md",
+        "Chars":  1504,
+        "SHA256":  "5480AA3D0E3CCD77B543BD92517CB95D74D7FA1347DD244B9EADB8252128E7B5",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  91,
+        "Old":  "第91章-第二十一条到第二十四条规则.md",
+        "New":  "第91章-第二十一条到第二十四条.md",
+        "RelativePath":  "第二卷-地图上消失的街区\\05-第三单-城市租金\\第91章-第二十一条到第二十四条.md",
+        "Chars":  1881,
+        "SHA256":  "80CD4CB531645DA8C38AD9958296CA84BD52514ECA1614634486E44D596E641A",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  92,
+        "Old":  "第92章-城市的接受.md",
+        "New":  "第92章-城市的“接受”.md",
+        "RelativePath":  "第二卷-地图上消失的街区\\05-第三单-城市租金\\第92章-城市的“接受”.md",
+        "Chars":  2145,
+        "SHA256":  "B1AA4343375F0E6E53084E1FE97D93B608DA9646706F073B185E7B26A9C88379",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  102,
+        "Old":  "第102章-白先生30年前.md",
+        "New":  "第102章-白先生三十年前.md",
+        "RelativePath":  "第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第102章-白先生三十年前.md",
+        "Chars":  1686,
+        "SHA256":  "BC13BA779457BF0FAFD4B47231FE0B69A7B684271E095C999DE4CEBBB1930435",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  104,
+        "Old":  "第104章-12个守护者计划.md",
+        "New":  "第104章-十二处核验计划.md",
+        "RelativePath":  "第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第104章-十二处核验计划.md",
+        "Chars":  1506,
+        "SHA256":  "4570A4D7C00AD80DCE886DFB2C5FCB099123FCBAE6A1D0034ED8743C801C2358",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  106,
+        "Old":  "第106章-第3-4号废墟看守人老周夫妇.md",
+        "New":  "第106章-第3—4号废墟看守人老周夫妇.md",
+        "RelativePath":  "第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第106章-第3—4号废墟看守人老周夫妇.md",
+        "Chars":  2130,
+        "SHA256":  "F7BA4BBB0D9D2E84D9903D2A5B7B5476EB044AB16E5DE760DC05ABDD0006B967",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  107,
+        "Old":  "第107章-第5-6号路灯守小灯小光.md",
+        "New":  "第107章-第5—6号路灯守小灯小光.md",
+        "RelativePath":  "第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第107章-第5—6号路灯守小灯小光.md",
+        "Chars":  2080,
+        "SHA256":  "E75889477A9139BBDACC808A6288576B8092E33CFC582F5739829C2CBCCD6F32",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  108,
+        "Old":  "第108章-第7号父亲重新归位.md",
+        "New":  "第108章-第7号父亲仍在守.md",
+        "RelativePath":  "第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第108章-第7号父亲仍在守.md",
+        "Chars":  2251,
+        "SHA256":  "DF5C556EBB3A60479B779A12E57E4007178AB6C92D9D318D6FFA66642C09363C",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  109,
+        "Old":  "第109章-后5个守护者起.md",
+        "New":  "第109章-进入核心.md",
+        "RelativePath":  "第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第109章-进入核心.md",
+        "Chars":  2225,
+        "SHA256":  "8D28F0E8384FB3D7F4B23026A34315395D6523C50F335E94AAA7E7F09F62B7BB",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  110,
+        "Old":  "第110章-第8号守护者-眼睛.md",
+        "New":  "第110章-第8号守护者——眼睛.md",
+        "RelativePath":  "第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第110章-第8号守护者——眼睛.md",
+        "Chars":  2336,
+        "SHA256":  "B9ABE80985906B8BDB86DC68C155EBFAD4BC583D84F74A201C3028302E4DFAB7",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  111,
+        "Old":  "第111章-第9号守护者-耳朵.md",
+        "New":  "第111章-第9号守护者——耳朵.md",
+        "RelativePath":  "第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第111章-第9号守护者——耳朵.md",
+        "Chars":  2513,
+        "SHA256":  "3387F2E4AD7A3A3E1A2721BB38FDDC59498560FF4A3A3DFFE0F40A8BF402F536",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  112,
+        "Old":  "第112章-母亲脸恢复-卷大爽点.md",
+        "New":  "第112章-母亲档案中的脸.md",
+        "RelativePath":  "第三卷-白先生的反击\\03-过渡-团队升级\\第112章-母亲档案中的脸.md",
+        "Chars":  2388,
+        "SHA256":  "77CF053A6DFEECB6C8D2A30325058BC7B42C51D44C7BCAF597370376F13F5F5D",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  113,
+        "Old":  "第113章-第10-11号守护者-钥匙钟.md",
+        "New":  "第113章-钥与钟.md",
+        "RelativePath":  "第三卷-白先生的反击\\03-过渡-团队升级\\第113章-钥与钟.md",
+        "Chars":  2133,
+        "SHA256":  "7C163E401E8FAE8D7DCF7986AF5D0EEA9A06FA3C6D6B30735D9C56502B6F2994",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  114,
+        "Old":  "第114章-第12号守护者-空心圆.md",
+        "New":  "第114章-第十二处与临时的位置.md",
+        "RelativePath":  "第三卷-白先生的反击\\03-过渡-团队升级\\第114章-第十二处与临时的位置.md",
+        "Chars":  2330,
+        "SHA256":  "B042E79576F4E9C7ABE4051EFBF21F8B8141886C487AC86830A4E2D997820DD7",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  115,
+        "Old":  "第115章-白先生交班第1步-开启.md",
+        "New":  "第115章-开启检阅口.md",
+        "RelativePath":  "第三卷-白先生的反击\\03-过渡-团队升级\\第115章-开启检阅口.md",
+        "Chars":  2338,
+        "SHA256":  "B407F81F07203974607AF03B3D8A13677D9197C8DDC1064A870D2C896BA63371",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  116,
+        "Old":  "第116章-白先生交班第2步-记忆.md",
+        "New":  "第116章-留在蓝夹里的那一页.md",
+        "RelativePath":  "第三卷-白先生的反击\\03-过渡-团队升级\\第116章-留在蓝夹里的那一页.md",
+        "Chars":  2386,
+        "SHA256":  "5562D8FD3EB942A7E69A697A8E2F8BD0BAB16DAB0B79D6E5AD3E8EE24707E6D6",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  117,
+        "Old":  "第117章-白先生1937年-创建平台.md",
+        "New":  "第117章-照片里的孩子.md",
+        "RelativePath":  "第三卷-白先生的反击\\03-过渡-团队升级\\第117章-照片里的孩子.md",
+        "Chars":  2365,
+        "SHA256":  "738CA48C396A3FE8537EF54A7450717FFB01821CAD2436777927DD634EE7F920",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  118,
+        "Old":  "第118章-白先生母亲-白守真.md",
+        "New":  "第118章-装不下的照片.md",
+        "RelativePath":  "第三卷-白先生的反击\\03-过渡-团队升级\\第118章-装不下的照片.md",
+        "Chars":  2250,
+        "SHA256":  "75C0AF099BA1EEE7A118910FE676581BA4A7FB1E2CA9CEC7586D54A2512CD1C5",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  119,
+        "Old":  "第119章-白先生的日记-卷大爽点.md",
+        "New":  "第119章-白先生的日记.md",
+        "RelativePath":  "第三卷-白先生的反击\\03-过渡-团队升级\\第119章-白先生的日记.md",
+        "Chars":  1812,
+        "SHA256":  "424A71C571ACC86FDB008AA1DD9EAD295DCDFAFADA74DBC2056A270BCA312947",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    },
+    {
+        "Ch":  120,
+        "Old":  "第120章-白先生与周砚的镜子前-过渡收尾.md",
+        "New":  "第120章-这一轮到这里.md",
+        "RelativePath":  "第三卷-白先生的反击\\03-过渡-团队升级\\第120章-这一轮到这里.md",
+        "Chars":  1846,
+        "SHA256":  "EFFF4E57C48A3FF0F8779DBF2867270D4E479CA27E42D1E59A8F3E7E90E3CCC4",
+        "HashMatch":  true,
+        "RenamedAt":  "2026-11-29"
+    }
+]

@@ -1,0 +1,948 @@
+{
+  "requestId": "s-1cf79f5643db4128a357663c958fe88d",
+  "error": null,
+  "result": {
+    "result": {
+      "selectedAIModel": {
+        "apiId": "467",
+        "apiName": "MiniMax H3",
+        "aiModelName": "MiniMax H3",
+        "aiModelLogo": "https://lj-static.jdcloud.com/ai-icon/minimax_2.svg",
+        "apiInfo": "文生视频",
+        "venderCode": "minimaxi_h3",
+        "venderName": "MiniMax",
+        "venderLogo": "https://lj-static.jdcloud.com/ai-icon/minimax_2.svg",
+        "aiModelApiFlag": "New",
+        "aiModelApiStatus": "1",
+        "aiModelApiVideo": null,
+        "apiTargetType": "text-to-video",
+        "apiSourceType": "text-to-video",
+        "apiURL": null,
+        "apiRequestType": "json_body_post_executor",
+        "apiBackName": null,
+        "apiBackInfo": null,
+        "supportCallbackType": "0",
+        "price": null,
+        "enablePriceQuery": true,
+        "priceQueryService": "minimax-h3",
+        "enableCustomBillingKey": false,
+        "defaultSelected": "FALSE",
+        "fileUploadToVender": "",
+        "parametersMeta": [
+          {
+            "index": "0",
+            "fieldName4View": "",
+            "fieldName": "prompt",
+            "fieldAlias": null,
+            "fieldType": "string",
+            "fieldValue": null,
+            "defaultValue": "",
+            "codeType": null,
+            "componentType": "prompts",
+            "scope": "body",
+            "required": "TRUE",
+            "eventBind": null,
+            "privateField": "FALSE",
+            "frontHidden": null,
+            "showBack": true,
+            "style": {
+              "groupId": "2",
+              "showExample": true,
+              "placeholder": "描述想要生成的视频内容"
+            },
+            "textLenLimiter": 7000,
+            "bundleClassName": null,
+            "fileLimiter": null,
+            "selectorValues": null,
+            "nestedTypeDeclare": null,
+            "billingItemType": "0",
+            "minimaxTransfer": null,
+            "originJDType": false,
+            "valueMapping": null,
+            "billingItemMapping": null,
+            "billingItemDuration": null,
+            "billingItemSize": null,
+            "mediaDuration": null
+          },
+          {
+            "index": "1",
+            "fieldName4View": "模型",
+            "fieldName": "model_name",
+            "fieldAlias": null,
+            "fieldType": "string",
+            "fieldValue": null,
+            "defaultValue": "MiniMax-H3",
+            "codeType": null,
+            "componentType": "selector",
+            "scope": "body",
+            "required": "TRUE",
+            "eventBind": "{'callback':'modelCallback'}",
+            "privateField": "FALSE",
+            "frontHidden": "FALSE",
+            "showBack": true,
+            "style": {
+              "groupId": "3",
+              "placeholder": "模型"
+            },
+            "textLenLimiter": 0,
+            "bundleClassName": null,
+            "fileLimiter": null,
+            "selectorValues": [
+              {
+                "key": "wan3.0-video",
+                "value": "万相3.0-Standard",
+                "exKey": "200214",
+                "shortName": "wan3",
+                "meta": null
+              },
+              {
+                "key": "wan3.0-video-prime",
+                "value": "万相3.0-Prime",
+                "exKey": "200211",
+                "shortName": "wan3prime",
+                "meta": null
+              },
+              {
+                "key": "HappyHorse-1.1",
+                "value": "HappyHorse-1.1",
+                "exKey": "200206",
+                "shortName": "hh1.1",
+                "meta": null
+              },
+              {
+                "key": "HappyHorse-1.0",
+                "value": "HappyHorse-1.0",
+                "exKey": "200202",
+                "shortName": "hh1",
+                "meta": null
+              },
+              {
+                "key": "MiniMax-H3",
+                "value": "MiniMax H3",
+                "exKey": "467",
+                "shortName": "h3",
+                "meta": null
+              },
+              {
+                "key": "c1",
+                "value": "Pixverse C1",
+                "exKey": "802",
+                "shortName": "c1",
+                "meta": null
+              },
+              {
+                "key": "v6",
+                "value": "Pixverse V6",
+                "exKey": "505",
+                "shortName": "v6",
+                "meta": null
+              },
+              {
+                "key": "cinema-generate-2.5",
+                "value": "Seedance 2.5",
+                "exKey": "761",
+                "shortName": "sd25",
+                "meta": null
+              },
+              {
+                "key": "cinema-generate-2.0",
+                "value": "Seedance 2.0",
+                "exKey": "752",
+                "shortName": "sd2",
+                "meta": null
+              },
+              {
+                "key": "Doubao-Seedance-2.0-fast",
+                "value": "Seedance 2.0 fast",
+                "exKey": "755",
+                "shortName": "sd2fast",
+                "meta": null
+              },
+              {
+                "key": "Doubao-Seedance-2.0-mini",
+                "value": "Seedance 2.0 mini",
+                "exKey": "758",
+                "shortName": "sd2mini",
+                "meta": null
+              },
+              {
+                "key": "Kling-V3-omni",
+                "value": "可灵 3.0 Omni",
+                "exKey": "567",
+                "shortName": "o3",
+                "meta": null
+              },
+              {
+                "key": "Doubao-Seedance-1.5-pro",
+                "value": "Seedance-1.5-pro",
+                "exKey": "750",
+                "shortName": "sda15p",
+                "meta": null
+              },
+              {
+                "key": "Kling-V3",
+                "value": "可灵 V3",
+                "exKey": "565",
+                "shortName": "v3",
+                "meta": null
+              },
+              {
+                "key": "kling-video-o1",
+                "value": "可灵 O1",
+                "exKey": "560",
+                "shortName": "klo1",
+                "meta": null
+              },
+              {
+                "key": "kling-v2-6",
+                "value": "kling-v2-6",
+                "exKey": "563",
+                "shortName": "kl26",
+                "meta": null
+              },
+              {
+                "key": "v5.6",
+                "value": "拍我 v5.6",
+                "exKey": "403",
+                "shortName": "v5_6",
+                "meta": null
+              },
+              {
+                "key": "MiniMax-Hailuo-2.3",
+                "value": "海螺 Hailuo-2.3",
+                "exKey": "460",
+                "shortName": "hl23",
+                "meta": null
+              },
+              {
+                "key": "cinema-generation-2-0-260128-jy-b",
+                "value": "cinema-generation 2.0",
+                "exKey": "75202",
+                "shortName": "cinema2",
+                "meta": null
+              },
+              {
+                "key": "cinema-generation-2-5-260628-jy-b",
+                "value": "cinema-generation 2.5",
+                "exKey": "76102",
+                "shortName": "cinema25",
+                "meta": null
+              },
+              {
+                "key": "cinema-generation-2-0-vy",
+                "value": "cinema-generation 2.0 vy",
+                "exKey": "75203",
+                "shortName": "vy_cinema2",
+                "meta": null
+              }
+            ],
+            "nestedTypeDeclare": null,
+            "billingItemType": "1",
+            "minimaxTransfer": null,
+            "originJDType": false,
+            "valueMapping": null,
+            "billingItemMapping": null,
+            "billingItemDuration": null,
+            "billingItemSize": null,
+            "mediaDuration": null
+          },
+          {
+            "index": "2",
+            "fieldName4View": "视频参数",
+            "fieldName": "duration",
+            "fieldAlias": null,
+            "fieldType": "string",
+            "fieldValue": null,
+            "defaultValue": "5",
+            "codeType": null,
+            "componentType": "selector",
+            "scope": "body",
+            "required": "TRUE",
+            "eventBind": null,
+            "privateField": "FALSE",
+            "frontHidden": null,
+            "showBack": true,
+            "style": {
+              "useSlider": true,
+              "selectedIcon": {
+                "size": 14,
+                "type": "iconfont",
+                "class": "icon-time"
+              },
+              "flex": 1,
+              "groupId": "3",
+              "placeholder": "时长"
+            },
+            "textLenLimiter": 0,
+            "bundleClassName": null,
+            "fileLimiter": null,
+            "selectorValues": [
+              {
+                "key": "4",
+                "value": "4s",
+                "exKey": null,
+                "shortName": "4s",
+                "meta": null
+              },
+              {
+                "key": "5",
+                "value": "5s",
+                "exKey": null,
+                "shortName": "5s",
+                "meta": null
+              },
+              {
+                "key": "6",
+                "value": "6s",
+                "exKey": null,
+                "shortName": "6s",
+                "meta": null
+              },
+              {
+                "key": "7",
+                "value": "7s",
+                "exKey": null,
+                "shortName": "7s",
+                "meta": null
+              },
+              {
+                "key": "8",
+                "value": "8s",
+                "exKey": null,
+                "shortName": "8s",
+                "meta": null
+              },
+              {
+                "key": "9",
+                "value": "9s",
+                "exKey": null,
+                "shortName": "9s",
+                "meta": null
+              },
+              {
+                "key": "10",
+                "value": "10s",
+                "exKey": null,
+                "shortName": "10s",
+                "meta": null
+              },
+              {
+                "key": "11",
+                "value": "11s",
+                "exKey": null,
+                "shortName": "11s",
+                "meta": null
+              },
+              {
+                "key": "12",
+                "value": "12s",
+                "exKey": null,
+                "shortName": "12s",
+                "meta": null
+              },
+              {
+                "key": "13",
+                "value": "13s",
+                "exKey": null,
+                "shortName": "13s",
+                "meta": null
+              },
+              {
+                "key": "14",
+                "value": "14s",
+                "exKey": null,
+                "shortName": "14s",
+                "meta": null
+              },
+              {
+                "key": "15",
+                "value": "15s",
+                "exKey": null,
+                "shortName": "15s",
+                "meta": null
+              }
+            ],
+            "nestedTypeDeclare": null,
+            "billingItemType": "5",
+            "minimaxTransfer": null,
+            "originJDType": false,
+            "valueMapping": null,
+            "billingItemMapping": null,
+            "billingItemDuration": null,
+            "billingItemSize": null,
+            "mediaDuration": {
+              "unit": "second",
+              "mediaType": "video",
+              "perResult": false
+            }
+          },
+          {
+            "index": "3",
+            "fieldName4View": "视频参数",
+            "fieldName": "resolution",
+            "fieldAlias": null,
+            "fieldType": "string",
+            "fieldValue": null,
+            "defaultValue": "768P",
+            "codeType": null,
+            "componentType": "selector",
+            "scope": "body",
+            "required": "TRUE",
+            "eventBind": null,
+            "privateField": "FALSE",
+            "frontHidden": null,
+            "showBack": true,
+            "style": {
+              "flex": 1,
+              "groupId": "3",
+              "placeholder": "分辨率"
+            },
+            "textLenLimiter": 0,
+            "bundleClassName": null,
+            "fileLimiter": null,
+            "selectorValues": [
+              {
+                "key": "768P",
+                "value": "768P",
+                "exKey": null,
+                "shortName": "768p",
+                "meta": null
+              },
+              {
+                "key": "2K",
+                "value": "2K",
+                "exKey": null,
+                "shortName": "2k",
+                "meta": null
+              }
+            ],
+            "nestedTypeDeclare": null,
+            "billingItemType": "1",
+            "minimaxTransfer": null,
+            "originJDType": false,
+            "valueMapping": null,
+            "billingItemMapping": null,
+            "billingItemDuration": null,
+            "billingItemSize": null,
+            "mediaDuration": null
+          },
+          {
+            "index": "4",
+            "fieldName4View": "宽高比",
+            "fieldName": "ratio",
+            "fieldAlias": null,
+            "fieldType": "string",
+            "fieldValue": null,
+            "defaultValue": "16:9",
+            "codeType": null,
+            "componentType": "selector",
+            "scope": "body",
+            "required": "TRUE",
+            "eventBind": null,
+            "privateField": "FALSE",
+            "frontHidden": null,
+            "showBack": true,
+            "style": {
+              "flex": 1,
+              "groupId": "3",
+              "placeholder": "宽高比"
+            },
+            "textLenLimiter": 0,
+            "bundleClassName": null,
+            "fileLimiter": null,
+            "selectorValues": [
+              {
+                "key": "21:9",
+                "value": "21:9",
+                "exKey": null,
+                "shortName": null,
+                "meta": {
+                  "preview": {
+                    "size": 16,
+                    "type": "rect",
+                    "ratio": {
+                      "w": 21,
+                      "h": 9
+                    }
+                  }
+                }
+              },
+              {
+                "key": "16:9",
+                "value": "16:9",
+                "exKey": null,
+                "shortName": null,
+                "meta": {
+                  "preview": {
+                    "size": 16,
+                    "type": "rect",
+                    "ratio": {
+                      "w": 16,
+                      "h": 9
+                    }
+                  }
+                }
+              },
+              {
+                "key": "4:3",
+                "value": "4:3",
+                "exKey": null,
+                "shortName": null,
+                "meta": {
+                  "preview": {
+                    "size": 16,
+                    "type": "rect",
+                    "ratio": {
+                      "w": 4,
+                      "h": 3
+                    }
+                  }
+                }
+              },
+              {
+                "key": "1:1",
+                "value": "1:1",
+                "exKey": null,
+                "shortName": null,
+                "meta": {
+                  "preview": {
+                    "size": 16,
+                    "type": "rect",
+                    "ratio": {
+                      "w": 1,
+                      "h": 1
+                    }
+                  }
+                }
+              },
+              {
+                "key": "3:4",
+                "value": "3:4",
+                "exKey": null,
+                "shortName": null,
+                "meta": {
+                  "preview": {
+                    "size": 16,
+                    "type": "rect",
+                    "ratio": {
+                      "w": 3,
+                      "h": 4
+                    }
+                  }
+                }
+              },
+              {
+                "key": "9:16",
+                "value": "9:16",
+                "exKey": null,
+                "shortName": null,
+                "meta": {
+                  "preview": {
+                    "size": 16,
+                    "type": "rect",
+                    "ratio": {
+                      "w": 9,
+                      "h": 16
+                    }
+                  }
+                }
+              }
+            ],
+            "nestedTypeDeclare": null,
+            "billingItemType": "0",
+            "minimaxTransfer": null,
+            "originJDType": false,
+            "valueMapping": null,
+            "billingItemMapping": null,
+            "billingItemDuration": null,
+            "billingItemSize": null,
+            "mediaDuration": null
+          }
+        ],
+        "parameterRelations": null,
+        "responseKeys": null,
+        "protectType": null,
+        "feedListType": null,
+        "feedListTypeShow": null,
+        "supportMaterialLib": 0,
+        "resultStorage": null,
+        "inputStorageParamIndexes": null,
+        "adminUser": null,
+        "adminShow": false,
+        "taskCallBackUrl": null,
+        "fileUploadUrl": null,
+        "coverWidth": 400,
+        "coverHeight": 450,
+        "taskIdKey": null,
+        "apiReturnMeta": null,
+        "groupList": [
+          {
+            "groupId": "1",
+            "style": {
+              "border": true
+            }
+          },
+          {
+            "groupName": "创意描述",
+            "groupId": "2",
+            "style": {
+              "border": false
+            }
+          },
+          {
+            "groupName": "参数设置",
+            "groupId": "3",
+            "style": {
+              "border": true
+            }
+          }
+        ],
+        "bindEvent": null,
+        "shortSenceCode": "t2v",
+        "shortVender": "minimax",
+        "apiFilterConfigs": null,
+        "plugins": null,
+        "taskType": null,
+        "taskTargetNumParamIdx": null,
+        "supportedCanvasNodeTypes": null
+      },
+      "apiList": [
+        {
+          "apiId": "200214",
+          "apiName": "万相3.0-Standard",
+          "aiModelName": "万相3.0-Standard",
+          "aiModelLogo": "https://lj-static.jdcloud.com/ai-icon/qwen.svg",
+          "apiInfo": "旗舰全能音画真实，用时稍长，支持30秒",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "wanxiang_video",
+          "venderName": "阿里万相",
+          "venderLogo": "",
+          "aiModelApiFlag": "New",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "200211",
+          "apiName": "万相3.0-Prime",
+          "aiModelName": "万相3.0-Prime",
+          "aiModelLogo": "https://lj-static.jdcloud.com/ai-icon/qwen.svg",
+          "apiInfo": "对齐旗舰能力，速度更快，支持30秒",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "wanxiang_video",
+          "venderName": "阿里万相",
+          "venderLogo": "",
+          "aiModelApiFlag": "New",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "200206",
+          "apiName": "HappyHorse-1.1",
+          "aiModelName": "HappyHorse-1.1",
+          "aiModelLogo": "https://console-download.s3.cn-north-1.jdcloud-oss.com/ai-icon/happyhorse.svg",
+          "apiInfo": "更强动态表现力、更高生成一致性、更优视觉质感",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "happyhorse",
+          "venderName": "happyhorse",
+          "venderLogo": "https://console-download.s3.cn-north-1.jdcloud-oss.com/ai-icon/happyhorse.svg",
+          "aiModelApiFlag": "",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "200202",
+          "apiName": "HappyHorse-1.0",
+          "aiModelName": "HappyHorse-1.0",
+          "aiModelLogo": "https://console-download.s3.cn-north-1.jdcloud-oss.com/ai-icon/happyhorse.svg",
+          "apiInfo": "多模态架构，新一代AI 视频生成模型",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "happyhorse",
+          "venderName": "happyhorse",
+          "venderLogo": "https://console-download.s3.cn-north-1.jdcloud-oss.com/ai-icon/happyhorse.svg",
+          "aiModelApiFlag": "",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "467",
+          "apiName": "MiniMax H3",
+          "aiModelName": "MiniMax H3",
+          "aiModelLogo": "https://lj-static.jdcloud.com/ai-icon/minimax_2.svg",
+          "apiInfo": "文生视频",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "minimaxi_h3",
+          "venderName": "MiniMax",
+          "venderLogo": "https://lj-static.jdcloud.com/ai-icon/minimax_2.svg",
+          "aiModelApiFlag": "New",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": null,
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "802",
+          "apiName": "Pixverse C1",
+          "aiModelName": "Pixverse C1",
+          "aiModelLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/paiwo.svg",
+          "apiInfo": "为影视而生，打斗/特效升级，多宫格分镜叙事",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "paiwo",
+          "venderName": "paiwo",
+          "venderLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/paiwo.svg",
+          "aiModelApiFlag": "New",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": null,
+          "protectType": null,
+          "supportedCanvasNodeTypes": "[\"text\"]",
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "505",
+          "apiName": "Pixverse V6",
+          "aiModelName": "Pixverse V6",
+          "aiModelLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/paiwo.svg",
+          "apiInfo": "全球领先，高性价比",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "paiwo",
+          "venderName": "paiwo",
+          "venderLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/paiwo.svg",
+          "aiModelApiFlag": "",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "https://vod.300hu.com/vod/product/ef61b32c-9c7b-4ff9-82f4-8655fefe7552/1087_5000_1_8de2d7d01_f.mp4?source=1&h265=1088_3000_1_2986ed81a_f.mp4",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "761",
+          "apiName": "Seedance 2.5",
+          "aiModelName": "Seedance 2.5",
+          "aiModelLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/seedance.svg",
+          "apiInfo": "多分镜专业影视模型，支持多模态参考生成",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "byteDance_seedance_video",
+          "venderName": "byteDance",
+          "venderLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/seedance.svg",
+          "aiModelApiFlag": "支持样片",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "https://scene.vidu.zone/media-asset/034242-3EpFGhbsK5ULXtRz.mp4",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "752",
+          "apiName": "Seedance 2.0",
+          "aiModelName": "Seedance 2.0",
+          "aiModelLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/seedance.svg",
+          "apiInfo": "多分镜专业影视模型，支持多模态参考生成",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "byteDance_seedance_video",
+          "venderName": "byteDance",
+          "venderLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/seedance.svg",
+          "aiModelApiFlag": "",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "https://scene.vidu.zone/media-asset/034242-3EpFGhbsK5ULXtRz.mp4",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "755",
+          "apiName": "Seedance 2.0-fast",
+          "aiModelName": "Seedance 2.0-fast",
+          "aiModelLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/seedance.svg",
+          "apiInfo": "多分镜专业影视模型，支持多模态参考生成",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "byteDance_seedance_video",
+          "venderName": "byteDance",
+          "venderLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/seedance.svg",
+          "aiModelApiFlag": "New",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "https://scene.vidu.zone/media-asset/034242-3EpFGhbsK5ULXtRz.mp4",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "758",
+          "apiName": "Seedance 2.0-mini",
+          "aiModelName": "Seedance 2.0-mini",
+          "aiModelLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/seedance.svg",
+          "apiInfo": "多分镜专业影视模型，支持多模态参考生成",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "byteDance_seedance_video",
+          "venderName": "byteDance",
+          "venderLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/seedance.svg",
+          "aiModelApiFlag": "New",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "https://scene.vidu.zone/media-asset/034242-3EpFGhbsK5ULXtRz.mp4",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "567",
+          "apiName": "可灵 3.0 Omni",
+          "aiModelName": "可灵 3.0 Omni",
+          "aiModelLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/keling.svg",
+          "apiInfo": "全能多模态输入，直出音画和分镜",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "kling_v3_omni_video",
+          "venderName": "kling",
+          "venderLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/keling.svg",
+          "aiModelApiFlag": "",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": null,
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "750",
+          "apiName": "Seedance 1.5 Pro",
+          "aiModelName": "Doubao-Seedance-1.5-pro",
+          "aiModelLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/seedance.svg",
+          "apiInfo": "",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "byteDance_seedance_video",
+          "venderName": "byteDance",
+          "venderLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/seedance.svg",
+          "aiModelApiFlag": "",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "https://scene.vidu.zone/media-asset/034242-3EpFGhbsK5ULXtRz.mp4",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "565",
+          "apiName": "可灵 V3",
+          "aiModelName": "可灵 O1",
+          "aiModelLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/keling.svg",
+          "apiInfo": "音画同步升级，主体一致性增强，支持多镜头叙事",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "joybuilder_video",
+          "venderName": "kling",
+          "venderLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/keling.svg",
+          "aiModelApiFlag": "",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "https://scene.vidu.zone/media-asset/034242-3EpFGhbsK5ULXtRz.mp4",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "560",
+          "apiName": "可灵 O1",
+          "aiModelName": "可灵 O1",
+          "aiModelLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/keling.svg",
+          "apiInfo": "全球首个统一多模态视频模型",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "kling_text_to_video",
+          "venderName": "kling",
+          "venderLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/keling.svg",
+          "aiModelApiFlag": "",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "https://scene.vidu.zone/media-asset/034242-3EpFGhbsK5ULXtRz.mp4",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "403",
+          "apiName": "拍我 V5.6",
+          "aiModelName": "拍我 V5.5",
+          "aiModelLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/paiwo.svg",
+          "apiInfo": "音画同步，支持多镜头",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "paiwo",
+          "venderName": "paiwo",
+          "venderLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/paiwo.svg",
+          "aiModelApiFlag": "",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "https://vod.300hu.com/vod/product/ef61b32c-9c7b-4ff9-82f4-8655fefe7552/1087_5000_1_8de2d7d01_f.mp4?source=1&h265=1088_3000_1_2986ed81a_f.mp4",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        },
+        {
+          "apiId": "460",
+          "apiName": "海螺 Hailuo-2.3",
+          "aiModelName": "海螺 Hailuo-2.3",
+          "aiModelLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/hailuo.svg",
+          "apiInfo": "MiniMax，表现力全面升级，更稳定，更真实",
+          "apiTargetType": "text-to-video",
+          "apiSourceType": "text-to-video",
+          "venderCode": "minimaxi",
+          "venderName": "MiniMax",
+          "venderLogo": "https://usercenter-jcloud-com.s3.cn-north-1.jdcloud-oss.com/-lingjing-only/supplier_logo/hailuo.svg",
+          "aiModelApiFlag": "",
+          "aiModelApiStatus": "1",
+          "aiModelApiVideo": "https://vod.300hu.com/vod/product/ef61b32c-9c7b-4ff9-82f4-8655fefe7552/1087_5000_1_8de2d7d01_f.mp4?source=1&h265=1088_3000_1_2986ed81a_f.mp4",
+          "protectType": null,
+          "supportedCanvasNodeTypes": null,
+          "supportMaterialLib": 0
+        }
+      ],
+      "sourceTypes": [
+        "TEXT_TO_VIDEO"
+      ],
+      "selectedSourceType": "TEXT_TO_VIDEO",
+      "selectedTargetType": "TEXT_TO_VIDEO",
+      "subMenu": [
+        {
+          "stype": null,
+          "ttype": null,
+          "name": "数字人",
+          "url": "/joycreator/getBySourceType",
+          "sourceType": "digital-human",
+          "targetType": "digital-human",
+          "seleced": false,
+          "viewed": true
+        },
+        {
+          "stype": null,
+          "ttype": null,
+          "name": "图生视频",
+          "url": "/joycreator/getBySourceType",
+          "sourceType": "image-to-video",
+          "targetType": "image-to-video",
+          "seleced": false,
+          "viewed": true
+        }
+      ],
+      "success": true,
+      "error": null
+    }
+  }
+}

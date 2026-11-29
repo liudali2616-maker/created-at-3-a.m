@@ -1,0 +1,215 @@
+{
+  "Date": "2026-10-02",
+  "Status": "修复完成，待独立复审；第二单未整体通过",
+  "CountBasis": "Han为汉字，NonWhitespace为非空白字符，均含章节标题；Lines含末尾换行形成的空行",
+  "Manuscripts": [
+    {
+      "Chapter": 9,
+      "Name": "第9章-追踪末班公交.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第9章-追踪末班公交.md",
+      "SHA256": "697F4A972BA5C25EF61C6339FE33C3D467D6FAB132F438435461195F796D425F",
+      "Bytes": 7386,
+      "Lines": 232,
+      "Han": 1906,
+      "NonWhitespace": 2340,
+      "AfterSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-02-第9章-修复后.md",
+      "AfterSnapshotSHA256": "697F4A972BA5C25EF61C6339FE33C3D467D6FAB132F438435461195F796D425F",
+      "BeforeSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-02-第9章-修复前.md",
+      "BeforeSnapshotSHA256": "CF55B37340D4DA032D79778F01039A3ADD9E6F608AA6DFAED55E0CE586ED7ED6",
+      "Anchors": [
+        {
+          "Text": "5月13日下午",
+          "Line": 3
+        },
+        {
+          "Text": "马长贵。",
+          "Line": 53
+        },
+        {
+          "Text": "2011年5月13日",
+          "Line": 55
+        },
+        {
+          "Text": "内衣袋，握着工牌",
+          "Line": 69
+        },
+        {
+          "Text": "一个磨得发白的旧皮夹",
+          "Line": 87
+        },
+        {
+          "Text": "工牌收回",
+          "Line": 103
+        },
+        {
+          "Text": "配送员·周远山",
+          "Line": 125
+        },
+        {
+          "Text": "等你送完五单",
+          "Line": 143
+        },
+        {
+          "Text": "用信封包住旧票",
+          "Line": 163
+        },
+        {
+          "Text": "上了十三层",
+          "Line": 173
+        },
+        {
+          "Text": "5月14日凌晨",
+          "Line": 187
+        },
+        {
+          "Text": "配送窗口是",
+          "Line": 193
+        },
+        {
+          "Text": "手指一直捏着票角",
+          "Line": 215
+        }
+      ],
+      "BeforeMatches": true,
+      "AfterMatches": true
+    },
+    {
+      "Chapter": 10,
+      "Name": "第10章-多余乘客.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第10章-多余乘客.md",
+      "SHA256": "2A1D0DEC73DF285F4D0FA60B22980F0F9803FF63084F24D7595AB5596CF1EA0D",
+      "Bytes": 7580,
+      "Lines": 252,
+      "Han": 1967,
+      "NonWhitespace": 2372,
+      "AfterSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-02-第10章-修复后.md",
+      "AfterSnapshotSHA256": "2A1D0DEC73DF285F4D0FA60B22980F0F9803FF63084F24D7595AB5596CF1EA0D",
+      "BeforeSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-02-第10章-修复前.md",
+      "BeforeSnapshotSHA256": "A26B0C450FB8EA2BB93C83ED383B0CD091846DE7F723718D266395C7E51C0E5F",
+      "Anchors": [
+        {
+          "Text": "03:08",
+          "Line": 3
+        },
+        {
+          "Text": "03:15",
+          "Line": 19
+        },
+        {
+          "Text": "应载乘客",
+          "Line": 41
+        },
+        {
+          "Text": "五个成人",
+          "Line": 53
+        },
+        {
+          "Text": "驾驶席",
+          "Line": 57
+        },
+        {
+          "Text": "驾驶席",
+          "Line": 201
+        },
+        {
+          "Text": "乘客1，携婴",
+          "Line": 121
+        },
+        {
+          "Text": "按这张票面的记法",
+          "Line": 131
+        },
+        {
+          "Text": "03:23",
+          "Line": 147
+        },
+        {
+          "Text": "沿过道追到门边",
+          "Line": 183
+        },
+        {
+          "Text": "伸出去的手停在半空",
+          "Line": 189
+        },
+        {
+          "Text": "张胜利。",
+          "Line": 211
+        },
+        {
+          "Text": "把票收回",
+          "Line": 235
+        },
+        {
+          "Text": "开了十年",
+          "Line": 239
+        },
+        {
+          "Text": "你自己的票呢",
+          "Line": 245
+        },
+        {
+          "Text": "摸完第二个口袋",
+          "Line": 251
+        }
+      ],
+      "BeforeMatches": true,
+      "AfterMatches": true
+    }
+  ],
+  "Frozen": [
+    {
+      "Name": "第12章-司机没有车票.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第12章-司机没有车票.md",
+      "SHA256": "27323569025C2042C41804579A6348E28898D9660C5BCCEE15C195F3CD6B6B02",
+      "MatchesBefore": true
+    },
+    {
+      "Name": "第11章-公交规则.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第11章-公交规则.md",
+      "SHA256": "3545DC2713993DBECEC3CA6F256FDDC18BFB7084D8CA50711DB4548056CD7DC6",
+      "MatchesBefore": true
+    },
+    {
+      "Name": "第8章-订单完成.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第8章-订单完成.md",
+      "SHA256": "906810A1A272C15E0919AC377F5DC10FE98CDA5BC0439FC6F95B275645B0D23B",
+      "MatchesBefore": true
+    },
+    {
+      "Name": "第7章-父亲的名字.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第7章-父亲的名字.md",
+      "SHA256": "60F40DEC6112D3162E248382BDF7A24622BA80EE356A705198C950CF5ECBDD7C",
+      "MatchesBefore": true
+    },
+    {
+      "Name": "第6章-404病房的真相.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第6章-404病房的真相.md",
+      "SHA256": "8EA0358CA7EDE20390093D779D3C7F7414BEBA6714B3C6066DF24382D3D87609",
+      "MatchesBefore": true
+    },
+    {
+      "Name": "第5章-闭眼之后.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第5章-闭眼之后.md",
+      "SHA256": "FF65D7B11602F1BC6520DBF1669F4A93BD5C8E205368EB379DD81928AC0A430D",
+      "MatchesBefore": true
+    },
+    {
+      "Name": "第4章-门牌向左值班表说谎.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第4章-门牌向左值班表说谎.md",
+      "SHA256": "2BA84C9469419289AB9241552230954A70314BED68D66BF447CC9CC3E9CCCEB2",
+      "MatchesBefore": true
+    },
+    {
+      "Name": "第1-3章-黄金三章.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\00-卷首+黄金三章\\第1-3章-黄金三章.md",
+      "SHA256": "9E1867751DC7FCC0796F4555D1CAA64D997D44F9016DE3F911205E9D59A660BF",
+      "MatchesBefore": true
+    },
+    {
+      "Name": "第1-3章-归档说明.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\00-卷首+黄金三章\\第1-3章-归档说明.md",
+      "SHA256": "B98005AA9F284CBCE2221F64B8B1A447BF4F40D2334ECD2458677F3BCDC513F5",
+      "MatchesBefore": true
+    }
+  ]
+}

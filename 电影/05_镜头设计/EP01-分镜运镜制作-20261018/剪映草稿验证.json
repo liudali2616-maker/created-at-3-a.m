@@ -1,0 +1,466 @@
+{
+  "summary": {
+    "id": "C7BACB76-5DB1-47EB-90E5-A39D2558575D",
+    "name": "凌晨三点_EP01_分镜运镜_20261018",
+    "path": "G:\\software\\JianyingPro Drafts\\凌晨三点_EP01_分镜运镜_20261018",
+    "durationSeconds": 169.67,
+    "durationFormatted": "2m 49.67s",
+    "resolution": "1920x1080",
+    "ratio": "16:9",
+    "fps": 24,
+    "tracksCount": 5,
+    "videoTracksCount": 1,
+    "audioTracksCount": 3,
+    "textTracksCount": 1,
+    "isLocked": false
+  },
+  "videoSegments": 44,
+  "audioSegments": 3,
+  "subtitleSegments": 47,
+  "maxTimelineGapMicroseconds": 1,
+  "maxTimelineOverlapMicroseconds": 1,
+  "nativeEditorOpenVerified": false,
+  "sourceVideo": "输出/第一章43镜-动态分镜-1080p-无字幕无声.mp4",
+  "mapping": [
+    {
+      "shot": "S001",
+      "startFrame": 0,
+      "endFrame": 77,
+      "segmentId": "BD35E589-C520-4C0C-B1CE-A92376083398",
+      "materialId": "A00E0B36-3758-4FB7-861D-4098405FD087",
+      "startTimeSeconds": 0,
+      "durationSeconds": 3.208333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S002",
+      "startFrame": 77,
+      "endFrame": 149,
+      "segmentId": "607F99A9-F311-42F2-8B4B-DB26ADF60883",
+      "materialId": "BAE095CD-B2A3-423C-9FD8-2CB6F2EDA1D2",
+      "startTimeSeconds": 3.208333,
+      "durationSeconds": 3,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S003",
+      "startFrame": 149,
+      "endFrame": 221,
+      "segmentId": "DF29FC01-082E-43FE-BD16-A7FB98205D11",
+      "materialId": "34FB49F1-E61D-436A-AD65-6C5E5E271ABB",
+      "startTimeSeconds": 6.208333,
+      "durationSeconds": 3,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S004",
+      "startFrame": 221,
+      "endFrame": 342,
+      "segmentId": "8FAFBAA6-4E95-4801-BE2F-C0B8C0B83C67",
+      "materialId": "753E8E9C-45C8-448E-BA5C-ECB618F80B25",
+      "startTimeSeconds": 9.208333,
+      "durationSeconds": 5.041667,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S005",
+      "startFrame": 342,
+      "endFrame": 408,
+      "segmentId": "B40E028C-04D6-4168-BDDA-FDC70C1783E5",
+      "materialId": "4D22993C-25E0-47BF-B9E2-4027887658A8",
+      "startTimeSeconds": 14.25,
+      "durationSeconds": 2.75,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S006A",
+      "startFrame": 408,
+      "endFrame": 544,
+      "segmentId": "C991CD61-D569-4616-8B30-A00BE7879587",
+      "materialId": "CB61F9BD-C369-45D8-AFDD-6EC250FF6419",
+      "startTimeSeconds": 17,
+      "durationSeconds": 5.666667,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S006B",
+      "startFrame": 544,
+      "endFrame": 612,
+      "segmentId": "4C627684-AF5C-4ED3-9A15-9B94E9920F6A",
+      "materialId": "8CC375ED-3C4A-473C-B44A-A10DFD5B4120",
+      "startTimeSeconds": 22.666667,
+      "durationSeconds": 2.833333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S007",
+      "startFrame": 612,
+      "endFrame": 701,
+      "segmentId": "B196FC14-1633-4E92-860B-02884C8D9FE8",
+      "materialId": "6729EA59-ADB5-4127-98C2-69F649B6C389",
+      "startTimeSeconds": 25.5,
+      "durationSeconds": 3.708333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S008",
+      "startFrame": 701,
+      "endFrame": 792,
+      "segmentId": "11441769-5859-4C31-9B4C-C9D201BAD2E7",
+      "materialId": "81AABE30-B166-43CA-8AA9-351855711632",
+      "startTimeSeconds": 29.208333,
+      "durationSeconds": 3.791667,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S009",
+      "startFrame": 792,
+      "endFrame": 878,
+      "segmentId": "26C0E180-E769-4341-BDD7-5D89445C1B9A",
+      "materialId": "2A1F3120-84C7-4CA8-96BB-B550AFC07CF5",
+      "startTimeSeconds": 33,
+      "durationSeconds": 3.583333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S010",
+      "startFrame": 878,
+      "endFrame": 961,
+      "segmentId": "9951B914-C5B2-417E-9EAF-F9D856A02DB4",
+      "materialId": "90BE0E4B-480C-4C61-8120-C2D58A39150D",
+      "startTimeSeconds": 36.583333,
+      "durationSeconds": 3.458333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S011",
+      "startFrame": 961,
+      "endFrame": 1110,
+      "segmentId": "8909071D-6750-400A-9411-3414CAACDE48",
+      "materialId": "DB71AF41-2E27-45D5-AEAD-DAF57961D1A6",
+      "startTimeSeconds": 40.041667,
+      "durationSeconds": 6.208333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S012",
+      "startFrame": 1110,
+      "endFrame": 1193,
+      "segmentId": "5A2B3677-9A47-4EE4-8CA0-0070BE89FA9A",
+      "materialId": "D4D3D0FE-26A2-4448-A468-F22207251781",
+      "startTimeSeconds": 46.25,
+      "durationSeconds": 3.458333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S013",
+      "startFrame": 1193,
+      "endFrame": 1280,
+      "segmentId": "4BD0C1ED-AC3C-4BFD-9739-8D9E04CEDD56",
+      "materialId": "000A59A8-8E46-4549-8FDF-9B6A52B64B5E",
+      "startTimeSeconds": 49.708333,
+      "durationSeconds": 3.625,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S014",
+      "startFrame": 1280,
+      "endFrame": 1349,
+      "segmentId": "17C42D7D-EA8E-4622-81E0-21D2EF09E248",
+      "materialId": "0AB3ADBE-84CB-4462-9A96-FECA34D8C8A8",
+      "startTimeSeconds": 53.333333,
+      "durationSeconds": 2.875,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S015",
+      "startFrame": 1349,
+      "endFrame": 1446,
+      "segmentId": "C0A665E0-6B2A-4070-AAE6-52F3C90F7738",
+      "materialId": "6F92F462-5D16-4AFE-93E5-7A6A219BEA84",
+      "startTimeSeconds": 56.208333,
+      "durationSeconds": 4.041667,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S016",
+      "startFrame": 1446,
+      "endFrame": 1526,
+      "segmentId": "9832674F-1AC9-4EF3-B01A-C50A03D07A93",
+      "materialId": "F916EE03-84D9-485E-9CCA-DE59BC779F8D",
+      "startTimeSeconds": 60.25,
+      "durationSeconds": 3.333333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S017",
+      "startFrame": 1526,
+      "endFrame": 1582,
+      "segmentId": "A44B33F1-D959-4A1B-9429-669641287C11",
+      "materialId": "3BCFEE38-C54E-46B5-ABA7-7E1D777A865A",
+      "startTimeSeconds": 63.583333,
+      "durationSeconds": 2.333333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S018",
+      "startFrame": 1582,
+      "endFrame": 1687,
+      "segmentId": "E898B640-08D0-4CD4-A683-789CE9578B55",
+      "materialId": "08F9C4CD-1FEC-4B10-985E-1E016E43905C",
+      "startTimeSeconds": 65.916667,
+      "durationSeconds": 4.375,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S019",
+      "startFrame": 1687,
+      "endFrame": 1782,
+      "segmentId": "9C483252-6A14-4F76-AB55-EE959B8ED546",
+      "materialId": "12934322-6CC7-4C28-A126-C5524B0E5615",
+      "startTimeSeconds": 70.291667,
+      "durationSeconds": 3.958333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S020",
+      "startFrame": 1782,
+      "endFrame": 1872,
+      "segmentId": "1F68AC96-56D7-4384-A0E2-A7D4174B02D2",
+      "materialId": "B7FCC107-3985-4267-ADEC-C9926365C0A8",
+      "startTimeSeconds": 74.25,
+      "durationSeconds": 3.75,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S021",
+      "startFrame": 1872,
+      "endFrame": 1965,
+      "segmentId": "85332A6B-A37E-4018-92BA-321496A53D32",
+      "materialId": "8DE29D23-F30E-4087-B026-BA8A8D51C4C5",
+      "startTimeSeconds": 78,
+      "durationSeconds": 3.875,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S022",
+      "startFrame": 1965,
+      "endFrame": 2074,
+      "segmentId": "9D81E9AC-E1B4-4DC1-B560-0B98219DC463",
+      "materialId": "B8DC1F5C-0BC5-4FFC-8EC5-67ED7EC9B28D",
+      "startTimeSeconds": 81.875,
+      "durationSeconds": 4.541667,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S023",
+      "startFrame": 2074,
+      "endFrame": 2179,
+      "segmentId": "56441056-9857-45E2-9DDE-FC2EACAE70F6",
+      "materialId": "1324BB80-22CE-4CC3-ACBB-623C5245030E",
+      "startTimeSeconds": 86.416667,
+      "durationSeconds": 4.375,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S024",
+      "startFrame": 2179,
+      "endFrame": 2262,
+      "segmentId": "9050F48D-2711-4F3D-98CD-7C872A6216E9",
+      "materialId": "D65A22D1-6050-4732-A7B0-FED0929D2AA1",
+      "startTimeSeconds": 90.791667,
+      "durationSeconds": 3.458333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S025",
+      "startFrame": 2262,
+      "endFrame": 2359,
+      "segmentId": "BE5DD672-CFD3-4042-A804-EE1D3240E550",
+      "materialId": "470F6511-227E-4C47-8847-E72541329E6B",
+      "startTimeSeconds": 94.25,
+      "durationSeconds": 4.041667,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S026",
+      "startFrame": 2359,
+      "endFrame": 2479,
+      "segmentId": "2AD22A76-8577-4AD3-8971-95FFEAD982D5",
+      "materialId": "DDABE298-C9E4-4A95-B93B-269266346C65",
+      "startTimeSeconds": 98.291667,
+      "durationSeconds": 5,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S027",
+      "startFrame": 2479,
+      "endFrame": 2544,
+      "segmentId": "EDB6A6F8-9998-4586-ADB0-0EC0C39A684A",
+      "materialId": "30C78B02-0208-4ED6-A8A5-4D4D8DE68DA0",
+      "startTimeSeconds": 103.291667,
+      "durationSeconds": 2.708333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S028",
+      "startFrame": 2544,
+      "endFrame": 2624,
+      "segmentId": "91BD4DC4-F3DA-442F-9914-612DF079E4E5",
+      "materialId": "314D8383-2309-4B6D-9212-2D9BE6F89EEB",
+      "startTimeSeconds": 106,
+      "durationSeconds": 3.333333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S029",
+      "startFrame": 2624,
+      "endFrame": 2736,
+      "segmentId": "C4F9D80F-93D8-4B8A-A6AB-824380636D03",
+      "materialId": "1A466A6A-6729-4DE9-B44B-AEAB44B8F9AD",
+      "startTimeSeconds": 109.333333,
+      "durationSeconds": 4.666667,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S030",
+      "startFrame": 2736,
+      "endFrame": 2837,
+      "segmentId": "174A1711-06E7-4765-BE2C-01C6D7192C5C",
+      "materialId": "ED40442A-C395-42CA-AA5B-525D3A5F020F",
+      "startTimeSeconds": 114,
+      "durationSeconds": 4.208333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S031",
+      "startFrame": 2837,
+      "endFrame": 2926,
+      "segmentId": "2D6C3AFE-CF9B-44A6-81A9-393C1C1CB980",
+      "materialId": "56454D4F-FF8C-4017-A61C-FB2899A12DAD",
+      "startTimeSeconds": 118.208333,
+      "durationSeconds": 3.708333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S032",
+      "startFrame": 2926,
+      "endFrame": 3028,
+      "segmentId": "C670FF63-2F9A-4106-AEF8-E1754C5F6364",
+      "materialId": "58246A33-13E8-4478-BA04-79F9958AB4FC",
+      "startTimeSeconds": 121.916667,
+      "durationSeconds": 4.25,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S033",
+      "startFrame": 3028,
+      "endFrame": 3154,
+      "segmentId": "24AF031F-5D59-4556-87C6-AB33021771BF",
+      "materialId": "8A2490A5-8B39-44C7-AA3E-845DDA587344",
+      "startTimeSeconds": 126.166667,
+      "durationSeconds": 5.25,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S034",
+      "startFrame": 3154,
+      "endFrame": 3209,
+      "segmentId": "11E8D290-6CAE-4D59-AFB6-5C02F459ECAC",
+      "materialId": "560CF309-C5E5-41D2-8DDB-E4186364B318",
+      "startTimeSeconds": 131.416667,
+      "durationSeconds": 2.291667,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S035",
+      "startFrame": 3209,
+      "endFrame": 3352,
+      "segmentId": "5D6A0B85-B7E9-4CB9-B9A8-02F7E8525DA7",
+      "materialId": "6B7133B9-4861-4E92-8B6E-9FE563B71105",
+      "startTimeSeconds": 133.708333,
+      "durationSeconds": 5.958333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S036",
+      "startFrame": 3352,
+      "endFrame": 3545,
+      "segmentId": "CF8E34F9-A02A-4618-BD07-8FC4D37FBC01",
+      "materialId": "06CD0C96-938B-44C1-9D64-FB3B5D93FD97",
+      "startTimeSeconds": 139.666667,
+      "durationSeconds": 8.041667,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S037",
+      "startFrame": 3545,
+      "endFrame": 3629,
+      "segmentId": "435ED414-F9D1-489B-BE0E-B1A32D5D6C60",
+      "materialId": "9D438698-5CF6-4A50-914A-FAD57A391867",
+      "startTimeSeconds": 147.708333,
+      "durationSeconds": 3.5,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S038",
+      "startFrame": 3629,
+      "endFrame": 3705,
+      "segmentId": "78FF1269-27C1-413E-8AD3-60E6809B5FDA",
+      "materialId": "4827DC23-EF2D-4A25-9C81-47FD0187F18C",
+      "startTimeSeconds": 151.208333,
+      "durationSeconds": 3.166667,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S039",
+      "startFrame": 3705,
+      "endFrame": 3792,
+      "segmentId": "7F7AF56D-1C78-4A14-B0A5-64D8EBCB4B5C",
+      "materialId": "E835FECA-9C6C-43A8-ACEE-721B8F5984DC",
+      "startTimeSeconds": 154.375,
+      "durationSeconds": 3.625,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S040",
+      "startFrame": 3792,
+      "endFrame": 3889,
+      "segmentId": "D3563A2B-9275-416C-8629-4AA7A0FB690A",
+      "materialId": "2808C816-9FB1-46E7-9F66-CD7CEE4ED674",
+      "startTimeSeconds": 158,
+      "durationSeconds": 4.041667,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S041",
+      "startFrame": 3889,
+      "endFrame": 3972,
+      "segmentId": "6A2BD200-5E52-4B54-A318-D1A9201EB2CA",
+      "materialId": "0024B9CA-60D7-4A31-9599-8AD66131138D",
+      "startTimeSeconds": 162.041667,
+      "durationSeconds": 3.458333,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S042",
+      "startFrame": 3972,
+      "endFrame": 4033,
+      "segmentId": "889B7534-5EB3-49B0-B435-2A18238B4992",
+      "materialId": "B2073412-74C9-471C-B896-51ADD3A1EEB1",
+      "startTimeSeconds": 165.5,
+      "durationSeconds": 2.541667,
+      "projectDurationSeconds": 169.666667
+    },
+    {
+      "shot": "S043",
+      "startFrame": 4033,
+      "endFrame": 4072,
+      "segmentId": "461F85D6-395C-4A37-9459-53E1D8DF023B",
+      "materialId": "0DDAAE41-3F20-4E29-89E0-47C32E18B642",
+      "startTimeSeconds": 168.041667,
+      "durationSeconds": 1.625,
+      "projectDurationSeconds": 169.666667
+    }
+  ]
+}

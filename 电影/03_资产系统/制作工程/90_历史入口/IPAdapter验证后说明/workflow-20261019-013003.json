@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "user_choice": "先验证原画还原：3D动作＋SD手绘关键帧",
+  "status": "STATIC_LIKENESS_REWORK",
+  "production_asset": null,
+  "art_approved": false,
+  "geometry_guide": "../02_资产/角色/周砚/在制/周砚_头部重建工作稿_v020.blend",
+  "reference": "../01_参考/周砚_建模三视图_v015.png",
+  "background": "../03_场景/配送站/配送站_空场.png",
+  "voice": "../05_配音/周砚_B/配送站_对白_6秒.wav",
+  "stages": [
+    {
+      "id": "S01",
+      "name": "单帧原画还原",
+      "status": "GENERATED_REWORK_NOT_APPROVED",
+      "size": [
+        512,
+        640
+      ],
+      "batch": 1,
+      "method": "A: actual beauty + reference_only; B: same settings plus actual camera-depth",
+      "not_tested": [
+        "cross-angle identity",
+        "temporal consistency",
+        "lip sync",
+        "full body costume"
+      ],
+      "gate": [
+        "recognizable likeness",
+        "hair silhouette",
+        "alert adult expression",
+        "clean drawn lines",
+        "no duplicate features"
+      ],
+      "review": "日志/静帧质量评审.json"
+    },
+    {
+      "id": "S02",
+      "name": "2秒动作与传播",
+      "status": "WAIT_FOR_S01_APPROVAL",
+      "fps": 24,
+      "frames": 48,
+      "tests": [
+        "small head turn",
+        "one blink",
+        "basic mouth opening and closure"
+      ],
+      "guide_passes": [
+        "beauty",
+        "depth",
+        "character matte"
+      ],
+      "gate": [
+        "stable face and hair",
+        "correct mouth and eyelids",
+        "clean occlusion",
+        "no visible frame pops"
+      ]
+    },
+    {
+      "id": "S03",
+      "name": "6秒B男声对白试镜",
+      "status": "WAIT_FOR_S02_APPROVAL",
+      "fps": 24,
+      "frames": 144,
+      "gate": [
+        "voice-aligned mouth",
+        "credible thought and gesture",
+        "joints and collar",
+        "background composite"
+      ]
+    }
+  ],
+  "story_shots": "WAIT_FOR_CHARACTER_AND_MOTION",
+  "resource_policy": "one heavy GPU stage at a time; SD1.5 batch 1; isolated environments",
+  "source_novel": "READ_ONLY"
+}

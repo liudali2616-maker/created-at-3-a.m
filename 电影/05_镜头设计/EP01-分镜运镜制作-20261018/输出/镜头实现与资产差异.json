@@ -1,0 +1,355 @@
+{
+  "status": "dynamic_storyboard_with_limited_animation_not_final_finished_episode",
+  "shot_count": 43,
+  "edited_segments": 44,
+  "S006_closeup_insert_frame": 544,
+  "voice_overlap_count": 0,
+  "narration_open_mouth_frames": 0,
+  "dialogue_nonclosed_frames": 156,
+  "shots": [
+    {
+      "id": "S001",
+      "intended_framing": "手机大特写",
+      "rendered_asset": "balance",
+      "camera": "push",
+      "duration": 3.2083333333333335,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S002",
+      "intended_framing": "面部近景",
+      "rendered_asset": "room",
+      "camera": "hold",
+      "duration": 3.0,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S003",
+      "intended_framing": "配送站中景",
+      "rendered_asset": "depot",
+      "camera": "hold",
+      "duration": 3.0,
+      "implementation": "使用同场低头坐姿母版建立回忆；站立姿态未完成。"
+    },
+    {
+      "id": "S004",
+      "intended_framing": "手机与退件凭据插入特写",
+      "rendered_asset": "receipt",
+      "camera": "lateral",
+      "duration": 5.041666666666667,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S005",
+      "intended_framing": "主管近景/备用周砚听者近景",
+      "rendered_asset": "manager",
+      "camera": "hold",
+      "duration": 2.75,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S006",
+      "intended_framing": "周砚中近景",
+      "rendered_asset": "depot_up",
+      "camera": "push",
+      "duration": 8.5,
+      "implementation": "使用新抬眼追问关键姿态，六嘴型、停顿闭口、眨眼/眉眼微变；544帧起切到SD/Comfy保真近景，按新倍率独立注册嘴眼；摊手/收手未完成。"
+    },
+    {
+      "id": "S007",
+      "intended_framing": "旧址全景",
+      "rendered_asset": "ruins",
+      "camera": "lateral",
+      "duration": 3.7083333333333335,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S008",
+      "intended_framing": "手机存证照片特写",
+      "rendered_asset": "evidence",
+      "camera": "push",
+      "duration": 3.7916666666666665,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S009",
+      "intended_framing": "过肩手机近景",
+      "rendered_asset": "appeal",
+      "camera": "hold",
+      "duration": 3.5833333333333335,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S010",
+      "intended_framing": "面部近景",
+      "rendered_asset": "room",
+      "camera": "push",
+      "duration": 3.4583333333333335,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S011",
+      "intended_framing": "人物与桌面中景",
+      "rendered_asset": "room",
+      "camera": "hold",
+      "duration": 6.208333333333333,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S012",
+      "intended_framing": "抽屉与手部特写",
+      "rendered_asset": "badge_front",
+      "camera": "hold",
+      "duration": 3.4583333333333335,
+      "implementation": "独立工牌特写代替尚未完成的抽屉取牌动作。"
+    },
+    {
+      "id": "S013",
+      "intended_framing": "人物与工牌中近景",
+      "rendered_asset": "room",
+      "camera": "push",
+      "duration": 3.625,
+      "implementation": "出租屋人物反应与工牌特写切镜；持牌姿态未完成。"
+    },
+    {
+      "id": "S014",
+      "intended_framing": "工牌正面极近特写",
+      "rendered_asset": "badge_front",
+      "camera": "hold",
+      "duration": 2.875,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S015",
+      "intended_framing": "工牌背面极近特写",
+      "rendered_asset": "badge_back",
+      "camera": "push",
+      "duration": 4.041666666666667,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S016",
+      "intended_framing": "胸前与手部近景",
+      "rendered_asset": "room",
+      "camera": "hold",
+      "duration": 3.3333333333333335,
+      "implementation": "胸前/手部构图；收牌进内袋动作未完成。"
+    },
+    {
+      "id": "S017",
+      "intended_framing": "桌面与人物中景",
+      "rendered_asset": "room",
+      "camera": "hold",
+      "duration": 2.3333333333333335,
+      "implementation": "通知前固定房间镜头；拧瓶盖动作未完成。"
+    },
+    {
+      "id": "S018",
+      "intended_framing": "手机订单特写",
+      "rendered_asset": "order",
+      "camera": "push",
+      "duration": 4.375,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S019",
+      "intended_framing": "周砚面部近景",
+      "rendered_asset": "room",
+      "camera": "hold",
+      "duration": 3.9583333333333335,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S020",
+      "intended_framing": "手机订单详情特写",
+      "rendered_asset": "details",
+      "camera": "hold",
+      "duration": 3.75,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S021",
+      "intended_framing": "订单地址极近特写",
+      "rendered_asset": "details",
+      "camera": "lateral",
+      "duration": 3.875,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S022",
+      "intended_framing": "人物反应近景",
+      "rendered_asset": "room",
+      "camera": "push",
+      "duration": 4.541666666666667,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S023",
+      "intended_framing": "手机条款特写",
+      "rendered_asset": "terms",
+      "camera": "hold",
+      "duration": 4.375,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S024",
+      "intended_framing": "来源姓名极近特写",
+      "rendered_asset": "terms",
+      "camera": "push",
+      "duration": 3.4583333333333335,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S025",
+      "intended_framing": "周砚眼部至面部近景",
+      "rendered_asset": "room",
+      "camera": "hold",
+      "duration": 4.041666666666667,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S026",
+      "intended_framing": "手机搜索客服/空白字段特写",
+      "rendered_asset": "terms",
+      "camera": "hold",
+      "duration": 5.0,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S027",
+      "intended_framing": "接单按钮特写",
+      "rendered_asset": "order",
+      "camera": "push",
+      "duration": 2.7083333333333335,
+      "implementation": "屏内按钮状态响应实际点击时码；手指按压形变未完成。"
+    },
+    {
+      "id": "S028",
+      "intended_framing": "手机与周砚过肩近景",
+      "rendered_asset": "accepted",
+      "camera": "hold",
+      "duration": 3.3333333333333335,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S029",
+      "intended_framing": "规则1–2特写",
+      "rendered_asset": "rules1",
+      "camera": "hold",
+      "duration": 4.666666666666667,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S030",
+      "intended_framing": "规则3–4特写",
+      "rendered_asset": "rules2",
+      "camera": "lateral",
+      "duration": 4.208333333333333,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S031",
+      "intended_framing": "规则5–6特写",
+      "rendered_asset": "rules3",
+      "camera": "hold",
+      "duration": 3.7083333333333335,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S032",
+      "intended_framing": "规则7与时间对照特写",
+      "rendered_asset": "rules4",
+      "camera": "push",
+      "duration": 4.25,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S033",
+      "intended_framing": "警告特写",
+      "rendered_asset": "warning",
+      "camera": "push",
+      "duration": 5.25,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S034",
+      "intended_framing": "酒瓶与手部特写",
+      "rendered_asset": "room",
+      "camera": "hold",
+      "duration": 2.2916666666666665,
+      "implementation": "瓶盖关闭状态特写，拧回全过程未完成。"
+    },
+    {
+      "id": "S035",
+      "intended_framing": "出租车车窗主观中远景",
+      "rendered_asset": "alley",
+      "camera": "lateral",
+      "duration": 5.958333333333333,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S036",
+      "intended_framing": "出租车内主观定镜",
+      "rendered_asset": "alley",
+      "camera": "hold",
+      "duration": 8.041666666666666,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S037",
+      "intended_framing": "巷口全景至中景",
+      "rendered_asset": "alley",
+      "camera": "push",
+      "duration": 3.5,
+      "implementation": "空巷环境镜头替代尚未完成的角色步行；无静立平移冒充走路。"
+    },
+    {
+      "id": "S038",
+      "intended_framing": "门牌下摇至箱体近景",
+      "rendered_asset": "alley",
+      "camera": "tilt",
+      "duration": 3.1666666666666665,
+      "implementation": "以现有场景/道具与可控局部表演实现镜头构图；相机按shotplan关键帧。"
+    },
+    {
+      "id": "S039",
+      "intended_framing": "工牌扣件与箱扣特写",
+      "rendered_asset": "badge_front",
+      "camera": "hold",
+      "duration": 3.625,
+      "implementation": "工牌独立特写，经S040匹配切到箱扣；无悬浮对照大卡。"
+    },
+    {
+      "id": "S040",
+      "intended_framing": "周砚半侧面近景",
+      "rendered_asset": "alley",
+      "camera": "hold",
+      "duration": 4.041666666666667,
+      "implementation": "箱扣物证特写；人物半侧面反应资产未完成。"
+    },
+    {
+      "id": "S041",
+      "intended_framing": "胸口至手提箱中近景",
+      "rendered_asset": "lift",
+      "camera": "hold",
+      "duration": 3.4583333333333335,
+      "implementation": "手握提手局部关键姿态；收牌和弯膝过程未完成。"
+    },
+    {
+      "id": "S042",
+      "intended_framing": "负重侧面中近景",
+      "rendered_asset": "lift",
+      "camera": "push",
+      "duration": 2.5416666666666665,
+      "implementation": "真实RGBA手/箱绑定：预备下沉、上提、重量回落、停稳；无全身负重动画。"
+    },
+    {
+      "id": "S043",
+      "intended_framing": "周砚反应近景→切黑",
+      "rendered_asset": "lift",
+      "camera": "hold",
+      "duration": 1.625,
+      "implementation": "啼哭时手/箱停止，随后切黑；人物面部反应未完成。"
+    }
+  ]
+}

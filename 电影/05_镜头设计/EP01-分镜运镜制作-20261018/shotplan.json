@@ -1,0 +1,4034 @@
+{
+  "schema_version": "1.0",
+  "title": "EP01 第一章分镜与运镜制作方案",
+  "created_date": "2026-10-18",
+  "status": "production_plan_not_completed_animation",
+  "source_documents": [
+    "G:\\创作\\凌晨三点\\动画制作标准.md",
+    "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制镜头任务.md",
+    "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\分镜与配音稿.md",
+    "G:\\创作\\凌晨三点\\项目说明.md",
+    "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\动画工程\\源剧本数据.json",
+    "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\动画工程\\源时间线.json",
+    "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\动画工程\\配音与时码.json"
+  ],
+  "scope": "第1章，01:08失业夜至桂花巷取件和婴儿啼哭，箱盖不打开，不提前展示院内或父亲去向",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "performance_fps": 12,
+    "frame_count": 4072,
+    "duration_sec": 169.66666666666666,
+    "audio_sample_rate": 48000,
+    "audio_channels": 2
+  },
+  "style": "用户认可的偏现实2D有限动画，v3精瘦便装主角，分层手工关键帧/蒙皮/面部替换，禁用视频生成模型",
+  "camera_convention": {
+    "cx_cy": "相机视窗中心在1920x1080主合成中归一化坐标；0.5,0.5为中心",
+    "scale": "1为全画面，>1为推近；关键帧需检查背景实际边界",
+    "easing": "smoothstep进入/退出；每镜最后至少0.6秒停稳，hold镜静止",
+    "parallax": "可分离前/中/后景后做小幅差速，不重新生成同机位背景；未分层前不强行假视差",
+    "rotation": "正常镜头不倾斜、不随机抖动；震动仅作用手机道具且衰减"
+  },
+  "timing_corrections": [
+    {
+      "file": "03.wav",
+      "old_start_sec": 14.24,
+      "new_start_sec": 25.518684807256236,
+      "reason": "原旧json在插入主管对白的边界漏加D，造成旁白与对白重叠"
+    },
+    {
+      "file": "19.wav",
+      "old_start_sec": 139.67868480725625,
+      "new_start_sec": 147.7063718820862,
+      "reason": "原旧json在司机插入段的边界漏加C，造成旁白与司机对白重叠"
+    }
+  ],
+  "audio_policy": "只读取逐句WAV重建混音，禁用旧EP01参考混音直接贴片。当前WAV为系统样音，仅供动态分镜与节奏；正式CosyVoice/演员配音完成后重算字幕和嘴型。",
+  "audio_cues": [
+    {
+      "start": 0,
+      "end": 5.515283446712018,
+      "file": "01.wav",
+      "type": "旁白/内心独白",
+      "text": "凌晨一点零八分，我的银行卡里，只剩两百八十七块三毛。",
+      "id": "n01",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\01.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 6.2,
+      "end": 13.568888888888889,
+      "file": "02.wav",
+      "type": "旁白/内心独白",
+      "text": "昨天，我还是个夜班外卖员。今天，三年的路熟，换来一句系统判定违规。",
+      "id": "n02",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\02.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 14.4,
+      "end": 16.700770975056688,
+      "file": "对白-主管.wav",
+      "type": "对白",
+      "id": "d_manager",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\对白-主管.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": true,
+      "text": "系统判定的。",
+      "visemes_path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\对白-主管.visemes.csv"
+    },
+    {
+      "start": 17.080770975056687,
+      "end": 24.838684807256236,
+      "file": "对白-周砚.wav",
+      "type": "对白",
+      "id": "d_hero",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\对白-周砚.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": true,
+      "text": "我打了六次电话。退件也交回去了。到底哪一步违规？",
+      "visemes_path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\对白-周砚.visemes.csv"
+    },
+    {
+      "start": 25.518684807256236,
+      "end": 32.34204081632653,
+      "file": "03.wav",
+      "type": "旁白/内心独白",
+      "text": "那张订单，让我把东西送到青山妇幼医院。可那里，早就只剩废墟。",
+      "id": "n03",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\03.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false,
+      "timing_correction": "旧时码边界遗漏站点插入段，顺延11.278684807 s"
+    },
+    {
+      "start": 32.99868480725623,
+      "end": 39.38675736961451,
+      "file": "04.wav",
+      "type": "旁白/内心独白",
+      "text": "我存好照片和退件凭证，申诉要三个工作日。房租，等不了。",
+      "id": "n04",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\04.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 40.03868480725623,
+      "end": 45.56734693877551,
+      "file": "05.wav",
+      "type": "旁白/内心独白",
+      "text": "今天也是我三十岁生日。父亲失踪，整整十五年了。",
+      "id": "n05",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\05.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 46.238684807256234,
+      "end": 52.64231292517007,
+      "file": "06.wav",
+      "type": "旁白/内心独白",
+      "text": "那年，他只说，送完这单就回来。桌上，留下了一块旧工牌。",
+      "id": "n06",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\06.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 53.31868480725623,
+      "end": 59.558684807256235,
+      "file": "07.wav",
+      "type": "旁白/内心独白",
+      "text": "周远山，夜班配送组。背面刻着，有些单，送到就回不来了。",
+      "id": "n07",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\07.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 60.238684807256234,
+      "end": 65.26408163265306,
+      "file": "08.wav",
+      "type": "旁白/内心独白",
+      "text": "我把工牌收进内衣口袋，刚拧开酒瓶，手机突然震了。",
+      "id": "n08",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\08.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 65.91868480725624,
+      "end": 73.55151927437642,
+      "file": "09.wav",
+      "type": "旁白/内心独白",
+      "text": "夜行配送。高薪订单，报酬三千八百元。这个软件，我根本没下载过。",
+      "id": "n09",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\09.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 74.23868480725623,
+      "end": 81.22068027210884,
+      "file": "10.wav",
+      "type": "旁白/内心独白",
+      "text": "取件地点，桂花巷十七号。收货地址，青山妇幼医院，四楼四零四。",
+      "id": "n10",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\10.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 81.87868480725623,
+      "end": 85.72272108843538,
+      "file": "11.wav",
+      "type": "旁白/内心独白",
+      "text": "昨天退回的那一单，今天又追到了家里。",
+      "id": "n11",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\11.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 86.39868480725623,
+      "end": 93.56961451247165,
+      "file": "12.wav",
+      "type": "旁白/内心独白",
+      "text": "接单后，不能取消。附带权益，死亡回执一次。来源，周远山。",
+      "id": "n12",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\12.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 94.23868480725623,
+      "end": 102.60049886621314,
+      "file": "13.wav",
+      "type": "旁白/内心独白",
+      "text": "父亲的名字，为什么会出现在这里？我找遍页面，没有人工客服，收货人的姓名也是空的。",
+      "id": "n13",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\13.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 103.27868480725624,
+      "end": 108.63142857142857,
+      "file": "14.wav",
+      "type": "旁白/内心独白",
+      "text": "一点十二分，我点下接单。七条守则，随即出现。",
+      "id": "n14",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\14.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 109.31868480725625,
+      "end": 117.54027210884355,
+      "file": "15.wav",
+      "type": "旁白/内心独白",
+      "text": "不要回应护士。保温箱全程不得打开。四楼左转，红色的四零四，敲门三次。",
+      "id": "n15",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\15.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 118.19868480725624,
+      "end": 125.50766439909297,
+      "file": "16.wav",
+      "type": "旁白/内心独白",
+      "text": "签收后才能走。遇到红鞋女孩，立即闭眼。四点之前，必须离开。",
+      "id": "n16",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\16.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 126.15868480725624,
+      "end": 130.7144217687075,
+      "file": "17.wav",
+      "type": "旁白/内心独白",
+      "text": "但下面还有一句，部分规则，可能由异常编写。",
+      "id": "n17",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\17.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 131.39868480725622,
+      "end": 139.018820861678,
+      "file": "18.wav",
+      "type": "旁白/内心独白",
+      "text": "我拧回酒瓶盖，一口没喝，打车去了桂花巷。十七号门前，只有一盏昏黄的灯。",
+      "id": "n18",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\18.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 139.85868480725625,
+      "end": 147.0163718820862,
+      "file": "对白-司机.wav",
+      "type": "对白",
+      "id": "d_driver",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\对白-司机.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false,
+      "text": "前面到了。兄弟，那片巷子早没人住了。",
+      "delivery": "offscreen",
+      "visemes_path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\对白-司机.visemes.csv"
+    },
+    {
+      "start": 147.70637188208616,
+      "end": 153.72501133786847,
+      "file": "19.wav",
+      "type": "旁白/内心独白",
+      "text": "灯下放着一个浅蓝色旧保温箱，外壳发黄，侧面印着新生儿科。",
+      "id": "n19",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\19.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false,
+      "timing_correction": "旧时码边界遗漏司机插入段，顺延8.027687075 s"
+    },
+    {
+      "start": 154.38637188208617,
+      "end": 161.37349206349205,
+      "file": "20.wav",
+      "type": "旁白/内心独白",
+      "text": "提手的金属扣，和父亲工牌的扣件很像。可没有编号，我还不能确定。",
+      "id": "n20",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\20.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    },
+    {
+      "start": 162.02637188208615,
+      "end": 169.0009297052154,
+      "file": "21.wav",
+      "type": "旁白/内心独白",
+      "text": "我把工牌收回去，提起箱子。里面，忽然传出一声，很细的婴儿啼哭。",
+      "id": "n21",
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\21.wav",
+      "quality": "temporary_timing_voice_not_final_actor",
+      "lip_sync": false
+    }
+  ],
+  "fx": [
+    {
+      "id": "phone_notification",
+      "time_sec": 65.91868480725624,
+      "action": "S018屏亮/震动同帧",
+      "source": "rebuild_foley_not_old_mix"
+    },
+    {
+      "id": "accept_tap",
+      "time_sec": 103.62166666666667,
+      "action": "S027拇指实际接触点",
+      "source": "rebuild_foley_not_old_mix"
+    },
+    {
+      "id": "infant_cry",
+      "time_sec": 168.04637188208613,
+      "action": "S043全身停住/移视线",
+      "source": "original_synthesized_foley_or_licensed_asset"
+    }
+  ],
+  "assets": {
+    "room": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\出租屋-背景.png",
+      "status": "existing",
+      "kind": "background",
+      "reuse": "出租屋正面固定机位；仅合法裁切/推拉，不能转换新透视"
+    },
+    "depot": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\配送站-退单回忆.png",
+      "status": "existing",
+      "kind": "background",
+      "reuse": "沿用用户认可的偏现实配送站背景；与主体遮挡关系需预检"
+    },
+    "ruins": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\青山妇幼-拆除旧址.png",
+      "status": "existing",
+      "kind": "background",
+      "reuse": "同一拆除旧址机位作为现场与手机存证照片"
+    },
+    "alley": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\桂花巷17号-保温箱.png",
+      "status": "existing_needs_layer_separation",
+      "kind": "background",
+      "reuse": "同一门牌、灯、箱位置复用；动箱时需清除背景内原箱形成干净底板"
+    },
+    "hero_rig": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\周砚-蒙皮.png",
+      "status": "existing",
+      "kind": "character",
+      "reuse": "出租屋坐姿的连续蒙皮，仅允许小幅动作"
+    },
+    "hero_ref": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\周砚-v3-角色参照.png",
+      "status": "existing",
+      "kind": "reference",
+      "reuse": "30岁、精瘦、修身深色便装、浅色内搭，锁定脸型/发型/比例"
+    },
+    "hero_standing": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\周砚-站立透明.png",
+      "status": "existing_needs_rig",
+      "kind": "character",
+      "reuse": "配送站/巷口站立姿势，不代替步行动画"
+    },
+    "hero_walk_ref": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\周砚-巷口行走.png",
+      "status": "reference_not_walk_cycle",
+      "kind": "reference"
+    },
+    "face": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\周砚-表情图集.png",
+      "status": "existing_needs_registration",
+      "kind": "face"
+    },
+    "visemes": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\周砚-六嘴型.png",
+      "status": "existing_needs_registration",
+      "kind": "mouth"
+    },
+    "phone_balance": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\手机-余额.png",
+      "status": "existing_needs_ui_replacement",
+      "kind": "prop"
+    },
+    "phone_order": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\手机-订单.png",
+      "status": "existing_needs_ui_replacement",
+      "kind": "prop"
+    },
+    "badge_front": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\父亲工牌-正面.png",
+      "status": "existing",
+      "kind": "prop"
+    },
+    "badge_back": {
+      "path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\素材\\父亲工牌-背面.png",
+      "status": "existing",
+      "kind": "prop"
+    },
+    "manager": {
+      "path": null,
+      "status": "missing",
+      "kind": "character",
+      "need": "偏现实主管近景及嘴型；可用画外音加周砚听者镜头替换，不添加新台词"
+    },
+    "hands_badge": {
+      "path": null,
+      "status": "missing",
+      "kind": "character_action",
+      "need": "取牌、指腹停留、翻面、收进内衣口袋的连贯手部姿势"
+    },
+    "hands_phone": {
+      "path": null,
+      "status": "missing_partial",
+      "kind": "character_action",
+      "need": "双手持手机、拇指点击、屏幕透视与握点匹配"
+    },
+    "hands_bottle": {
+      "path": null,
+      "status": "missing",
+      "kind": "character_action",
+      "need": "瓶盖拧开/拧回、瓶口始终未入口的手部姿势"
+    },
+    "walk_cycle": {
+      "path": null,
+      "status": "missing",
+      "kind": "character_action",
+      "need": "至少接触/下压/经过/抬起的双脚循环，重心和脚底接地；不平移静态图"
+    },
+    "taxi_window": {
+      "path": null,
+      "status": "missing",
+      "kind": "foreground",
+      "need": "出租车车窗/窗框透明前景，同一巷口底图复用；司机采用画外音"
+    },
+    "box_layer": {
+      "path": null,
+      "status": "missing",
+      "kind": "prop",
+      "need": "闭合浅蓝色旧新生儿便携保温箱透明图，独立提手/箱体及干净背景"
+    },
+    "lift_pose": {
+      "path": null,
+      "status": "missing",
+      "kind": "character_action",
+      "need": "提物握点/屈肘预备/负重回落/冻结反应的侧面姿势"
+    },
+    "phone_ui": {
+      "path": null,
+      "status": "missing",
+      "kind": "graphic",
+      "need": "可编辑中文UI；余额/催租/申诉/订单/规则/空白客服字段，禁止依靠AI图中文字"
+    }
+  },
+  "shots": [
+    {
+      "id": "S001",
+      "scene_id": "room",
+      "start_sec": 0.0,
+      "end_sec": 3.2083333333333335,
+      "start_frame": 0,
+      "end_frame_exclusive": 77,
+      "duration_sec": 3.2083333333333335,
+      "source_ideal_start_sec": 0.0,
+      "source_ideal_end_sec": 3.2,
+      "framing": "手机大特写",
+      "purpose_and_performance": "建立现实压力；手稳握手机，余额和催租清晰可读",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "phone_screen",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 2.608333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.208333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0,
+          "action": "先固定6帧，让观众定位屏幕"
+        },
+        {
+          "t": 0.8,
+          "action": "推近余额287.30；屏幕保留2026-05-13 01:08"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n01"
+      ],
+      "asset_ids": [
+        "room",
+        "phone_balance",
+        "phone_ui"
+      ],
+      "missing_assets": [
+        "phone_ui"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S002",
+      "scene_id": "room",
+      "start_sec": 3.2083333333333335,
+      "end_sec": 6.208333333333333,
+      "start_frame": 77,
+      "end_frame_exclusive": 149,
+      "duration_sec": 3.0,
+      "source_ideal_start_sec": 3.2,
+      "source_ideal_end_sec": 6.2,
+      "framing": "面部近景",
+      "purpose_and_performance": "余额击中周砚；视线停住、眉心微收，内心独白全程闭口",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "hero_eyes",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "瞳孔由金额位置停到屏幕下方"
+        },
+        {
+          "t": 1.0,
+          "action": "肩部一次轻沉，握手机的手指略放松"
+        },
+        {
+          "t": 2.2,
+          "action": "半眨眼一次，保留0.4秒反应"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n01"
+      ],
+      "asset_ids": [
+        "room",
+        "hero_rig",
+        "face"
+      ],
+      "missing_assets": [],
+      "production_status": "layout_ready_needs_animation_and_review",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S003",
+      "scene_id": "depot",
+      "start_sec": 6.208333333333333,
+      "end_sec": 9.208333333333334,
+      "start_frame": 149,
+      "end_frame_exclusive": 221,
+      "duration_sec": 3.0,
+      "source_ideal_start_sec": 6.2,
+      "source_ideal_end_sec": 9.2,
+      "framing": "配送站中景",
+      "purpose_and_performance": "以相同视线方向进入昨日下午；站姿低头查看手机，肩线绷紧",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "hero_upper_body",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "切入回忆，色温略冷，画面标昨天/5月12日"
+        },
+        {
+          "t": 1.1,
+          "action": "周砚视线从手机移至柜台方向"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n02"
+      ],
+      "asset_ids": [
+        "depot",
+        "hero_standing",
+        "hero_ref"
+      ],
+      "missing_assets": [
+        "hero_standing"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "depot",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S004",
+      "scene_id": "depot",
+      "start_sec": 9.208333333333334,
+      "end_sec": 14.25,
+      "start_frame": 221,
+      "end_frame_exclusive": 342,
+      "duration_sec": 5.041666666666667,
+      "source_ideal_start_sec": 9.2,
+      "source_ideal_end_sec": 14.24,
+      "framing": "手机与退件凭据插入特写",
+      "purpose_and_performance": "用凭据说明退单因果，不将所有说明变成同一张人像",
+      "camera": {
+        "type": "lateral",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "return_receipt",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.485,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 4.441667,
+            "cx": 0.515,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 5.041667,
+            "cx": 0.515,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.3,
+          "action": "镜头横移至六次未接通记录"
+        },
+        {
+          "t": 2.4,
+          "action": "退件已交回的凭据进入焦点"
+        },
+        {
+          "t": 4.0,
+          "action": "末端停镜，为主管对白让出注意力"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n02"
+      ],
+      "asset_ids": [
+        "depot",
+        "phone_ui"
+      ],
+      "missing_assets": [
+        "phone_ui"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "depot",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S005",
+      "scene_id": "depot",
+      "start_sec": 14.25,
+      "end_sec": 17.0,
+      "start_frame": 342,
+      "end_frame_exclusive": 408,
+      "duration_sec": 2.75,
+      "source_ideal_start_sec": 14.24,
+      "source_ideal_end_sec": 17.0,
+      "framing": "主管近景/备用周砚听者近景",
+      "purpose_and_performance": "主管回避目光说系统判定的；周砚只听不动嘴",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "manager_eyes",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 2.75,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.16,
+          "action": "主管开口，与d_manager起点14.4s同步"
+        },
+        {
+          "t": 1.6,
+          "action": "主管视线避开周砚；如无主管资产，画外音+周砚握拳预备"
+        },
+        {
+          "t": 2.46,
+          "action": "主管闭口，留0.3秒转接"
+        }
+      ],
+      "mouth": {
+        "mode": "viseme_or_offscreen",
+        "speaker": "manager",
+        "cue_id": "d_manager",
+        "visemes_path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\对白-主管.visemes.csv",
+        "fallback": "没有主管资产时只用画外音，周砚保持闭嘴"
+      },
+      "audio_cue_ids": [
+        "d_manager"
+      ],
+      "asset_ids": [
+        "depot",
+        "manager",
+        "hero_standing"
+      ],
+      "missing_assets": [
+        "manager"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "depot",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S006",
+      "scene_id": "depot",
+      "start_sec": 17.0,
+      "end_sec": 25.5,
+      "start_frame": 408,
+      "end_frame_exclusive": 612,
+      "duration_sec": 8.5,
+      "source_ideal_start_sec": 17.0,
+      "source_ideal_end_sec": 25.518684807256236,
+      "framing": "周砚中近景",
+      "purpose_and_performance": "先压住情绪再抬眼追问；重音配合眉眼和手势，停顿闭嘴",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "hero_eyes",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 7.9,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 8.5,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.08,
+          "action": "对应d_hero起点17.080771s，抬眼后开始对白"
+        },
+        {
+          "t": 1.4,
+          "action": "说六次电话时右手小幅摊开，不夸张指戳"
+        },
+        {
+          "t": 4.6,
+          "action": "说退件交回时手收至身前"
+        },
+        {
+          "t": 6.9,
+          "action": "到底哪一步违规时眉眼收紧，头前倾不超过2度"
+        },
+        {
+          "t": 7.84,
+          "action": "对白结束后闭口停住"
+        }
+      ],
+      "mouth": {
+        "mode": "viseme",
+        "speaker": "zhou_yan",
+        "cue_id": "d_hero",
+        "visemes_path": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-全片重制\\配音\\对白-周砚.visemes.csv",
+        "registration_required": true,
+        "pause_state": "closed",
+        "jaw_motion_required": true
+      },
+      "audio_cue_ids": [
+        "d_hero"
+      ],
+      "asset_ids": [
+        "depot",
+        "hero_standing",
+        "face",
+        "visemes"
+      ],
+      "missing_assets": [
+        "hero_standing"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "depot",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S007",
+      "scene_id": "ruins",
+      "start_sec": 25.5,
+      "end_sec": 29.208333333333332,
+      "start_frame": 612,
+      "end_frame_exclusive": 701,
+      "duration_sec": 3.7083333333333335,
+      "source_ideal_start_sec": 25.518684807256236,
+      "source_ideal_end_sec": 29.2,
+      "framing": "旧址全景",
+      "purpose_and_performance": "说明旧医院已拆除；现场没有超自然显影、人物或院内情节",
+      "camera": {
+        "type": "lateral",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "ruins_sign",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.485,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.108333,
+            "cx": 0.515,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.708333,
+            "cx": 0.515,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "切回昨日所见的废墟现场"
+        },
+        {
+          "t": 1.4,
+          "action": "在原图内有限横移，不改变透视"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n03"
+      ],
+      "asset_ids": [
+        "ruins"
+      ],
+      "missing_assets": [],
+      "production_status": "layout_ready_needs_animation_and_review",
+      "background_reuse": "ruins",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S008",
+      "scene_id": "room",
+      "start_sec": 29.208333333333332,
+      "end_sec": 33.0,
+      "start_frame": 701,
+      "end_frame_exclusive": 792,
+      "duration_sec": 3.7916666666666665,
+      "source_ideal_start_sec": 29.2,
+      "source_ideal_end_sec": 32.99868480725623,
+      "framing": "手机存证照片特写",
+      "purpose_and_performance": "将废墟与退件理由对应，照片沿用同一旧址资产",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "phone_screen",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.191667,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.791667,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "旧址图成为手机内已保存照片"
+        },
+        {
+          "t": 1.0,
+          "action": "照片下方露出退件凭证入口"
+        },
+        {
+          "t": 3.0,
+          "action": "停止推进，准备回到出租屋"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n03"
+      ],
+      "asset_ids": [
+        "room",
+        "phone_order",
+        "phone_ui",
+        "ruins"
+      ],
+      "missing_assets": [
+        "phone_ui"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S009",
+      "scene_id": "room",
+      "start_sec": 33.0,
+      "end_sec": 36.583333333333336,
+      "start_frame": 792,
+      "end_frame_exclusive": 878,
+      "duration_sec": 3.5833333333333335,
+      "source_ideal_start_sec": 32.99868480725623,
+      "source_ideal_end_sec": 36.6,
+      "framing": "过肩手机近景",
+      "purpose_and_performance": "回到01:08；申诉状态写三个工作日，拇指停住",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "appeal_status",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.583333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.2,
+          "action": "由存证切申诉页"
+        },
+        {
+          "t": 1.1,
+          "action": "三个工作日字段定格"
+        },
+        {
+          "t": 2.6,
+          "action": "拇指欲触又止"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n04"
+      ],
+      "asset_ids": [
+        "room",
+        "hero_rig",
+        "phone_ui",
+        "hands_phone"
+      ],
+      "missing_assets": [
+        "phone_ui",
+        "hands_phone"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S010",
+      "scene_id": "room",
+      "start_sec": 36.583333333333336,
+      "end_sec": 40.041666666666664,
+      "start_frame": 878,
+      "end_frame_exclusive": 961,
+      "duration_sec": 3.4583333333333335,
+      "source_ideal_start_sec": 36.6,
+      "source_ideal_end_sec": 40.03868480725624,
+      "framing": "面部近景",
+      "purpose_and_performance": "房租等不了的心理压力通过下垂视线和呼气表现，不开口",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "hero_eyes",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 2.858333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.458333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "从屏幕方向收回视线"
+        },
+        {
+          "t": 1.2,
+          "action": "眉心小幅收紧，嘴唇保持闭合"
+        },
+        {
+          "t": 2.5,
+          "action": "短呼气后定住"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n04",
+        "n05"
+      ],
+      "asset_ids": [
+        "room",
+        "hero_rig",
+        "face"
+      ],
+      "missing_assets": [],
+      "production_status": "layout_ready_needs_animation_and_review",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S011",
+      "scene_id": "room",
+      "start_sec": 40.041666666666664,
+      "end_sec": 46.25,
+      "start_frame": 961,
+      "end_frame_exclusive": 1110,
+      "duration_sec": 6.208333333333333,
+      "source_ideal_start_sec": 40.03868480725624,
+      "source_ideal_end_sec": 46.238684807256234,
+      "framing": "人物与桌面中景",
+      "purpose_and_performance": "生日与父亲失踪十五年的空缺；视线由手机落向抽屉",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "drawer",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 6.208333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.5,
+          "action": "放低手机至桌面接触点"
+        },
+        {
+          "t": 2.6,
+          "action": "视线先动，再略转头看抽屉"
+        },
+        {
+          "t": 4.9,
+          "action": "伸手前停顿，呼吸放慢"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n05"
+      ],
+      "asset_ids": [
+        "room",
+        "hero_rig",
+        "hands_badge"
+      ],
+      "missing_assets": [
+        "hands_badge"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S012",
+      "scene_id": "room",
+      "start_sec": 46.25,
+      "end_sec": 49.708333333333336,
+      "start_frame": 1110,
+      "end_frame_exclusive": 1193,
+      "duration_sec": 3.4583333333333335,
+      "source_ideal_start_sec": 46.238684807256234,
+      "source_ideal_end_sec": 49.7,
+      "framing": "抽屉与手部特写",
+      "purpose_and_performance": "手取出父亲旧工牌，指腹停在父亲姓名附近",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "badge",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.458333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.2,
+          "action": "开抽屉，前景边缘遮挡手腕衔接"
+        },
+        {
+          "t": 1.3,
+          "action": "捏住工牌边沿取出"
+        },
+        {
+          "t": 2.7,
+          "action": "工牌停在灯下"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n06"
+      ],
+      "asset_ids": [
+        "room",
+        "badge_front",
+        "hands_badge"
+      ],
+      "missing_assets": [
+        "hands_badge"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S013",
+      "scene_id": "room",
+      "start_sec": 49.708333333333336,
+      "end_sec": 53.333333333333336,
+      "start_frame": 1193,
+      "end_frame_exclusive": 1280,
+      "duration_sec": 3.625,
+      "source_ideal_start_sec": 49.7,
+      "source_ideal_end_sec": 53.31868480725623,
+      "framing": "人物与工牌中近景",
+      "purpose_and_performance": "回忆父亲送完这单就回来；只让人物看工牌，不加父亲影像",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "badge",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.025,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.625,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.3,
+          "action": "周砚视线落在工牌"
+        },
+        {
+          "t": 1.4,
+          "action": "头略低1.5度，握牌手指收紧后松开"
+        },
+        {
+          "t": 2.6,
+          "action": "看牌保持，嘴闭合"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n06"
+      ],
+      "asset_ids": [
+        "room",
+        "hero_rig",
+        "badge_front",
+        "hands_badge"
+      ],
+      "missing_assets": [
+        "hands_badge"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S014",
+      "scene_id": "room",
+      "start_sec": 53.333333333333336,
+      "end_sec": 56.208333333333336,
+      "start_frame": 1280,
+      "end_frame_exclusive": 1349,
+      "duration_sec": 2.875,
+      "source_ideal_start_sec": 53.31868480725623,
+      "source_ideal_end_sec": 56.2,
+      "framing": "工牌正面极近特写",
+      "purpose_and_performance": "清楚展示周远山·夜班配送组，不出现后期身份编号",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "badge_text",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 2.875,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.2,
+          "action": "工牌正面停稳"
+        },
+        {
+          "t": 1.1,
+          "action": "指腹避开文字"
+        },
+        {
+          "t": 2.3,
+          "action": "轻转前预备"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n07"
+      ],
+      "asset_ids": [
+        "badge_front",
+        "hands_badge"
+      ],
+      "missing_assets": [
+        "hands_badge"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S015",
+      "scene_id": "room",
+      "start_sec": 56.208333333333336,
+      "end_sec": 60.25,
+      "start_frame": 1349,
+      "end_frame_exclusive": 1446,
+      "duration_sec": 4.041666666666667,
+      "source_ideal_start_sec": 56.2,
+      "source_ideal_end_sec": 60.238684807256234,
+      "framing": "工牌背面极近特写",
+      "purpose_and_performance": "翻面后原句完整可读：有些单，送到就回不来了",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "badge_text",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.441667,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 4.041667,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "以透视压扁过渡+背面替换完成翻牌，不做纯2D水平镜像"
+        },
+        {
+          "t": 0.6,
+          "action": "背面停稳"
+        },
+        {
+          "t": 2.9,
+          "action": "推近刻字并留阅读时间"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n07"
+      ],
+      "asset_ids": [
+        "badge_back",
+        "hands_badge"
+      ],
+      "missing_assets": [
+        "hands_badge"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S016",
+      "scene_id": "room",
+      "start_sec": 60.25,
+      "end_sec": 63.583333333333336,
+      "start_frame": 1446,
+      "end_frame_exclusive": 1526,
+      "duration_sec": 3.3333333333333335,
+      "source_ideal_start_sec": 60.238684807256234,
+      "source_ideal_end_sec": 63.6,
+      "framing": "胸前与手部近景",
+      "purpose_and_performance": "把工牌收进内衣口袋，手随后移向酒瓶",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "inner_pocket",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.333333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.2,
+          "action": "工牌贴身进入内层口袋"
+        },
+        {
+          "t": 1.4,
+          "action": "衣料遮挡工牌最后一角"
+        },
+        {
+          "t": 2.2,
+          "action": "右手转向酒瓶"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n08"
+      ],
+      "asset_ids": [
+        "room",
+        "hero_rig",
+        "hands_badge",
+        "hands_bottle"
+      ],
+      "missing_assets": [
+        "hands_badge",
+        "hands_bottle"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S017",
+      "scene_id": "room",
+      "start_sec": 63.583333333333336,
+      "end_sec": 65.91666666666667,
+      "start_frame": 1526,
+      "end_frame_exclusive": 1582,
+      "duration_sec": 2.3333333333333335,
+      "source_ideal_start_sec": 63.6,
+      "source_ideal_end_sec": 65.91868480725624,
+      "framing": "桌面与人物中景",
+      "purpose_and_performance": "刚拧开酒瓶但不喝；为通知触发保留动作停顿",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "bottle_phone",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 2.333333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "拧开瓶盖，瓶口始终低于下巴"
+        },
+        {
+          "t": 1.0,
+          "action": "手停在瓶边，手机在右侧同一位置"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n08"
+      ],
+      "asset_ids": [
+        "room",
+        "hero_rig",
+        "hands_bottle",
+        "phone_order"
+      ],
+      "missing_assets": [
+        "hands_bottle"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S018",
+      "scene_id": "room",
+      "start_sec": 65.91666666666667,
+      "end_sec": 70.29166666666667,
+      "start_frame": 1582,
+      "end_frame_exclusive": 1687,
+      "duration_sec": 4.375,
+      "source_ideal_start_sec": 65.91868480725624,
+      "source_ideal_end_sec": 70.3,
+      "framing": "手机订单特写",
+      "purpose_and_performance": "65.918685s通知触发屏亮和一次震动，金额3800元显现",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "order_amount",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.775,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 4.375,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0,
+          "action": "提示音、手机2次衰减位移和屏亮同时触发"
+        },
+        {
+          "t": 0.65,
+          "action": "订单卡完全显现；夜行配送/3800元"
+        },
+        {
+          "t": 2.8,
+          "action": "手指停在查看订单上方，未点击"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n09"
+      ],
+      "asset_ids": [
+        "room",
+        "phone_order",
+        "phone_ui",
+        "hands_phone"
+      ],
+      "missing_assets": [
+        "phone_ui",
+        "hands_phone"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S019",
+      "scene_id": "room",
+      "start_sec": 70.29166666666667,
+      "end_sec": 74.25,
+      "start_frame": 1687,
+      "end_frame_exclusive": 1782,
+      "duration_sec": 3.9583333333333335,
+      "source_ideal_start_sec": 70.3,
+      "source_ideal_end_sec": 74.23868480725623,
+      "framing": "周砚面部近景",
+      "purpose_and_performance": "怀疑陌生软件；目光先向屏幕，再短看图标，眉毛不对称微抬",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "hero_eyes",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.958333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "目光从金额转至APP图标"
+        },
+        {
+          "t": 1.4,
+          "action": "头后撤1度，闭口思考"
+        },
+        {
+          "t": 2.8,
+          "action": "再次盯住屏幕，不做循环眨眼"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n09"
+      ],
+      "asset_ids": [
+        "room",
+        "hero_rig",
+        "face"
+      ],
+      "missing_assets": [],
+      "production_status": "layout_ready_needs_animation_and_review",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S020",
+      "scene_id": "room",
+      "start_sec": 74.25,
+      "end_sec": 78.0,
+      "start_frame": 1782,
+      "end_frame_exclusive": 1872,
+      "duration_sec": 3.75,
+      "source_ideal_start_sec": 74.23868480725623,
+      "source_ideal_end_sec": 78.0,
+      "framing": "手机订单详情特写",
+      "purpose_and_performance": "触屏打开详情，与UI变化同帧；只显示本章给定字段",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "pickup_address",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.75,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.2,
+          "action": "拇指点击查看订单，屏幕随即切详情"
+        },
+        {
+          "t": 1.1,
+          "action": "桂花巷17号字段高亮"
+        },
+        {
+          "t": 2.6,
+          "action": "视线引导至收货地址"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n10"
+      ],
+      "asset_ids": [
+        "room",
+        "phone_order",
+        "phone_ui",
+        "hands_phone"
+      ],
+      "missing_assets": [
+        "phone_ui",
+        "hands_phone"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S021",
+      "scene_id": "room",
+      "start_sec": 78.0,
+      "end_sec": 81.875,
+      "start_frame": 1872,
+      "end_frame_exclusive": 1965,
+      "duration_sec": 3.875,
+      "source_ideal_start_sec": 78.0,
+      "source_ideal_end_sec": 81.87868480725623,
+      "framing": "订单地址极近特写",
+      "purpose_and_performance": "青山妇幼医院四楼404与03:00前送达分别可读",
+      "camera": {
+        "type": "lateral",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "delivery_address",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.485,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.275,
+            "cx": 0.515,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.875,
+            "cx": 0.515,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.2,
+          "action": "由取件字段平移到目的地"
+        },
+        {
+          "t": 1.4,
+          "action": "四楼404停留"
+        },
+        {
+          "t": 2.6,
+          "action": "03:00前送达停留"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n10"
+      ],
+      "asset_ids": [
+        "phone_ui",
+        "phone_order"
+      ],
+      "missing_assets": [
+        "phone_ui"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S022",
+      "scene_id": "room",
+      "start_sec": 81.875,
+      "end_sec": 86.41666666666667,
+      "start_frame": 1965,
+      "end_frame_exclusive": 2074,
+      "duration_sec": 4.541666666666667,
+      "source_ideal_start_sec": 81.87868480725623,
+      "source_ideal_end_sec": 86.39868480725625,
+      "framing": "人物反应近景",
+      "purpose_and_performance": "同一退单再次追到家里；先眼睛停住，再眉心收紧",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "hero_eyes",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.941667,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 4.541667,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.2,
+          "action": "瞳孔停住，0.35秒后眉心才动"
+        },
+        {
+          "t": 1.8,
+          "action": "轻微吞咽，手持手机位置不跳"
+        },
+        {
+          "t": 3.6,
+          "action": "视线回到屏幕下方"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n11",
+        "n12"
+      ],
+      "asset_ids": [
+        "room",
+        "hero_rig",
+        "face"
+      ],
+      "missing_assets": [],
+      "production_status": "layout_ready_needs_animation_and_review",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S023",
+      "scene_id": "room",
+      "start_sec": 86.41666666666667,
+      "end_sec": 90.79166666666667,
+      "start_frame": 2074,
+      "end_frame_exclusive": 2179,
+      "duration_sec": 4.375,
+      "source_ideal_start_sec": 86.39868480725625,
+      "source_ideal_end_sec": 90.8,
+      "framing": "手机条款特写",
+      "purpose_and_performance": "不能取消与死亡回执一次；不加入客服或收货人信息",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "order_policy",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 4.375,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.2,
+          "action": "不能取消字段显现"
+        },
+        {
+          "t": 1.8,
+          "action": "死亡回执×1显现"
+        },
+        {
+          "t": 3.2,
+          "action": "页面下滚预备"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n12"
+      ],
+      "asset_ids": [
+        "phone_ui",
+        "phone_order"
+      ],
+      "missing_assets": [
+        "phone_ui"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S024",
+      "scene_id": "room",
+      "start_sec": 90.79166666666667,
+      "end_sec": 94.25,
+      "start_frame": 2179,
+      "end_frame_exclusive": 2262,
+      "duration_sec": 3.4583333333333335,
+      "source_ideal_start_sec": 90.8,
+      "source_ideal_end_sec": 94.23868480725623,
+      "framing": "来源姓名极近特写",
+      "purpose_and_performance": "周远山名字成为触发点；最后一秒停止运镜",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "father_name",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 2.858333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.458333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.15,
+          "action": "来源：周远山显示"
+        },
+        {
+          "t": 1.0,
+          "action": "推近，周围UI暗下但字不闪烁"
+        },
+        {
+          "t": 2.3,
+          "action": "镜头锁住姓名"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n12"
+      ],
+      "asset_ids": [
+        "phone_ui",
+        "phone_order"
+      ],
+      "missing_assets": [
+        "phone_ui"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S025",
+      "scene_id": "room",
+      "start_sec": 94.25,
+      "end_sec": 98.29166666666667,
+      "start_frame": 2262,
+      "end_frame_exclusive": 2359,
+      "duration_sec": 4.041666666666667,
+      "source_ideal_start_sec": 94.23868480725623,
+      "source_ideal_end_sec": 98.3,
+      "framing": "周砚眼部至面部近景",
+      "purpose_and_performance": "父亲名字引发克制震动；眉眼和吞咽不靠张嘴表达",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "hero_eyes",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 4.041667,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "瞳孔回看姓名一次"
+        },
+        {
+          "t": 0.8,
+          "action": "眉毛抬高少量，嘴唇收紧"
+        },
+        {
+          "t": 2.4,
+          "action": "一次轻吞咽后定住"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n13"
+      ],
+      "asset_ids": [
+        "room",
+        "hero_rig",
+        "face"
+      ],
+      "missing_assets": [],
+      "production_status": "layout_ready_needs_animation_and_review",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S026",
+      "scene_id": "room",
+      "start_sec": 98.29166666666667,
+      "end_sec": 103.29166666666667,
+      "start_frame": 2359,
+      "end_frame_exclusive": 2479,
+      "duration_sec": 5.0,
+      "source_ideal_start_sec": 98.3,
+      "source_ideal_end_sec": 103.27868480725624,
+      "framing": "手机搜索客服/空白字段特写",
+      "purpose_and_performance": "滑动寻找客服，收货人姓名为空；不要编造空白字段内容",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "empty_recipient",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 5.0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.2,
+          "action": "手指向上滑动一次"
+        },
+        {
+          "t": 1.5,
+          "action": "客服入口搜索无结果"
+        },
+        {
+          "t": 3.2,
+          "action": "空白收货人字段停留"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n13"
+      ],
+      "asset_ids": [
+        "phone_ui",
+        "phone_order",
+        "hands_phone"
+      ],
+      "missing_assets": [
+        "phone_ui",
+        "hands_phone"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S027",
+      "scene_id": "room",
+      "start_sec": 103.29166666666667,
+      "end_sec": 106.0,
+      "start_frame": 2479,
+      "end_frame_exclusive": 2544,
+      "duration_sec": 2.7083333333333335,
+      "source_ideal_start_sec": 103.27868480725624,
+      "source_ideal_end_sec": 106.0,
+      "framing": "接单按钮特写",
+      "purpose_and_performance": "01:12明确接单；手指预备、触屏与提示音同步",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "accept_button",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 2.108333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 2.708333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0,
+          "action": "01:12与接单按钮在景内"
+        },
+        {
+          "t": 0.12,
+          "action": "拇指先小幅抬起"
+        },
+        {
+          "t": 0.33,
+          "action": "实际触屏，同步提示音和按钮态变化；音效以此动作点为准"
+        },
+        {
+          "t": 0.65,
+          "action": "订单已接受停留"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n14"
+      ],
+      "asset_ids": [
+        "phone_ui",
+        "phone_order",
+        "hands_phone"
+      ],
+      "missing_assets": [
+        "phone_ui",
+        "hands_phone"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S028",
+      "scene_id": "room",
+      "start_sec": 106.0,
+      "end_sec": 109.33333333333333,
+      "start_frame": 2544,
+      "end_frame_exclusive": 2624,
+      "duration_sec": 3.3333333333333335,
+      "source_ideal_start_sec": 106.0,
+      "source_ideal_end_sec": 109.31868480725625,
+      "framing": "手机与周砚过肩近景",
+      "purpose_and_performance": "七条守则展开，人的视线随列表向下",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "rules_header",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.333333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.2,
+          "action": "规则卡从详情内部展开，保持手机透视"
+        },
+        {
+          "t": 1.1,
+          "action": "周砚瞳孔向下移动"
+        },
+        {
+          "t": 2.2,
+          "action": "停镜进入规则阅读"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n14"
+      ],
+      "asset_ids": [
+        "room",
+        "hero_rig",
+        "phone_ui",
+        "phone_order"
+      ],
+      "missing_assets": [
+        "phone_ui"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S029",
+      "scene_id": "room",
+      "start_sec": 109.33333333333333,
+      "end_sec": 114.0,
+      "start_frame": 2624,
+      "end_frame_exclusive": 2736,
+      "duration_sec": 4.666666666666667,
+      "source_ideal_start_sec": 109.31868480725625,
+      "source_ideal_end_sec": 114.0,
+      "framing": "规则1–2特写",
+      "purpose_and_performance": "不要回应护士、全程不打开箱子；条目随原旁白逐项强调",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "rules_1_2",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 4.666667,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.15,
+          "action": "规则1显现并停读"
+        },
+        {
+          "t": 1.9,
+          "action": "规则2显现；1保留"
+        },
+        {
+          "t": 3.7,
+          "action": "移向下一段的预备"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n15"
+      ],
+      "asset_ids": [
+        "phone_ui",
+        "phone_order"
+      ],
+      "missing_assets": [
+        "phone_ui"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S030",
+      "scene_id": "room",
+      "start_sec": 114.0,
+      "end_sec": 118.20833333333333,
+      "start_frame": 2736,
+      "end_frame_exclusive": 2837,
+      "duration_sec": 4.208333333333333,
+      "source_ideal_start_sec": 114.0,
+      "source_ideal_end_sec": 118.19868480725624,
+      "framing": "规则3–4特写",
+      "purpose_and_performance": "电梯四楼立即左转、红色404敲门三次，不能用院内画面提前剧透",
+      "camera": {
+        "type": "lateral",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "rules_3_4",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.485,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.608333,
+            "cx": 0.515,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 4.208333,
+            "cx": 0.515,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.2,
+          "action": "规则3突出"
+        },
+        {
+          "t": 1.5,
+          "action": "规则4突出，保留红色404字样"
+        },
+        {
+          "t": 3.4,
+          "action": "留出阅读时间"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n15"
+      ],
+      "asset_ids": [
+        "phone_ui",
+        "phone_order"
+      ],
+      "missing_assets": [
+        "phone_ui"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S031",
+      "scene_id": "room",
+      "start_sec": 118.20833333333333,
+      "end_sec": 121.91666666666667,
+      "start_frame": 2837,
+      "end_frame_exclusive": 2926,
+      "duration_sec": 3.7083333333333335,
+      "source_ideal_start_sec": 118.19868480725624,
+      "source_ideal_end_sec": 121.9,
+      "framing": "规则5–6特写",
+      "purpose_and_performance": "箱上签字才能离开；遇红鞋女孩立即闭眼；仅手机文字",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "rules_5_6",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.708333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.2,
+          "action": "规则5显现"
+        },
+        {
+          "t": 1.5,
+          "action": "规则6显现"
+        },
+        {
+          "t": 2.8,
+          "action": "人视线向下，但不把观众视点带进医院"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n16"
+      ],
+      "asset_ids": [
+        "phone_ui",
+        "phone_order"
+      ],
+      "missing_assets": [
+        "phone_ui"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S032",
+      "scene_id": "room",
+      "start_sec": 121.91666666666667,
+      "end_sec": 126.16666666666667,
+      "start_frame": 2926,
+      "end_frame_exclusive": 3028,
+      "duration_sec": 4.25,
+      "source_ideal_start_sec": 121.9,
+      "source_ideal_end_sec": 126.15868480725624,
+      "framing": "规则7与时间对照特写",
+      "purpose_and_performance": "04:00前必须离开建筑，与03:00前送达分开表达",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "leave_deadline",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.65,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 4.25,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.2,
+          "action": "04:00前离开建筑成为主信息"
+        },
+        {
+          "t": 1.6,
+          "action": "角落小字提醒03:00前送达，两时限不得混合"
+        },
+        {
+          "t": 3.5,
+          "action": "停镜让规则落下"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n16"
+      ],
+      "asset_ids": [
+        "phone_ui",
+        "phone_order"
+      ],
+      "missing_assets": [
+        "phone_ui"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S033",
+      "scene_id": "room",
+      "start_sec": 126.16666666666667,
+      "end_sec": 131.41666666666666,
+      "start_frame": 3028,
+      "end_frame_exclusive": 3154,
+      "duration_sec": 5.25,
+      "source_ideal_start_sec": 126.15868480725624,
+      "source_ideal_end_sec": 131.39868480725625,
+      "framing": "警告特写",
+      "purpose_and_performance": "部分规则可能由异常编写；失败扩散三个街区清晰可读",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "warning",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 4.65,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 5.25,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "出现异常编写警示"
+        },
+        {
+          "t": 1.6,
+          "action": "订单失败：异常扩散至三个街区"
+        },
+        {
+          "t": 3.8,
+          "action": "镜头停止，形成出发前的犹豫"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n17",
+        "n18"
+      ],
+      "asset_ids": [
+        "phone_ui",
+        "phone_order"
+      ],
+      "missing_assets": [
+        "phone_ui"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S034",
+      "scene_id": "room",
+      "start_sec": 131.41666666666666,
+      "end_sec": 133.70833333333334,
+      "start_frame": 3154,
+      "end_frame_exclusive": 3209,
+      "duration_sec": 2.2916666666666665,
+      "source_ideal_start_sec": 131.39868480725625,
+      "source_ideal_end_sec": 133.7,
+      "framing": "酒瓶与手部特写",
+      "purpose_and_performance": "拧回瓶盖，确认一口未喝，接出租车转场",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "bottle",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 2.291667,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "把开着的瓶盖放回"
+        },
+        {
+          "t": 0.6,
+          "action": "拧紧一次，手放开"
+        },
+        {
+          "t": 1.9,
+          "action": "切前停顿，瓶口从未接近嘴部"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n18"
+      ],
+      "asset_ids": [
+        "room",
+        "hands_bottle"
+      ],
+      "missing_assets": [
+        "hands_bottle"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "room",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S035",
+      "scene_id": "alley",
+      "start_sec": 133.70833333333334,
+      "end_sec": 139.66666666666666,
+      "start_frame": 3209,
+      "end_frame_exclusive": 3352,
+      "duration_sec": 5.958333333333333,
+      "source_ideal_start_sec": 133.7,
+      "source_ideal_end_sec": 139.67868480725625,
+      "framing": "出租车车窗主观中远景",
+      "purpose_and_performance": "出租车抵达桂花巷；窗外巷口慢移后停稳，不加未经授权路线情节",
+      "camera": {
+        "type": "lateral",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "alley_entrance",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.485,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 5.358333,
+            "cx": 0.515,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 5.958333,
+            "cx": 0.515,
+            "cy": 0.5,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "车窗暗框形成前景，窗外沿用桂花巷背景"
+        },
+        {
+          "t": 2.4,
+          "action": "窗外位移减速，表现车辆靠停"
+        },
+        {
+          "t": 4.7,
+          "action": "巷口黄灯停在画面右上"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n18"
+      ],
+      "asset_ids": [
+        "alley",
+        "taxi_window"
+      ],
+      "missing_assets": [
+        "taxi_window"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "alley",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S036",
+      "scene_id": "alley",
+      "start_sec": 139.66666666666666,
+      "end_sec": 147.70833333333334,
+      "start_frame": 3352,
+      "end_frame_exclusive": 3545,
+      "duration_sec": 8.041666666666666,
+      "source_ideal_start_sec": 139.67868480725625,
+      "source_ideal_end_sec": 147.7063718820862,
+      "framing": "出租车内主观定镜",
+      "purpose_and_performance": "司机画外提醒，人物看向巷口；不需为画外司机加假口型",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "alley_entrance",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 8.041667,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.18,
+          "action": "司机对白开始139.858685s"
+        },
+        {
+          "t": 2.0,
+          "action": "车窗边缘轻暗，巷中保持空旷"
+        },
+        {
+          "t": 7.3,
+          "action": "对白收尾后保持0.3秒静止"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "d_driver",
+        "n19"
+      ],
+      "asset_ids": [
+        "alley",
+        "taxi_window"
+      ],
+      "missing_assets": [
+        "taxi_window"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "alley",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S037",
+      "scene_id": "alley",
+      "start_sec": 147.70833333333334,
+      "end_sec": 151.20833333333334,
+      "start_frame": 3545,
+      "end_frame_exclusive": 3629,
+      "duration_sec": 3.5,
+      "source_ideal_start_sec": 147.7063718820862,
+      "source_ideal_end_sec": 151.2,
+      "framing": "巷口全景至中景",
+      "purpose_and_performance": "周砚进巷查门牌，脚底接地，灯与箱保持前镜同方位",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "door_number",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 2.9,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.5,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.15,
+          "action": "周砚从画面左侧进入，视线向门牌"
+        },
+        {
+          "t": 0.8,
+          "action": "两步到门前；步态循环需完成"
+        },
+        {
+          "t": 2.4,
+          "action": "减速停下，重心落稳"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n19"
+      ],
+      "asset_ids": [
+        "alley",
+        "hero_standing",
+        "walk_cycle"
+      ],
+      "missing_assets": [
+        "walk_cycle"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "alley",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S038",
+      "scene_id": "alley",
+      "start_sec": 151.20833333333334,
+      "end_sec": 154.375,
+      "start_frame": 3629,
+      "end_frame_exclusive": 3705,
+      "duration_sec": 3.1666666666666665,
+      "source_ideal_start_sec": 151.2,
+      "source_ideal_end_sec": 154.3863718820862,
+      "framing": "门牌下摇至箱体近景",
+      "purpose_and_performance": "门牌17到灯下保温箱；闭合、发黄、浅蓝、新生儿科",
+      "camera": {
+        "type": "tilt",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "box_label",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.485,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 2.566667,
+            "cx": 0.5,
+            "cy": 0.515,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.166667,
+            "cx": 0.5,
+            "cy": 0.515,
+            "scale": 1.1,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "先读门牌17"
+        },
+        {
+          "t": 0.6,
+          "action": "沿同一背景下摇至箱体"
+        },
+        {
+          "t": 2.0,
+          "action": "停在侧面新生儿科"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n19",
+        "n20"
+      ],
+      "asset_ids": [
+        "alley",
+        "box_layer"
+      ],
+      "missing_assets": [
+        "box_layer"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "alley",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S039",
+      "scene_id": "alley",
+      "start_sec": 154.375,
+      "end_sec": 158.0,
+      "start_frame": 3705,
+      "end_frame_exclusive": 3792,
+      "duration_sec": 3.625,
+      "source_ideal_start_sec": 154.3863718820862,
+      "source_ideal_end_sec": 158.0,
+      "framing": "工牌扣件与箱扣特写",
+      "purpose_and_performance": "周砚取出工牌比较扣件，显示相似但不能确认",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "two_clasps",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.625,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "工牌扣件进入箱扣旁同焦平面"
+        },
+        {
+          "t": 1.3,
+          "action": "焦点从工牌移向箱扣"
+        },
+        {
+          "t": 2.5,
+          "action": "两者并置一秒，不加入编号或血缘结论"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n20"
+      ],
+      "asset_ids": [
+        "alley",
+        "badge_front",
+        "hands_badge",
+        "box_layer"
+      ],
+      "missing_assets": [
+        "hands_badge",
+        "box_layer"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "alley",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S040",
+      "scene_id": "alley",
+      "start_sec": 158.0,
+      "end_sec": 162.04166666666666,
+      "start_frame": 3792,
+      "end_frame_exclusive": 3889,
+      "duration_sec": 4.041666666666667,
+      "source_ideal_start_sec": 158.0,
+      "source_ideal_end_sec": 162.02637188208618,
+      "framing": "周砚半侧面近景",
+      "purpose_and_performance": "不能确定时轻摇头一次；手仍持工牌，克制疑惑",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "hero_eyes",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 4.041667,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.15,
+          "action": "目光在两扣件间一次来回"
+        },
+        {
+          "t": 1.0,
+          "action": "摇头2度以内，唇紧闭"
+        },
+        {
+          "t": 2.7,
+          "action": "视线回到箱提手"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n20",
+        "n21"
+      ],
+      "asset_ids": [
+        "alley",
+        "hero_standing",
+        "face",
+        "badge_front"
+      ],
+      "missing_assets": [
+        "hero_standing"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "alley",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S041",
+      "scene_id": "alley",
+      "start_sec": 162.04166666666666,
+      "end_sec": 165.5,
+      "start_frame": 3889,
+      "end_frame_exclusive": 3972,
+      "duration_sec": 3.4583333333333335,
+      "source_ideal_start_sec": 162.02637188208618,
+      "source_ideal_end_sec": 165.5,
+      "framing": "胸口至手提箱中近景",
+      "purpose_and_performance": "先收工牌入内衣口袋，再屈身伸手握提手",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "box_handle",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 3.458333,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "工牌收回内衣口袋并被衣料遮住"
+        },
+        {
+          "t": 1.2,
+          "action": "先屈膝/前倾后伸手，重心不漂"
+        },
+        {
+          "t": 2.7,
+          "action": "手指闭合在提手握点"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n21"
+      ],
+      "asset_ids": [
+        "alley",
+        "hands_badge",
+        "box_layer",
+        "lift_pose"
+      ],
+      "missing_assets": [
+        "hands_badge",
+        "box_layer",
+        "lift_pose"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "alley",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S042",
+      "scene_id": "alley",
+      "start_sec": 165.5,
+      "end_sec": 168.04166666666666,
+      "start_frame": 3972,
+      "end_frame_exclusive": 4033,
+      "duration_sec": 2.5416666666666665,
+      "source_ideal_start_sec": 165.5,
+      "source_ideal_end_sec": 168.04637188208613,
+      "framing": "负重侧面中近景",
+      "purpose_and_performance": "提箱先预备下沉，再提起8–12cm，重量令手臂轻回落",
+      "camera": {
+        "type": "push",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "box_handle",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.025,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 1.941667,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 2.541667,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.085,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0.1,
+          "action": "身体先下沉，肘部预备"
+        },
+        {
+          "t": 0.5,
+          "action": "箱体提起，握点绑定手掌"
+        },
+        {
+          "t": 1.4,
+          "action": "负重回落2–3cm后稳住"
+        },
+        {
+          "t": 2.2,
+          "action": "身体停住，等待哭声触发"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n21"
+      ],
+      "asset_ids": [
+        "alley",
+        "box_layer",
+        "lift_pose"
+      ],
+      "missing_assets": [
+        "box_layer",
+        "lift_pose"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "alley",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    },
+    {
+      "id": "S043",
+      "scene_id": "alley",
+      "start_sec": 168.04166666666666,
+      "end_sec": 169.66666666666666,
+      "start_frame": 4033,
+      "end_frame_exclusive": 4072,
+      "duration_sec": 1.625,
+      "source_ideal_start_sec": 168.04637188208613,
+      "source_ideal_end_sec": 169.66666666666666,
+      "framing": "周砚反应近景→切黑",
+      "purpose_and_performance": "168.046372s婴儿啼哭触发僵住；先停手再移视线，箱始终闭合",
+      "camera": {
+        "type": "hold",
+        "coordinate_space": "normalized center in 1920x1080 master composition",
+        "focus_target": "hero_eyes",
+        "keyframes": [
+          {
+            "t": 0,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "smoothstep"
+          },
+          {
+            "t": 1.625,
+            "cx": 0.5,
+            "cy": 0.5,
+            "scale": 1.045,
+            "rotation_deg": 0,
+            "ease": "hold"
+          }
+        ],
+        "max_scale": 1.1,
+        "notes": "运镜作用于合成镜头；手机UI/人物握点/桌面遮挡随所属层绑定。大景别变化用切镜，不凭推拉伪造透视。"
+      },
+      "performance_beats": [
+        {
+          "t": 0,
+          "action": "哭声开始、提箱动作冻结"
+        },
+        {
+          "t": 0.2,
+          "action": "眼睛移向箱体，眉间微收"
+        },
+        {
+          "t": 0.65,
+          "action": "头随视线低2度，嘴仍闭合"
+        },
+        {
+          "t": 1.25,
+          "action": "硬切黑，余声跨切黑延续"
+        }
+      ],
+      "mouth": {
+        "mode": "closed",
+        "reason": "旁白/内心独白闭口；听者闭口"
+      },
+      "audio_cue_ids": [
+        "n21"
+      ],
+      "asset_ids": [
+        "alley",
+        "box_layer",
+        "lift_pose",
+        "face"
+      ],
+      "missing_assets": [
+        "box_layer",
+        "lift_pose"
+      ],
+      "production_status": "requires_assets",
+      "background_reuse": "alley",
+      "transition_in": "cut",
+      "transition_out": "hard_cut_to_black",
+      "review": [
+        "主体接地/手持接触",
+        "眼神与前后镜连续",
+        "静止处嘴闭合",
+        "画面无越界/穿帮",
+        "相机终点稳定"
+      ]
+    }
+  ],
+  "opening_milestone": {
+    "shot_ids": [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006"
+    ],
+    "start_frame": 0,
+    "end_frame_exclusive": 612,
+    "duration_sec": 25.5,
+    "deliverable": "六镜有声动态分镜+逐镜动作样段，验证真实景别切换/小幅运镜/听者反应/周砚对白口型",
+    "dependency": "先补UI和周砚配送站站姿表演；主管可画外音处理。不得把只含静态平移的镜头标记为完成动画。"
+  },
+  "delivery_requirements": [
+    "带字幕审片版.mp4",
+    "无字幕画面.mp4",
+    "独立48kHz双声道WAV",
+    "SRT字幕",
+    "逐镜头文件/检查帧",
+    "可编辑剪映工程或等效时间线"
+  ],
+  "release_gate": [
+    "逐镜检查手指/关节/面部贴片/背景边界/字体",
+    "有对白镜嘴型与音轨一帧内对齐；非对白角色闭口",
+    "第03/19旁白与插入对白无重叠",
+    "同场景道具/灯光/视线方向连续",
+    "箱体始终闭合；工牌只入内衣口袋；03:00/04:00分开",
+    "完整播放审看后才能称为全章动画完成"
+  ]
+}

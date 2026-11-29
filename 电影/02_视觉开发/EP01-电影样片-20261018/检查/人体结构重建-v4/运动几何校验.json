@@ -1,0 +1,24 @@
+{
+  "neck": {
+    "name": "ART_V4_head_neck_torso",
+    "minimum": 0.9170726537704468,
+    "maximum": 1.0333993434906006,
+    "flips": [],
+    "samples": 1311
+  },
+  "elbow_R": {
+    "name": "ART_V4_continuous_arm.R",
+    "minimum": 0.8612179160118103,
+    "maximum": 1.1045358180999756,
+    "flips": [],
+    "samples": 1454
+  },
+  "elbow_L": {
+    "name": "ART_V4_continuous_arm.L",
+    "minimum": 0.8415351510047913,
+    "maximum": 1.0873169898986816,
+    "flips": [],
+    "samples": 6308
+  },
+  "meaning": "Opaque source pixels plus part mask; planar triangle area ratios relative to first frame, not anatomical muscle volume."
+}

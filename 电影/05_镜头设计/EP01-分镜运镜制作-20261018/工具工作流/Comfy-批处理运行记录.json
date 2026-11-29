@@ -1,0 +1,82 @@
+[
+  {
+    "source": "G:\\创作\\凌晨三点\\电影\\05_镜头设计\\EP01-分镜运镜制作-20261018\\素材\\出租屋-周砚-半写实母版.png",
+    "source_size": [
+      1672,
+      941
+    ],
+    "output": "G:\\创作\\凌晨三点\\电影\\05_镜头设计\\EP01-分镜运镜制作-20261018\\工具工作流\\处理输出\\出租屋-1080p.png",
+    "output_size": [
+      1920,
+      1080
+    ],
+    "prompt_id": "9a962e91-7432-4542-b8ab-b2c88e99f81c",
+    "comfy_file": {
+      "filename": "出租屋-1080p_00001_.png",
+      "subfolder": "EP01_cache",
+      "type": "output"
+    },
+    "status": "success",
+    "gpu_model_used": false
+  },
+  {
+    "source": "G:\\创作\\凌晨三点\\电影\\05_镜头设计\\EP01-分镜运镜制作-20261018\\素材\\桂花巷-无箱背景.png",
+    "source_size": [
+      1672,
+      941
+    ],
+    "output": "G:\\创作\\凌晨三点\\电影\\05_镜头设计\\EP01-分镜运镜制作-20261018\\工具工作流\\处理输出\\桂花巷-1080p.png",
+    "output_size": [
+      1920,
+      1080
+    ],
+    "prompt_id": "c4616f3a-3d5e-4425-8edf-a38049d21a2f",
+    "comfy_file": {
+      "filename": "桂花巷-1080p_00001_.png",
+      "subfolder": "EP01_cache",
+      "type": "output"
+    },
+    "status": "success",
+    "gpu_model_used": false
+  },
+  {
+    "source": "G:\\创作\\凌晨三点\\电影\\05_镜头设计\\EP01-分镜运镜制作-20261018\\素材\\配送站-主管反打.png",
+    "source_size": [
+      1672,
+      941
+    ],
+    "output": "G:\\创作\\凌晨三点\\电影\\05_镜头设计\\EP01-分镜运镜制作-20261018\\工具工作流\\处理输出\\配送站-主管反打-1080p.png",
+    "output_size": [
+      1920,
+      1080
+    ],
+    "prompt_id": "f14fc5a3-2978-4e79-8074-ef14790dc63d",
+    "comfy_file": {
+      "filename": "配送站-主管反打-1080p_00001_.png",
+      "subfolder": "EP01_cache",
+      "type": "output"
+    },
+    "status": "success",
+    "gpu_model_used": false
+  },
+  {
+    "source": "G:\\创作\\凌晨三点\\电影\\05_镜头设计\\EP01-分镜运镜制作-20261018\\素材\\配送站-周砚抬眼追问.png",
+    "source_size": [
+      1672,
+      941
+    ],
+    "output": "G:\\创作\\凌晨三点\\电影\\05_镜头设计\\EP01-分镜运镜制作-20261018\\工具工作流\\处理输出\\配送站-主角-1080p.png",
+    "output_size": [
+      1920,
+      1080
+    ],
+    "prompt_id": "eff29f83-97d0-4f1f-ac74-7aef918d38cd",
+    "comfy_file": {
+      "filename": "配送站-主角-1080p_00001_.png",
+      "subfolder": "EP01_cache",
+      "type": "output"
+    },
+    "status": "success",
+    "gpu_model_used": false
+  }
+]

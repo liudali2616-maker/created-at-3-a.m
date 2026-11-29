@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2026-10-13T01:05:49.3073187+08:00",
+  "algorithm": "SHA256",
+  "sourceCopyCount": 13,
+  "allCopiesMatch": true,
+  "copies": [
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第三卷-白先生的反击\\03-过渡-团队升级\\第114章-第12号守护者-空心圆.md",
+      "copy": "00-源字节副本/正文/第114章-第12号守护者-空心圆.md",
+      "bytes": 6993,
+      "recordedSHA256": "B042E79576F4E9C7ABE4051EFBF21F8B8141886C487AC86830A4E2D997820DD7",
+      "sourceSHA256": null,
+      "copySHA256": null,
+      "matches": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第三卷-白先生的反击\\03-过渡-团队升级\\第116章-白先生交班第2步-记忆.md",
+      "copy": "00-源字节副本/正文/第116章-白先生交班第2步-记忆.md",
+      "bytes": 7259,
+      "recordedSHA256": "5562D8FD3EB942A7E69A697A8E2F8BD0BAB16DAB0B79D6E5AD3E8EE24707E6D6",
+      "sourceSHA256": null,
+      "copySHA256": null,
+      "matches": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第三卷-白先生的反击\\03-过渡-团队升级\\第117章-白先生1937年-创建平台.md",
+      "copy": "00-源字节副本/正文/第117章-白先生1937年-创建平台.md",
+      "bytes": 7165,
+      "recordedSHA256": "738CA48C396A3FE8537EF54A7450717FFB01821CAD2436777927DD634EE7F920",
+      "sourceSHA256": null,
+      "copySHA256": null,
+      "matches": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第三卷-白先生的反击\\03-过渡-团队升级\\第118章-白先生母亲-白守真.md",
+      "copy": "00-源字节副本/正文/第118章-白先生母亲-白守真.md",
+      "bytes": 6821,
+      "recordedSHA256": "75C0AF099BA1EEE7A118910FE676581BA4A7FB1E2CA9CEC7586D54A2512CD1C5",
+      "sourceSHA256": null,
+      "copySHA256": null,
+      "matches": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第三卷-白先生的反击\\03-过渡-团队升级\\第119章-白先生的日记-卷大爽点.md",
+      "copy": "00-源字节副本/正文/第119章-白先生的日记-卷大爽点.md",
+      "bytes": 17296,
+      "recordedSHA256": "63A153F895825313C8ABB4F23964227CC8002C33E289568788BE6CD02858185E",
+      "sourceSHA256": null,
+      "copySHA256": null,
+      "matches": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第三卷-白先生的反击\\03-过渡-团队升级\\第120章-白先生与周砚的镜子前-过渡收尾.md",
+      "copy": "00-源字节副本/正文/第120章-白先生与周砚的镜子前-过渡收尾.md",
+      "bytes": 13242,
+      "recordedSHA256": "B6D39013C497012671EA8DCFD187DABFCC019EAF47E890269624E4D459C9B30E",
+      "sourceSHA256": null,
+      "copySHA256": null,
+      "matches": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\02-创作记忆台账.md",
+      "copy": "00-源字节副本/管理台账/02-创作记忆台账.md",
+      "bytes": 159929,
+      "recordedSHA256": "C6EC6D8C1FB1EA3593CA0EDAD7BA22B4D6C60CEDEEB938C59C2B809B880FB277",
+      "sourceSHA256": null,
+      "copySHA256": null,
+      "matches": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\05-正史设定与连续性基准.md",
+      "copy": "00-源字节副本/管理台账/05-正史设定与连续性基准.md",
+      "bytes": 53718,
+      "recordedSHA256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1",
+      "sourceSHA256": null,
+      "copySHA256": null,
+      "matches": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\06-人物关系台账.md",
+      "copy": "00-源字节副本/管理台账/06-人物关系台账.md",
+      "bytes": 32105,
+      "recordedSHA256": "342CA7D20A712EED031EC3E685B5E8FE864B8AE9721DAB80838BFEFB750C2641",
+      "sourceSHA256": null,
+      "copySHA256": null,
+      "matches": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第三卷-白先生的反击\\03-过渡-团队升级\\第115章-白先生交班第1步-开启.md",
+      "copy": "00-源字节副本/正文/第115章-白先生交班第1步-开启.md",
+      "bytes": 7117,
+      "recordedSHA256": "B407F81F07203974607AF03B3D8A13677D9197C8DDC1064A870D2C896BA63371",
+      "sourceSHA256": null,
+      "copySHA256": null,
+      "matches": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\01-伏笔台账.md",
+      "copy": "00-源字节副本/管理台账/01-伏笔台账.md",
+      "bytes": 60132,
+      "recordedSHA256": "B14D31431CDD0757ED679E58F8BAD02139567B711083F8B29F4C563A42021BBF",
+      "sourceSHA256": null,
+      "copySHA256": null,
+      "matches": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\02-大纲体系\\04-第三卷大纲.md",
+      "copy": "00-源字节副本/管理台账/04-第三卷大纲.md",
+      "bytes": 4532,
+      "recordedSHA256": "0EDE8BCBB055C8DFD4A71EAFEE320546288AB8B9B12583F5A14B339EBB97CF52",
+      "sourceSHA256": null,
+      "copySHA256": null,
+      "matches": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\05-本项目专属Skill\\SKILL.md",
+      "copy": "00-源字节副本/管理台账/05-本项目专属Skill-SKILL.md",
+      "bytes": 2179,
+      "recordedSHA256": "4C58B0DD2153343E34F57D27D2350AD13337C26E406677A6833B7DD2B2236BBA",
+      "sourceSHA256": null,
+      "copySHA256": null,
+      "matches": true
+    }
+  ]
+}

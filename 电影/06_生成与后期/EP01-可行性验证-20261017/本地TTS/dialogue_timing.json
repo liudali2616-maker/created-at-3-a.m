@@ -1,0 +1,64 @@
+{
+  "engine": "Kokoro-82M-v1.1-zh",
+  "license": "Apache-2.0",
+  "device": "CPU",
+  "dialogue": [
+    {
+      "text": "系统判定的。",
+      "voice": "zm_020",
+      "speed": 0.96,
+      "durationSeconds": 2.41,
+      "startSeconds": 0.3
+    },
+    {
+      "text": "我打了六次电话。",
+      "voice": "zm_010",
+      "speed": 0.93,
+      "relativeStartSeconds": 0.0,
+      "durationSeconds": 2.12,
+      "preview": "周砚-第1句-zm_010.wav",
+      "startSeconds": 2.981
+    },
+    {
+      "text": "退件也交回去了。",
+      "voice": "zm_010",
+      "speed": 0.92,
+      "relativeStartSeconds": 2.684,
+      "durationSeconds": 2.22,
+      "preview": "周砚-第2句-zm_010.wav",
+      "startSeconds": 5.665
+    },
+    {
+      "text": "到底哪一步违规？",
+      "voice": "zm_010",
+      "speed": 0.91,
+      "relativeStartSeconds": 5.527,
+      "durationSeconds": 2.13,
+      "preview": "周砚-第3句-zm_010.wav",
+      "startSeconds": 8.508
+    }
+  ],
+  "subtitles": [
+    {
+      "startSeconds": 0.3,
+      "endSeconds": 2.6,
+      "text": "系统判定的。"
+    },
+    {
+      "startSeconds": 2.981,
+      "endSeconds": 5.261,
+      "text": "我打了六次电话。"
+    },
+    {
+      "startSeconds": 5.665,
+      "endSeconds": 8.045,
+      "text": "退件也交回去了。"
+    },
+    {
+      "startSeconds": 8.508,
+      "endSeconds": 10.78,
+      "text": "到底哪一步违规？"
+    }
+  ],
+  "zhouTrackDurationSeconds": 7.777
+}

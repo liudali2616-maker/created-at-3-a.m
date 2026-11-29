@@ -1,0 +1,155 @@
+{
+  "prompt": "one adult man, three-quarter portrait facing left, alert narrow brown eyes, straight dark eyebrows, lean angular jaw, short messy layered black hair, fitted open navy collared shirt over an ivory crew-neck t-shirt, hand drawn illustration, fine restrained ink lines, simple warm cel shading, plain empty cream background, closed mouth",
+  "negative_prompt": "child, round face, sleepy eyes, female, extra eyes, distorted face, long hair, plastic, 3d render, glossy skin, thick contour, blue, cyan, flames, water, swirls, ornate background, pattern, glowing, stand collar, mandarin collar, text, watermark, signature",
+  "seed": 213003,
+  "sampler_name": "DPM++ 2M",
+  "scheduler": "Karras",
+  "steps": 30,
+  "cfg_scale": 4.5,
+  "width": 640,
+  "height": 768,
+  "denoising_strength": 0.48,
+  "batch_size": 1,
+  "n_iter": 1,
+  "resize_mode": 0,
+  "restore_faces": false,
+  "include_init_images": false,
+  "save_images": false,
+  "init_image": "输入_原画保真底图.png",
+  "source_reference": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\01_参考\\周砚_建模三视图_v015.png",
+  "source_reference_sha256": "deac303610aace8cb02cd6a6fcb5a573bf43cd872f082bd5740767fb3a11ca5a",
+  "scope": "3D camera-angle-conditioned keyframe, not skeletal animation",
+  "camera_angle": 42,
+  "art_status": "PENDING_REVIEW",
+  "controlnet": [
+    {
+      "enabled": true,
+      "module": "none",
+      "model": "control_depth-fp16 [400750f6]",
+      "image": "输入_深度_42deg.png",
+      "weight": 0.65,
+      "resize_mode": "Just Resize",
+      "low_vram": true,
+      "guidance_start": 0,
+      "guidance_end": 0.75,
+      "control_mode": "Balanced",
+      "save_detected_map": false
+    }
+  ],
+  "status": "GENERATED_NOT_APPROVED",
+  "output": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\专项方案_角色还原\\验证输出\\静帧02_保真与姿态\\D_三维新机位关键帧.png",
+  "output_sha256": "fdb37f5fd15a26eeb2331a6437e3cd7a70758320333af1f263ee6e8747a83fa6",
+  "elapsed_seconds": 36.57,
+  "gpu_monitor_scope": "whole GPU usage including other applications; sampled every 2 seconds",
+  "gpu_peak_MiB": 3766,
+  "gpu_samples": [
+    {
+      "t": 0.2,
+      "gpu_used_MiB": 2819,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 23
+    },
+    {
+      "t": 2.39,
+      "gpu_used_MiB": 3437,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 4.54,
+      "gpu_used_MiB": 3490,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 68
+    },
+    {
+      "t": 6.7,
+      "gpu_used_MiB": 3611,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 73
+    },
+    {
+      "t": 8.87,
+      "gpu_used_MiB": 3579,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 91
+    },
+    {
+      "t": 11.02,
+      "gpu_used_MiB": 3621,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 79
+    },
+    {
+      "t": 13.15,
+      "gpu_used_MiB": 3637,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 95
+    },
+    {
+      "t": 15.31,
+      "gpu_used_MiB": 3633,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 78
+    },
+    {
+      "t": 17.42,
+      "gpu_used_MiB": 3617,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 76
+    },
+    {
+      "t": 19.53,
+      "gpu_used_MiB": 3615,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 80
+    },
+    {
+      "t": 21.65,
+      "gpu_used_MiB": 3685,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 79
+    },
+    {
+      "t": 23.77,
+      "gpu_used_MiB": 3766,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 80
+    },
+    {
+      "t": 25.88,
+      "gpu_used_MiB": 3748,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 71
+    },
+    {
+      "t": 28.03,
+      "gpu_used_MiB": 3727,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 100
+    },
+    {
+      "t": 30.14,
+      "gpu_used_MiB": 3603,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 83
+    },
+    {
+      "t": 32.28,
+      "gpu_used_MiB": 3624,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 85
+    },
+    {
+      "t": 34.46,
+      "gpu_used_MiB": 3590,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 58
+    },
+    {
+      "t": 36.57,
+      "gpu_used_MiB": 1942,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 9
+    }
+  ]
+}

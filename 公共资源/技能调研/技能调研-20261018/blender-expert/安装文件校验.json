@@ -1,0 +1,217 @@
+[
+  {
+    "skill": "blender-expert",
+    "file": "SKILL.md",
+    "sha256": "1EF96827EC1821905D891E6A77E0F694BB97ABB46A05A711CCC96C455649116E"
+  },
+  {
+    "skill": "blender-expert",
+    "file": "references\\blender-5.2-deltas.md",
+    "sha256": "34E464A01A397083B4E18468320A827E7353691469B4933201BD2FFBD22F097C"
+  },
+  {
+    "skill": "blender-expert",
+    "file": "references\\bpy-reliability.md",
+    "sha256": "E3CEE2B1B973305E561E8B8644A457BEC778D2760F13C1E5026E4177BDE66ADB"
+  },
+  {
+    "skill": "blender-expert",
+    "file": "scripts\\bx_audit.py",
+    "sha256": "0FF01FFDC6F9413C42BE15016C84FBF8F0696434E1B30CC5AD952813D748A0F8"
+  },
+  {
+    "skill": "blender-expert",
+    "file": "scripts\\bx_gui.py",
+    "sha256": "7FE6E2DCBB726433233928F3FB052B449E66109683D40F625A1CB04655CF7EEA"
+  },
+  {
+    "skill": "blender-expert",
+    "file": "scripts\\bx_review.py",
+    "sha256": "3862DC1452960F01219206BBC0F24D487810D0F4CDA6AB41B97108E522E53986"
+  },
+  {
+    "skill": "blender-expert",
+    "file": "scripts\\__pycache__\\bx_audit.cpython-313.pyc",
+    "sha256": "2DC9DB8B768E1EAF3AAF45AB26843EE0D7FABC32D8901AA0F174C163E85FEA08"
+  },
+  {
+    "skill": "blender-expert",
+    "file": "scripts\\__pycache__\\bx_review.cpython-313.pyc",
+    "sha256": "87D6EA79D60741A5950225F6AF2E27A492BFDEB8D3DE8F6F197D769BE7410F4E"
+  },
+  {
+    "skill": "blender-rigging",
+    "file": "SKILL.md",
+    "sha256": "E5A117301CD79E96995DFD7216C812DAEF54AADF3DB718DFE5563D80829196E7"
+  },
+  {
+    "skill": "blender-rigging",
+    "file": "references\\critique.md",
+    "sha256": "5B37026B00F7A6211D7B240A62EA29A1AB806F96173DB3A38BE57B8FE2DC4AC3"
+  },
+  {
+    "skill": "blender-rigging",
+    "file": "references\\expert-notes.md",
+    "sha256": "14236918057EEF28E4E9924F596FEE7537A2F684CD97CC9A8498DE59F9FE95C1"
+  },
+  {
+    "skill": "blender-rigging",
+    "file": "references\\procedures.md",
+    "sha256": "4AD8B57A628773773C0785EE54F8F6F4DD2161A5AF811038E3CEE0607D0999F8"
+  },
+  {
+    "skill": "blender-rigging",
+    "file": "references\\sources.md",
+    "sha256": "5E171D2C0AE8CE57351760F39F2BB9A00BE6D06722DF8F2C12D0412945E36E19"
+  },
+  {
+    "skill": "blender-rigging",
+    "file": "scripts\\bx_rig.py",
+    "sha256": "7518AD419EDD5A00CF9862F9A137C51FCD4D06C3199BFB3CA3EBC6176A70FE5E"
+  },
+  {
+    "skill": "blender-rigging",
+    "file": "scripts\\__pycache__\\bx_rig.cpython-313.pyc",
+    "sha256": "6DC194B61F602F85CF52FCF1D33AB2D935DA662F1E1BD268A0B4DBB3943CF662"
+  },
+  {
+    "skill": "blender-animation",
+    "file": "SKILL.md",
+    "sha256": "F564CB73BFB705EC52F5458A06671E94C2C16EA55416190ABC3A9356AA89D2AC"
+  },
+  {
+    "skill": "blender-animation",
+    "file": "references\\critique.md",
+    "sha256": "C137C2F8E357200D8A37ECFA320311A4EA0B394CE529CDD542050380554032BC"
+  },
+  {
+    "skill": "blender-animation",
+    "file": "references\\expert-notes.md",
+    "sha256": "1B1589FC0DDC130D4CF23690AF45638BEC17613443E066E7F4EDC082D31673C8"
+  },
+  {
+    "skill": "blender-animation",
+    "file": "references\\procedures.md",
+    "sha256": "21720AE26247E01D7723DE6BC561533AF3D5311531D692C8319BECD685D4308E"
+  },
+  {
+    "skill": "blender-animation",
+    "file": "references\\sources.md",
+    "sha256": "69F41F69D28F8FF673E09EF5A6A208C6D09A096FC3AE36B94FE9A8529A806F89"
+  },
+  {
+    "skill": "blender-animation",
+    "file": "scripts\\bx_anim.py",
+    "sha256": "9C6DE86BE02B41594D2D3529A430BA745DB9FAC2F184E9FBCB525C3325EA840C"
+  },
+  {
+    "skill": "blender-animation",
+    "file": "scripts\\__pycache__\\bx_anim.cpython-313.pyc",
+    "sha256": "E11BC2D08306AD5F1272BF1DE0B296B7858E7F48BFAE1C3FFBC9E8857E49C093"
+  },
+  {
+    "skill": "blender-grease-pencil",
+    "file": "SKILL.md",
+    "sha256": "8F60351DA304D58E21B2B4C6DCE71178EDF2936D582556DFCCB803244AD9F4EE"
+  },
+  {
+    "skill": "blender-grease-pencil",
+    "file": "references\\critique.md",
+    "sha256": "5E6F9EC6F4946F5884FF246D33ADC880A2BF62BB4D07DB6043B5BE84BA68B823"
+  },
+  {
+    "skill": "blender-grease-pencil",
+    "file": "references\\expert-notes.md",
+    "sha256": "5DAEFF494554DC9E8313B8FA75389CFDE845CB2EF02C6B06EE785524E17DA11E"
+  },
+  {
+    "skill": "blender-grease-pencil",
+    "file": "references\\procedures.md",
+    "sha256": "9A0E89C0AE99C1EF96C355E81E875DBA7D6150C44F3E6F6DB04D2D489D64A839"
+  },
+  {
+    "skill": "blender-grease-pencil",
+    "file": "references\\sources.md",
+    "sha256": "47B1573F6D437E01EFEA3BDE28EE9E5A34BAD127644C48B8AD77435D2DE488F7"
+  },
+  {
+    "skill": "blender-grease-pencil",
+    "file": "scripts\\bx_gp.py",
+    "sha256": "FCC003BD757E5B75F6F0B8FFF6ED95A6406669CB0908E1CC9CD8278C32167E2F"
+  },
+  {
+    "skill": "blender-grease-pencil",
+    "file": "scripts\\__pycache__\\bx_gp.cpython-313.pyc",
+    "sha256": "65857741AE6525B9F647B64FEE70D11C8649CE298D76C9B63CECF1EF593C24A3"
+  },
+  {
+    "skill": "blender-previs-storyboard",
+    "file": "SKILL.md",
+    "sha256": "919442E000EC7759A9A981D3539526570A855E108F806A47C224EF636F268BF5"
+  },
+  {
+    "skill": "blender-previs-storyboard",
+    "file": "references\\critique.md",
+    "sha256": "B6AF218233B63A0FCE41D9BB0CEDBF5F9EC2B75CCA8120533BB5DFD58890F15C"
+  },
+  {
+    "skill": "blender-previs-storyboard",
+    "file": "references\\expert-notes.md",
+    "sha256": "AC573A9C027A6F25DC259316F5ED866CDBBEFE8A3F45789E2B0D14EC9B6F3854"
+  },
+  {
+    "skill": "blender-previs-storyboard",
+    "file": "references\\procedures.md",
+    "sha256": "8D6CFA0B0133D5420BACC643F6CB38291724AA602A193289727932DF12D9F1D7"
+  },
+  {
+    "skill": "blender-previs-storyboard",
+    "file": "references\\sources.md",
+    "sha256": "5EB5CF8EC3B960C18266061FEBB4DC6F5741F59684774D655B6D00B22A8F032A"
+  },
+  {
+    "skill": "blender-previs-storyboard",
+    "file": "scripts\\bx_previs.py",
+    "sha256": "D7508026628E2943F9FCA71B71C76E1648EB6D4E646C73D48ED7BF2197C78CCD"
+  },
+  {
+    "skill": "blender-previs-storyboard",
+    "file": "scripts\\__pycache__\\bx_previs.cpython-313.pyc",
+    "sha256": "A839958335E46A6AC45977B60E628D1E0C8BE29D4BF9A921286C1A8801702537"
+  },
+  {
+    "skill": "blender-lighting-rendering",
+    "file": "SKILL.md",
+    "sha256": "F1A703104D3E2F1B700CB63CD87580927375D12DCCA96F6D5B05B1BC98D3DF5B"
+  },
+  {
+    "skill": "blender-lighting-rendering",
+    "file": "references\\critique.md",
+    "sha256": "FFD3E78F72414F29A144D32FE7368B7924172AB08D500CED08D9942242141FF6"
+  },
+  {
+    "skill": "blender-lighting-rendering",
+    "file": "references\\expert-notes.md",
+    "sha256": "7E878DBC69F365984F97A3B029EC966AAA7397738D25D29B9920B3BAE9960F90"
+  },
+  {
+    "skill": "blender-lighting-rendering",
+    "file": "references\\procedures.md",
+    "sha256": "E3ABD0FB6A4B9BE0593D98DA5C2C3D329E637FED6F1851268F6F851A19F756FA"
+  },
+  {
+    "skill": "blender-lighting-rendering",
+    "file": "references\\sources.md",
+    "sha256": "19B8181AF0B4EFAC80D072D3603B808C285235F1046F08877D973EDDC971D5E4"
+  },
+  {
+    "skill": "blender-lighting-rendering",
+    "file": "scripts\\bx_light.py",
+    "sha256": "B94C0EF834A6D0DDC1513F6338EA800F4DB1E973EF9D29D003307ABCA2ECCFA9"
+  },
+  {
+    "skill": "blender-lighting-rendering",
+    "file": "scripts\\__pycache__\\bx_light.cpython-313.pyc",
+    "sha256": "B6C2DC418061CF49578AE090F6055BEC2067AA3BCE6834F49066A4EC55D24CD4"
+  }
+]

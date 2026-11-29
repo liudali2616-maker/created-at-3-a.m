@@ -1,0 +1,50 @@
+[
+  {
+    "name": "2d-character-rig-animation",
+    "path": "C:\\Users\\29207\\.codex\\skills\\2d-character-rig-animation\\SKILL.md",
+    "source_match": true,
+    "sha256": "35C5F853B688CD7ABD46F8737784BC3FDB790E854BD61875C78D5AF6FDB61A22",
+    "source_commit": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+    "files": [
+      "EVAL.md",
+      "LICENSE",
+      "SKILL.md"
+    ]
+  },
+  {
+    "name": "performance-direction",
+    "path": "C:\\Users\\29207\\.codex\\skills\\performance-direction\\SKILL.md",
+    "source_match": true,
+    "sha256": "7A81000D406667C497EE377762E6A70A4556DEECC1C049D23A9ED0979572ED18",
+    "source_commit": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+    "files": [
+      "EVAL.md",
+      "LICENSE",
+      "SKILL.md"
+    ]
+  },
+  {
+    "name": "cinematic-shot-direction",
+    "path": "C:\\Users\\29207\\.codex\\skills\\cinematic-shot-direction\\SKILL.md",
+    "source_match": true,
+    "sha256": "4F04D4A1C4A160BE5B60082927B7A4D084EDBC31105533D3794F66C136912DFD",
+    "source_commit": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+    "files": [
+      "EVAL.md",
+      "LICENSE",
+      "SKILL.md"
+    ]
+  },
+  {
+    "name": "character-design-continuity",
+    "path": "C:\\Users\\29207\\.codex\\skills\\character-design-continuity\\SKILL.md",
+    "source_match": true,
+    "sha256": "AB9B8A9C6D13F656BDC5AD45004AB60868464FD8F400DA0A7EDFAE89DD8E7889",
+    "source_commit": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+    "files": [
+      "EVAL.md",
+      "LICENSE",
+      "SKILL.md"
+    ]
+  }
+]

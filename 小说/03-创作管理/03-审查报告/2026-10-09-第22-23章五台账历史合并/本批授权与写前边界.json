@@ -1,0 +1,39 @@
+{
+  "batch": "2026-10-09 第22—23章五台账历史合并",
+  "authorization_source_thread": "01a094ea-151f-7da2-8f66-892da3251ba9",
+  "authorized_targets": [
+    "03-创作管理/01-伏笔台账.md",
+    "03-创作管理/02-创作记忆台账.md",
+    "03-创作管理/04-时间线真源.md",
+    "03-创作管理/05-正史设定与连续性基准.md",
+    "03-创作管理/06-人物关系台账.md"
+  ],
+  "approved_manuscript_paths": [
+    "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第22章-第一次封门.md",
+    "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第23章-第三单完成.md"
+  ],
+  "approved_materials": [
+    "2026-10-09-第22-23章-局部候选-v2.md",
+    "2026-10-09-第22-23章-局部返修说明-v2.md",
+    "2026-10-09-第22-23章-返修执行与自检-v2.md",
+    "2026-10-09-第22-23章-局部返修清单-v2.json",
+    "2026-10-09-第22-23章-资料统计更正-v3.md",
+    "2026-10-09-第22-23章-资料自检-v3.md",
+    "2026-10-09-第22-23章-资料终验清单-v3.json"
+  ],
+  "chapter22_23_pass_supplement": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-独立终验通过补记-v3.md",
+  "chapter21_pass_supplement_protected": "03-创作管理/03-审查报告/2026-10-09-第21章五台账历史合并/第21章五台账历史合并-v2-独立通过补记.md",
+  "chapter22_23_v3_earlier_pending_status_preserved": true,
+  "corrected_408_partition": {
+    "protected": 408,
+    "chapter_bodies": 2,
+    "asynchronous_ledgers_in_set": 3,
+    "stable_sources": 403,
+    "drift": 0
+  },
+  "pre_capture_expected_live_sources": 466,
+  "pre_capture_method": "fresh recursive inventory and per-file bytes/SHA from the current project root",
+  "captured_22_23_pass_supplement_before_pre": true,
+  "write_scope": "five shared ledgers only",
+  "no_24_or_119_120_or_other_chapter_work": true
+}

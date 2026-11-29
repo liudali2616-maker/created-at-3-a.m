@@ -1,0 +1,461 @@
+{
+  "Date": "2026-10-03",
+  "PreparationDate": "2026-10-02",
+  "Version": 2,
+  "Status": "第11—12章当前正文质量及9—12局部衔接已获独立审查通过；最终交付资料待独立复核，共享台账未合并；第二单9—15整体未验收",
+  "ReviewThread": "01a094ea-151f-7da2-8f66-892da3251ba9",
+  "Scope": "本次定点局修仅12及本报告目录；11正文保持73429F6D冻结版本，13以后只读",
+  "CountBasis": "Han为U+4E00—U+9FFF汉字，NonWhitespace为非空白字符，均含标题；Lines含末尾换行空行",
+  "HistoricalManifest": {
+    "Name": "2026-10-03-第11-12章-交付清单.json",
+    "SHA256": "CE59CAC777456C62A3342B53BBB9C72F9B56745B209011013BD44ED2E79E3AB3",
+    "Status": "初稿历史清单；12的997C版本及锚点不再代表最终稿，原文件完整保留"
+  },
+  "OriginalBeforeManifest": {
+    "Name": "2026-10-02-第11-12章-修复前清单.json",
+    "SHA256": "0DFACFCBED867FC7461616F989CD703F1D61B566095AC003D32DB132EAB94038"
+  },
+  "Manuscripts": [
+    {
+      "Chapter": 11,
+      "Name": "第11章-公交规则.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第11章-公交规则.md",
+      "SHA256": "73429F6D8DA7A5CE60618E316F2B2ED2BD84CB8E32D14957E7A33CD488A2CC0C",
+      "Bytes": 7216,
+      "Han": 1879,
+      "NonWhitespace": 2293,
+      "Lines": 224,
+      "BeforeSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-02-第11章-修复前.md",
+      "BeforeSHA256": "3545DC2713993DBECEC3CA6F256FDDC18BFB7084D8CA50711DB4548056CD7DC6",
+      "AfterSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-03-第11章-修复后.md",
+      "Anchors": [
+        {
+          "Text": "没票",
+          "Line": 5
+        },
+        {
+          "Text": "没票",
+          "Line": 173
+        },
+        {
+          "Text": "三个小针眼",
+          "Line": 39
+        },
+        {
+          "Text": "普通票存根",
+          "Line": 53
+        },
+        {
+          "Text": "票夹还给司机",
+          "Line": 73
+        },
+        {
+          "Text": "半张旧报纸",
+          "Line": 87
+        },
+        {
+          "Text": "把帽子老人推出车门",
+          "Line": 107
+        },
+        {
+          "Text": "车没有翻",
+          "Line": 123
+        },
+        {
+          "Text": "死亡回执：0/1",
+          "Line": 129
+        },
+        {
+          "Text": "记忆加深",
+          "Line": 133
+        },
+        {
+          "Text": "03:40",
+          "Line": 147
+        },
+        {
+          "Text": "挂空挡",
+          "Line": 149
+        },
+        {
+          "Text": "两只脚落到站台",
+          "Line": 157
+        },
+        {
+          "Text": "当前客区乘客4",
+          "Line": 165
+        },
+        {
+          "Text": "从里面抽出那张旧票",
+          "Line": 181
+        },
+        {
+          "Text": "整张旧票放到他手里",
+          "Line": 189
+        },
+        {
+          "Text": "第二下才留下墨点",
+          "Line": 193
+        },
+        {
+          "Text": "2026年5月14日",
+          "Line": 197
+        },
+        {
+          "Text": "把笔还到窗外",
+          "Line": 201
+        },
+        {
+          "Text": "拍下签名",
+          "Line": 203
+        },
+        {
+          "Text": "收进自己的制服口袋",
+          "Line": 205
+        },
+        {
+          "Text": "提交到第二单",
+          "Line": 207
+        },
+        {
+          "Text": "已完成",
+          "Line": 215
+        }
+      ],
+      "AfterSHA256": "73429F6D8DA7A5CE60618E316F2B2ED2BD84CB8E32D14957E7A33CD488A2CC0C",
+      "AfterMatchesManuscript": true,
+      "FrozenAfterQualityReview": true
+    },
+    {
+      "Chapter": 12,
+      "Name": "第12章-司机没有车票.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第12章-司机没有车票.md",
+      "SHA256": "F1176D9BF374833311CB02DD03D0457F8C4AFFFB69F7D19EF9B3EFA93A27DA39",
+      "Bytes": 8282,
+      "Han": 2227,
+      "NonWhitespace": 2652,
+      "Lines": 208,
+      "BeforeSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-02-第12章-修复前.md",
+      "BeforeSHA256": "27323569025C2042C41804579A6348E28898D9660C5BCCEE15C195F3CD6B6B02",
+      "AfterSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-03-第12章-定点局修后.md",
+      "Anchors": [
+        {
+          "Text": "03:49",
+          "Line": 5
+        },
+        {
+          "Text": "银行账户",
+          "Line": 7
+        },
+        {
+          "Text": "Lv.1",
+          "Line": 11
+        },
+        {
+          "Text": "分辨现实路线与异常路线",
+          "Line": 13
+        },
+        {
+          "Text": "制服口袋里的旧票",
+          "Line": 15
+        },
+        {
+          "Text": "才拧钥匙",
+          "Line": 21
+        },
+        {
+          "Text": "钥匙从锁孔",
+          "Line": 23
+        },
+        {
+          "Text": "鞋底终于落在人行道",
+          "Line": 33
+        },
+        {
+          "Text": "牛皮纸信封空着",
+          "Line": 39
+        },
+        {
+          "Text": "随后也下了车",
+          "Line": 41
+        },
+        {
+          "Text": "踏下最后一级",
+          "Line": 47
+        },
+        {
+          "Text": "公交留在站边",
+          "Line": 59
+        },
+        {
+          "Text": "“姜迟。”",
+          "Line": 77
+        },
+        {
+          "Text": "机构栏印着调查处",
+          "Line": 79
+        },
+        {
+          "Text": "没有封住",
+          "Line": 83
+        },
+        {
+          "Text": "代你签收",
+          "Line": 89
+        },
+        {
+          "Text": "他抓我口袋",
+          "Line": 95
+        },
+        {
+          "Text": "我问的是他伸手抢",
+          "Line": 99
+        },
+        {
+          "Text": "选了坐着看",
+          "Line": 101
+        },
+        {
+          "Text": "退开半步",
+          "Line": 103
+        },
+        {
+          "Text": "名字见过",
+          "Line": 113
+        },
+        {
+          "Text": "说他在哪里",
+          "Line": 117
+        },
+        {
+          "Text": "03:56",
+          "Line": 133
+        },
+        {
+          "Text": "辨路。",
+          "Line": 11
+        },
+        {
+          "Text": "辨路。",
+          "Line": 147
+        },
+        {
+          "Text": "楼层导示",
+          "Line": 157
+        },
+        {
+          "Text": "门半掩着",
+          "Line": 159
+        },
+        {
+          "Text": "他没迈进去",
+          "Line": 161
+        },
+        {
+          "Text": "没有再合门试",
+          "Line": 163
+        },
+        {
+          "Text": "先到十二",
+          "Line": 167
+        },
+        {
+          "Text": "门缝里是十二层",
+          "Line": 171
+        },
+        {
+          "Text": "不能算我爸的线索",
+          "Line": 175
+        },
+        {
+          "Text": "按着扶手上去",
+          "Line": 177
+        },
+        {
+          "Text": "车还停在路边",
+          "Line": 183
+        },
+        {
+          "Text": "04:17",
+          "Line": 185
+        },
+        {
+          "Text": "门后忽然响了一声",
+          "Line": 201
+        }
+      ],
+      "AfterSHA256": "F1176D9BF374833311CB02DD03D0457F8C4AFFFB69F7D19EF9B3EFA93A27DA39",
+      "AfterMatchesManuscript": true,
+      "FrozenAfterQualityReview": true
+    }
+  ],
+  "LocalRevision": {
+    "Chapter": 12,
+    "BeforeSnapshot": "2026-10-03-第12章-定点局修前.md",
+    "BeforeSHA256": "997C3CC5037678C71CBBE36007FD7166CC28058A6FFC818F6BD41F06001B4CB9",
+    "BeforeBytes": 7509,
+    "BeforeHan": 2019,
+    "BeforeNonWhitespace": 2397,
+    "AfterSnapshot": "2026-10-03-第12章-定点局修后.md",
+    "AfterSHA256": "F1176D9BF374833311CB02DD03D0457F8C4AFFFB69F7D19EF9B3EFA93A27DA39",
+    "AfterBytes": 8282,
+    "AfterHan": 2227,
+    "AfterNonWhitespace": 2652,
+    "Changes": [
+      {
+        "ReviewID": "R12-A",
+        "BeforeLineStart": 151,
+        "BeforeLineEnd": 161,
+        "FinalLineStart": 157,
+        "FinalLineEnd": 175,
+        "Resolution": "门缝12层牌及俯看车顶与一楼车头互证，推开为1层；只沿连贯楼梯核现场，不以此认父亲位置，不反复合门试，不归纳切层通则"
+      },
+      {
+        "ReviewID": "R12-B",
+        "BeforeLineStart": 7,
+        "BeforeLineEnd": 7,
+        "FinalLineStart": 7,
+        "FinalLineEnd": 7,
+        "Resolution": "独立银行账户核验4800入账并计入可用余额，仅一次结算"
+      },
+      {
+        "ReviewID": "R12-C",
+        "BeforeLineStart": 95,
+        "BeforeLineEnd": 99,
+        "FinalLineStart": 95,
+        "FinalLineEnd": 105,
+        "Resolution": "区分查票与抢票救急，姜迟仅解释自己不敢拽人而旁观，周砚封袋、退开，不即时释疑"
+      }
+    ],
+    "Comparison": "git diff --no-index核见4个差异块，分属A两块/B一块/C一块；其余内容未变"
+  },
+  "Frozen": [
+    {
+      "Name": "第10章-多余乘客.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第10章-多余乘客.md",
+      "ExpectedSHA256": "02A85E81DFFCD6626C3D6C41DDBAE70F403E5A819A08541B80E03A5CC9A8D26A",
+      "SHA256": "02A85E81DFFCD6626C3D6C41DDBAE70F403E5A819A08541B80E03A5CC9A8D26A",
+      "Match": true
+    },
+    {
+      "Name": "第1-3章-归档说明.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\00-卷首+黄金三章\\第1-3章-归档说明.md",
+      "ExpectedSHA256": "B98005AA9F284CBCE2221F64B8B1A447BF4F40D2334ECD2458677F3BCDC513F5",
+      "SHA256": "B98005AA9F284CBCE2221F64B8B1A447BF4F40D2334ECD2458677F3BCDC513F5",
+      "Match": true
+    },
+    {
+      "Name": "第4章-门牌向左值班表说谎.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第4章-门牌向左值班表说谎.md",
+      "ExpectedSHA256": "2BA84C9469419289AB9241552230954A70314BED68D66BF447CC9CC3E9CCCEB2",
+      "SHA256": "2BA84C9469419289AB9241552230954A70314BED68D66BF447CC9CC3E9CCCEB2",
+      "Match": true
+    },
+    {
+      "Name": "第1-3章-黄金三章.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\00-卷首+黄金三章\\第1-3章-黄金三章.md",
+      "ExpectedSHA256": "9E1867751DC7FCC0796F4555D1CAA64D997D44F9016DE3F911205E9D59A660BF",
+      "SHA256": "9E1867751DC7FCC0796F4555D1CAA64D997D44F9016DE3F911205E9D59A660BF",
+      "Match": true
+    },
+    {
+      "Name": "第5章-闭眼之后.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第5章-闭眼之后.md",
+      "ExpectedSHA256": "FF65D7B11602F1BC6520DBF1669F4A93BD5C8E205368EB379DD81928AC0A430D",
+      "SHA256": "FF65D7B11602F1BC6520DBF1669F4A93BD5C8E205368EB379DD81928AC0A430D",
+      "Match": true
+    },
+    {
+      "Name": "第13章-父亲的旧案.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第13章-父亲的旧案.md",
+      "ExpectedSHA256": "A82634D1921F52E5387AA9AB21D2FEDD03D8BB2FDAF9C12D0EF267E5EBB2BA11",
+      "SHA256": "A82634D1921F52E5387AA9AB21D2FEDD03D8BB2FDAF9C12D0EF267E5EBB2BA11",
+      "Match": true
+    },
+    {
+      "Name": "第14章-第一次被调查.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第14章-第一次被调查.md",
+      "ExpectedSHA256": "52A253E6D5D9A58DECB2785612952710B8EDF45D4D64C416287BC624203D6510",
+      "SHA256": "52A253E6D5D9A58DECB2785612952710B8EDF45D4D64C416287BC624203D6510",
+      "Match": true
+    },
+    {
+      "Name": "第9章-追踪末班公交.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第9章-追踪末班公交.md",
+      "ExpectedSHA256": "697F4A972BA5C25EF61C6339FE33C3D467D6FAB132F438435461195F796D425F",
+      "SHA256": "697F4A972BA5C25EF61C6339FE33C3D467D6FAB132F438435461195F796D425F",
+      "Match": true
+    },
+    {
+      "Name": "第15章-她也是被留下的.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第15章-她也是被留下的.md",
+      "ExpectedSHA256": "CE1A35AE20E30E4BF5CF7BFAD39A53A77C29E1E377DAFA77626E47DAA19D18B8",
+      "SHA256": "CE1A35AE20E30E4BF5CF7BFAD39A53A77C29E1E377DAFA77626E47DAA19D18B8",
+      "Match": true
+    },
+    {
+      "Name": "第6章-404病房的真相.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第6章-404病房的真相.md",
+      "ExpectedSHA256": "8EA0358CA7EDE20390093D779D3C7F7414BEBA6714B3C6066DF24382D3D87609",
+      "SHA256": "8EA0358CA7EDE20390093D779D3C7F7414BEBA6714B3C6066DF24382D3D87609",
+      "Match": true
+    },
+    {
+      "Name": "第7章-父亲的名字.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第7章-父亲的名字.md",
+      "ExpectedSHA256": "60F40DEC6112D3162E248382BDF7A24622BA80EE356A705198C950CF5ECBDD7C",
+      "SHA256": "60F40DEC6112D3162E248382BDF7A24622BA80EE356A705198C950CF5ECBDD7C",
+      "Match": true
+    },
+    {
+      "Name": "第8章-订单完成.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第8章-订单完成.md",
+      "ExpectedSHA256": "906810A1A272C15E0919AC377F5DC10FE98CDA5BC0439FC6F95B275645B0D23B",
+      "SHA256": "906810A1A272C15E0919AC377F5DC10FE98CDA5BC0439FC6F95B275645B0D23B",
+      "Match": true
+    }
+  ],
+  "History": [
+    {
+      "Name": "2026-10-02-第11章-修复前.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-02-第11章-修复前.md",
+      "SHA256": "3545DC2713993DBECEC3CA6F256FDDC18BFB7084D8CA50711DB4548056CD7DC6",
+      "Bytes": 3078
+    },
+    {
+      "Name": "2026-10-02-第12章-修复前.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-02-第12章-修复前.md",
+      "SHA256": "27323569025C2042C41804579A6348E28898D9660C5BCCEE15C195F3CD6B6B02",
+      "Bytes": 2598
+    },
+    {
+      "Name": "2026-10-03-第11章-修复后.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-03-第11章-修复后.md",
+      "SHA256": "73429F6D8DA7A5CE60618E316F2B2ED2BD84CB8E32D14957E7A33CD488A2CC0C",
+      "Bytes": 7216
+    },
+    {
+      "Name": "2026-10-03-第12章-修复后.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-03-第12章-修复后.md",
+      "SHA256": "997C3CC5037678C71CBBE36007FD7166CC28058A6FFC818F6BD41F06001B4CB9",
+      "Bytes": 7509
+    },
+    {
+      "Name": "2026-10-03-第12章-定点局修前.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-03-第12章-定点局修前.md",
+      "SHA256": "997C3CC5037678C71CBBE36007FD7166CC28058A6FFC818F6BD41F06001B4CB9",
+      "Bytes": 7509
+    },
+    {
+      "Name": "2026-10-03-第11-12章-交付清单.json",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-03-第11-12章-交付清单.json",
+      "SHA256": "CE59CAC777456C62A3342B53BBB9C72F9B56745B209011013BD44ED2E79E3AB3",
+      "Bytes": 11972
+    }
+  ],
+  "DeliveryDocuments": [
+    "2026-10-03-第12章-定点局修说明.md",
+    "2026-10-03-第11-12章-修复交付.md",
+    "2026-10-03-第11-12章-局部记忆与外部待办.md"
+  ]
+}

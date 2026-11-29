@@ -1,0 +1,81 @@
+{
+  "source": "MPFB 2.0.18 CC0 body/system assets; generated Rigify; custom working costume and cel materials",
+  "normalized_vertices": {
+    "ZhouYan_3D_Body_Baseline": 244,
+    "ZhouYan_3D_Body_Baseline.eyebrow001": 102,
+    "ZhouYan_3D_Body_Baseline.low-poly": 0,
+    "ZhouYan_3D_Body_Baseline.male_casualsuit04": 454,
+    "ZhouYan_3D_Body_Baseline.shoes01": 1599,
+    "ZhouYan_3D_Body_Baseline.short04": 190,
+    "ZhouYan_3D_Body_Baseline.teeth_base": 0,
+    "ZhouYan_3D_Body_Baseline.tongue01": 0
+  },
+  "appearance_status": "candidate; not approved likeness or costume",
+  "all_meshes": [
+    "ZhouYan_3D_Body_Baseline",
+    "ZhouYan_3D_Body_Baseline.eyebrow001",
+    "ZhouYan_3D_Body_Baseline.low-poly",
+    "ZhouYan_3D_Body_Baseline.male_casualsuit04",
+    "ZhouYan_3D_Body_Baseline.shoes01",
+    "ZhouYan_3D_Body_Baseline.teeth_base",
+    "ZhouYan_3D_Body_Baseline.tongue01",
+    "ZhouYan_3D_Body_Baseline.short02",
+    "ZhouYan_3D_Body_Baseline.male_casualsuit01"
+  ],
+  "facial_shapes": [
+    "PERF_eyeBlinkLeft",
+    "PERF_eyeBlinkRight",
+    "PERF_browDownLeft",
+    "PERF_browDownRight",
+    "PERF_browInnerUp",
+    "PERF_mouthFunnel",
+    "PERF_mouthPucker",
+    "PERF_mouthSmileLeft",
+    "PERF_mouthSmileRight",
+    "PERF_mouthClose"
+  ],
+  "modifiers": [
+    [
+      "Armature",
+      "ARMATURE",
+      "",
+      false
+    ],
+    [
+      "Armature PV",
+      "ARMATURE",
+      "mhmask-preserve-volume",
+      true
+    ],
+    [
+      "Hide helpers",
+      "MASK",
+      "body",
+      false
+    ],
+    [
+      "Delete.male_casualsuit04",
+      "MASK",
+      "Delete.male_casualsuit04",
+      false
+    ],
+    [
+      "Delete.shoes01",
+      "MASK",
+      "Delete.shoes01",
+      false
+    ],
+    [
+      "face_and_hands_smoothing",
+      "SUBSURF",
+      "",
+      false
+    ],
+    [
+      "ZY_Contour",
+      "SOLIDIFY",
+      "",
+      false
+    ]
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "blender": "5.4.0 Alpha",
+  "stage": "rig assembly review",
+  "frames": 96,
+  "fps": 24,
+  "parts": [
+    "ART_torso",
+    "ART_head",
+    "ART_upper_arm_R",
+    "ART_forearm_hand_R",
+    "ART_upper_arm_L",
+    "ART_forearm_hand_L"
+  ],
+  "armature_bones": 9,
+  "right_wrist_contact_max_error": 1.2630217547345162e-06,
+  "unweighted_vertices": {
+    "ART_torso": 0,
+    "ART_head": 0,
+    "ART_upper_arm_R": 0,
+    "ART_forearm_hand_R": 0,
+    "ART_upper_arm_L": 0,
+    "ART_forearm_hand_L": 0
+  },
+  "full_phoneme_lipsync": false,
+  "final_quality_approved": false,
+  "limitations": [
+    "Face is a local texture deformation prototype",
+    "Fingers are not independently rigged",
+    "Cloth seams and overlap require visual review",
+    "No final dialogue track"
+  ]
+}

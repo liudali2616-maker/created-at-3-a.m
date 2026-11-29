@@ -1,0 +1,111 @@
+{
+  "checkedAt": "2026-10-12 23:09:02 +08:00",
+  "v1": {
+    "path": "02-工作单元40候选短场景.md",
+    "bytes": 3025,
+    "sha256": "2BF448B16D01C82FB5EA00298F899B8D1D839A14978345D93350727AC2FC087B",
+    "frozen": true
+  },
+  "v2": {
+    "path": "02-工作单元40候选短场景-v2.md",
+    "bytes": 2865,
+    "sha256": "260ACD0B5550FA960E708DE2DF1FBE0633138A191650E89835FE7AE2F7965318"
+  },
+  "v2Diff": {
+    "path": "05-v2相对v1精确差异.patch",
+    "bytes": 2149,
+    "sha256": "6726737069755F9C660AEA08BA12AD2718EEC0B658660A697DA3C416ED7B9294",
+    "matchesCurrentFiles": true,
+    "additions": 0,
+    "deletions": 4
+  },
+  "sourceCopies": {
+    "count": 19,
+    "copyHashMismatches": 0,
+    "originalSourceMismatches": 0
+  },
+  "approved37_38A": {
+    "sha256": "90EC06B36155768388CF5772F12F0F4BA6401F3ED466A7531146E476C0E57624",
+    "unchanged": true
+  },
+  "approved39v2": {
+    "sha256": "8A189055A9D3F1D9D4A4DA1211D2E8E0DB18A6C60C94F3C00306BD3FFEEE44E3",
+    "unchanged": true
+  },
+  "v1OutsideSnapshot": {
+    "baseline": 749,
+    "current": 786,
+    "net": 37,
+    "added": 37,
+    "missing": 0,
+    "modifiedExisting": 3,
+    "rawDiffRecords": 43,
+    "groups": [
+      {
+        "kind": "added",
+        "directory": "2026-10-11-并行修复65-66候选",
+        "files": 2
+      },
+      {
+        "kind": "added",
+        "directory": "2026-10-12-第81-82章限定候选",
+        "files": 9
+      },
+      {
+        "kind": "added",
+        "directory": "2026-10-12-第92-95章工牌局部候选",
+        "files": 26
+      },
+      {
+        "kind": "modified",
+        "directory": "2026-10-11-并行修复65-66候选",
+        "files": 3
+      }
+    ]
+  },
+  "currentOutsideSnapshot": {
+    "baseline": 749,
+    "current": 805,
+    "net": 56,
+    "added": 56,
+    "missing": 0,
+    "modifiedExisting": 3,
+    "rawDiffRecords": 62,
+    "groups": [
+      {
+        "kind": "added",
+        "directory": "2026-10-11-并行修复64-67",
+        "files": 1
+      },
+      {
+        "kind": "added",
+        "directory": "2026-10-11-并行修复65-66候选",
+        "files": 3
+      },
+      {
+        "kind": "added",
+        "directory": "2026-10-12-第81-82章限定候选",
+        "files": 19
+      },
+      {
+        "kind": "added",
+        "directory": "2026-10-12-第92-95章工牌局部候选",
+        "files": 33
+      },
+      {
+        "kind": "modified",
+        "directory": "2026-10-11-并行修复65-66候选",
+        "files": 3
+      }
+    ]
+  },
+  "photoPhraseAssessment": {
+    "candidateLine": "十五年里，他只在照片上看过那张脸。",
+    "sourceAnchor": "现行第31章第131行锚定十五年未当面听到父亲声音，但没有照片句",
+    "classification": "拟新增普通个人回忆，不作为来源事实或录音身份认证",
+    "excludedLegacy": "旧第41章第88行有相似句，未作来源使用"
+  },
+  "noRollbackOfParallelDirectories": true,
+  "formalChapterWritten": false,
+  "ledgersUpdated": false
+}

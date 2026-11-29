@@ -1,0 +1,636 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "zhouyan_head_original.png"
+    }
+  },
+  "2": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "zhouyan_underpaint_v2.png"
+    }
+  },
+  "3": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "zhouyan_blink_v2.png"
+    }
+  },
+  "4": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "zhouyan_mouth_atlas_v2.png"
+    }
+  },
+  "5": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "2",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 470,
+      "height": 565,
+      "crop": "disabled"
+    }
+  },
+  "6": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "3",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 470,
+      "height": 565,
+      "crop": "disabled"
+    }
+  },
+  "10a": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 66,
+      "height": 45
+    }
+  },
+  "10b": {
+    "class_type": "FeatherMask",
+    "inputs": {
+      "mask": [
+        "10a",
+        0
+      ],
+      "left": 6,
+      "right": 6,
+      "top": 6,
+      "bottom": 6
+    }
+  },
+  "10c": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 470,
+      "height": 565
+    }
+  },
+  "10d": {
+    "class_type": "MaskComposite",
+    "inputs": {
+      "destination": [
+        "10c",
+        0
+      ],
+      "source": [
+        "10b",
+        0
+      ],
+      "x": 111,
+      "y": 441,
+      "operation": "add"
+    }
+  },
+  "12a": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "2",
+        1
+      ]
+    }
+  },
+  "12b": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "12a",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 470,
+      "height": 565,
+      "crop": "disabled"
+    }
+  },
+  "12c": {
+    "class_type": "ImageToMask",
+    "inputs": {
+      "image": [
+        "12b",
+        0
+      ],
+      "channel": "red"
+    }
+  },
+  "12d": {
+    "class_type": "InvertMask",
+    "inputs": {
+      "mask": [
+        "12c",
+        0
+      ]
+    }
+  },
+  "22a": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "3",
+        1
+      ]
+    }
+  },
+  "22b": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "22a",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 470,
+      "height": 565,
+      "crop": "disabled"
+    }
+  },
+  "22c": {
+    "class_type": "ImageToMask",
+    "inputs": {
+      "image": [
+        "22b",
+        0
+      ],
+      "channel": "red"
+    }
+  },
+  "22d": {
+    "class_type": "InvertMask",
+    "inputs": {
+      "mask": [
+        "22c",
+        0
+      ]
+    }
+  },
+  "13": {
+    "class_type": "MaskComposite",
+    "inputs": {
+      "destination": [
+        "10d",
+        0
+      ],
+      "source": [
+        "12d",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "operation": "multiply"
+    }
+  },
+  "11": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "1",
+        0
+      ],
+      "source": [
+        "5",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "resize_source": false,
+      "mask": [
+        "13",
+        0
+      ]
+    }
+  },
+  "20a": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 1.0,
+      "width": 173,
+      "height": 57
+    }
+  },
+  "20b": {
+    "class_type": "FeatherMask",
+    "inputs": {
+      "mask": [
+        "20a",
+        0
+      ],
+      "left": 6,
+      "right": 6,
+      "top": 6,
+      "bottom": 6
+    }
+  },
+  "20c": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 470,
+      "height": 565
+    }
+  },
+  "20d": {
+    "class_type": "MaskComposite",
+    "inputs": {
+      "destination": [
+        "20c",
+        0
+      ],
+      "source": [
+        "20b",
+        0
+      ],
+      "x": 84,
+      "y": 340,
+      "operation": "add"
+    }
+  },
+  "23": {
+    "class_type": "MaskComposite",
+    "inputs": {
+      "destination": [
+        "20d",
+        0
+      ],
+      "source": [
+        "22d",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "operation": "multiply"
+    }
+  },
+  "21": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "11",
+        0
+      ],
+      "source": [
+        "6",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "resize_source": false,
+      "mask": [
+        "23",
+        0
+      ]
+    }
+  },
+  "30": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "11",
+        0
+      ],
+      "alpha": [
+        "1",
+        1
+      ]
+    }
+  },
+  "31": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "30",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/face_v2/head_underpaint_registered"
+    }
+  },
+  "34": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "21",
+        0
+      ],
+      "alpha": [
+        "1",
+        1
+      ]
+    }
+  },
+  "35": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "34",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/face_v2/head_blink_registered"
+    }
+  },
+  "50": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "image": [
+        "4",
+        0
+      ]
+    }
+  },
+  "51": {
+    "class_type": "CropMask",
+    "inputs": {
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "mask": [
+        "4",
+        1
+      ]
+    }
+  },
+  "52": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "50",
+        0
+      ],
+      "alpha": [
+        "51",
+        0
+      ]
+    }
+  },
+  "53": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "52",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/face_v2/mouth_REST"
+    }
+  },
+  "54": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "x": 512,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "image": [
+        "4",
+        0
+      ]
+    }
+  },
+  "55": {
+    "class_type": "CropMask",
+    "inputs": {
+      "x": 512,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "mask": [
+        "4",
+        1
+      ]
+    }
+  },
+  "56": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "54",
+        0
+      ],
+      "alpha": [
+        "55",
+        0
+      ]
+    }
+  },
+  "57": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "56",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/face_v2/mouth_A"
+    }
+  },
+  "58": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "image": [
+        "4",
+        0
+      ]
+    }
+  },
+  "59": {
+    "class_type": "CropMask",
+    "inputs": {
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "mask": [
+        "4",
+        1
+      ]
+    }
+  },
+  "60": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "58",
+        0
+      ],
+      "alpha": [
+        "59",
+        0
+      ]
+    }
+  },
+  "61": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "60",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/face_v2/mouth_EI"
+    }
+  },
+  "62": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "x": 0,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "image": [
+        "4",
+        0
+      ]
+    }
+  },
+  "63": {
+    "class_type": "CropMask",
+    "inputs": {
+      "x": 0,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "mask": [
+        "4",
+        1
+      ]
+    }
+  },
+  "64": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "62",
+        0
+      ],
+      "alpha": [
+        "63",
+        0
+      ]
+    }
+  },
+  "65": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "64",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/face_v2/mouth_O"
+    }
+  },
+  "66": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "x": 512,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "image": [
+        "4",
+        0
+      ]
+    }
+  },
+  "67": {
+    "class_type": "CropMask",
+    "inputs": {
+      "x": 512,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "mask": [
+        "4",
+        1
+      ]
+    }
+  },
+  "68": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "66",
+        0
+      ],
+      "alpha": [
+        "67",
+        0
+      ]
+    }
+  },
+  "69": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "68",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/face_v2/mouth_U"
+    }
+  },
+  "70": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "x": 1024,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "image": [
+        "4",
+        0
+      ]
+    }
+  },
+  "71": {
+    "class_type": "CropMask",
+    "inputs": {
+      "x": 1024,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "mask": [
+        "4",
+        1
+      ]
+    }
+  },
+  "72": {
+    "class_type": "JoinImageWithAlpha",
+    "inputs": {
+      "image": [
+        "70",
+        0
+      ],
+      "alpha": [
+        "71",
+        0
+      ]
+    }
+  },
+  "73": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "72",
+        0
+      ],
+      "filename_prefix": "EP01_blender54/face_v2/mouth_MBP"
+    }
+  }
+}

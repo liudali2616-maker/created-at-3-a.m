@@ -1,0 +1,16 @@
+{
+  "video": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\三维角色验证-v1\\周砚-三维结构与动作测试-6秒-v3.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "frames": 144,
+  "duration": 6.0,
+  "audio_codec": "aac",
+  "B_audio_sha256": "b144f79982551c9c8f5841aa6d2e08a986f62cdd02c4bbf5158c2b53752636e0",
+  "video_sha256": "3482d7849c34948e29d9f1f2e2f40caa19af0405893c26434c2c206f95677adf",
+  "native_file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\三维角色验证-v1\\周砚-三维动作底模-v3.blend",
+  "native_sha256": "3bbd05909b71d3c4a37bbadc26e0a48f4c2de0744c74c7d7bbd2951d0349df4a",
+  "status": "3D structure and motion proof; no final character appearance approval",
+  "source_frame_count": 72,
+  "audio_regenerated": false
+}

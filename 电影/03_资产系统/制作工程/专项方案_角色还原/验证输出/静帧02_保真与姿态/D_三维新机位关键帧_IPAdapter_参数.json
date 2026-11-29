@@ -1,0 +1,223 @@
+{
+  "prompt": "one adult man, three-quarter portrait facing left, alert narrow brown eyes, straight dark eyebrows, lean angular jaw, short messy layered black hair, fitted open navy collared shirt over an ivory crew-neck t-shirt, hand drawn illustration, fine restrained ink lines, simple warm cel shading, plain empty cream background, closed mouth",
+  "negative_prompt": "child, round face, sleepy eyes, female, extra eyes, distorted face, long hair, plastic, 3d render, glossy skin, thick contour, blue, cyan, flames, water, swirls, ornate background, pattern, glowing, stand collar, mandarin collar, text, watermark, signature",
+  "seed": 213003,
+  "sampler_name": "DPM++ 2M",
+  "scheduler": "Karras",
+  "steps": 30,
+  "cfg_scale": 4.5,
+  "width": 640,
+  "height": 768,
+  "denoising_strength": 0.48,
+  "batch_size": 1,
+  "n_iter": 1,
+  "resize_mode": 0,
+  "restore_faces": false,
+  "include_init_images": false,
+  "save_images": false,
+  "init_image": "输入_原画保真底图.png",
+  "source_reference": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\01_参考\\周砚_建模三视图_v015.png",
+  "source_reference_sha256": "deac303610aace8cb02cd6a6fcb5a573bf43cd872f082bd5740767fb3a11ca5a",
+  "scope": "3D camera-angle-conditioned keyframe, not skeletal animation",
+  "camera_angle": 42,
+  "art_status": "PENDING_REVIEW",
+  "controlnet": [
+    {
+      "enabled": true,
+      "module": "none",
+      "model": "control_depth-fp16 [400750f6]",
+      "image": "输入_深度_42deg.png",
+      "weight": 0.65,
+      "resize_mode": "Just Resize",
+      "low_vram": true,
+      "guidance_start": 0,
+      "guidance_end": 0.75,
+      "control_mode": "Balanced",
+      "save_detected_map": false
+    },
+    {
+      "enabled": true,
+      "module": "ip-adapter_clip_h",
+      "model": "ip-adapter-plus_sd15 [836b5c2e]",
+      "image": "输入_原画保真底图.png",
+      "ipadapter_input": "原画_CLIP特征.pt",
+      "weight": 0.85,
+      "low_vram": true,
+      "resize_mode": "Just Resize",
+      "guidance_start": 0,
+      "guidance_end": 1,
+      "control_mode": "Balanced",
+      "save_detected_map": false
+    }
+  ],
+  "status": "GENERATED_NOT_APPROVED",
+  "output": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\专项方案_角色还原\\验证输出\\静帧02_保真与姿态\\D_三维新机位关键帧_IPAdapter.png",
+  "output_sha256": "84ceecbe6dddee0edf02b3db868cdf7f7e409cf32c8c6f688ebe3595ca86e30b",
+  "elapsed_seconds": 56.05,
+  "gpu_monitor_scope": "whole GPU usage including other applications; sampled every 2 seconds",
+  "gpu_peak_MiB": 3608,
+  "gpu_samples": [
+    {
+      "t": 0.13,
+      "gpu_used_MiB": 3359,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 16
+    },
+    {
+      "t": 2.33,
+      "gpu_used_MiB": 3505,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 7
+    },
+    {
+      "t": 4.56,
+      "gpu_used_MiB": 3554,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 26
+    },
+    {
+      "t": 6.67,
+      "gpu_used_MiB": 2630,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 13
+    },
+    {
+      "t": 8.79,
+      "gpu_used_MiB": 2990,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 8
+    },
+    {
+      "t": 10.92,
+      "gpu_used_MiB": 3398,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 7
+    },
+    {
+      "t": 13.03,
+      "gpu_used_MiB": 3398,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 7
+    },
+    {
+      "t": 15.14,
+      "gpu_used_MiB": 3398,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 74
+    },
+    {
+      "t": 17.29,
+      "gpu_used_MiB": 3398,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 39
+    },
+    {
+      "t": 19.41,
+      "gpu_used_MiB": 3456,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 65
+    },
+    {
+      "t": 21.55,
+      "gpu_used_MiB": 3496,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 81
+    },
+    {
+      "t": 23.67,
+      "gpu_used_MiB": 3487,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 63
+    },
+    {
+      "t": 25.83,
+      "gpu_used_MiB": 3470,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 63
+    },
+    {
+      "t": 27.97,
+      "gpu_used_MiB": 3465,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 84
+    },
+    {
+      "t": 30.09,
+      "gpu_used_MiB": 3470,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 88
+    },
+    {
+      "t": 32.2,
+      "gpu_used_MiB": 3465,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 70
+    },
+    {
+      "t": 34.32,
+      "gpu_used_MiB": 3470,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 84
+    },
+    {
+      "t": 36.42,
+      "gpu_used_MiB": 3465,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 83
+    },
+    {
+      "t": 38.55,
+      "gpu_used_MiB": 3470,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 76
+    },
+    {
+      "t": 40.66,
+      "gpu_used_MiB": 3603,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 81
+    },
+    {
+      "t": 42.78,
+      "gpu_used_MiB": 3608,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 83
+    },
+    {
+      "t": 44.88,
+      "gpu_used_MiB": 3589,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 21
+    },
+    {
+      "t": 47.02,
+      "gpu_used_MiB": 1491,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 5
+    },
+    {
+      "t": 49.14,
+      "gpu_used_MiB": 1523,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 7
+    },
+    {
+      "t": 51.26,
+      "gpu_used_MiB": 1527,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 12
+    },
+    {
+      "t": 53.39,
+      "gpu_used_MiB": 1500,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 47
+    },
+    {
+      "t": 55.49,
+      "gpu_used_MiB": 1491,
+      "gpu_total_MiB": 4096,
+      "gpu_util_percent": 19
+    }
+  ]
+}

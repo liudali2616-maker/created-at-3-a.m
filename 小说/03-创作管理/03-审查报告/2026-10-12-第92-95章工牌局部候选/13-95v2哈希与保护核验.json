@@ -1,0 +1,184 @@
+{
+  "title": "第95章v1至v2局修与保护核验",
+  "verificationAt": "2026-10-12T23:09:11.1540414+08:00",
+  "baselineCapturedAt": "2026-10-12T22:54:27.5939659+08:00",
+  "initialSnapshotFileCount": 776,
+  "initialSnapshotUnchangedCount": 771,
+  "changedPreexistingFiles": [
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第65章-姜迟的觉醒-候选v2.md",
+      "baselineSha256": "61A9512D609796010870C8C7DCB9FF1F762252DC704ED81F5B4F387A5727D425",
+      "currentSha256": "AD1C8D61CA3B390E135327C453145543495BAAD51E1F4203A1D70044EDA05AF3",
+      "lastWriteTime": "2026-10-12T22:58:17.7474995+08:00"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第65章-姜迟的觉醒-源稿对候选v2.diff",
+      "baselineSha256": "BE64B133314D94F9F93EBD281A258CCE65AE90A8CB5461B773B8A976B5B898B8",
+      "currentSha256": "96CAFAB5851F1930831899B4B1AFF66743B85C5029975885F6E7FC2082A06088",
+      "lastWriteTime": "2026-10-12T22:59:10.0714837+08:00"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第66章-小满的警告-候选v2.md",
+      "baselineSha256": "7A93C82AA5EFFA96B32CB3046844F9EF8B4160E487217AEBAD6BCCF6C5F21463",
+      "currentSha256": "CBDE0E5FD68EE05E6BA677DF7190A1F767024F2DDD9E5BE8AB51A85D51C7AEC5",
+      "lastWriteTime": "2026-10-12T22:56:39.2482368+08:00"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第66章-小满的警告-源稿对候选v2.diff",
+      "baselineSha256": "361A6673DBD6586657C71AA8ED6E66C261A3D634135BAA0F064D9E67B77D7D88",
+      "currentSha256": "48126BEEB482D84647E437C4403DB7725795CBCC992FED28E57CF9F55B7A24F7",
+      "lastWriteTime": "2026-10-12T22:59:10.0834837+08:00"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-工作单元40回访候选\\02-工作单元40候选短场景.md",
+      "baselineSha256": "A9960EA7060EB0BA7DC18B34EEC10117B3380B2F60BF6C5EACA1720E8BCACEEE",
+      "currentSha256": "2BF448B16D01C82FB5EA00298F899B8D1D839A14978345D93350727AC2FC087B",
+      "lastWriteTime": "2026-10-12T22:56:08.5837469+08:00"
+    }
+  ],
+  "missingPreexistingFiles": [],
+  "newFilesOutsideCandidateDirectory": [
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\中断前快照-67v1.md",
+      "sha256": "9B80FC4FB853B34A015AF293D6A90F27D71867E90001F62DD220D49E210295D2"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\02-后续版本链与完成核验.md",
+      "sha256": "04F05973CB8859199F880E3E2EFB8F9FBC5CA124371B34E92B7999F75B71E868"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\中断前快照-66v2.md",
+      "sha256": "CBDE0E5FD68EE05E6BA677DF7190A1F767024F2DDD9E5BE8AB51A85D51C7AEC5"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-工作单元40回访候选\\02-工作单元40候选短场景-v2.md",
+      "sha256": "260ACD0B5550FA960E708DE2DF1FBE0633138A191650E89835FE7AE2F7965318"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-工作单元40回访候选\\03-候选短场景精确差异.patch",
+      "sha256": "A3B1CD6B1E176C22855298AEF45A398B1FD7346FA2F2F5E32A8F179641CD1904"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-工作单元40回访候选\\04-写后保护核验.json",
+      "sha256": "E9F4477E858B5F9099326BFA5C3267DE2BAD2AA971FB896A0AE4DA150D40C519"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-工作单元40回访候选\\05-v2相对v1精确差异.patch",
+      "sha256": "6726737069755F9C660AEA08BA12AD2718EEC0B658660A697DA3C416ED7B9294"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-工作单元40回访候选\\06-v2写后保护核验.json",
+      "sha256": "C50FF28A2EFE64A5572C3A816F64957E6EFB88B730F486FC8E242A042D473D2C"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-工作单元40回访候选\\07-v2局修说明与来源锚点核对.md",
+      "sha256": "0C39757F4842E92BE30519036CC5472E703C072670EFDE272ADEF3F57645B89F"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\01-来源字节校验.json",
+      "sha256": "666C2A49A13B1E218123E93528BA343EC5707710E28707581C2756CF15355F45"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\02-修订范围与差异说明.md",
+      "sha256": "A11D587699AD9B1510C29127BE1234A0E8052558806E5029B5456E8E0D0B1C52"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\03-第81章逐行差异.patch",
+      "sha256": "7C4C02E2D940CFDCA017AF3A695B04017E1A446E9C8367453EB2D2D5365FD4FB"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\04-第82章逐行差异.patch",
+      "sha256": "084160348E38F3BC0E8ACACE04408CBCF488FD9926BC2CF9A62D995361A7BFE1"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\05-保护清单收尾核验.md",
+      "sha256": "E43B88E098B2032EFFD4DAEBBC5974EFED547A0B107DEB5319FB6FF36658321E"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\06-v2修订说明.md",
+      "sha256": "8C8BF37D168EFA54856E913F4BEDAE65BA04F8FED45D0E2D671721B8283FDF1C"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\07-81-v2相对v1差异.patch",
+      "sha256": "5D2CEF99DA195AC710129FC7AD42A4516C1C936F306F7B5CD5DE32B4669522CC"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\08-82-v2相对v1差异.patch",
+      "sha256": "194D1C3DD66051BD775E31BE3A307D662E7148E48E4FEB8B31F16EAC38419AA7"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\09-81-v2源稿对照.patch",
+      "sha256": "CF540AD64C629254C1576510BE0E9677DE04BE59391897493795F3D40747542B"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\10-82-v2源稿对照.patch",
+      "sha256": "10AED22756D322E4F89487E3950E798DDBF06313B4E4FB7D4F895231557834EF"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\11-v2来源与候选校验.json",
+      "sha256": "BDA6736506421A1291D3F2D6086F002F86205F23C4AA603352C9192C3ED039A2"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\12-v2收尾保护核验.md",
+      "sha256": "1015AC5AFDB14CF5FC42C5BB98A047789FEC51177EEF8634D861C2D004E1DC3C"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\第81章-归档者的来信-候选-v2.md",
+      "sha256": "0100A3A86F1D9F5BECE91FAA48349DDA4D4E6C51FB56BAE8F71E684BA90852DA"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\第81章-归档者的来信-候选.md",
+      "sha256": "59BF24A73CB003CF5D9C0AE29476B3BCB95351B08135F831117BA60DB5AA2121"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\第82章-冲突升级到顶点-候选-v2.md",
+      "sha256": "6F8D80EBE3DFFBCF521B39972186E7D10AB6E49E9030E74931C878FA7B26A9FD"
+    },
+    {
+      "path": "03-创作管理\\03-审查报告\\2026-10-12-第81-82章限定候选\\第82章-冲突升级到顶点-候选.md",
+      "sha256": "767ABC9FBDE931D4102648C3C6EB2EE6E5A0FC7FF12BCC605DAC60CAADB9A19B"
+    }
+  ],
+  "exactSingleInsertion": true,
+  "insertedActionCount": 1,
+  "v1": {
+    "path": "03-第95章-完整局修候选-v1.md",
+    "metrics": {
+      "sha256": "7EE7500883F6AF3E787A97FE7C01D036F1976BD5BE8D6860E2395A35F44C0822",
+      "bytes": 6435,
+      "lines": 107,
+      "nonWhitespaceChars": 2175,
+      "hanChars": 1808
+    }
+  },
+  "v2": {
+    "path": "12-第95章-完整候选-v2.md",
+    "metrics": {
+      "sha256": "6E0F96C10CFACCC59E340142288725C973F50CCCBFBAFF14F8E0A58D9D9E3F51",
+      "bytes": 6480,
+      "lines": 107,
+      "nonWhitespaceChars": 2190,
+      "hanChars": 1821
+    }
+  },
+  "changedParagraphLine": 32,
+  "v1ToV2Patch": {
+    "path": "11-第95章-v1至v2唯一局修差异.patch",
+    "sha256": "AF75DD37E71CDCF7F42462889A17CA89DEFE185167D69C7AC33E09E6E4B74970",
+    "bytes": 703
+  },
+  "chapter92CandidateSha256": "4B9DA0F05B80603F95B972B23F785C1D825493524A879FC9516863AEA97D7449",
+  "chapter92FormalSourceSha256": "655D841403D7317759A5CA0B89EED48673D24AF13CD3B21F6BA394E83C828726",
+  "chapter95FormalSourceSha256": "C11053BF678F72459B35AF4851C53F9B628878DF143D2CB06E48BB5DE8143D94",
+  "originalV1ProtectionReportSha256": "3DD10FD0BD2B11D2744DC0220419BD50D7E243D2E99D68921C60627DBB31AB64",
+  "frozenSourceCopyCount": 18,
+  "frozenSourceCopyMismatches": [],
+  "old99v1Sha256": "9B233C6CBEDB72125E979702E90394DD1BADB571C5B77CF69B3185CF3ADD163F",
+  "old100v3Sha256": "39843141273FED174DB51310E32149541E210C036A3751D0F2CD4920430EB10B",
+  "old99v1CopyMatches": true,
+  "old100v3CopyMatches": true,
+  "externalSnapshotAt": "2026-10-12T23:09:11.1540414+08:00",
+  "anchorOccurrences": 1,
+  "insertedActionOccurrences": 1,
+  "externalSnapshotNote": "Snapshot is a point-in-time workspace observation; files outside the scoped candidate directory were left untouched."
+}

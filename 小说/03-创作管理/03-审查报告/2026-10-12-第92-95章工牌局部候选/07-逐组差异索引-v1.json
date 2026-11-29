@@ -1,0 +1,49 @@
+{
+  "title": "第92—95章工牌局部候选差异索引",
+  "status": "candidate only; pending independent review",
+  "changeGroups": [
+    {
+      "chapter": 92,
+      "source": "04-正文存稿/第二卷-地图上消失的街区/05-第三单-城市租金/第92章-城市的接受.md",
+      "candidate": "02-第92章-完整局修候选-v1.md",
+      "sourceLine": 39,
+      "candidateLine": 39,
+      "change": "将塑料磨损和父亲姓名描述改为金属旧工牌与已确立的背面刻字；段内其他句子不变。"
+    },
+    {
+      "chapter": 95,
+      "source": "04-正文存稿/第二卷-地图上消失的街区/05-第三单-城市租金/第95章-周远山回家.md",
+      "candidate": "03-第95章-完整局修候选-v1.md",
+      "sourceLine": 20,
+      "candidateLine": 20,
+      "change": "将“塑料壳”改为“金属牌”。"
+    },
+    {
+      "chapter": 95,
+      "source": "04-正文存稿/第二卷-地图上消失的街区/05-第三单-城市租金/第95章-周远山回家.md",
+      "candidate": "03-第95章-完整局修候选-v1.md",
+      "sourceLine": 102,
+      "candidateLine": 102,
+      "change": "父亲回家后、去厨房前，新增周砚递牌、周远山实际接过并收进外套口袋。"
+    },
+    {
+      "chapter": 95,
+      "source": "04-正文存稿/第二卷-地图上消失的街区/05-第三单-城市租金/第95章-周远山回家.md",
+      "candidate": "03-第95章-完整局修候选-v1.md",
+      "sourceLine": 104,
+      "candidateLine": 104,
+      "change": "木盒里只收空白订单纸，工牌不再与订单纸一起收进木盒。"
+    }
+  ],
+  "counts": {
+    "chapter92ChangedParagraphs": 1,
+    "chapter92UnifiedHunks": 1,
+    "chapter95ChangedParagraphs": 3,
+    "chapter95UnifiedHunks": 2,
+    "sourceCandidateLineCountEqual": true
+  },
+  "patchFiles": [
+    "06-第92章-源到候选精确差异-v1.patch",
+    "06-第95章-源到候选精确差异-v1.patch"
+  ]
+}

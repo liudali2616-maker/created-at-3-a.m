@@ -1,0 +1,40 @@
+{
+  "engine": "Fun-CosyVoice3-0.5B",
+  "device": "CPU",
+  "threads": 2,
+  "voice_reference": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v1\\男声音色参考-合成素材.wav",
+  "voice_reference_origin": "Existing project synthetic Kokoro zm_010 male voice, not a real-person recording",
+  "speed": 1.1,
+  "sample_rate": 24000,
+  "load_seconds": 27.643861532211304,
+  "quality_approved": false,
+  "lines": [
+    {
+      "name": "01-六次电话",
+      "text": "我打了六次电话。",
+      "instruction": "You are a helpful assistant. 请非常生气地说一句话。<|endofprompt|>",
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v3-提速\\01-六次电话.wav",
+      "duration_seconds": 1.6,
+      "render_seconds": 54.68034744262695,
+      "peak": 0.675774335861206
+    },
+    {
+      "name": "02-退件证据",
+      "text": "退件也交回去了。",
+      "instruction": "You are a helpful assistant. 请生气地说一句话。<|endofprompt|>",
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v3-提速\\02-退件证据.wav",
+      "duration_seconds": 2.02,
+      "render_seconds": 57.384010791778564,
+      "peak": 0.9900000095367432
+    },
+    {
+      "name": "03-要求解释",
+      "text": "到底哪一步违规？",
+      "instruction": "You are a helpful assistant. 请非常生气地说一句话。<|endofprompt|>",
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v3-提速\\03-要求解释.wav",
+      "duration_seconds": 1.6,
+      "render_seconds": 52.63346719741821,
+      "peak": 0.666910707950592
+    }
+  ]
+}

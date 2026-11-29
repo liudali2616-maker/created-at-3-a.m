@@ -1,0 +1,17 @@
+{
+  "http": 200,
+  "sceneCode": "image-to-video",
+  "modelCode": "468",
+  "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\制作工程\\专项方案_角色还原\\云端对照_京东云\\输入\\周砚_云端对照首帧.png",
+  "source_sha256": "c4541843fd50db0003b6ea91144a31b467b8890ecd0a21cbe77efc2bd265d791",
+  "response": {
+    "requestId": "1b3714d7-6a2f-4a5e-b726-92f57a6685af",
+    "error": {
+      "code": 500,
+      "message": "网络异常",
+      "status": "DEFAULT_FAILED"
+    },
+    "result": {}
+  },
+  "generation_submitted": false
+}

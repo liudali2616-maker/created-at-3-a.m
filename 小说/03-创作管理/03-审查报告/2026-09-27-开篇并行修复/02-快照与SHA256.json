@@ -1,0 +1,54 @@
+{
+  "status": "修复完成待独立复审",
+  "recordedAt": "2026-09-28T00:09:26.9209124+08:00",
+  "files": [
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\00-卷首+黄金三章\\第1-3章-黄金三章.md",
+      "beforeSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\第1-3章-修复前.md",
+      "afterSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\第1-3章-修复后.md",
+      "beforeSHA256": "BC4825AC3FC7A9A3EB4A3FEFDD05BE7D9710D9A7D15EDAB1DD5FE90ABC272EC5",
+      "afterSHA256": "9E1867751DC7FCC0796F4555D1CAA64D997D44F9016DE3F911205E9D59A660BF",
+      "snapshotSHA256": "9E1867751DC7FCC0796F4555D1CAA64D997D44F9016DE3F911205E9D59A660BF",
+      "beforeBytes": 18588,
+      "afterBytes": 23501,
+      "chapters": [
+        {
+          "chapter": "第1章 失业夜的高价订单\r",
+          "han": 1857,
+          "nonWhitespace": 2286,
+          "longestParagraph": 145
+        },
+        {
+          "chapter": "第2章 凌晨三点的医院\r",
+          "han": 1982,
+          "nonWhitespace": 2402,
+          "longestParagraph": 76
+        },
+        {
+          "chapter": "第3章 死亡回执\r",
+          "han": 2363,
+          "nonWhitespace": 3027,
+          "longestParagraph": 126
+        }
+      ]
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第4章-门牌向左值班表说谎.md",
+      "beforeSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\第4章-修复前.md",
+      "afterSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\第4章-修复后.md",
+      "beforeSHA256": "66F5D6C2DA65085394185F22A065163A38CC52D922881276BB14F758F0E26F55",
+      "afterSHA256": "2BA84C9469419289AB9241552230954A70314BED68D66BF447CC9CC3E9CCCEB2",
+      "snapshotSHA256": "2BA84C9469419289AB9241552230954A70314BED68D66BF447CC9CC3E9CCCEB2",
+      "beforeBytes": 7832,
+      "afterBytes": 7307,
+      "chapters": [
+        {
+          "chapter": "# 第 4 章 门牌向左，值班表说谎\r",
+          "han": 1991,
+          "nonWhitespace": 2357,
+          "longestParagraph": 80
+        }
+      ]
+    }
+  ]
+}

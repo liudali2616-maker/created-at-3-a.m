@@ -1,0 +1,45 @@
+{
+  "file": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\02_资产\\角色\\周砚\\在制\\周砚_头部重建工作稿_v020.blend",
+  "sha256": "83fccdb2941c14d7cb0d5efda7151b3f5f163239df7e33bd950fc8cd0148482b",
+  "reopened": true,
+  "blender_version": "5.4.0 Alpha",
+  "skin_topology": {
+    "vertices": 10131,
+    "faces": 11000,
+    "components": [
+      10131
+    ],
+    "nonmanifold_edges": 80,
+    "zero_area_faces": 0
+  },
+  "vertices_without_deform_weights": 0,
+  "vertices_with_unnormalized_deform_weights": 0,
+  "invalid_driver_count": 0,
+  "packed_images": 2,
+  "missing_images": [],
+  "packed_sounds": [
+    "周砚-B声线-对白独立轨.wav"
+  ],
+  "reference_planes_rendered": false,
+  "default_pose": "REST",
+  "default_camera": "V019_CAM_四分之三",
+  "collections": {
+    "01_SKIN_皮肤": 1,
+    "02_FACE_五官表情": 1,
+    "03_HAIR_头发": 128,
+    "04_COSTUME_服装": 23
+  },
+  "structural_result": "REOPEN_AND_DATA_CHECK_ONLY",
+  "art_result": "REWORK_NOT_APPROVED",
+  "complete_pose_or_lipsync_review": false,
+  "remaining": [
+    "character likeness",
+    "hair design and silhouette",
+    "side face and ear detail",
+    "neck and collar",
+    "cloth fit",
+    "nonmanifold boundary classification",
+    "facial paint under blink and speech deformation",
+    "full pose revalidation"
+  ]
+}

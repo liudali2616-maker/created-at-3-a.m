@@ -1,0 +1,37 @@
+{
+  "batch": "82限定候选-v3",
+  "generated_utc": "2026-10-12T15:10:14.1276662Z",
+  "protected_file_count": 773,
+  "protected_manifest_sha256": "85BD43232994699B46BCBDBC5C3B110B43DC6E56C5D887DF2FC3B669844FFF4D",
+  "chapter81_frozen_v2": "第81章-归档者的来信-候选-v2.md",
+  "chapter81_frozen_v2_sha256": "0100A3A86F1D9F5BECE91FAA48349DDA4D4E6C51FB56BAE8F71E684BA90852DA",
+  "chapter82": {
+    "official_source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第二卷-地图上消失的街区\\04-核心冲突升级\\第82章-冲突升级到顶点.md",
+    "source_bytes": 5313,
+    "source_sha256": "DBC8539BA80CBFD5E5A90E97E9117CF5ED8D437418C87901B140AC1969FE4CDA",
+    "frozen_source_copy": "00-源稿字节副本-第82章.md",
+    "frozen_copy_bytes": 5313,
+    "frozen_copy_sha256": "DBC8539BA80CBFD5E5A90E97E9117CF5ED8D437418C87901B140AC1969FE4CDA",
+    "frozen_copy_matches_official": true,
+    "v2": {
+      "path": "第82章-冲突升级到顶点-候选-v2.md",
+      "bytes": 3461,
+      "sha256": "6F8D80EBE3DFFBCF521B39972186E7D10AB6E49E9030E74931C878FA7B26A9FD"
+    },
+    "v3": {
+      "path": "第82章-冲突升级到顶点-候选-v3.md",
+      "bytes": 3470,
+      "sha256": "5BD635AC6AEDB6B6F82C0663122134E3651D369B5C761E774546D84CF808EEDB"
+    },
+    "diff_v2_to_v3": {
+      "path": "13-82-v3相对v2差异.patch",
+      "bytes": 1602,
+      "sha256": "D0E0059E6C605F57214D389CF34557327574E581210F5FAE07EA6D4297AF778D"
+    },
+    "diff_source_to_v3": {
+      "path": "14-82-v3源稿对照.patch",
+      "bytes": 9731,
+      "sha256": "F44FFEE4A50F8BD710916D2CB71E9D6D3C957D9526B7669FC4055240F96E8EE5"
+    }
+  }
+}

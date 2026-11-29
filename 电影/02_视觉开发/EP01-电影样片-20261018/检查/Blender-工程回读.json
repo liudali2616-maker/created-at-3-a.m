@@ -1,0 +1,46 @@
+{
+  "opened_project": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\动画工程\\EP01-电影样片-前期工程-v2-手绘.blend",
+  "saved_project_reopened": true,
+  "packed_images": [
+    {
+      "name": "01-配送站-空间与人物关系-v2-手绘.png",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "02-周砚-前倾追问-v2-手绘.png",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "03-周砚-追问后等待-v2-手绘.png",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "name": "周砚-六关键姿势-设计稿-v2-手绘.png",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "name": "周砚-场景穿搭-手绘设定-01.png",
+      "size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "layout_cameras": 3,
+  "reference_render": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\检查\\美术参考-工程回读.png",
+  "render_device": "CPU",
+  "threads": 2,
+  "production_animation_verified": false
+}

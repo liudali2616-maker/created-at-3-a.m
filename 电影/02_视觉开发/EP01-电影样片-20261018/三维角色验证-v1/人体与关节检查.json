@@ -1,0 +1,174 @@
+{
+  "purpose": "clothed anatomical and joint validation; not approved ZhouYan design",
+  "parts": [
+    {
+      "name": "ZhouYan_3D_Body_Baseline",
+      "vertices": 19158,
+      "dimensions": [
+        1.0648248195648193,
+        0.40489208698272705,
+        1.4856898784637451
+      ]
+    },
+    {
+      "name": "ZhouYan_3D_Body_Baseline.male_casualsuit04",
+      "vertices": 1696,
+      "dimensions": [
+        0.5187987685203552,
+        0.2480737566947937,
+        1.334585428237915
+      ]
+    },
+    {
+      "name": "ZhouYan_3D_Body_Baseline.shoes01",
+      "vertices": 1722,
+      "dimensions": [
+        0.4658360779285431,
+        0.24914813041687012,
+        0.18905018270015717
+      ]
+    },
+    {
+      "name": "ZhouYan_3D_Body_Baseline.low-poly",
+      "vertices": 96,
+      "dimensions": [
+        0.08799178153276443,
+        0.021875306963920593,
+        0.027530908584594727
+      ]
+    },
+    {
+      "name": "ZhouYan_3D_Body_Baseline.short04",
+      "vertices": 865,
+      "dimensions": [
+        0.15347948670387268,
+        0.19537173211574554,
+        0.21092510223388672
+      ]
+    },
+    {
+      "name": "ZhouYan_3D_Body_Baseline.eyebrow001",
+      "vertices": 124,
+      "dimensions": [
+        0.1136741116642952,
+        0.02577008306980133,
+        0.00963437557220459
+      ]
+    },
+    {
+      "name": "ZhouYan_3D_Body_Baseline.teeth_base",
+      "vertices": 3868,
+      "dimensions": [
+        0.062014345079660416,
+        0.07441946864128113,
+        0.05071902275085449
+      ]
+    },
+    {
+      "name": "ZhouYan_3D_Body_Baseline.tongue01",
+      "vertices": 226,
+      "dimensions": [
+        0.04430627077817917,
+        0.07014983892440796,
+        0.025681495666503906
+      ]
+    }
+  ],
+  "weights": {
+    "ZhouYan_3D_Body_Baseline": {
+      "renderable_vertices": 13380,
+      "unweighted": 0,
+      "unnormalized_over_1pct": 0,
+      "binding_route": "imported MPFB weight mapping, not automatic bone heat",
+      "armature_target": [
+        "ZhouYan_3D_Rig",
+        "ZhouYan_3D_Rig"
+      ]
+    },
+    "ZhouYan_3D_Body_Baseline.male_casualsuit04": {
+      "renderable_vertices": 1696,
+      "unweighted": 0,
+      "unnormalized_over_1pct": 3,
+      "binding_route": "imported MPFB weight mapping, not automatic bone heat",
+      "armature_target": [
+        "ZhouYan_3D_Rig"
+      ]
+    },
+    "ZhouYan_3D_Body_Baseline.shoes01": {
+      "renderable_vertices": 1722,
+      "unweighted": 0,
+      "unnormalized_over_1pct": 1568,
+      "binding_route": "imported MPFB weight mapping, not automatic bone heat",
+      "armature_target": [
+        "ZhouYan_3D_Rig"
+      ]
+    },
+    "ZhouYan_3D_Body_Baseline.low-poly": {
+      "renderable_vertices": 96,
+      "unweighted": 0,
+      "unnormalized_over_1pct": 0,
+      "binding_route": "imported MPFB weight mapping, not automatic bone heat",
+      "armature_target": [
+        "ZhouYan_3D_Rig"
+      ]
+    },
+    "ZhouYan_3D_Body_Baseline.short04": {
+      "renderable_vertices": 865,
+      "unweighted": 0,
+      "unnormalized_over_1pct": 0,
+      "binding_route": "imported MPFB weight mapping, not automatic bone heat",
+      "armature_target": [
+        "ZhouYan_3D_Rig"
+      ]
+    },
+    "ZhouYan_3D_Body_Baseline.eyebrow001": {
+      "renderable_vertices": 124,
+      "unweighted": 0,
+      "unnormalized_over_1pct": 0,
+      "binding_route": "imported MPFB weight mapping, not automatic bone heat",
+      "armature_target": [
+        "ZhouYan_3D_Rig"
+      ]
+    },
+    "ZhouYan_3D_Body_Baseline.teeth_base": {
+      "renderable_vertices": 3868,
+      "unweighted": 0,
+      "unnormalized_over_1pct": 0,
+      "binding_route": "imported MPFB weight mapping, not automatic bone heat",
+      "armature_target": [
+        "ZhouYan_3D_Rig"
+      ]
+    },
+    "ZhouYan_3D_Body_Baseline.tongue01": {
+      "renderable_vertices": 226,
+      "unweighted": 0,
+      "unnormalized_over_1pct": 0,
+      "binding_route": "imported MPFB weight mapping, not automatic bone heat",
+      "armature_target": [
+        "ZhouYan_3D_Rig"
+      ]
+    }
+  },
+  "poses": {
+    "arm_down.L": {
+      "skipped_controls": []
+    },
+    "arm_up.L": {
+      "skipped_controls": []
+    },
+    "elbow_120.L": {
+      "skipped_controls": []
+    },
+    "wrist_twist_80.L": {
+      "skipped_controls": []
+    },
+    "head_turn": {
+      "skipped_controls": []
+    },
+    "head_nod": {
+      "skipped_controls": []
+    }
+  },
+  "blender": "5.4.0 Alpha",
+  "source_route": "MPFB CC0 base and system assets, supplied weights, Rigify generated controls"
+}

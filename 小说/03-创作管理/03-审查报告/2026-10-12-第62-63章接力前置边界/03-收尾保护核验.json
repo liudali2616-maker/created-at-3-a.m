@@ -1,0 +1,153 @@
+{
+  "verifiedAt": "2026-10-12T23:59:39.2426653+08:00",
+  "capturedFiles": 1006,
+  "unchanged": 1005,
+  "missing": [],
+  "changed": [
+    {
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\05-写后保护核验.json",
+      "beforeBytes": 11918,
+      "afterBytes": 21285,
+      "beforeSha256": "389E19769BE1B70CE1E514E956EA9795653AB2E440B80F20E7E97A074AEEFEAC",
+      "afterSha256": "91891608C75C46D1BA5A1E0161ABE1F7C7F663F30F7946B4D1E2A7E4D8CCC6A4",
+      "attribution": "未判断外部差异来源，不回滚"
+    }
+  ],
+  "copies": [
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第二卷-地图上消失的街区\\02-过渡-小队成型\\第64章-赵嘉树的加入.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\04-正文存稿\\第二卷-地图上消失的街区\\02-过渡-小队成型\\第64章-赵嘉树的加入.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第二卷-地图上消失的街区\\01-卷首+第一单-遗失层入口\\第63章-第一单完成.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\04-正文存稿\\第二卷-地图上消失的街区\\01-卷首+第一单-遗失层入口\\第63章-第一单完成.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第二卷-地图上消失的街区\\01-卷首+第一单-遗失层入口\\第62章-赵嘉树的回归.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\04-正文存稿\\第二卷-地图上消失的街区\\01-卷首+第一单-遗失层入口\\第62章-赵嘉树的回归.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第二卷-地图上消失的街区\\01-卷首+第一单-遗失层入口\\第61章-白先生第二次现身.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\04-正文存稿\\第二卷-地图上消失的街区\\01-卷首+第一单-遗失层入口\\第61章-白先生第二次现身.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\05-本项目专属Skill\\SKILL.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\05-本项目专属Skill\\SKILL.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\05-正史设定与连续性基准.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\05-正史设定与连续性基准.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\01-核心设定\\01-世界观设定.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\01-核心设定\\01-世界观设定.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\02-大纲体系\\03-第二卷大纲.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\02-大纲体系\\03-第二卷大纲.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\01-伏笔台账.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\01-伏笔台账.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\02-创作记忆台账.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\02-创作记忆台账.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\04-时间线真源.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\04-时间线真源.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\06-人物关系台账.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\06-人物关系台账.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-第64-72章独立审读.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-第64-72章独立审读.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\第64章-赵嘉树的加入-候选v1.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\第64章-赵嘉树的加入-候选v1.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\第67章-核心小队成型-候选v2.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\第67章-核心小队成型-候选v2.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\01-写前边界与关联核查.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\01-写前边界与关联核查.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\03-候选v1交付与待定项.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复64-67\\03-候选v1交付与待定项.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第65章-姜迟的觉醒-候选v2.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第65章-姜迟的觉醒-候选v2.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第66章-小满的警告-候选v3.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\第66章-小满的警告-候选v3.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\01-写前边界与关联核查.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\01-写前边界与关联核查.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\02-后续版本链与完成核验.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-11-并行修复65-66候选\\02-后续版本链与完成核验.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第58-78章等级通道前置核查\\03-边界补记-撤销旧39入口候选.md",
+      "copy": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\00-实际源字节副本\\03-创作管理\\03-审查报告\\2026-10-12-第58-78章等级通道前置核查\\03-边界补记-撤销旧39入口候选.md",
+      "copyMatchesCaptured": true,
+      "currentSourceMatchesCaptured": true
+    }
+  ],
+  "externalNewSinceCapture": [],
+  "writeScope": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界",
+  "note": "只证明本次时间区间已捕获文件，新增不被虚报为旧文件保护；自检不代替独立验收"
+}

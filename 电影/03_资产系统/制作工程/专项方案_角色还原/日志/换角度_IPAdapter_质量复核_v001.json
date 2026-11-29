@@ -1,0 +1,57 @@
+{
+  "status": "REWORK_NOT_PRODUCTION_READY",
+  "scope": "截至本轮单帧换角度验证；未验证连续动画、口型或剧情镜头",
+  "character_sheet": {
+    "path": "C:/Users/29207/Documents/Codex/2026-10-12/w/outputs/漫剧角色初稿/05-周砚-角色设定-改绘-v1.png",
+    "status": "GENERATED_AWAITING_USER_REVIEW"
+  },
+  "downloads": "IP-Adapter Plus SD15 and CLIP-H downloaded; both official SHA256 verified",
+  "reference_features": {
+    "status": "CACHED",
+    "log": "日志/原画特征缓存.json",
+    "penultimate_shape": [
+      1,
+      257,
+      1280
+    ]
+  },
+  "experiments": [
+    {
+      "id": "C",
+      "method": "原画初始化，低强度深度引导",
+      "result": "接近原画的静帧基线；不能作为换角度或动画证明"
+    },
+    {
+      "id": "D",
+      "method": "三维新机位深度引导",
+      "result": "五官、神情和胡须发生偏移，未通过"
+    },
+    {
+      "id": "E",
+      "method": "三维对应关系重投影与局部修复",
+      "result": "保留脸部更多，但领口、颈部及衣物接缝不合格"
+    },
+    {
+      "id": "D_IPAdapter",
+      "method": "与D保持同一输入、种子及三维深度，增加IP-Adapter Plus参考特征",
+      "output": "验证输出/静帧02_保真与姿态/D_三维新机位关键帧_IPAdapter.png",
+      "elapsed_seconds": 56.05,
+      "gpu_peak_MiB": 3608,
+      "reviewer": "current assistant visual inspection",
+      "independent_review": false,
+      "result": "技术调用成功；表情较D克制且未再出现明显胡茬，但左眼鼻梁有重影，发型线条杂乱，脸型与线稿仍漂移。未通过。"
+    }
+  ],
+  "gates": {
+    "static_likeness": "REWORK",
+    "temporal_animation": "NOT_VALIDATED",
+    "voice_lipsync": "NOT_VALIDATED",
+    "story_shots": "WAIT"
+  },
+  "cloud": {
+    "status": "WAITING_PUBLIC_REFERENCE_URL",
+    "submission_attempted": false,
+    "blocker": "JD Cloud uploadMaterials returned 网络异常; no task ID"
+  },
+  "next_priority": "先校正三维头部轮廓/深度与原画的配准，或用同一人设的人工/图像编辑关键帧约束；不放大此单帧问题到整段动画"
+}

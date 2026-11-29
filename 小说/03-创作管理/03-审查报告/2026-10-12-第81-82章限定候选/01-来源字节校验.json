@@ -1,0 +1,30 @@
+{
+  "batch": "81-82限定候选",
+  "protected_file_count_before_candidates": 773,
+  "chapters": [
+    {
+      "chapter": 81,
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第二卷-地图上消失的街区\\04-核心冲突升级\\第81章-归档者的出现.md",
+      "source_bytes": 4439,
+      "source_sha256": "B66DEA0724F64F710E6F8E32C66EC9E42702AAFC144AFD8BC65CC878D0270DF6",
+      "frozen_copy": "00-源稿字节副本-第81章.md",
+      "copy_bytes": 4439,
+      "copy_sha256": "B66DEA0724F64F710E6F8E32C66EC9E42702AAFC144AFD8BC65CC878D0270DF6",
+      "candidate": "第81章-归档者的来信-候选.md",
+      "candidate_bytes": 3004,
+      "candidate_sha256": "59BF24A73CB003CF5D9C0AE29476B3BCB95351B08135F831117BA60DB5AA2121"
+    },
+    {
+      "chapter": 82,
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第二卷-地图上消失的街区\\04-核心冲突升级\\第82章-冲突升级到顶点.md",
+      "source_bytes": 5313,
+      "source_sha256": "DBC8539BA80CBFD5E5A90E97E9117CF5ED8D437418C87901B140AC1969FE4CDA",
+      "frozen_copy": "00-源稿字节副本-第82章.md",
+      "copy_bytes": 5313,
+      "copy_sha256": "DBC8539BA80CBFD5E5A90E97E9117CF5ED8D437418C87901B140AC1969FE4CDA",
+      "candidate": "第82章-冲突升级到顶点-候选.md",
+      "candidate_bytes": 3457,
+      "candidate_sha256": "767ABC9FBDE931D4102648C3C6EB2EE6E5A0FC7FF12BCC605DAC60CAADB9A19B"
+    }
+  ]
+}

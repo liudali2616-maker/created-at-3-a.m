@@ -1,0 +1,44 @@
+{
+  "version": "v1",
+  "status": "CANDIDATE_REVIEW",
+  "request": "将赵嘉树设定图改绘为周砚，保留原图画风并参考周砚既有人设",
+  "output": "G:/创作/凌晨三点/漫剧/角色资料/周砚改绘-v1/05-周砚-角色设定-改绘-v1.png",
+  "output_sha256": "67567a07b4647a265fd053292bdc7ec8e30c1f63e7c7a7f3e4b4bf08eb9d1458",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "mode": "built-in image generation / referenced image edit",
+  "prompt_file": "05-周砚-角色设定-改绘-v1_提示词.txt",
+  "inputs": [
+    {
+      "role": "画风、布局与身形参考",
+      "path": "G:/创作/凌晨三点/漫剧/角色资料/04-赵嘉树-角色设定-v1.png",
+      "sha256": "3e6ef0bb5dec1d18148713e4bc4229dc2f514bdcc55f1683daf9a9ce24990009",
+      "preserved": true
+    },
+    {
+      "role": "周砚脸型与发型参考",
+      "path": "G:/创作/凌晨三点/电影/03_资产系统/制作工程/01_参考/周砚_建模三视图_v015.png",
+      "sha256": "deac303610aace8cb02cd6a6fcb5a573bf43cd872f082bd5740767fb3a11ca5a"
+    }
+  ],
+  "visual_review": {
+    "reviewer": "current assistant",
+    "independent_review": false,
+    "observations": [
+      "双全身与三表情布局完整",
+      "赵嘉树名称、眼镜及维修工具已移除",
+      "脸型、短碎发、眉眼向周砚参考靠拢",
+      "修身深蓝敞襟衬衫、米白内搭、深灰长裤",
+      "交谈、思考表情保持同一身份"
+    ],
+    "user_acceptance": "待用户评阅",
+    "scope": "二维角色设定候选；未替换已锁定资产或三维模型"
+  },
+  "cloud_comparison": {
+    "status": "WAITING_PUBLIC_IMAGE_OR_PROVIDER_UPLOAD",
+    "submitted": false,
+    "note": "本地路径不是公网首帧 URL；单条5秒对照授权保留"
+  }
+}

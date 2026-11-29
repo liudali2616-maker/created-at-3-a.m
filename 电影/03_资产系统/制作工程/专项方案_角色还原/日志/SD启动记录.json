@@ -1,0 +1,10 @@
+{
+  "automatic_generation": false,
+  "status": "STARTING_NOT_YET_VERIFIED",
+  "stdout": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\制作工程\\专项方案_角色还原\\日志\\SD-20261018-232928.out.log",
+  "gpu_profile": "SD1.5 lowvram, single checkpoint",
+  "pid": 28064,
+  "stderr": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\制作工程\\专项方案_角色还原\\日志\\SD-20261018-232928.err.log",
+  "config": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\制作工程\\专项方案_角色还原\\配置\\SD角色验证_独立配置.json",
+  "url": "http://127.0.0.1:7860"
+}

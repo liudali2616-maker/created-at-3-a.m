@@ -1,0 +1,105 @@
+{
+  "Date": "2026-10-02",
+  "Status": "动笔前基线；9—10已另存修复前副本；1—8冻结，11—12只读",
+  "Records": [
+    {
+      "Name": "第8章-订单完成.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第8章-订单完成.md",
+      "SHA256": "906810A1A272C15E0919AC377F5DC10FE98CDA5BC0439FC6F95B275645B0D23B",
+      "Bytes": 6809,
+      "Lines": 186,
+      "Han": 1820,
+      "NonWhitespace": 2211
+    },
+    {
+      "Name": "第7章-父亲的名字.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第7章-父亲的名字.md",
+      "SHA256": "60F40DEC6112D3162E248382BDF7A24622BA80EE356A705198C950CF5ECBDD7C",
+      "Bytes": 6783,
+      "Lines": 206,
+      "Han": 1809,
+      "NonWhitespace": 2143
+    },
+    {
+      "Name": "第6章-404病房的真相.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第6章-404病房的真相.md",
+      "SHA256": "8EA0358CA7EDE20390093D779D3C7F7414BEBA6714B3C6066DF24382D3D87609",
+      "Bytes": 7983,
+      "Lines": 241,
+      "Han": 2088,
+      "NonWhitespace": 2591
+    },
+    {
+      "Name": "第5章-闭眼之后.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第5章-闭眼之后.md",
+      "SHA256": "FF65D7B11602F1BC6520DBF1669F4A93BD5C8E205368EB379DD81928AC0A430D",
+      "Bytes": 7035,
+      "Lines": 204,
+      "Han": 1878,
+      "NonWhitespace": 2227
+    },
+    {
+      "Name": "第4章-门牌向左值班表说谎.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第4章-门牌向左值班表说谎.md",
+      "SHA256": "2BA84C9469419289AB9241552230954A70314BED68D66BF447CC9CC3E9CCCEB2",
+      "Bytes": 7307,
+      "Lines": 182,
+      "Han": 1991,
+      "NonWhitespace": 2357
+    },
+    {
+      "Name": "第1-3章-黄金三章.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\00-卷首+黄金三章\\第1-3章-黄金三章.md",
+      "SHA256": "9E1867751DC7FCC0796F4555D1CAA64D997D44F9016DE3F911205E9D59A660BF",
+      "Bytes": 23501,
+      "Lines": 678,
+      "Han": 6214,
+      "NonWhitespace": 7735
+    },
+    {
+      "Name": "第1-3章-归档说明.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\00-卷首+黄金三章\\第1-3章-归档说明.md",
+      "SHA256": "B98005AA9F284CBCE2221F64B8B1A447BF4F40D2334ECD2458677F3BCDC513F5",
+      "Bytes": 5531,
+      "Lines": 182,
+      "Han": 1222,
+      "NonWhitespace": 2199
+    },
+    {
+      "Name": "第9章-追踪末班公交.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第9章-追踪末班公交.md",
+      "SHA256": "CF55B37340D4DA032D79778F01039A3ADD9E6F608AA6DFAED55E0CE586ED7ED6",
+      "Bytes": 6479,
+      "Lines": 205,
+      "Han": 1691,
+      "NonWhitespace": 2139
+    },
+    {
+      "Name": "第12章-司机没有车票.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第12章-司机没有车票.md",
+      "SHA256": "27323569025C2042C41804579A6348E28898D9660C5BCCEE15C195F3CD6B6B02",
+      "Bytes": 2598,
+      "Lines": 118,
+      "Han": 572,
+      "NonWhitespace": 872
+    },
+    {
+      "Name": "第11章-公交规则.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第11章-公交规则.md",
+      "SHA256": "3545DC2713993DBECEC3CA6F256FDDC18BFB7084D8CA50711DB4548056CD7DC6",
+      "Bytes": 3078,
+      "Lines": 158,
+      "Han": 688,
+      "NonWhitespace": 1018
+    },
+    {
+      "Name": "第10章-多余乘客.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第10章-多余乘客.md",
+      "SHA256": "A26B0C450FB8EA2BB93C83ED383B0CD091846DE7F723718D266395C7E51C0E5F",
+      "Bytes": 4204,
+      "Lines": 188,
+      "Han": 980,
+      "NonWhitespace": 1406
+    }
+  ]
+}

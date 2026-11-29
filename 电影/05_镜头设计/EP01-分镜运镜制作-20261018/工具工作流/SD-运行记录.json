@@ -1,0 +1,32 @@
+{
+  "source": "G:\\创作\\凌晨三点\\电影\\05_镜头设计\\EP01-分镜运镜制作-20261018\\素材\\配送站-周砚抬眼追问.png",
+  "source_size": [
+    1672,
+    941
+  ],
+  "crop_xyxy": [
+    690,
+    100,
+    1202,
+    612
+  ],
+  "scale": 2,
+  "output_size": [
+    1024,
+    1024
+  ],
+  "upscaler": "ESRGAN_4x",
+  "tile": 128,
+  "overlap": 16,
+  "saved_options_restored": {
+    "ESRGAN_tile": 192.0,
+    "ESRGAN_tile_overlap": 8.0
+  },
+  "elapsed_seconds": 8.114,
+  "face_restoration": false,
+  "diffusion": false,
+  "quality_status": "visually_reviewed_pass_for_closeups",
+  "output": "G:\\创作\\凌晨三点\\电影\\05_镜头设计\\EP01-分镜运镜制作-20261018\\工具工作流\\处理输出\\周砚近景-SD-ESRGAN2x.png",
+  "html_info": "<p>Postprocess upscale by: 2.0, Postprocess upscaler: ESRGAN_4x</p>",
+  "quality_review": "Eye/nose outlines, hairstyle, clothes, and expression preserved. Sharper lines than Lanczos; do not substitute the crop for full scene."
+}

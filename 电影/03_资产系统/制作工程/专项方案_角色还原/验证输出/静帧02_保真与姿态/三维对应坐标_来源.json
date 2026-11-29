@@ -1,0 +1,18 @@
+{
+  "status": "GEOMETRY_CORRESPONDENCE_MAPS_RENDERED",
+  "source_camera": "PILOT02_CAM_30deg",
+  "target_camera": "PILOT02_CAM_42deg",
+  "mapping": "RGB encodes canonical-camera local X/Y normalized to UV and Z normalized from -3.8 to -2.6; Standard sRGB PNG16; alpha is geometry coverage. Decode sRGB before using UV.",
+  "canonical_frame_bounds": [
+    -0.15625,
+    0.15625,
+    -0.1875,
+    0.1875
+  ],
+  "size": [
+    640,
+    768
+  ],
+  "source_blend_modified": false,
+  "scope": "Camera reprojection over existing imperfect geometry; unseen surfaces and registration mismatch remain limitations."
+}

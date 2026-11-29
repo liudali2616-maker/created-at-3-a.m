@@ -1,0 +1,42 @@
+{
+  "file": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\02_资产\\角色\\周砚\\周砚_角色主资产_v008.blend",
+  "body": "GEO_ZhouYan_连续人体",
+  "continuous_body_vertices": 19158,
+  "identity_morphs": {
+    "chin/chin-width-decr.target.gz": 0.4,
+    "chin/chin-height-incr.target.gz": 0.12,
+    "head/head-fat-decr.target.gz": 0.25,
+    "head/head-invertedtriangular.target.gz": 0.15,
+    "nose/nose-scale-horiz-decr.target.gz": 0.18,
+    "eyes/l-eye-scale-incr.target.gz": 0.12,
+    "eyes/r-eye-scale-incr.target.gz": 0.12
+  },
+  "face_sculpt": {
+    "method": "one coordinate warp applied to every shape key; macro shape frozen into neutral basis",
+    "mouth_center": [
+      7.152022862833007e-10,
+      -0.13855619728565216,
+      1.4486676454544067
+    ],
+    "eye_aperture_scale_vertical": 1.72,
+    "eye_mesh_scale_vertical": 1.6
+  },
+  "hair_clumps": 39,
+  "rendered_views": [
+    "front",
+    "threequarter",
+    "side",
+    "body"
+  ],
+  "old_cutout_objects": 0,
+  "render_engine": "BLENDER_EEVEE",
+  "stage": "LOOKDEV_CANDIDATE",
+  "rig_bones": 930,
+  "packed_images": 9,
+  "pending": [
+    "render visual review",
+    "posed costume review",
+    "final likeness approval",
+    "GUI rig panel not verified"
+  ]
+}

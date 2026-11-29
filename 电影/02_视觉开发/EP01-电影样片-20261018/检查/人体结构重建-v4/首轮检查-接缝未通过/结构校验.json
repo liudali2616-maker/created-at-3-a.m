@@ -1,0 +1,40 @@
+{
+  "source_contract": "One coherent full drawing; all body parts share coordinates, scale and anatomy",
+  "file": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\动画工程\\周砚-整体原画连续绑定-v4-Blender54.blend",
+  "fps": 24,
+  "frames": 144,
+  "scale": 0.0039,
+  "bones": 12,
+  "body_layers": [
+    "ART_V4_head_neck_torso",
+    "ART_V4_continuous_arm.R",
+    "ART_V4_continuous_arm.L"
+  ],
+  "neck_lengthening_applied": false,
+  "separate_head_neck_cut": false,
+  "independent_upper_forearm_cut": false,
+  "source_audio_sha256": "b144f79982551c9c8f5841aa6d2e08a986f62cdd02c4bbf5158c2b53752636e0",
+  "voice_changed": false,
+  "unweighted": {
+    "ART_V4_head_neck_torso": 0,
+    "ART_V4_continuous_arm.R": 0,
+    "ART_V4_continuous_arm.L": 0,
+    "FACE_V4_REST": 0,
+    "FACE_V4_A": 0,
+    "FACE_V4_EI": 0,
+    "FACE_V4_O": 0,
+    "FACE_V4_U": 0,
+    "FACE_V4_MBP": 0
+  },
+  "notes": [
+    "Continuous head-neck-torso mesh; single-drawing continuous arm meshes; hidden shirt fill",
+    "Right hand and phone follow an independent stationary contact bone; forearm skin blends into it",
+    "Fixed medium camera for anatomy review; head turns are limited 2D adjustments, not a 3D turn",
+    "Character-aligned visemes remain draft; body quality requires visual review"
+  ],
+  "neck_length_ratio_range": [
+    0.9984266835400872,
+    1.0000161936784555
+  ],
+  "painted_phone_max_drift_pixels": 0.0
+}

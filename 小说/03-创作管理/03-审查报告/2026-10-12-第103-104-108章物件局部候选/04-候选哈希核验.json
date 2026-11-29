@@ -1,0 +1,123 @@
+{
+  "schema": "candidate-source-hash-audit-v1",
+  "createdAt": "2026-10-12T23:53:27.5808329+08:00",
+  "preWriteManifest": {
+    "path": "00-写前全项目SHA256清单.json",
+    "capturedAt": "2026-10-12T23:46:44.9577048+08:00",
+    "fileCount": 988,
+    "sha256": "5CCD4E67A6AB7EA3B0ACA262945FAD026785E009D8D16BC83234A44780E0B9BC"
+  },
+  "exactCandidateConstructionValidated": true,
+  "verifiedSourceBackupCount": 7,
+  "allSourceBackupsMatchWriteStart": true,
+  "sourceBackups": [
+    {
+      "sourcePath": "04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第103章-白先生的动摇.md",
+      "baselineSha256": "1C86E6C011436F28D60075D9DA1C1CD150154CB68BDC2B3F7AE90D31C38F7583",
+      "currentSourceSha256": "1C86E6C011436F28D60075D9DA1C1CD150154CB68BDC2B3F7AE90D31C38F7583",
+      "byteCopySha256": "1C86E6C011436F28D60075D9DA1C1CD150154CB68BDC2B3F7AE90D31C38F7583",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    },
+    {
+      "sourcePath": "04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第104章-12个守护者计划.md",
+      "baselineSha256": "2DB270CC7F54B86B2510F2F95FCB1612ACAB50EDCB3C237CF9B1E4BF76767127",
+      "currentSourceSha256": "2DB270CC7F54B86B2510F2F95FCB1612ACAB50EDCB3C237CF9B1E4BF76767127",
+      "byteCopySha256": "2DB270CC7F54B86B2510F2F95FCB1612ACAB50EDCB3C237CF9B1E4BF76767127",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    },
+    {
+      "sourcePath": "04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第108章-第7号父亲重新归位.md",
+      "baselineSha256": "DF5C556EBB3A60479B779A12E57E4007178AB6C92D9D318D6FFA66642C09363C",
+      "currentSourceSha256": "DF5C556EBB3A60479B779A12E57E4007178AB6C92D9D318D6FFA66642C09363C",
+      "byteCopySha256": "DF5C556EBB3A60479B779A12E57E4007178AB6C92D9D318D6FFA66642C09363C",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    },
+    {
+      "sourcePath": "03-创作管理\\03-审查报告\\2026-10-11-并行修复97-100局部候选\\12-第100章-完整候选-v3.md",
+      "baselineSha256": "39843141273FED174DB51310E32149541E210C036A3751D0F2CD4920430EB10B",
+      "currentSourceSha256": "39843141273FED174DB51310E32149541E210C036A3751D0F2CD4920430EB10B",
+      "byteCopySha256": "39843141273FED174DB51310E32149541E210C036A3751D0F2CD4920430EB10B",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    },
+    {
+      "sourcePath": "04-正文存稿\\第三卷-白先生的反击\\02-第一单-白先生的最后通牒\\第101章-真相房间的位置.md",
+      "baselineSha256": "F2600A7A1091D7CF728684F5DB818F7AB32733F770E09964D606F0AA920AC7D7",
+      "currentSourceSha256": "F2600A7A1091D7CF728684F5DB818F7AB32733F770E09964D606F0AA920AC7D7",
+      "byteCopySha256": "F2600A7A1091D7CF728684F5DB818F7AB32733F770E09964D606F0AA920AC7D7",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    },
+    {
+      "sourcePath": "03-创作管理\\05-正史设定与连续性基准.md",
+      "baselineSha256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1",
+      "currentSourceSha256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1",
+      "byteCopySha256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    },
+    {
+      "sourcePath": "03-创作管理\\02-创作记忆台账.md",
+      "baselineSha256": "C6EC6D8C1FB1EA3593CA0EDAD7BA22B4D6C60CEDEEB938C59C2B809B880FB277",
+      "currentSourceSha256": "C6EC6D8C1FB1EA3593CA0EDAD7BA22B4D6C60CEDEEB938C59C2B809B880FB277",
+      "byteCopySha256": "C6EC6D8C1FB1EA3593CA0EDAD7BA22B4D6C60CEDEEB938C59C2B809B880FB277",
+      "sourceUnchanged": true,
+      "backupMatches": true
+    }
+  ],
+  "candidates": [
+    {
+      "chapter": "103",
+      "path": "01-完整局部候选\\第103章-白先生的动摇-完整候选-v1.md",
+      "matchesOnlyDeclaredEdits": true,
+      "sourceLines": 76,
+      "candidateLines": 76,
+      "candidateSha256": "BB4652F94CE29A4D9ED448B27C34F7DDB4C7CE73E1618DDA33F2D29600029CDA"
+    },
+    {
+      "chapter": "104",
+      "path": "01-完整局部候选\\第104章-12个守护者计划-完整候选-v1.md",
+      "matchesOnlyDeclaredEdits": true,
+      "sourceLines": 40,
+      "candidateLines": 40,
+      "candidateSha256": "DC180A93A2D455F2F4D559BA20ABE9EDC8C0117BFBF575AF68273F5B994AE5F4"
+    },
+    {
+      "chapter": "108",
+      "path": "01-完整局部候选\\第108章-第7号父亲重新归位-完整候选-v1.md",
+      "matchesOnlyDeclaredEdits": true,
+      "sourceLines": 144,
+      "candidateLines": 144,
+      "candidateSha256": "C36367DEE30078B93D15E66FB3E1405194317CB0FC3F94BC92E185440F8D2AFE"
+    }
+  ],
+  "diffs": [
+    {
+      "path": "02-逐章Diff\\第103章.diff",
+      "bytes": 3628,
+      "sha256": "045BDCD81087D4DFB362A042F75E070B3EBED0CCBE6B2DEFB1C47900D0BC5F46",
+      "hunks": 2,
+      "addedParagraphs": 3,
+      "removedParagraphs": 3
+    },
+    {
+      "path": "02-逐章Diff\\第104章.diff",
+      "bytes": 3150,
+      "sha256": "B9FB2A715A498141C79D6B6AE15B9C8139CDB9E68982A0E82AE31B5F419A763C",
+      "hunks": 2,
+      "addedParagraphs": 2,
+      "removedParagraphs": 2
+    },
+    {
+      "path": "02-逐章Diff\\第108章.diff",
+      "bytes": 1650,
+      "sha256": "1FB358E18D46C2052E6CCB46F888E0500916559D1585A22AC65C4D341E0871F4",
+      "hunks": 1,
+      "addedParagraphs": 1,
+      "removedParagraphs": 1
+    }
+  ]
+}

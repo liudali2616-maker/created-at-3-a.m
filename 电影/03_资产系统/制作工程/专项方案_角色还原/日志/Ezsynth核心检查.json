@@ -1,0 +1,24 @@
+{
+  "repo": "E:\\AI_Train\\Ezsynth",
+  "source": "https://github.com/Trentonom0r3/Ezsynth",
+  "commit": "b198f2d7051eee542c4efc51c2d43dc442630bbf",
+  "license": "AGPL-3.0",
+  "dll_sha256": "e3cfad210d445fcbfa6c7dcd2f9bdaaf36d550746c108c79a94d2d1ecce41369",
+  "published_hash_match": true,
+  "python": "C:\\Users\\29207\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "sd_environment_modified": false,
+  "full_ezsynth_sequence_test": "NOT_RUN",
+  "raft_inference": "NOT_RUN",
+  "art_quality": "NOT_TESTED",
+  "backend_note": "Pinned source _eb.py hardcodes AUTO; instance constant is mapped to CPU for this isolated smoke test. Vendor source unchanged.",
+  "core_smoke": "PASS",
+  "backend": "CPU",
+  "resolution": [
+    128,
+    128
+  ],
+  "identity_guide_mae": 43.47239303588867,
+  "elapsed_seconds": 0.17,
+  "interpretation": "DLL loads and returns a valid image for synthetic identical guides only. No motion, face, lip or temporal quality claim."
+}

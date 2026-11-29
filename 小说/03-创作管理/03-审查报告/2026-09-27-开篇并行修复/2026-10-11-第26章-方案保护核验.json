@@ -1,0 +1,65 @@
+{
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "root": "C:/Users/29207/Documents/Codex/2026-10-12/w/outputs/凌晨三点/小说",
+  "scope": "第26章场景方案；未执行正文、分章或台账修改",
+  "beforeFileCount": 533,
+  "verifiedUnchangedFileCount": 533,
+  "changedExistingFiles": [],
+  "missingExistingFiles": [],
+  "addedFiles": [
+    {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-11-第26章-敲门承接与诱烧识破方案-v1.md",
+      "bytes": 8504,
+      "sha256": "0B76DD2035A8329618C6C5F02CE9E82344C528FDC000370C1089E5CABD10311D"
+    }
+  ],
+  "protectedAnchors": [
+    {
+      "path": "02-大纲体系/02-首卷大纲.md",
+      "bytes": 28831,
+      "sha256": "99E7967FCBB286689A3A02A1EFD6685556D7C15F47861EB9D51863EB640477FC"
+    },
+    {
+      "path": "03-创作管理/01-伏笔台账.md",
+      "bytes": 57910,
+      "sha256": "40BCC286DB3AC04DAE9BAE233EF04AB3AE07161574999B0A716E743D879174AB"
+    },
+    {
+      "path": "03-创作管理/02-创作记忆台账.md",
+      "bytes": 155386,
+      "sha256": "6B57FE10F3395EE906EA803CAF5BF82874D0518244A4DFB99A13CC826B2A7367"
+    },
+    {
+      "path": "03-创作管理/04-时间线真源.md",
+      "bytes": 32169,
+      "sha256": "30684D3F4A62E2F308D40E436C6AEDEAAE7B60B052333D575615E7DFD0046E73"
+    },
+    {
+      "path": "03-创作管理/05-正史设定与连续性基准.md",
+      "bytes": 50291,
+      "sha256": "0607AE81C751677CDCE82A216E0F104FC58DACA7E9D798BA19E9F28A8D2316B6"
+    },
+    {
+      "path": "03-创作管理/06-人物关系台账.md",
+      "bytes": 29867,
+      "sha256": "2CFA4CCC0310741BC634E397A2EAA0F7B38960B1B74182067EA2F8850EC07FEE"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第24章-名字的代价.md",
+      "bytes": 4424,
+      "sha256": "7CF88D65CBE73F155D03CC418393C41D234253946DDF4B235E414ABC53D08857"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第25章-名字的代价（后部分）.md",
+      "bytes": 2378,
+      "sha256": "708F25870DBECF33AA9EDCD5C5E9EB795E7A635290E440AFCF198E9FE5F6B6C2"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第26章-名字的代价（收尾）.md",
+      "bytes": 5927,
+      "sha256": "B1D40C80099B82A843C5E0FA845AA8C5C5DD86D409F1265F9DF345B72B0C12C4"
+    }
+  ],
+  "conclusion": "533个既有文件全部保持字节与SHA-256一致；只新增场景方案及本保护记录。"
+}

@@ -1,0 +1,89 @@
+{
+  "/sdapi/v1/options": {
+    "ok": true,
+    "data": {
+      "sd_model_checkpoint": "meinamix_meinaV8.safetensors [30953ab0de]",
+      "CLIP_stop_at_last_layers": 2.0,
+      "disabled_extensions": [
+        "a1111-sd-webui-tagcomplete",
+        "multidiffusion-upscaler-for-automatic1111",
+        "sd-infinity-grid-generator-script",
+        "sd-webui-additional-networks",
+        "sd-webui-agent-scheduler",
+        "SD-WebUI-BatchCheckpointPrompt",
+        "sd-webui-chatgpt",
+        "sd-webui-inpaint-anything",
+        "sd-webui-model-converter",
+        "sd-webui-segment-anything",
+        "sd-webui-txt-img-to-3d-model",
+        "Stable-Diffusion-Webui-Civitai-Helper",
+        "stable-diffusion-webui-images-browser",
+        "stable-diffusion-webui-localization-zh_CN",
+        "stable-diffusion-webui-localization-zh_Hans",
+        "stable-diffusion-webui-wd14-tagger",
+        "TemporalKit"
+      ]
+    }
+  },
+  "/controlnet/model_list": {
+    "ok": true,
+    "data": {
+      "model_list": [
+        "control_canny-fp16 [e3fe7712]",
+        "control_depth-fp16 [400750f6]",
+        "control_hed-fp16 [13fee50b]",
+        "control_mlsd-fp16 [e3705cfa]",
+        "control_normal-fp16 [63f96f7c]",
+        "control_scribble-fp16 [c508311e]",
+        "control_seg-fp16 [b9c1cc12]",
+        "t2iadapter_openpose-fp16 [4286314e]",
+        "t2iadapter_style-fp16 [0e2e8330]"
+      ]
+    }
+  },
+  "/controlnet/module_list": {
+    "ok": true,
+    "data": {
+      "reference_modules": [
+        "reference_only",
+        "reference_adain+attn",
+        "reference_adain"
+      ],
+      "depth_modules": [
+        "depth",
+        "depth_zoe",
+        "depth_leres++",
+        "depth_leres",
+        "depth_hand_refiner",
+        "depth_anything_v2",
+        "depth_anything"
+      ],
+      "ip_adapter_modules": [
+        "ip-adapter-auto",
+        "ip-adapter_clip_sd15",
+        "ip-adapter_pulid",
+        "ip-adapter_face_id_plus",
+        "ip-adapter_face_id",
+        "ip-adapter_clip_sdxl_plus_vith",
+        "ip-adapter_clip_sdxl"
+      ]
+    }
+  },
+  "/sdapi/v1/progress": {
+    "ok": true,
+    "data": {
+      "progress": 0.0,
+      "state": {
+        "skipped": false,
+        "interrupted": false,
+        "stopping_generation": false,
+        "job": "",
+        "job_count": 0,
+        "job_timestamp": "0",
+        "job_no": 0,
+        "sampling_step": 0,
+        "sampling_steps": 0
+      }
+    }
+  }
+}

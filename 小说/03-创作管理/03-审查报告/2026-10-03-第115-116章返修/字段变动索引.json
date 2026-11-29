@@ -1,0 +1,2735 @@
+{
+  "date": "2026-10-03",
+  "status": "115—116返修提交，待独立复审；自检不等于独立通过",
+  "line_basis": "UTF-8按行划分，一基非空闭区间；空侧以null和insert_after_line表达",
+  "changed_file_count": 7,
+  "change_group_count": 142,
+  "changes": [
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第115章-白先生交班第1步-开启.md",
+      "before_bytes": 10194,
+      "after_bytes": 7117,
+      "before_sha256": "4787C4E5EC2AB29603AF73AEA88A3AA540B8EA0B90CFA646AF691CD96BBDAD06",
+      "after_sha256": "B407F81F07203974607AF03B3D8A13677D9197C8DDC1064A870D2C896BA63371",
+      "groups": [
+        {
+          "operation": "replace",
+          "before_line_start": 1,
+          "before_line_end": 1,
+          "insert_after_line": null,
+          "after_line_start": 1,
+          "after_line_end": 1,
+          "before_text": [
+            "# 第 115 章 白先生交班第 1 步——把\"开启\"交给你\n"
+          ],
+          "after_text": [
+            "# 第 115 章 开启检阅口\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 5,
+          "before_line_end": 9,
+          "insert_after_line": null,
+          "after_line_start": 5,
+          "after_line_end": 6,
+          "before_text": [
+            "2026 年 8 月 31 日。\n",
+            "\n",
+            "下午 17:30。\n",
+            "\n",
+            "白走廊核心——金色走廊——入口处——白先生办公室。\n"
+          ],
+          "after_text": [
+            "2026 年 8 月 31 日，下午 17:30。\n",
+            "白走廊核心·白先生办公室。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 13,
+          "before_line_end": 13,
+          "insert_after_line": null,
+          "after_line_start": 10,
+          "after_line_end": 10,
+          "before_text": [
+            "下午五点半。\n"
+          ],
+          "after_text": [
+            "钥匙放到了周砚面前，交班单上的结果栏也已经写了半行。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 15,
+          "before_line_end": 15,
+          "insert_after_line": null,
+          "after_line_start": 12,
+          "after_line_end": 12,
+          "before_text": [
+            "周砚在金色走廊里见完 5 个符号守护者——他拿到 5 个标记。\n"
+          ],
+          "after_text": [
+            "“第一步完成。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 17,
+          "before_line_end": 17,
+          "insert_after_line": null,
+          "after_line_start": 14,
+          "after_line_end": 14,
+          "before_text": [
+            "他站在金色走廊入口——他在等白先生。\n"
+          ],
+          "after_text": [
+            "白先生的笔还没离纸。周砚把那把短黄铜钥匙留在桌上，目光从字移到墙边的铁柜。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 19,
+          "before_line_end": 19,
+          "insert_after_line": null,
+          "after_line_start": 16,
+          "after_line_end": 16,
+          "before_text": [
+            "白先生从金色走廊的深处走出来——白先生的白衬衫比早上更皱——白先生的白雾脸比早上更淡——\n"
+          ],
+          "after_text": [
+            "“我连它开哪里都不知道。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 21,
+          "before_line_end": 21,
+          "insert_after_line": null,
+          "after_line_start": 18,
+          "after_line_end": 18,
+          "before_text": [
+            "白先生走路比早上慢。\n"
+          ],
+          "after_text": [
+            "白先生停笔，将“完成”圈起来，在旁边补了“待核”。纸没有抽走，周砚能看见被提前写下的那几个字。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 23,
+          "before_line_end": 23,
+          "insert_after_line": null,
+          "after_line_start": 20,
+          "after_line_end": 20,
+          "before_text": [
+            "白先生走到周砚面前——白先生停住。\n"
+          ],
+          "after_text": [
+            "办公室比走廊窄。靠墙的柜子有几扇大门，左上角却只留了一道细长口，口下装着能滑出的检阅抽屉。白先生走过去，指给他看锁孔，又把一张薄纸压在柜边。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 25,
+          "before_line_end": 25,
+          "insert_after_line": null,
+          "after_line_start": 22,
+          "after_line_end": 22,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "“今天先取当次值守页，核日期、页号和取还。别的柜门不开。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 27,
+          "before_line_end": 27,
+          "insert_after_line": null,
+          "after_line_start": 24,
+          "after_line_end": 24,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "纸上列着这一项，没有十二处的名字，也没有让他开启全城规则的话。周砚看了一遍，问：“取出来的是什么？”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 29,
+          "before_line_end": 29,
+          "insert_after_line": null,
+          "after_line_start": 26,
+          "after_line_end": 26,
+          "before_text": [
+            "\"周砚——你见完 12 个守护者。\"\n"
+          ],
+          "after_text": [
+            "“我的操作记录复写联。原页在桌上这册里。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 31,
+          "before_line_end": 31,
+          "insert_after_line": null,
+          "after_line_start": 28,
+          "after_line_end": 28,
+          "before_text": [
+            "周砚说：\"是。\"\n"
+          ],
+          "after_text": [
+            "白先生拍了拍一本薄册，没有打开。他将钥匙拿起，钥匙柄上没有“开”或“半”的字，只用线拴着一张写有“检阅口”的纸签。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 33,
+          "before_line_end": 33,
+          "insert_after_line": null,
+          "after_line_start": 30,
+          "after_line_end": 30,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "“只通这个抽屉。借你做这次，我在旁边；做完还我。你要停，就停，柜子仍归我管。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 35,
+          "before_line_end": 35,
+          "insert_after_line": null,
+          "after_line_start": 32,
+          "after_line_end": 32,
+          "before_text": [
+            "\"你成为第 13 号守护者——接替我——守护平台。\"\n"
+          ],
+          "after_text": [
+            "周砚在薄纸边写下自己愿意做的这一项，拿起钥匙。包侧的五只标记袋没有打开。他走到柜前，先记了抽屉的位置和纸签，再将钥匙送进锁孔。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 37,
+          "before_line_end": 37,
+          "insert_after_line": null,
+          "after_line_start": 34,
+          "after_line_end": 34,
+          "before_text": [
+            "周砚说：\"是。\"\n"
+          ],
+          "after_text": [
+            "转动时有些涩。白先生伸手示意他把钥匙稍往外退，周砚照做，锁舌才松开。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 39,
+          "before_line_end": 39,
+          "insert_after_line": null,
+          "after_line_start": 36,
+          "after_line_end": 36,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "抽屉出来一掌宽，一张纸露出上缘。柜口的旧签写着“当日操作页”。周砚将纸拉到能看全日期的位置，停了下来。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 41,
+          "before_line_end": 41,
+          "insert_after_line": null,
+          "after_line_start": 38,
+          "after_line_end": 38,
+          "before_text": [
+            "白先生没说话——白先生看周砚——白先生的白雾脸慢慢散开——\n"
+          ],
+          "after_text": [
+            "页眉是八月三十日。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 43,
+          "before_line_end": 43,
+          "insert_after_line": null,
+          "after_line_start": 40,
+          "after_line_end": 40,
+          "before_text": [
+            "白雾散去——\n"
+          ],
+          "after_text": [
+            "“这不是今天的。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 45,
+          "before_line_end": 45,
+          "insert_after_line": null,
+          "after_line_start": 42,
+          "after_line_end": 42,
+          "before_text": [
+            "白先生的脸不是周守一的脸——\n"
+          ],
+          "after_text": [
+            "白先生俯身看纸：“我早上放进去的。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 47,
+          "before_line_end": 47,
+          "insert_after_line": null,
+          "after_line_start": 44,
+          "after_line_end": 44,
+          "before_text": [
+            "白先生的脸是空白——\n"
+          ],
+          "after_text": [
+            "“你放进去的时间，和这页是哪天的，是两件事。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 49,
+          "before_line_end": 49,
+          "insert_after_line": null,
+          "after_line_start": 46,
+          "after_line_end": 46,
+          "before_text": [
+            "白先生的脸是 1 块白板——什么都没画。\n"
+          ],
+          "after_text": [
+            "周砚没有把它往外扯。纸的下角折在滑轨后，抽屉再拉一点便碰到止挡。白先生让他越过卡子，把里面的小匣一并拖出来。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 51,
+          "before_line_end": 51,
+          "insert_after_line": null,
+          "after_line_start": 48,
+          "after_line_end": 48,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "周砚松开拉手。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 53,
+          "before_line_end": 53,
+          "insert_after_line": null,
+          "after_line_start": 50,
+          "after_line_end": 50,
+          "before_text": [
+            "\"周砚——你接替我——要接替的不只是'守护'。\"\n"
+          ],
+          "after_text": [
+            "“清单只写取当次页。小匣后面还有什么？”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 55,
+          "before_line_end": 55,
+          "insert_after_line": null,
+          "after_line_start": 52,
+          "after_line_end": 52,
+          "before_text": [
+            "周砚说：\"还要接替什么？\"\n"
+          ],
+          "after_text": [
+            "白先生没有立刻答。他的手停在卡子旁，随后收回去。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 57,
+          "before_line_end": 57,
+          "insert_after_line": null,
+          "after_line_start": 54,
+          "after_line_end": 54,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "“那先停在这里。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 59,
+          "before_line_end": 59,
+          "insert_after_line": null,
+          "after_line_start": 56,
+          "after_line_end": 56,
+          "before_text": [
+            "\"接替'开启'。\"\n"
+          ],
+          "after_text": [
+            "钥匙还留在锁孔，周砚侧身让开位置。白先生捏住纸角，将折回去的下半页一点点展开；纸上多出一个淡蓝的“副”字。页脚写着检阅口已关合，钥匙留值守人，末尾是周守一的签名。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 61,
+          "before_line_end": 61,
+          "insert_after_line": null,
+          "after_line_start": 58,
+          "after_line_end": 58,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "白先生认过笔迹：“是我昨晚留的备用联。今天没换掉。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 63,
+          "before_line_end": 63,
+          "insert_after_line": null,
+          "after_line_start": 60,
+          "after_line_end": 60,
+          "before_text": [
+            "周砚说：\"开启？\"\n"
+          ],
+          "after_text": [
+            "周砚把柜签与纸页放到一起。签上只说“当日”，连日期都没有；如果他照着那两个字往交班单上填，昨晚的关闭记录就会被他当作今天完成的操作。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 65,
+          "before_line_end": 65,
+          "insert_after_line": null,
+          "after_line_start": 62,
+          "after_line_end": 62,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "“这一项没有核完。”他说。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 67,
+          "before_line_end": 67,
+          "insert_after_line": null,
+          "after_line_start": 64,
+          "after_line_end": 64,
+          "before_text": [
+            "\"是。平台的'开启'——就是'让规则生效'。\"\n"
+          ],
+          "after_text": [
+            "白先生看向桌上的结果栏。“会开这个口，至少算你会了。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 69,
+          "before_line_end": 69,
+          "insert_after_line": null,
+          "after_line_start": 66,
+          "after_line_end": 66,
+          "before_text": [
+            "\"平台有 12 条核心规则——这 12 条规则从 1937 年到现在——一直在生效——\"\n"
+          ],
+          "after_text": [
+            "“我原来送东西，到了门口也不能算送完。你让我来核页，我得知道拿的是哪一页。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 71,
+          "before_line_end": 71,
+          "insert_after_line": null,
+          "after_line_start": 68,
+          "after_line_end": 68,
+          "before_text": [
+            "\"我守护平台 30 年——我每天做的一件事——就是'让这 12 条规则一直生效'。\"\n"
+          ],
+          "after_text": [
+            "白先生的肩膀绷了一下。周砚仍站在抽屉边，没去接那张写着待核的纸。他不想为了让白先生轻松一点，把一个已经露出来的错误压回柜里。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 73,
+          "before_line_end": 73,
+          "insert_after_line": null,
+          "after_line_start": 70,
+          "after_line_end": 70,
+          "before_text": [
+            "\"如果我退休——这 12 条规则——没人'开启'——\"\n"
+          ],
+          "after_text": [
+            "片刻后，白先生走回书桌，把薄册翻到当日页。原页在装订线内，后面夹着一张复写联。他先将复写联取出来，又把原页转向周砚。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 75,
+          "before_line_end": 75,
+          "insert_after_line": null,
+          "after_line_start": 72,
+          "after_line_end": 72,
+          "before_text": [
+            "\"12 条规则会失效——平台会崩。\"\n"
+          ],
+          "after_text": [
+            "两张都标着八月三十一日，页号二十四。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 77,
+          "before_line_end": 77,
+          "insert_after_line": null,
+          "after_line_start": 74,
+          "after_line_end": 74,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "“只看这页。”白先生说，“上面是我自己做过和还没做的操作。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 79,
+          "before_line_end": 79,
+          "insert_after_line": null,
+          "after_line_start": 76,
+          "after_line_end": 76,
+          "before_text": [
+            "周砚知道——\n"
+          ],
+          "after_text": [
+            "周砚从页头读到末尾。早前的柜内整理只有白先生的记录，他没有在场；带教一项仍空着，夜间操作也没有填成已做。周砚将原页与复写联的页号、文字逐行对照，没越过白先生指给他的那一页。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 81,
+          "before_line_end": 81,
+          "insert_after_line": null,
+          "after_line_start": 78,
+          "after_line_end": 78,
+          "before_text": [
+            "——**白先生守护平台 30 年做的事——就是每天\"让 12 条核心规则生效\"。**——\n"
+          ],
+          "after_text": [
+            "“原页留你这里。这一联放进检阅口，对吗？”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 83,
+          "before_line_end": 83,
+          "insert_after_line": null,
+          "after_line_start": 80,
+          "after_line_end": 80,
+          "before_text": [
+            "——**白先生退休——12 条规则失效——平台崩。**——\n"
+          ],
+          "after_text": [
+            "“对。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 85,
+          "before_line_end": 85,
+          "insert_after_line": null,
+          "after_line_start": 82,
+          "after_line_end": 82,
+          "before_text": [
+            "——**白先生不能马上退——白先生要把\"开启\"交给周砚——周砚会\"开启\"——平台才能正常运转。**——\n"
+          ],
+          "after_text": [
+            "“我核的是两页对应，早上的事仍是你的记载。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 87,
+          "before_line_end": 87,
+          "insert_after_line": null,
+          "after_line_start": 84,
+          "after_line_end": 84,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "白先生点头，将这句话记在带教单旁边。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 89,
+          "before_line_end": 89,
+          "insert_after_line": null,
+          "after_line_start": 86,
+          "after_line_end": 86,
+          "before_text": [
+            "周砚说：\"白先生——'开启'怎么交？\"\n"
+          ],
+          "after_text": [
+            "周砚把昨天的备用联交回去，没有代替它签今天的日期。白先生把旧联夹进薄册后袋，又取下柜口那张笼统的“当日”签，压在本次记录下，补了发现错页的日期。他另写一张“检阅口”，放进原来的签框。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 91,
+          "before_line_end": 91,
+          "insert_after_line": null,
+          "after_line_start": 88,
+          "after_line_end": 88,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "“以后不能靠这张签认是哪天。”周砚说。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 93,
+          "before_line_end": 93,
+          "insert_after_line": null,
+          "after_line_start": 90,
+          "after_line_end": 90,
+          "before_text": [
+            "\"'开启'——是用钥匙雕像的'开'。\"\n"
+          ],
+          "after_text": [
+            "“先看页头。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 95,
+          "before_line_end": 95,
+          "insert_after_line": null,
+          "after_line_start": 92,
+          "after_line_end": 92,
+          "before_text": [
+            "白先生从口袋里拿出一个旧盒子——旧盒子是木头的——木头上刻着\"1937\"。\n"
+          ],
+          "after_text": [
+            "白先生将二十四号复写联按正方向送回窄抽屉，合到止挡内侧。周砚看清他的放页动作，再握住尚未拔出的钥匙，关合、落锁。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 97,
+          "before_line_end": 97,
+          "insert_after_line": null,
+          "after_line_start": 94,
+          "after_line_end": 94,
+          "before_text": [
+            "白先生打开旧盒子——旧盒子里——有 12 把钥匙——12 把钥匙大小一样——钥匙头上刻着 1 到 12——\n"
+          ],
+          "after_text": [
+            "锁舌响过，他没有马上写成功。他重新开启检阅口，只拉到刚才获准的位置，取出那张联。日期、页号和末尾空着的带教栏都还在，没有被旧联替换。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 99,
+          "before_line_end": 99,
+          "insert_after_line": null,
+          "after_line_start": 96,
+          "after_line_end": 96,
+          "before_text": [
+            "12 把钥匙——对应 12 条核心规则。\n"
+          ],
+          "after_text": [
+            "这一次，预期与手里的纸对上了。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 101,
+          "before_line_end": 101,
+          "insert_after_line": null,
+          "after_line_start": 98,
+          "after_line_end": 98,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "周砚把联放回去，关合抽屉，轻拉确认锁住，再拔出钥匙。指腹被钥匙柄的边缘压出了一道浅痕。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 103,
+          "before_line_end": 103,
+          "insert_after_line": null,
+          "after_line_start": 100,
+          "after_line_end": 100,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "他将它放进白先生掌心。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 105,
+          "before_line_end": 105,
+          "insert_after_line": null,
+          "after_line_start": 102,
+          "after_line_end": 102,
+          "before_text": [
+            "\"周砚——你手里有钥匙雕像。\"\n"
+          ],
+          "after_text": [
+            "桌上的带教单终于有了结果：本次检阅口取验完成，取还二十四号复写联，错置的昨日备用联由原值守人收存。白先生在自己负责的那一栏落名。周砚读过取还和错页处理两行，在操作人旁签了名，只确认自己实际做过的动作。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 107,
+          "before_line_end": 107,
+          "insert_after_line": null,
+          "after_line_start": 104,
+          "after_line_end": 104,
+          "before_text": [
+            "周砚拿出钥匙雕像——钥匙雕像上的\"开\"字在发光。\n"
+          ],
+          "after_text": [
+            "白先生看着两行签名，没有再写“交班完成”。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 109,
+          "before_line_end": 109,
+          "insert_after_line": null,
+          "after_line_start": 106,
+          "after_line_end": 106,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "墙钟过了六点十分。周砚坐下，才发觉背后出了一层汗。柜子离桌不过几步，他却一直提防自己为了赶快做完，顺着白先生的话把没看清的东西也接下来。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 111,
+          "before_line_end": 111,
+          "insert_after_line": null,
+          "after_line_start": 108,
+          "after_line_end": 108,
+          "before_text": [
+            "\"钥匙雕像的'开'——能开这 12 条核心规则。\"\n"
+          ],
+          "after_text": [
+            "白先生倒了半杯水，放在他手边。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 113,
+          "before_line_end": 113,
+          "insert_after_line": null,
+          "after_line_start": 110,
+          "after_line_end": 110,
+          "before_text": [
+            "\"以前——是我用钥匙雕像每天开 12 条规则——\"\n"
+          ],
+          "after_text": [
+            "“以前只有我看这柜子。”他说，“签放错了，也还是我去拿。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 115,
+          "before_line_end": 115,
+          "insert_after_line": null,
+          "after_line_start": 112,
+          "after_line_end": 112,
+          "before_text": [
+            "\"现在——我把钥匙雕像的'开'——分一半给你。\"\n"
+          ],
+          "after_text": [
+            "周砚没有顺着这句话替他算三十年的功劳。他喝了口水，杯沿有一道磨得很光的缺口，白先生的手还搭在桌角。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 117,
+          "before_line_end": 117,
+          "insert_after_line": null,
+          "after_line_start": 114,
+          "after_line_end": 114,
+          "before_text": [
+            "\"你每天用'开'——开这 12 条规则——12 条规则就不会失效。\"\n"
+          ],
+          "after_text": [
+            "“今天有人发现，你还是得把错页找出来。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 119,
+          "before_line_end": 119,
+          "insert_after_line": null,
+          "after_line_start": 116,
+          "after_line_end": 116,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "“你会一直查这么细？”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 121,
+          "before_line_end": 121,
+          "insert_after_line": null,
+          "after_line_start": 118,
+          "after_line_end": 118,
+          "before_text": [
+            "然后白先生从口袋里又拿出一个东西——\n"
+          ],
+          "after_text": [
+            "“我不查，你把钥匙给了我，错的是谁？”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 123,
+          "before_line_end": 123,
+          "insert_after_line": null,
+          "after_line_start": 120,
+          "after_line_end": 120,
+          "before_text": [
+            "东西是一把新钥匙——新钥匙和钥匙雕像不一样——新钥匙更小——新钥匙头上刻着\"半\"。\n"
+          ],
+          "after_text": [
+            "白先生将黄铜钥匙收进自己抽屉，关上，没把它重新推回来。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 125,
+          "before_line_end": 125,
+          "insert_after_line": null,
+          "after_line_start": 122,
+          "after_line_end": 122,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "“先算我没交清。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 127,
+          "before_line_end": 127,
+          "insert_after_line": null,
+          "after_line_start": 124,
+          "after_line_end": 124,
+          "before_text": [
+            "\"这是'半开'钥匙——给你。\"\n"
+          ],
+          "after_text": [
+            "这句话落下，周砚才把自己的临时参与复写联拿出来。范围没有添成独任，期限也没被改。他将它与带教单分开放好；刚才会开的一只检阅口，没让他接下未列出来的值守。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 129,
+          "before_line_end": 129,
+          "insert_after_line": null,
+          "after_line_start": 126,
+          "after_line_end": 126,
+          "before_text": [
+            "\"你每天——用'半开'钥匙——开 12 条规则——平台就不会崩。\"\n"
+          ],
+          "after_text": [
+            "手机亮了一下。父亲发来一句“留了饭”。周砚回了“晚一点”，把手机扣到桌边。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 131,
+          "before_line_end": 131,
+          "insert_after_line": null,
+          "after_line_start": 128,
+          "after_line_end": 128,
+          "before_text": [
+            "\"你用'半开'钥匙——你就能接替我。\"\n"
+          ],
+          "after_text": [
+            "白先生收好昨日备用联，抚平它被滑轨压住的折角。他没有离开办公室，转身从书架拿下一册封面磨旧的操作日志。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 133,
+          "before_line_end": 133,
+          "insert_after_line": null,
+          "after_line_start": 130,
+          "after_line_end": 130,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "“七点看一小段记录。”他说，“先看我能交给你核的几页。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 135,
+          "before_line_end": 135,
+          "insert_after_line": null,
+          "after_line_start": 132,
+          "after_line_end": 132,
+          "before_text": [
+            "周砚接过\"半开\"钥匙。\n"
+          ],
+          "after_text": [
+            "周砚看着册页间厚薄不一的纸条。柜签刚刚错过一次，他没有因为这本书更旧，就把里面的字都当成已经核实的事。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 137,
+          "before_line_end": 137,
+          "insert_after_line": null,
+          "after_line_start": 134,
+          "after_line_end": 134,
+          "before_text": [
+            "周砚知道——\n"
+          ],
+          "after_text": [
+            "“原文和你后来写的摘录，分开摆。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 139,
+          "before_line_end": 139,
+          "insert_after_line": null,
+          "after_line_start": 136,
+          "after_line_end": 136,
+          "before_text": [
+            "——**\"半开\"钥匙——给周砚。**——\n"
+          ],
+          "after_text": [
+            "白先生把日志放在桌中央，又拿来一只空纸夹。钥匙留在他刚关上的抽屉里，铁柜没有再开启。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 141,
+          "before_line_end": 403,
+          "insert_after_line": null,
+          "after_line_start": 138,
+          "after_line_end": 138,
+          "before_text": [
+            "——**周砚每天用\"半开\"钥匙开 12 条规则——平台不会崩。**——\n",
+            "\n",
+            "——**白先生交班第 1 步——把\"开启\"交给周砚。**——\n",
+            "\n",
+            "---\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"周砚——你今天——开 12 条规则。\"\n",
+            "\n",
+            "\"你开——我看着——你开对——你就能接替。\"\n",
+            "\n",
+            "\"你开错——我会教——你再来——\"\n",
+            "\n",
+            "\"但——只到今晚 03:00。\"\n",
+            "\n",
+            "\"今晚 03:00——你必须能开 12 条规则。\"\n",
+            "\n",
+            "\"今晚 03:00——你开不了——白先生交班就失败——平台还是我守。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚点头。\n",
+            "\n",
+            "周砚说：\"白先生——我开。\"\n",
+            "\n",
+            "白先生说：\"开第 1 条。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "白先生打开旧盒子——旧盒子里第 1 把钥匙——钥匙头上刻着\"1\"。\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"第 1 条规则——'城市记得所有人'。\"\n",
+            "\n",
+            "\"这条规则从 1937 年生效——城市里的人——城市都记得。\"\n",
+            "\n",
+            "\"你开——城市继续记得所有人。\"\n",
+            "\n",
+            "\"你不开——城市会忘——城市里的人——会'被城市收记忆'。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚用\"半开\"钥匙——插进第 1 把钥匙的钥匙孔——\n",
+            "\n",
+            "\"半开\"钥匙一转——\n",
+            "\n",
+            "第 1 条规则生效——\n",
+            "\n",
+            "城市抖了一下——城市继续记得所有人。\n",
+            "\n",
+            "白先生说：\"对——开对。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "白先生说：\"开第 2 条。\"\n",
+            "\n",
+            "白先生拿出第 2 把钥匙——钥匙头上刻着\"2\"。\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"第 2 条规则——'夜行人能在夜间层行走'。\"\n",
+            "\n",
+            "\"这条规则从 1937 年生效——夜行人能在夜间层行走——能配送——能见夜间层的人。\"\n",
+            "\n",
+            "\"你开——夜行人继续能行走。\"\n",
+            "\n",
+            "\"你不开——夜行人会'被夜间层吞'——夜行人会在夜间层消失。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚用\"半开\"钥匙——插进第 2 把钥匙的钥匙孔——\n",
+            "\n",
+            "\"半开\"钥匙一转——\n",
+            "\n",
+            "第 2 条规则生效——\n",
+            "\n",
+            "夜间层抖了一下——夜行人继续能行走。\n",
+            "\n",
+            "白先生说：\"对——开对。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "然后白先生让周砚开第 3 条到第 12 条——\n",
+            "\n",
+            "周砚一条一条开——每开一条——平台抖一下——白先生说\"对\"——\n",
+            "\n",
+            "---\n",
+            "\n",
+            "> 第 3 条：\"白走廊节点守护者能进入白走廊\"——周砚开——白先生说对。\n",
+            ">\n",
+            "> 第 4 条：\"城市的新规则需要'同意签字'才能生效\"——周砚开——白先生说对。\n",
+            ">\n",
+            "> 第 5 条：\"夜行配送员能接单\"——周砚开——白先生说对。\n",
+            ">\n",
+            "> 第 6 条：\"平台能给夜行配送员分配订单\"——周砚开——白先生说对。\n",
+            ">\n",
+            "> 第 7 条：\"白走廊节点守护者能守护白走廊\"——周砚开——白先生说对。\n",
+            ">\n",
+            "> 第 8 条：\"城市能循环记忆\"——周砚开——白先生说对。\n",
+            ">\n",
+            "> 第 9 条：\"守夜人能守夜\"——周砚开——白先生说对。\n",
+            ">\n",
+            "> 第 10 条：\"调查处能查记忆\"——周砚开——白先生说对。\n",
+            ">\n",
+            "> 第 11 条：\"遗失层的人能被城市记起来\"——周砚开——白先生说对。\n",
+            ">\n",
+            "> 第 12 条：\"城市不收普通人记忆\"——周砚开——白先生说对——这一条是周砚自己写的——周砚开自己的规则——白先生看着周砚——白先生第一次——他的白雾脸——笑了一下。\n",
+            "\n",
+            "---\n",
+            "\n",
+            "12 条规则全开。\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"周砚——12 条——你都会开。\"\n",
+            "\n",
+            "\"白先生交班第 1 步——你通过。\"\n",
+            "\n",
+            "\"从今晚——你每天 03:00——用'半开'钥匙开 12 条规则——平台不会崩——我能退。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚收好\"半开\"钥匙。\n",
+            "\n",
+            "周砚说：\"白先生——'半开'钥匙——另一半在哪里？\"\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"另一半——在我手里。\"\n",
+            "\n",
+            "\"我留着另一半——是'关'。\"\n",
+            "\n",
+            "\"如果——你开错——我用'关'关——规则失效——平台能恢复。\"\n",
+            "\n",
+            "\"如果——你用'开'过度——我用'关'关——规则不会乱。\"\n",
+            "\n",
+            "\"我留着'关'——是平台的双保险。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚知道——\n",
+            "\n",
+            "——**\"半开\"钥匙是开——白先生留一半\"关\"——白先生能关。**——\n",
+            "\n",
+            "——**\"开\"在周砚手里——\"关\"在白先生手里——平台有双保险。**——\n",
+            "\n",
+            "——**白先生交班第 1 步——周砚通过——周砚能用\"半开\"钥匙开 12 条规则。**——\n",
+            "\n",
+            "——**白先生还留着\"关\"——白先生是平台的双保险。**——\n",
+            "\n",
+            "---\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"周砚——今晚 03:00——你用'半开'钥匙——开 12 条规则。\"\n",
+            "\n",
+            "\"开完——你回家——你睡觉。\"\n",
+            "\n",
+            "\"明天——我们做交班第 2 步。\"\n",
+            "\n",
+            "\"交班第 2 步——是'记忆'——我把平台的 30 年记忆——交给你。\"\n",
+            "\n",
+            "周砚说：\"记忆怎么交？\"\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"明天——你就知道。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "然后白先生从口袋里又拿出一个东西——\n",
+            "\n",
+            "东西是一本旧书——旧书封面写\"1937\"——\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"这是平台的'记忆本'。\"\n",
+            "\n",
+            "\"30 年——我每天写——我写平台的 30 年——\"\n",
+            "\n",
+            "\"明天——你读这本'记忆本'——读完后——平台的 30 年——你都记得。\"\n",
+            "\n",
+            "\"你记得——你就是平台的第 13 号守护者——你正式接替我。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚知道——\n",
+            "\n",
+            "——**白先生交班——分 2 步。**——\n",
+            "\n",
+            "——**第 1 步——\"开启\"——今天完成——周砚能用\"半开\"钥匙开 12 条规则。**——\n",
+            "\n",
+            "——**第 2 步——\"记忆\"——明天做——周砚读\"记忆本\"——读完后——周砚是第 13 号守护者。**——\n",
+            "\n",
+            "——**今晚 03:00——周砚用\"半开\"钥匙开 12 条规则——开完——周砚能回家。**——\n",
+            "\n",
+            "---\n",
+            "\n",
+            "白先生转身——白先生往金色走廊深处走——\n",
+            "\n",
+            "白先生走的时候——白先生的背影——比早上更瘦——白先生的背影在 1937 年的旧灯光下——很孤独。\n",
+            "\n",
+            "周砚看着白先生的背影——\n",
+            "\n",
+            "周砚知道——白先生——要退——\n",
+            "\n",
+            "白先生——30 年——终于能退——\n",
+            "\n",
+            "但白先生的背影——比任何时候——都孤独。\n",
+            "\n",
+            "---\n",
+            "\n",
+            "手机响了。\n",
+            "\n",
+            "APP 推送——\n",
+            "\n",
+            "> **【白先生交班进度】**\n",
+            ">\n",
+            "> **第 1 步——\"开启\"——✅ 已完成**\n",
+            ">\n",
+            "> **周砚能用\"半开\"钥匙开 12 条规则。**\n",
+            ">\n",
+            "> **第 2 步——\"记忆\"——⚪ 待完成**\n",
+            ">\n",
+            "> **明天——周砚读\"记忆本\"——读完后——周砚是第 13 号守护者。**\n",
+            "\n",
+            "---\n",
+            "\n",
+            "> **【周砚钥匙进度】**\n",
+            ">\n",
+            "> **第 8 号：看清（眼睛）**\n",
+            ">\n",
+            "> **第 9 号：听见（耳朵）**\n",
+            ">\n",
+            "> **第 10 号：开/关（钥匙）**\n",
+            ">\n",
+            "> **第 10 号（半开）：平台 12 条核心规则——已能开**\n",
+            ">\n",
+            "> **第 11 号：时光（钟）**\n",
+            ">\n",
+            "> **第 12 号：满（空心圆）**\n",
+            ">\n",
+            "> **第 13 号：自己（周砚）——守护平台——**已获得\"半开\"钥匙\n",
+            "\n",
+            "---\n",
+            "\n",
+            "**卷三——白先生交班第 1 步——\"开启\"——已完成。**\n",
+            "\n",
+            "**周砚能用\"半开\"钥匙开 12 条核心规则。**\n",
+            "\n",
+            "**白先生还留着\"关\"——白先生是平台的双保险。**\n",
+            "\n",
+            "**白先生的背影——比任何时候——都孤独。**\n",
+            "\n",
+            "---\n",
+            "\n",
+            "**【下一章预告】**\n",
+            "\n",
+            "**第 116 章：白先生交班第 2 步——\"记忆\"——周砚读\"记忆本\"——读完后——周砚是第 13 号守护者。**\n",
+            "\n",
+            "**白先生——30 年的记忆——会写什么？**\n"
+          ],
+          "after_text": [
+            "周砚把杯子移出纸页的范围，给那只空夹腾出位置。\n"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第116章-白先生交班第2步-记忆.md",
+      "before_bytes": 14382,
+      "after_bytes": 7259,
+      "before_sha256": "9B7869631F0220FF299C13E2C515E47C9EEB575402493A8218A462C3CDB26E64",
+      "after_sha256": "5562D8FD3EB942A7E69A697A8E2F8BD0BAB16DAB0B79D6E5AD3E8EE24707E6D6",
+      "groups": [
+        {
+          "operation": "replace",
+          "before_line_start": 1,
+          "before_line_end": 1,
+          "insert_after_line": null,
+          "after_line_start": 1,
+          "after_line_end": 1,
+          "before_text": [
+            "# 第 116 章 白先生交班第 2 步——把\"记忆\"交给你\n"
+          ],
+          "after_text": [
+            "# 第 116 章 留在蓝夹里的那一页\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 5,
+          "before_line_end": 9,
+          "insert_after_line": null,
+          "after_line_start": 5,
+          "after_line_end": 6,
+          "before_text": [
+            "2026 年 8 月 31 日。\n",
+            "\n",
+            "晚上 19:00。\n",
+            "\n",
+            "白走廊核心——金色走廊——白先生办公室——书桌前。\n"
+          ],
+          "after_text": [
+            "2026 年 8 月 31 日，晚上 19:00。\n",
+            "白走廊核心·白先生办公室。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 13,
+          "before_line_end": 13,
+          "insert_after_line": null,
+          "after_line_start": 10,
+          "after_line_end": 10,
+          "before_text": [
+            "晚上七点。\n"
+          ],
+          "after_text": [
+            "墙钟敲了七下，白先生将操作日志转过来。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 15,
+          "before_line_end": 15,
+          "insert_after_line": null,
+          "after_line_start": 12,
+          "after_line_end": 12,
+          "before_text": [
+            "周砚坐在白先生办公室的书桌前——书桌上摆着 1 本\"记忆本\"——记忆本封面写\"1937\"。\n"
+          ],
+          "after_text": [
+            "周砚面前只展开第三十六至三十八页，前后的纸由两张硬卡遮着。下午那份当次值守薄册已经收回白先生手边，黄铜钥匙仍在抽屉里。桌中央的空纸夹没有装东西。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 17,
+          "before_line_end": 17,
+          "insert_after_line": null,
+          "after_line_start": 14,
+          "after_line_end": 14,
+          "before_text": [
+            "白先生坐在周砚对面——白先生的白雾脸比下午更淡——白先生的白衬衫领口松开 1 颗扣子。\n"
+          ],
+          "after_text": [
+            "“这三页，是我整理办公室检阅材料时写的。”白先生说，“只看取出、收存这几行，不看别人的档案。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 19,
+          "before_line_end": 19,
+          "insert_after_line": null,
+          "after_line_start": 16,
+          "after_line_end": 16,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "旁边另放了一张后来写的索引，白先生指向其中一行：“从这里找，要比从头翻快。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 21,
+          "before_line_end": 21,
+          "insert_after_line": null,
+          "after_line_start": 18,
+          "after_line_end": 18,
+          "before_text": [
+            "\"周砚——昨晚 03:00——你用'半开'钥匙开 12 条规则——开对了。\"\n"
+          ],
+          "after_text": [
+            "索引写着：检阅摘录归还，已入柜，见日志三十六页。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 23,
+          "before_line_end": 23,
+          "insert_after_line": null,
+          "after_line_start": 20,
+          "after_line_end": 20,
+          "before_text": [
+            "\"我看了——平台没崩——12 条规则都在生效。\"\n"
+          ],
+          "after_text": [
+            "周砚先没动笔。他将日志往灯下移了一点，原页那一行贴近装订线，后半句夹在纸缝里。手按住页边，整句话才露全。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 25,
+          "before_line_end": 25,
+          "insert_after_line": null,
+          "after_line_start": 22,
+          "after_line_end": 22,
+          "before_text": [
+            "\"今天——我们做交班第 2 步——'记忆'。\"\n"
+          ],
+          "after_text": [
+            "空封套入柜。核验摘录留蓝夹，待核。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 27,
+          "before_line_end": 27,
+          "insert_after_line": null,
+          "after_line_start": 24,
+          "after_line_end": 24,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "“归还的是哪个？”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 29,
+          "before_line_end": 29,
+          "insert_after_line": null,
+          "after_line_start": 26,
+          "after_line_end": 26,
+          "before_text": [
+            "周砚说：\"白先生——'记忆'怎么交？\"\n"
+          ],
+          "after_text": [
+            "白先生看了看索引：“检阅那一份。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 31,
+          "before_line_end": 31,
+          "insert_after_line": null,
+          "after_line_start": 28,
+          "after_line_end": 28,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "“原页写的是空封套。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 33,
+          "before_line_end": 33,
+          "insert_after_line": null,
+          "after_line_start": 30,
+          "after_line_end": 30,
+          "before_text": [
+            "\"这本'记忆本'——30 年——我每天写——\"\n"
+          ],
+          "after_text": [
+            "“东西是一套的。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 35,
+          "before_line_end": 35,
+          "insert_after_line": null,
+          "after_line_start": 32,
+          "after_line_end": 32,
+          "before_text": [
+            "\"我写平台的 30 年——我写城市的 30 年——我写白走廊的 30 年——\"\n"
+          ],
+          "after_text": [
+            "周砚将手从纸上拿开。他原以为这一段只是让自己学会查索引，读到这里，空纸夹却不能直接收进去了。照索引看，摘录已经放回；照原页看，它还留在另一个地方，连核完没有都不知道。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 37,
+          "before_line_end": 37,
+          "insert_after_line": null,
+          "after_line_start": 34,
+          "after_line_end": 34,
+          "before_text": [
+            "\"我写 12 个守护者——每人每天——我写 30 年——\"\n"
+          ],
+          "after_text": [
+            "“那张摘录呢？”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 39,
+          "before_line_end": 39,
+          "insert_after_line": null,
+          "after_line_start": 36,
+          "after_line_end": 36,
+          "before_text": [
+            "\"这本'记忆本'——有 1 万多页——\"\n"
+          ],
+          "after_text": [
+            "白先生伸手去合日志。周砚没有压他的手，只把尚未抄写的本子推开。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 41,
+          "before_line_end": 41,
+          "insert_after_line": null,
+          "after_line_start": 38,
+          "after_line_end": 38,
+          "before_text": [
+            "\"30 年——我每天写 1 页——写到现在——1 万多页。\"\n"
+          ],
+          "after_text": [
+            "“先别教下一项。蓝夹里要是还有纸，我接着看这张索引，就会去错地方。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 43,
+          "before_line_end": 43,
+          "insert_after_line": null,
+          "after_line_start": 40,
+          "after_line_end": 40,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "白先生停住了。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 45,
+          "before_line_end": 45,
+          "insert_after_line": null,
+          "after_line_start": 42,
+          "after_line_end": 42,
+          "before_text": [
+            "周砚知道——\n"
+          ],
+          "after_text": [
+            "“你总得先读下去。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 47,
+          "before_line_end": 47,
+          "insert_after_line": null,
+          "after_line_start": 44,
+          "after_line_end": 44,
+          "before_text": [
+            "——**\"记忆本\"30 年——1 万多页——白先生每天写 1 页。**——\n"
+          ],
+          "after_text": [
+            "“我已经读到要找一张纸了。你让我跳过去，后面的‘归还’我也认不出来。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 49,
+          "before_line_end": 49,
+          "insert_after_line": null,
+          "after_line_start": 46,
+          "after_line_end": 46,
+          "before_text": [
+            "——**30 年的事——都在这本\"记忆本\"里。**——\n"
+          ],
+          "after_text": [
+            "灯下的白雾遮着白先生的脸。隔了一会儿，他起身，从桌侧木架抽出一只蓝夹。夹背朝上，封皮折进一角；他将它搭在那只空纸夹上，伸手又去收日志。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 51,
+          "before_line_end": 51,
+          "insert_after_line": null,
+          "after_line_start": 48,
+          "after_line_end": 48,
+          "before_text": [
+            "——**周砚读完后——周砚记得 30 年的事。**——\n"
+          ],
+          "after_text": [
+            "“我以为清过了。”他说。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 53,
+          "before_line_end": 53,
+          "insert_after_line": null,
+          "after_line_start": 50,
+          "after_line_end": 50,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "周砚没有伸手翻。他问清这里只夹白先生自己的操作摘录，才接过白先生摊开的那一面。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 55,
+          "before_line_end": 55,
+          "insert_after_line": null,
+          "after_line_start": 52,
+          "after_line_end": 52,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "蓝夹里没有成册的日志，只有一张对折纸。纸角夹在封皮折边里，平放时看上去像衬纸。白先生捏住上沿往外抽，纸角没动，倒把中缝扯出一点声响。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 57,
+          "before_line_end": 57,
+          "insert_after_line": null,
+          "after_line_start": 54,
+          "after_line_end": 54,
+          "before_text": [
+            "\"周砚——你读这本'记忆本'——你用'空心圆'雕像。\"\n"
+          ],
+          "after_text": [
+            "“卡住了。”周砚说。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 59,
+          "before_line_end": 59,
+          "insert_after_line": null,
+          "after_line_start": 56,
+          "after_line_end": 56,
+          "before_text": [
+            "周砚拿出空心圆雕像——空心圆上刻着\"满\"。\n"
+          ],
+          "after_text": [
+            "他托住夹底，白先生松开纸沿，两人将折边向外展平。纸没有撕破，只在折角处留下一个浅白点。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 61,
+          "before_line_end": 61,
+          "insert_after_line": null,
+          "after_line_start": 58,
+          "after_line_end": 58,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "页头是“办公室检阅操作摘录”，下面写着来源：值守日志第三十六页。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 63,
+          "before_line_end": 63,
+          "insert_after_line": null,
+          "after_line_start": 60,
+          "after_line_end": 60,
+          "before_text": [
+            "\"'空心圆'是'满'——'满'就是'现在'——'现在'就是'记得'。\"\n"
+          ],
+          "after_text": [
+            "周砚把它放回日志旁。摘录前两行是取出自用检阅表、用后收入蓝夹，和原页文字能逐字对上；第三行只抄了“封套入柜”，漏了前面的“空”字，也没有抄“摘录留蓝夹，待核”。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 65,
+          "before_line_end": 65,
+          "insert_after_line": null,
+          "after_line_start": 62,
+          "after_line_end": 62,
+          "before_text": [
+            "\"你用'满'——你读这本'记忆本'——\"\n"
+          ],
+          "after_text": [
+            "他用指尖指着漏掉的位置。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 67,
+          "before_line_end": 67,
+          "insert_after_line": null,
+          "after_line_start": 64,
+          "after_line_end": 64,
+          "before_text": [
+            "\"你读——你立刻记得——不用慢慢看——1 万多页——你 10 分钟读完——你记得 30 年的事。\"\n"
+          ],
+          "after_text": [
+            "“这张是摘录，不是日志原页。它现在在这里，索引怎么写成了已入柜？”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 69,
+          "before_line_end": 69,
+          "insert_after_line": null,
+          "after_line_start": 66,
+          "after_line_end": 66,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "白先生将索引举近些，目光在三张纸之间挪动。他没有再说是一套。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 71,
+          "before_line_end": 71,
+          "insert_after_line": null,
+          "after_line_start": 68,
+          "after_line_end": 68,
+          "before_text": [
+            "周砚说：\"白先生——1 万多页——我 10 分钟读完——我记得？\"\n"
+          ],
+          "after_text": [
+            "“这份摘录是我写的。后来列索引，我把封套和里面的东西写成同一件了。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 73,
+          "before_line_end": 73,
+          "insert_after_line": null,
+          "after_line_start": 70,
+          "after_line_end": 70,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "“你怎么知道当时退的是空的？”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 75,
+          "before_line_end": 75,
+          "insert_after_line": null,
+          "after_line_start": 72,
+          "after_line_end": 72,
+          "before_text": [
+            "\"是。'空心圆'的'满'——就是'记得'——你读 1 页——你记得 1 页——你读 1 万多页——你记得 1 万多页。\"\n"
+          ],
+          "after_text": [
+            "白先生把日志往前推：“我只留下这一句。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 77,
+          "before_line_end": 77,
+          "insert_after_line": null,
+          "after_line_start": 74,
+          "after_line_end": 74,
+          "before_text": [
+            "\"10 分钟——你读完全部——你记得平台的 30 年。\"\n"
+          ],
+          "after_text": [
+            "周砚重新看了一遍。那是周守一的旧笔迹，能说明他写过空封套入柜；但周砚没有在场，不能仅凭这行字确认当时的全部经过。眼前能核的，是蓝夹里确实有对应的摘录，和索引声称已经归还对不上。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 79,
+          "before_line_end": 79,
+          "insert_after_line": null,
+          "after_line_start": 76,
+          "after_line_end": 76,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "“先把现在找到的记下来。”他说，“之前封套放在哪儿，还是你的记录。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 81,
+          "before_line_end": 81,
+          "insert_after_line": null,
+          "after_line_start": 78,
+          "after_line_end": 78,
+          "before_text": [
+            "周砚点头。\n"
+          ],
+          "after_text": [
+            "白先生从笔架取笔，笔尖悬在索引的“归还”两字上。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 83,
+          "before_line_end": 83,
+          "insert_after_line": null,
+          "after_line_start": 80,
+          "after_line_end": 80,
+          "before_text": [
+            "周砚把空心圆雕像放在\"记忆本\"上——\n"
+          ],
+          "after_text": [
+            "周砚把桌中央的空纸夹推到他面前。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 85,
+          "before_line_end": 85,
+          "insert_after_line": null,
+          "after_line_start": 82,
+          "after_line_end": 82,
+          "before_text": [
+            "周砚翻\"记忆本\"——\n"
+          ],
+          "after_text": [
+            "“别涂。下一次翻到它的人，就不知道为什么还要查蓝夹了。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 87,
+          "before_line_end": 87,
+          "insert_after_line": null,
+          "after_line_start": 84,
+          "after_line_end": 84,
+          "before_text": [
+            "周砚立刻记得——\n"
+          ],
+          "after_text": [
+            "笔尖停在纸上方。白先生换了一张小纸，写出本场看见的两件事：本场于蓝夹找到核验摘录，与三十六页取存文字对应；索引的“摘录归还”不能作已归柜的依据。他把说明接在旧索引下面，签下周守一。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 89,
+          "before_line_end": 89,
+          "insert_after_line": null,
+          "after_line_start": 86,
+          "after_line_end": 86,
+          "before_text": [
+            "周砚的眼睛变亮——周砚的瞳孔是空心圆的\"满\"色——\n"
+          ],
+          "after_text": [
+            "日志原页没有动，摘录里漏掉的字也留着。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 91,
+          "before_line_end": 91,
+          "insert_after_line": null,
+          "after_line_start": 88,
+          "after_line_end": 88,
+          "before_text": [
+            "周砚的眼前——1 万多页——飞快翻——每 1 页——周砚都记得。\n"
+          ],
+          "after_text": [
+            "白先生低声说：“我留着它，就是怕后来找不到。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 93,
+          "before_line_end": 93,
+          "insert_after_line": null,
+          "after_line_start": 90,
+          "after_line_end": 90,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "“刚才按你指的，我就找不到。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 95,
+          "before_line_end": 95,
+          "insert_after_line": null,
+          "after_line_start": 92,
+          "after_line_end": 92,
+          "before_text": [
+            "周砚记得——\n"
+          ],
+          "after_text": [
+            "周砚说完，喉咙有些干。他喝了口已经凉透的水，没继续追着那句话问。桌边的杯子是白先生给他的，纸也是白先生亲手摊开的；可这些并不能让一张仍待核的摘录忽然变成已经交清。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 97,
+          "before_line_end": 97,
+          "insert_after_line": null,
+          "after_line_start": 94,
+          "after_line_end": 94,
+          "before_text": [
+            "——**1996 年——白先生成为第 1 号守护者——白先生 22 岁——白先生的脸还是周守一的脸——白先生的母亲 50 年前被城市收记忆——白先生要为母亲改规则。**——\n"
+          ],
+          "after_text": [
+            "白先生看着漏掉的“空”字。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 99,
+          "before_line_end": 99,
+          "insert_after_line": null,
+          "after_line_start": 96,
+          "after_line_end": 96,
+          "before_text": [
+            "——**1996 年——周远山和林小满结婚——周远山 23 岁——林小满 21 岁——周远山是夜行配送员——林小满在 404 病房当护士——他们不知道——他们的儿子周砚 7 年后才出生。**——\n"
+          ],
+          "after_text": [
+            "“母亲那些东西，我也想留住。到了后来，哪张还在，哪张只是我记得，我……”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 101,
+          "before_line_end": 101,
+          "insert_after_line": null,
+          "after_line_start": 98,
+          "after_line_end": 98,
+          "before_text": [
+            "——**2003 年——周远山和林小满的儿子周砚出生——周砚出生在纸扎街——周砚的脐带血是扎纸匠血脉——周砚一出生——周砚就是\"夜行配送员的儿子\"——周砚一出生——周砚就和平台有关系。**——\n"
+          ],
+          "after_text": [
+            "话停在那里。他的手在蓝夹的折边上捋了两下，没把折角捋平。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 103,
+          "before_line_end": 103,
+          "insert_after_line": null,
+          "after_line_start": 100,
+          "after_line_end": 100,
+          "before_text": [
+            "——**2011 年——周砚 7 岁——周远山发现周砚能看见规则——周远山当天决定成为第 7 号守护者——周远山守周砚 15 年——周远山从不让平台知道周砚的能力。**——\n"
+          ],
+          "after_text": [
+            "周砚想起真相房间里的日记。白先生当时说是保护母亲，原文却写着没有问过她。医院、家庭记录和那张缺失卡片各有各的来处，真没有将它们合成一份能替所有人回答的材料。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 105,
+          "before_line_end": 105,
+          "insert_after_line": null,
+          "after_line_start": 102,
+          "after_line_end": 102,
+          "before_text": [
+            "——**2018 年——周远山 45 岁——周远山在白走廊节点里——周远山等周砚 7 年——周远山在便利店地下等周砚——周远山用\"砚\"字写下同意签字——周远山把这张\"砚\"字同意签字藏进工牌的金属扣里——周砚 15 岁时周远山把这张工牌给周砚。**——\n"
+          ],
+          "after_text": [
+            "“你自己的记忆，可以写在说明里。”周砚说，“我今天拿走的，不能写成我看见了你那时候的全部。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 107,
+          "before_line_end": 107,
+          "insert_after_line": null,
+          "after_line_start": 104,
+          "after_line_end": 104,
+          "before_text": [
+            "——**2026 年——周砚 22 岁——周砚接替周远山——周砚成为夜行配送员——周砚用 11 张同意签字重组白走廊——周砚让白先生的脸从空白变回周守一的脸——周砚让白先生 30 年第一次有脸。**——\n"
+          ],
+          "after_text": [
+            "白先生抬头：“你还是不信我。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 109,
+          "before_line_end": 109,
+          "insert_after_line": null,
+          "after_line_start": 106,
+          "after_line_end": 106,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "“我信你刚才把这张纸拿出来了。”周砚将指尖移到蓝夹上，“你说它已经清过，里面却有这一张。我只能从这里往下查。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 111,
+          "before_line_end": 111,
+          "insert_after_line": null,
+          "after_line_start": 108,
+          "after_line_end": 108,
+          "before_text": [
+            "30 年的事——周砚都记得。\n"
+          ],
+          "after_text": [
+            "白先生没有再提母亲。他拿起那只空纸夹，将蓝夹里的摘录单独装进去。旧索引和本场说明夹在前面，日志留在一旁，三者没有订成一本。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 113,
+          "before_line_end": 113,
+          "insert_after_line": null,
+          "after_line_start": 110,
+          "after_line_end": 110,
+          "before_text": [
+            "周砚合上\"记忆本\"——周砚的眼睛变回正常。\n"
+          ],
+          "after_text": [
+            "“这一份先不放回已清的那格。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 115,
+          "before_line_end": 115,
+          "insert_after_line": null,
+          "after_line_start": 112,
+          "after_line_end": 112,
+          "before_text": [
+            "周砚知道——30 年——他都记得。\n"
+          ],
+          "after_text": [
+            "他在夹面写下“摘录待核”，将它放到桌左侧能看见的位置。原来的蓝夹则留在后面，没有被塞回木架。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 117,
+          "before_line_end": 117,
+          "insert_after_line": null,
+          "after_line_start": 114,
+          "after_line_end": 114,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "周砚这才翻到第三十七、三十八页。那里续记的是白先生自己如何查找、放置检阅材料，没有给这张摘录补出归柜结果。他只读完获准的几行，没有掀开硬卡去看后页。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 119,
+          "before_line_end": 119,
+          "insert_after_line": null,
+          "after_line_start": 116,
+          "after_line_end": 116,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "他提出留一份手抄件：第三十六页的那一句、本场说明和来源页号。白先生看过他划出的范围，点头，其他行没让他抄。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 121,
+          "before_line_end": 121,
+          "insert_after_line": null,
+          "after_line_start": 118,
+          "after_line_end": 118,
+          "before_text": [
+            "\"周砚——30 年——你都记得。\"\n"
+          ],
+          "after_text": [
+            "周砚用自己的纸写完，将“原日志记载”和“今晚实际找到”分在两处。白先生逐字核过，又看他将纸装进自用本子的透明袋。原日志、旧索引、操作摘录和签名说明，都留在白先生桌上。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 123,
+          "before_line_end": 123,
+          "insert_after_line": null,
+          "after_line_start": 120,
+          "after_line_end": 120,
+          "before_text": [
+            "周砚说：\"是。\"\n"
+          ],
+          "after_text": [
+            "手抄纸薄得透出背面的袋边，周砚又看了一眼页号。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 125,
+          "before_line_end": 125,
+          "insert_after_line": null,
+          "after_line_start": 122,
+          "after_line_end": 122,
+          "before_text": [
+            "白先生说：\n"
+          ],
+          "after_text": [
+            "墙钟的分针已经越过半点。白先生将硬卡夹回日志，合上封面，却没有收走左侧那只写着待核的纸夹。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 127,
+          "before_line_end": 127,
+          "insert_after_line": null,
+          "after_line_start": 124,
+          "after_line_end": 124,
+          "before_text": [
+            "\"那——你记得——我母亲的事吗？\"\n"
+          ],
+          "after_text": [
+            "“还往下看吗？”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 129,
+          "before_line_end": 129,
+          "insert_after_line": null,
+          "after_line_start": 126,
+          "after_line_end": 126,
+          "before_text": [
+            "---\n"
+          ],
+          "after_text": [
+            "周砚摇头。他的眼睛发涩，刚才差一点把索引里的“归还”照抄下来，再读下去容易将看过当成看清。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 131,
+          "before_line_end": 131,
+          "insert_after_line": null,
+          "after_line_start": 128,
+          "after_line_end": 128,
+          "before_text": [
+            "周砚记得——\n"
+          ],
+          "after_text": [
+            "“这一段先停。蓝夹的摘录还没核完，你得留着。”\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 133,
+          "before_line_end": 133,
+          "insert_after_line": null,
+          "after_line_start": 130,
+          "after_line_end": 130,
+          "before_text": [
+            "——**白先生的母亲——1996 年被城市收 50 年记忆。**——\n"
+          ],
+          "after_text": [
+            "“留在我这里。”白先生说。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 135,
+          "before_line_end": 135,
+          "insert_after_line": null,
+          "after_line_start": 132,
+          "after_line_end": 132,
+          "before_text": [
+            "——**白先生的母亲——被收 50 年记忆后——白先生的母亲——忘了一切。**——\n"
+          ],
+          "after_text": [
+            "周砚看见他将那只夹子往灯边挪开，避开水杯。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 137,
+          "before_line_end": 137,
+          "insert_after_line": null,
+          "after_line_start": 134,
+          "after_line_end": 134,
+          "before_text": [
+            "——**白先生的母亲——最后——变成 1 张空白的脸——和现在的白先生 30 年前一样。**——\n"
+          ],
+          "after_text": [
+            "临时参与的期限仍压在自己的复写联上。这一轮结束还要复核，再问他愿意做什么；今晚留下一页抄件，没有替白先生结清那一册日志。\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 139,
+          "before_line_end": 479,
+          "insert_after_line": null,
+          "after_line_start": 136,
+          "after_line_end": 136,
+          "before_text": [
+            "——**白先生的母亲——被收记忆后——白先生为了母亲——创建平台——白先生要把母亲的记忆找回来。**——\n",
+            "\n",
+            "——**但——平台不接受——平台说\"城市运转需要'租金'——普通人记忆是'租金'——不能改\"。**——\n",
+            "\n",
+            "——**白先生——不接受——白先生试 3 个月——3 个月——每天——写规则——每天——被驳回——**——\n",
+            "\n",
+            "——**白先生——失败——白先生的母亲——最后——死——白先生——没能把母亲的记忆找回来。**——\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚看完\"记忆本\"——周砚知道——\n",
+            "\n",
+            "——**白先生——为了母亲——创建平台。**——\n",
+            "\n",
+            "——**白先生——失败——没能救回母亲。**——\n",
+            "\n",
+            "——**白先生——继续守护平台 30 年——白先生——是想——用平台——以后能救回母亲的记忆。**——\n",
+            "\n",
+            "——**但——母亲已经死——母亲的记忆——已经找不回来。**——\n",
+            "\n",
+            "——**白先生——30 年——守护平台——是为了\"下一次\"——\"下一次\"——不要有母亲这样的人。**——\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚抬头看白先生。\n",
+            "\n",
+            "白先生的白雾脸——比刚才更淡——白先生的眼眶——湿——\n",
+            "\n",
+            "白先生——第一次——在周砚面前——眼眶湿。\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"周砚——我母亲——50 年前——被城市收走 50 年记忆——\"\n",
+            "\n",
+            "\"我 22 岁——我为她创建平台——\"\n",
+            "\n",
+            "\"我 22 岁——我以为平台能救她——\"\n",
+            "\n",
+            "\"我 22 岁——我失败——\"\n",
+            "\n",
+            "\"我 22 岁——我母亲死——\"\n",
+            "\n",
+            "\"我 22 岁——我决定——我继续守护平台——平台不收普通人记忆——\"\n",
+            "\n",
+            "\"我 30 年——每天——开 12 条规则——不让平台崩——\"\n",
+            "\n",
+            "\"我 30 年——等——等 1 个人——能改规则——能让平台——不收普通人记忆。\"\n",
+            "\n",
+            "\"我 30 年——等到你。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚知道——\n",
+            "\n",
+            "——**白先生的母亲——50 年前被收 50 年记忆。**——\n",
+            "\n",
+            "——**白先生 22 岁创建平台——失败。**——\n",
+            "\n",
+            "——**白先生的母亲——最后——死。**——\n",
+            "\n",
+            "——**白先生 30 年——继续守护平台——为\"下一次\"——不要有母亲这样的人。**——\n",
+            "\n",
+            "——**白先生 30 年——等周砚。**——\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚说：\"白先生——你母亲——叫什么？\"\n",
+            "\n",
+            "白先生没说话——白先生从口袋里拿出 1 张旧照片——\n",
+            "\n",
+            "旧照片上——1 个女人——女人 30 岁——女人穿白大褂——女人笑——女人和林小满很像——\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"我母亲——叫白守真。\"\n",
+            "\n",
+            "\"白守真——是江城第一医院的护士。\"\n",
+            "\n",
+            "\"白守真——1950 年代——被城市收走 50 年记忆。\"\n",
+            "\n",
+            "\"白守真——忘了一切。\"\n",
+            "\n",
+            "\"白守真——最后——死在江城第一医院。\"\n",
+            "\n",
+            "\"白守真——死时——她不记得我——她不记得她自己——她不记得江城——\"\n",
+            "\n",
+            "\"她——只有——1 张空白的脸。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚知道——\n",
+            "\n",
+            "——**白先生的母亲——白守真——江城第一医院的护士。**——\n",
+            "\n",
+            "——**白守真——1950 年代被城市收走 50 年记忆。**——\n",
+            "\n",
+            "——**白守真——死时——1 张空白的脸。**——\n",
+            "\n",
+            "——**白守真——和林小满——很像。**——\n",
+            "\n",
+            "——**白先生——为白守真——创建平台。**——\n",
+            "\n",
+            "——**白先生——为白守真——守护平台 30 年。**——\n",
+            "\n",
+            "——**白先生——为白守真——等周砚 30 年。**——\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚伸手——周砚拿过旧照片——\n",
+            "\n",
+            "周砚看旧照片——旧照片上的白守真——和林小满——确实很像——都是鹅蛋脸——眼睛大——鼻子细——\n",
+            "\n",
+            "周砚知道——白先生——30 年——为 1 个\"和林小满很像\"的母亲——守护平台。\n",
+            "\n",
+            "周砚抬头看白先生。\n",
+            "\n",
+            "白先生的白雾脸——在抖——白先生的眼睛——湿——\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"周砚——我母亲——死时——我 22 岁——我以为我能救她——\"\n",
+            "\n",
+            "\"我 22 岁——我创建平台——我以为平台能——\"\n",
+            "\n",
+            "\"我 22 岁——我失败——\"\n",
+            "\n",
+            "\"我 22 岁——我母亲死——\"\n",
+            "\n",
+            "\"我 22 岁——我决定——我守护平台——\"\n",
+            "\n",
+            "\"我 30 年——每天——开 12 条规则——\"\n",
+            "\n",
+            "\"我 30 年——等——\"\n",
+            "\n",
+            "\"我 30 年——等到你。\"\n",
+            "\n",
+            "\"你——能改规则——你能让平台——不收普通人记忆——\"\n",
+            "\n",
+            "\"你——能让城市——用'循环'——不用收记忆——\"\n",
+            "\n",
+            "\"你——做到了——我 30 年——没做到的事。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚说：\"白先生——你 30 年——不是为了平台——你——是为了你母亲。\"\n",
+            "\n",
+            "白先生没说话——白先生点头。\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"是。我 30 年——是为了我母亲。\"\n",
+            "\n",
+            "\"我母亲——死时——我——没能救她——\"\n",
+            "\n",
+            "\"我母亲——死时——我决定——我——不让其他人——和我母亲一样——\"\n",
+            "\n",
+            "\"我——用平台——不让城市收普通人记忆——\"\n",
+            "\n",
+            "\"我 30 年——每天——开 12 条规则——每天——不让平台崩——\"\n",
+            "\n",
+            "\"我 30 年——等——等 1 个人——能改规则——\"\n",
+            "\n",
+            "\"我 30 年——等到你。\"\n",
+            "\n",
+            "\"你——能改规则——你——我母亲——没用上——但——其他人——能用上。\"\n",
+            "\n",
+            "\"我母亲——没救回——但——我母亲——是平台的'第 1 个'——\"\n",
+            "\n",
+            "\"我母亲——是平台——不收普通人记忆的'第 1 个理由'。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚知道——\n",
+            "\n",
+            "——**白先生 30 年——是为了母亲。**——\n",
+            "\n",
+            "——**白先生的母亲——白守真——是平台的\"第 1 个理由\"。**——\n",
+            "\n",
+            "——**白守真——是平台——不收普通人记忆的\"第 1 个理由\"。**——\n",
+            "\n",
+            "——**白先生——为了\"第 1 个理由\"——守护平台 30 年。**——\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚伸手——周砚从口袋里拿出 1 块黄纸——黄纸上是周砚的字——\n",
+            "\n",
+            "黄纸上写着——\n",
+            "\n",
+            "> **\"规则 100 补——平台不再收普通人记忆——平台用'循环'代替'收记忆'——\"**\n",
+            ">\n",
+            "> **\"白先生的母亲——白守真——平台的'第 1 个理由'——\"**\n",
+            ">\n",
+            "> **\"白先生——为母亲——守护平台 30 年——\"**\n",
+            ">\n",
+            "> **\"白先生——等周砚 30 年——\"**\n",
+            "\n",
+            "周砚说：\"白先生——我写这条规则——你母亲的'第 1 个理由'——我写进平台的规则——\"\n",
+            "\n",
+            "\"你母亲——以后——会有人记得——\"\n",
+            "\n",
+            "\"你母亲——以后——不会只有 1 张空白的脸——\"\n",
+            "\n",
+            "\"你母亲——以后——是平台的'第 1 个理由'——\"\n",
+            "\n",
+            "\"你母亲——以后——会有人——写规则——纪念她。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "白先生的白雾脸——抖——\n",
+            "\n",
+            "白先生的眼眶——湿——\n",
+            "\n",
+            "白先生——第一次——在周砚面前——流泪。\n",
+            "\n",
+            "白先生的眼泪——是白雾——白雾从眼眶里流出来——白雾落在地上——白雾变成 1 张小纸片——小纸片上写着\"母亲\"。\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"周砚——谢谢你。\"\n",
+            "\n",
+            "\"我——30 年——没人——记得我母亲——\"\n",
+            "\n",
+            "\"你——记得——\"\n",
+            "\n",
+            "\"你——写规则——纪念我母亲——\"\n",
+            "\n",
+            "\"我——值了。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "然后白先生伸手——白先生把\"半开\"钥匙——\n",
+            "\n",
+            "——不对——白先生把\"全开\"钥匙——给周砚。\n",
+            "\n",
+            "白先生说：\n",
+            "\n",
+            "\"周砚——'半开'——是交班第 1 步——\"\n",
+            "\n",
+            "\"现在——我把'全开'给你——\"\n",
+            "\n",
+            "\"'全开'——能开 12 条规则——也能开你自己写的规则——\"\n",
+            "\n",
+            "\"'全开'——平台的真正钥匙——\"\n",
+            "\n",
+            "\"你拿'全开'——你就是平台的真正守护者——你——正式接替我。\"\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚接过\"全开\"钥匙。\n",
+            "\n",
+            "周砚知道——\n",
+            "\n",
+            "——**\"全开\"钥匙——给周砚。**——\n",
+            "\n",
+            "——**\"全开\"——能开 12 条规则——能开周砚自己写的规则。**——\n",
+            "\n",
+            "——**\"全开\"——平台的真正钥匙。**——\n",
+            "\n",
+            "——**周砚——正式接替白先生——是平台的真正守护者。**——\n",
+            "\n",
+            "---\n",
+            "\n",
+            "白先生转身——白先生往金色走廊深处走——\n",
+            "\n",
+            "白先生走的时候——白先生的背影——比任何时候——更瘦——白先生的背影——在 1937 年的旧灯光下——更孤独——\n",
+            "\n",
+            "但——白先生的背影——比 30 年前——更轻松——\n",
+            "\n",
+            "白先生——30 年——第一次——能退——\n",
+            "\n",
+            "白先生——30 年——为母亲——能退——\n",
+            "\n",
+            "白先生——30 年——等周砚——能退。\n",
+            "\n",
+            "---\n",
+            "\n",
+            "周砚看着白先生的背影——\n",
+            "\n",
+            "周砚知道——\n",
+            "\n",
+            "——**白先生——为母亲——守 30 年。**——\n",
+            "\n",
+            "——**白先生——为母亲——等 30 年。**——\n",
+            "\n",
+            "——**白先生——今天——能退。**——\n",
+            "\n",
+            "——**白先生——能陪母亲了。**——\n",
+            "\n",
+            "---\n",
+            "\n",
+            "手机响了。\n",
+            "\n",
+            "APP 推送——\n",
+            "\n",
+            "> **【白先生交班进度】**\n",
+            ">\n",
+            "> **第 1 步——\"开启\"——✅ 已完成**\n",
+            ">\n",
+            "> **第 2 步——\"记忆\"——✅ 已完成**\n",
+            ">\n",
+            "> **周砚——平台的真正守护者——正式接替白先生。**\n",
+            "\n",
+            "---\n",
+            "\n",
+            "> **【周砚新规则】**\n",
+            ">\n",
+            "> **规则 100 补——平台不收普通人记忆——平台用\"循环\"——**\n",
+            ">\n",
+            "> **白守真——平台的\"第 1 个理由\"——白先生为母亲守 30 年——**\n",
+            "\n",
+            "---\n",
+            "\n",
+            "> **【白先生状态】**\n",
+            ">\n",
+            "> **白先生——30 年守护平台——今天——正式退休。**\n",
+            ">\n",
+            "> **白先生——能陪母亲了。**\n",
+            ">\n",
+            "> **白先生的背影——比 30 年前——更轻松。**\n",
+            "\n",
+            "---\n",
+            "\n",
+            "**卷三——白先生交班第 2 步——\"记忆\"——已完成。**\n",
+            "\n",
+            "**周砚——平台的真正守护者——正式接替白先生。**\n",
+            "\n",
+            "**白先生——30 年——为母亲——今天——能退——能陪母亲了。**\n",
+            "\n",
+            "**白守真——平台的\"第 1 个理由\"——周砚写进规则——以后有人记得。**\n",
+            "\n",
+            "---\n",
+            "\n",
+            "**【下一章预告】**\n",
+            "\n",
+            "**第 117 章：白先生 1937 年——创建平台**\n",
+            "\n",
+            "**白先生——讲 1937 年的事。**\n",
+            "\n",
+            "**白先生——为什么创建平台。**\n",
+            "\n",
+            "**白先生——讲平台的\"第 1 个守护者\"。**\n"
+          ],
+          "after_text": [
+            "周砚收好本子起身。白先生仍坐在桌后，用手压住那张本场说明。周砚走到门边回头时，蓝夹的折角朝外，待核的纸也还摆在灯下。\n"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "03-创作管理/01-伏笔台账.md",
+      "before_bytes": 38699,
+      "after_bytes": 40079,
+      "before_sha256": "6D51237562997F4FDFDFD61EE1B534CC9E4B0B360DCCFE918CC477DFE30CF4E3",
+      "after_sha256": "4FFA762AB328F317FFEB0887DEADC4D8709F54FD0EE6BCD0C7A541F2684E36B2",
+      "groups": [
+        {
+          "operation": "insert",
+          "before_line_start": null,
+          "before_line_end": null,
+          "insert_after_line": 336,
+          "after_line_start": 337,
+          "after_line_end": 343,
+          "before_text": [],
+          "after_text": [
+            "\n",
+            "\n",
+            "## 2026-10-03 第115—116章返修提交增量（待独立复审）\n",
+            "\n",
+            "沿F102/F098：115只开启办公室记录柜的单一检阅口，普通黄铜钥匙由白本人当面临时借周，取验结束当面归还并由白收桌抽屉；五标记不用，不开十二条全城规则，不造半开/全开。周发现“当日”柜签与8/30旧备用联不符，停下不越止挡拖未列小匣，白亲自认页/纠正；8/31二十四号原页与复写联只核对应，早间事项仍白记载，周只签已看清的操作单。单项完成不是永久接任、RP具体换岗或白卸责；临时范围/期限不扩。\n",
+            "\n",
+            "116白只开放本人操作日志36—38页的取存几行与一行后写索引。36页记“空封套入柜。核验摘录留蓝夹，待核”；蓝夹中的本人操作摘录有源页号、前两行对应，第三行漏“空”与留夹待核，后写索引却记摘录已归柜。当前可核为摘录仍在蓝夹/与索引不符；旧封套当时动作仍只是原页记载。白保留原字另签本场说明，摘录转独立待核夹、旧索引/说明与原日志分存，原蓝夹不回架；周另获准只抄36一句/本場说明/来源页号一页。本批不新增F号；F100已知102日记不重揭，真保管原件不移动，不全知全恕，1937完整史/私人记忆/D-F来源仍未知，母亲既有恢复和120后期关系不变。\n"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "03-创作管理/02-创作记忆台账.md",
+      "before_bytes": 109093,
+      "after_bytes": 112991,
+      "before_sha256": "DC43F9770B0053182F431926648E54546EFF5DF792FC5067F96530544040642C",
+      "after_sha256": "3DF42A169C104F4740148C0FB5EDEF3D867DA6FD7B93F1A7E70A27C60529B628",
+      "groups": [
+        {
+          "operation": "replace",
+          "before_line_start": 17,
+          "before_line_end": 17,
+          "insert_after_line": null,
+          "after_line_start": 17,
+          "after_line_end": 17,
+          "before_text": [
+            "| 创作状态 | 第1—120章有正文文件；第97—104章于2026-09-27独立复审通过；第105—106章于2026-10-02独立复审通过；开篇1—8首单阶段正文整体验收通过；1—8首单历史字段分批合并均已独立复核通过；9—10正文及历史字段与限定资料校正合并均已独立复核通过；11—12最终正文及交付资料、共享历史台账合并均已独立通过；13—14由开篇会话返修；第107—108章于2026-10-02独立复审通过并冻结；第109—110章于2026-10-02独立复审通过并冻结，第111—112章于2026-10-03独立复审通过并冻结，105—112整段已获完整连读通过；第113—114章于2026-10-03独立复审通过并冻结，115—120章留待后续复审；第121—144章未写 |\r\n"
+          ],
+          "after_text": [
+            "| 创作状态 | 第1—120章有正文文件；第97—104章于2026-09-27独立复审通过；第105—106章于2026-10-02独立复审通过；开篇1—8首单阶段正文整体验收通过；1—8首单历史字段分批合并均已独立复核通过；9—10正文及历史字段与限定资料校正合并均已独立复核通过；11—12最终正文及交付资料、共享历史台账合并均已独立通过；13—14由开篇会话返修；第107—108章于2026-10-02独立复审通过并冻结；第109—110章于2026-10-02独立复审通过并冻结，第111—112章于2026-10-03独立复审通过并冻结，105—112整段已获完整连读通过；第113—114章于2026-10-03独立复审通过并冻结，115—116章返修完成待独立复审，117—120章留待后续复审；第121—144章未写 |\r\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 24,
+          "before_line_end": 24,
+          "insert_after_line": null,
+          "after_line_start": 24,
+          "after_line_end": 24,
+          "before_text": [
+            "- 第97—104章于2026-09-27经审阅方独立复审通过，是后续承接基线；曾有复审未通过的历史记录，现由终验通过结论取代。第95—96章已通过。第105—106章于2026-10-02独立复审通过，冻结当前正文；该次样章结论当时仅限105—106；105—112现已完整连读通过。开篇1—8首单阶段正文整体验收通过；1—8首单共享历史字段分批合并均已独立复核通过，9—10正文及历史字段与限定资料校正合并均已独立复核通过；11—12最终正文及交付资料、共享历史台账合并均已独立通过；13—14由开篇会话返修。第107—108章于2026-10-02独立复审通过并冻结；第109—110章于2026-10-02独立复审通过并冻结，第111—112章于2026-10-03独立复审通过并冻结，105—112整段已获完整连读通过；第113—114章于2026-10-03独立复审通过并冻结，115—120章留待后续复审；第121—144章未写。\r\n"
+          ],
+          "after_text": [
+            "- 第97—104章于2026-09-27经审阅方独立复审通过，是后续承接基线；曾有复审未通过的历史记录，现由终验通过结论取代。第95—96章已通过。第105—106章于2026-10-02独立复审通过，冻结当前正文；该次样章结论当时仅限105—106；105—112现已完整连读通过。开篇1—8首单阶段正文整体验收通过；1—8首单共享历史字段分批合并均已独立复核通过，9—10正文及历史字段与限定资料校正合并均已独立复核通过；11—12最终正文及交付资料、共享历史台账合并均已独立通过；13—14由开篇会话返修。第107—108章于2026-10-02独立复审通过并冻结；第109—110章于2026-10-02独立复审通过并冻结，第111—112章于2026-10-03独立复审通过并冻结，105—112整段已获完整连读通过；第113—114章于2026-10-03独立复审通过并冻结，115—116章返修完成待独立复审，117—120章留待后续复审；第121—144章未写。\r\n"
+          ]
+        },
+        {
+          "operation": "replace",
+          "before_line_start": 1099,
+          "before_line_end": 1099,
+          "insert_after_line": null,
+          "after_line_start": 1099,
+          "after_line_end": 1099,
+          "before_text": [
+            "| 第113—120章 | 正文存在，113—114独立复审通过并冻结、115以后只读待后续复审；年龄史料、编号、标记与授权区分问题仍在待办 |\r\n"
+          ],
+          "after_text": [
+            "| 第113—120章 | 正文存在；113—114独立复审通过并冻结，115—116完整场景返修提交待独立复审，117—120只读待后批；不因文件存在视为已通过 |\r\n"
+          ]
+        },
+        {
+          "operation": "insert",
+          "before_line_start": null,
+          "before_line_end": null,
+          "insert_after_line": 1336,
+          "after_line_start": 1337,
+          "after_line_end": 1351,
+          "before_text": [],
+          "after_text": [
+            "\n",
+            "\n",
+            "## 2026-10-03 第115—116章完整场景返修提交（待独立复审）\n",
+            "\n",
+            "115于8/31 17:30承接114实际赴办公室。白提前写“第一步完成”，周未操作即指出，白圈完成补待核并保留原字；具体清单只取验白本人当次值守页，周自选这一项。普通黄铜检阅口钥匙有纸签、只通该窄抽屉，白在场且柜仍他负责，五独立标记袋不打开、不搬本体。开锁涩退钥可开，但柜签“当日”下是8/30旧备用联/折角卡轨，周停止不拖未列小匣，白展开认签/认昨日备用联。白另示薄册8/31原页及二十四号复写联，周仅核这两页对应；早间操作仍白记载，未将带教或夜间预填完成。\n",
+            "\n",
+            "昨天备用联白收薄册后袋，旧“当日”柜签留本次记录下补发现日期，换位置签“检阅口”；二十四号复写联入窄抽屉，经实际再取验后放回、合锁，周拔钥归白掌，白收自己桌抽屉。带教单只登记此项取还、错页处理，白先签责任栏，周读内容后只签自己实际操作，未成全交班。完成后看钟已过18:10，周给家里回晚一点；父亲在家留饭，不返岗位/暗入核心。同一工牌仍父亲既有保管。白仍留办公室，拿操作日志/空夹准备19:00有限阅读。\n",
+            "\n",
+            "116同日19:00；当次薄册白手边，黄铜钥匙仍白抽屉。白只许本人操作日志36—38页取存几行，硬卡遮前后，另列后来索引。索引写“检阅摘录归还，已入柜”，36原页为“空封套入柜。核验摘录留蓝夹，待核”。周不抄索引作事实，先追蓝夹。白确认仅本人操作摘录后摊开；两人展平夹折取出未撕的对折纸，页头源36、前两行逐字对应，第三行漏空/留夹待核。白承认摘录/索引混写载体，周区分旧笔迹记录与未亲历当时动作；当前实证只摘录仍在蓝夹且归柜结论不符，不补当时封套全过程。\n",
+            "\n",
+            "白未涂原文，另写本场找到摘录及旧索引不能证明已归柜的说明，本人签周守一。摘录进单独“摘录待核”夹，旧索引/说明在前、日志另放、原蓝夹留后未塞架。周只读完36—38获准几行，不掀后页；另申请仅抄36一句/本场说明/来源号，白看范围许并核文字，周自用纸一页入本子透明袋。日志、旧索引、操作摘录和签名说明全留白桌上，手抄件不等于原件交出/全部权限移交。19:30后周主动停止，起身至办公室门边；返家具体过程未写，不硬补时间。\n",
+            "\n",
+            "临时参与仍本轮结束复核重问，可拒绝/停止，白未交清仍负责；身份12/12、RP-01授权11/11、小光未决定不变。没有第13份RP、城市十二核心规则、全开/半开/速读万页/复脸复忆或规则100补。102母子与未问母亲日记只作既知记忆，真保管原件未搬；白母亲动机属有限解释，不证明自愿捐赠/全部历史/全恕。1937创建名单与先祖谱、白守真全部经历仍后批；本章没有补1996接任“已核”、2018藏签或母亲出生/婚姻年。空封套当年取存/现在何处、自用检阅表后续链、蓝夹摘录后续核验未在本场完整坐实。D-01元数据/F-01领用批次分别未决，母亲只单头像/一家庭件与记忆缺口保留。\n",
+            "\n",
+            "根仅写115/116及这五台账真实增量，世界观/首卷与卷三大纲/项目Skill不改。35正文保护、04原全文/后期18日期行、05进度前前缀、06原全文/120表保留；13—14并行写且未纳稳定源/保护，专用目录不写。前19/后21项独立ZIP/清单、最终字数/SHA/一基锚点及实际差异见《2026-10-03-第115-116章返修/第115-116章返修说明》。只读自检不替代独立复审；117—120旧稿保留待后批，不推进117。\n"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "03-创作管理/04-时间线真源.md",
+      "before_bytes": 10581,
+      "after_bytes": 11784,
+      "before_sha256": "ACB17E62E3D029BE8891E6DB5F26272208C419CFBF93C836700CE7AC979DE774",
+      "after_sha256": "B845F2313754EDCE1321741C97EA952813617105436396F46B1FBA6C06F78A99",
+      "groups": [
+        {
+          "operation": "insert",
+          "before_line_start": null,
+          "before_line_end": null,
+          "insert_after_line": 98,
+          "after_line_start": 99,
+          "after_line_end": 110,
+          "before_text": [],
+          "after_text": [
+            "\n",
+            "\n",
+            "## 第115—116章返修提交时点（2026-10-03，待独立复审）\n",
+            "\n",
+            "| 日期/时间 | 实际事件与限制 |\n",
+            "|---|---|\n",
+            "| 2026-08-31 17:30（115） | 实际赴办公室，选择仅取验当次值守页；普通检阅口钥匙临时借用，不以五标记开启全城规则 |\n",
+            "| 取验收尾后看钟已过18:10（115） | 昨日备用联发现后停/白亲核纠正，当日二十四号复写联取验放回、合锁、钥匙还白并收桌抽屉；单项完成，不全交班。未给还钥的独立精确分钟，不硬填 |\n",
+            "| 同日19:00（116） | 有限读白本人操作日志36—38页取存几行及一行后写索引，查蓝夹摘录、原文/索引/现场分别核 |\n",
+            "| 同日19:30后（116） | 周停止继续阅读，只另获准带一页有限手抄件；原日志/索引/摘录/附注仍白保管，蓝夹与待核夹留桌。本章止办公室门边，具体返家时刻未知 |\n",
+            "\n",
+            "9/1 03:00在本批尚未来临，未写作昨晚已完成；日志旧记载日期不作本场时间，未补未给出的年份。114的16:00及17:30约见承接不改，原时间线全文和49以后原18条日期行内容/顺序原样保留；115—116自检不表示独立通过，117—120只读。\n"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "03-创作管理/05-正史设定与连续性基准.md",
+      "before_bytes": 23140,
+      "after_bytes": 24617,
+      "before_sha256": "6AB0E63252E22D8846090FD8C6E3222F390525F0FC837DA846B7B0DAE7D77C4A",
+      "after_sha256": "4D228FCF2D4A04FD1D262133A4F8C667332CC6F115BCB299DD725E9767ECF42C",
+      "groups": [
+        {
+          "operation": "replace",
+          "before_line_start": 52,
+          "before_line_end": 52,
+          "insert_after_line": null,
+          "after_line_start": 52,
+          "after_line_end": 52,
+          "before_text": [
+            "正文第1—120章均有文件；第97—104章经审阅方于2026-09-27独立复审通过，作为后续承接基线；第105—106章于2026-10-02独立复审通过并冻结；开篇1—8首单阶段正文整体验收通过，1—8首单历史字段分批合并均已独立复核通过；第9—10章正文及历史字段与限定资料校正合并均已独立复核通过，11—12最终正文/交付资料及共享历史台账合并均已独立通过，13—14由开篇会话返修；第107—108章于2026-10-02独立复审通过并冻结，第109—110章于2026-10-02独立复审通过并冻结，第111—112章于2026-10-03独立复审通过并冻结，105—112整段已获完整连读通过；第113—114章于2026-10-03独立复审通过并冻结，115—120章待后续复审；第121—144章未写。全书各卷、日期和真实读者数据不得从文件数量推断平台表现。\r\n"
+          ],
+          "after_text": [
+            "正文第1—120章均有文件；第97—104章经审阅方于2026-09-27独立复审通过，作为后续承接基线；第105—106章于2026-10-02独立复审通过并冻结；开篇1—8首单阶段正文整体验收通过，1—8首单历史字段分批合并均已独立复核通过；第9—10章正文及历史字段与限定资料校正合并均已独立复核通过，11—12最终正文/交付资料及共享历史台账合并均已独立通过，13—14由开篇会话返修；第107—108章于2026-10-02独立复审通过并冻结，第109—110章于2026-10-02独立复审通过并冻结，第111—112章于2026-10-03独立复审通过并冻结，105—112整段已获完整连读通过；第113—114章于2026-10-03独立复审通过并冻结，115—116章返修完成待独立复审，117—120章待后续复审；第121—144章未写。全书各卷、日期和真实读者数据不得从文件数量推断平台表现。\r\n"
+          ]
+        },
+        {
+          "operation": "insert",
+          "before_line_start": null,
+          "before_line_end": null,
+          "insert_after_line": 119,
+          "after_line_start": 120,
+          "after_line_end": 126,
+          "before_text": [],
+          "after_text": [
+            "\n",
+            "\n",
+            "## 第115—116章返修提交阶段（2026-10-03，待独立复审）\n",
+            "\n",
+            "115保持8/31 17:30当次办公室带教，只将普通黄铜柜钥临时借给周取验单一检阅口，发现昨日备用联/柜签不符后停并由白纠正，核当日二十四号原页/复写对应、取还/合锁/归钥，单项操作单读后签；钥匙最后白收抽屉、原页白薄册、复写联窄抽屉、旧备用联白册后袋。白未交清仍负责；五标记本体/各袋、临时范围和第一轮期限不扩，未接永久第13守护者或增第13份RP。\n",
+            "\n",
+            "116同日19:00只读白本人操作日志36—38页取存几行，旧索引误记摘录归柜；源页与蓝夹实际摘录对应且漏空/留夹待核，当前实证与旧记载分开。白保留原字签本场说明，摘录单夹待核、索引/附注与日志分存仍归白；周仅另获准抄36一句及本场说明/来源号一页。19:30后主动停读，读日志不灌输全史/私忆，不使用满片/移动本体，不复脸/升阶/全权移交或退休免责。102已知日记只有限既知对照，真保管原件未搬，白母亲解释不等于全部历史和原谅。1996/1937完整接任创建史、2018旧签和谱系不补；不新规则或100补，D/F分查和母亲单头像/一家庭件/记忆缺口不变。现行规范前缀、后期角色结果和120关系保留，117以后待后批。本批仅返修提交，不把协作自检当独立通过。\n"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "03-创作管理/06-人物关系台账.md",
+      "before_bytes": 11337,
+      "after_bytes": 12399,
+      "before_sha256": "E238E2D8FD55036417D30A1EE3E35531619C8AC7FD8881D647C83D2A918A4399",
+      "after_sha256": "AEFB6CE7C586404741B30E1BD8B8FA540C235A0C37E6E3343792CC564D7E28F4",
+      "groups": [
+        {
+          "operation": "insert",
+          "before_line_start": null,
+          "before_line_end": null,
+          "insert_after_line": 93,
+          "after_line_start": 94,
+          "after_line_end": 100,
+          "before_text": [],
+          "after_text": [
+            "\n",
+            "\n",
+            "## 第115—116章返修提交阶段关系（2026-10-03，待独立复审）\n",
+            "\n",
+            "周砚选择一项看明的取验操作，面对错页/催拖整匣先停，不为白先生急于退出替他填交班完成；白先催会开即会了，后亲自认错页并留旧签/换页，接受只算此项操作、未交清仍自己负责，收回普通柜钥。带教单的自签是亲历取还，不成永久运营身份、十二处具体同意或白责任免除。\n",
+            "\n",
+            "日志场从误以为归还已完转为共同取出蓝夹的折纸、核源页与遗漏，白对自己的索引混写另签说明且保留原字，不照旧把摘录塞已清格。周对他母亲解释仍保留边界，只信眼前他拿出的实物及所做补注，不全恕或替他记得三十年；有限自抄件带走，原日志/索引/摘录/说明白保管，未交清继续责任。周主动停读，第一轮结束后仍要复核再问；父亲在家留饭、母亲恢复范围/记忆缺口/工牌保管和第120章现行关系表原样。本批自检不替代独立复审，117—120只读。\n"
+          ]
+        }
+      ]
+    }
+  ],
+  "source_owner_version_changes": [],
+  "added_post_sources": [
+    "03-创作管理/03-审查报告/2026-10-03-第115-116章返修/第115-116章返修说明.md",
+    "03-创作管理/03-审查报告/2026-10-03-第115-116章返修/字段变动索引.json"
+  ],
+  "preserved_boundaries": {
+    "manuscript_count": 35,
+    "core_document_count": 4,
+    "details": {
+      "04-时间线真源.md": {
+        "preserved_prefix_bytes": 10581,
+        "preserved_prefix_sha256": "ACB17E62E3D029BE8891E6DB5F26272208C419CFBF93C836700CE7AC979DE774"
+      },
+      "05-正史设定与连续性基准.md": {
+        "preserved_prefix_bytes": 9946,
+        "preserved_prefix_sha256": "2C6F7CE68797080AE801CB3811AEB45B68A62F071482DE9FACC01CA0883BD6F4"
+      },
+      "06-人物关系台账.md": {
+        "preserved_prefix_bytes": 11337,
+        "preserved_prefix_sha256": "E238E2D8FD55036417D30A1EE3E35531619C8AC7FD8881D647C83D2A918A4399"
+      },
+      "02等级定义表": {
+        "bytes": 570,
+        "sha256": "6F43C0AEE4231660467F6781AE40DDF97053CB1232AD98B31D15226F30649337"
+      }
+    },
+    "f_numbers_unchanged": true,
+    "opening_13_14": "并行写，排除稳定源与保护；根未写正文/专用目录",
+    "later_117_120": "旧待审稿只读，未借本批确认错误史实"
+  }
+}

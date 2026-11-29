@@ -1,0 +1,18 @@
+{
+  "review": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\周砚-B温和男声-对白表演候选-v3.mp4",
+  "silent_plate": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\检查\\周砚-B声线表演-v3\\周砚-B声线-无声画面.mp4",
+  "audio": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\检查\\周砚-B声线表演-v3\\周砚-B声线-对白独立轨.wav",
+  "subtitles": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\检查\\周砚-B声线表演-v3\\对白字幕.srt",
+  "duration": "6.000000",
+  "fps": "24/1",
+  "frames": "144",
+  "resolution": [
+    1280,
+    720
+  ],
+  "audio_codec": "aac",
+  "sha256": "3306ec1f8002bc25e2b9db3721d22fecae7e7787f28d6b59a3666ff5fef96846",
+  "camera_cut_frame": 91,
+  "voice_pitch_and_pace_changed": false,
+  "scope": "Six-second B voice acting candidate with draft character-aligned visemes and two shot sizes; not final phoneme sync or episode completion."
+}

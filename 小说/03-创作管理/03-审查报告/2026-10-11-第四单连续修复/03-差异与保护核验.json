@@ -1,0 +1,139 @@
+{
+  "date": "2026-10-11",
+  "root": "C:/Users/29207/Documents/Codex/2026-10-12/w/outputs/凌晨三点/小说",
+  "baselineFiles": 535,
+  "changedFiles": [
+    {
+      "path": "02-大纲体系/02-首卷大纲.md",
+      "beforeBytes": 28831,
+      "afterBytes": 31114,
+      "beforeSha256": "99E7967FCBB286689A3A02A1EFD6685556D7C15F47861EB9D51863EB640477FC",
+      "afterSha256": "6179DFD39136E5026B1312AFF0E146A3CB495FFF2BFE45E30D02889FFB4066E3"
+    },
+    {
+      "path": "03-创作管理/01-伏笔台账.md",
+      "beforeBytes": 57910,
+      "afterBytes": 59167,
+      "beforeSha256": "40BCC286DB3AC04DAE9BAE233EF04AB3AE07161574999B0A716E743D879174AB",
+      "afterSha256": "C2686EE696D5F5161D454C2B9022ED447A9B74C31D90BA656DB17F75FBF84E58"
+    },
+    {
+      "path": "03-创作管理/02-创作记忆台账.md",
+      "beforeBytes": 155386,
+      "afterBytes": 157838,
+      "beforeSha256": "6B57FE10F3395EE906EA803CAF5BF82874D0518244A4DFB99A13CC826B2A7367",
+      "afterSha256": "1D6CF633D95FB4D54323D8336E5C97920D9FF4F9D6D06D92CCE9A6754510157F"
+    },
+    {
+      "path": "03-创作管理/04-时间线真源.md",
+      "beforeBytes": 32169,
+      "afterBytes": 33381,
+      "beforeSha256": "30684D3F4A62E2F308D40E436C6AEDEAAE7B60B052333D575615E7DFD0046E73",
+      "afterSha256": "DE92E135764245FC980E8F77E5517FD6433E8813A30EB7D21E55063C12AA828B"
+    },
+    {
+      "path": "03-创作管理/05-正史设定与连续性基准.md",
+      "beforeBytes": 50291,
+      "afterBytes": 52231,
+      "beforeSha256": "0607AE81C751677CDCE82A216E0F104FC58DACA7E9D798BA19E9F28A8D2316B6",
+      "afterSha256": "734CFADDB6FABFC52FD8D3CA57955760B1D2134B404191EEA0348B3F20BFA19F"
+    },
+    {
+      "path": "03-创作管理/06-人物关系台账.md",
+      "beforeBytes": 29867,
+      "afterBytes": 30999,
+      "beforeSha256": "2CFA4CCC0310741BC634E397A2EAA0F7B38960B1B74182067EA2F8850EC07FEE",
+      "afterSha256": "6A7DD975484107355A1C51460018A19DD940FB7E15243BDBC4325EC90004D440"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第26章-名字的代价（收尾）.md",
+      "beforeBytes": 5927,
+      "afterBytes": 6223,
+      "beforeSha256": "B1D40C80099B82A843C5E0FA845AA8C5C5DD86D409F1265F9DF345B72B0C12C4",
+      "afterSha256": "873D2D135AE524913080C28C3CBE0D342C345ADEEFB93E5AD57A72FE0E1E99C0"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第27章-父亲的旧案（纸扎街篇）.md",
+      "beforeBytes": 3197,
+      "afterBytes": 6176,
+      "beforeSha256": "73ADDCD0869A675A0D55028A163275F36F875F35733F7E6A50C260C2FA4FDD52",
+      "afterSha256": "48E3B09F834006DAD94E03E93738B0381404B22871B64FB29F107CF1E5783B0F"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第28章-纸扎街上.md",
+      "beforeBytes": 3118,
+      "afterBytes": 5940,
+      "beforeSha256": "C3F8443C17102B29819B2878069461D365302408F86ECB97884D9FF93491D3F5",
+      "afterSha256": "33A58A00F9D9658C9C63EA291C145D91CEA7B15DA5B4D9C5E321B5EFD3C39BA0"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第29章-纸扎街中.md",
+      "beforeBytes": 4971,
+      "afterBytes": 6006,
+      "beforeSha256": "51D8C9B1652DB146C831D89CCF747644BC8322CE9A6E278C49C1CE0F189D5E72",
+      "afterSha256": "3E7A4EA9B3558F33393F67B318719F599DFFB80D5C391FF151B2D6CB2BFA9BA6"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第30章-无名老人（上）.md",
+      "beforeBytes": 3101,
+      "afterBytes": 5940,
+      "beforeSha256": "2BF57A13D844C5CEF63B668BC921080A96A607B029C5D62E627216545DA0308E",
+      "afterSha256": "2F3EE9F96E5CA32D7AECD922FC41B8C485F9C4A8A6E7390F19F5623686F20D03"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第31章-无名老人（下）.md",
+      "beforeBytes": 4463,
+      "afterBytes": 6321,
+      "beforeSha256": "5C66ADED1BD221B56BBE498E5F359CB1BE46155106D81F3169729B66222A9E83",
+      "afterSha256": "493FB5730608B8CC96E33CEE46DC84A64449A7F6A15B64CAC0AC9109E7B21B26"
+    }
+  ],
+  "unchangedExistingFiles": 523,
+  "missingFiles": [],
+  "unexpectedChangedFiles": [],
+  "bodyStats": [
+    {
+      "chapter": 26,
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第26章-名字的代价（收尾）.md",
+      "bodyNonWhitespace": 2004,
+      "beforeBackupMatches": true,
+      "afterSnapshotMatches": true
+    },
+    {
+      "chapter": 27,
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第27章-父亲的旧案（纸扎街篇）.md",
+      "bodyNonWhitespace": 1981,
+      "beforeBackupMatches": true,
+      "afterSnapshotMatches": true
+    },
+    {
+      "chapter": 28,
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第28章-纸扎街上.md",
+      "bodyNonWhitespace": 1904,
+      "beforeBackupMatches": true,
+      "afterSnapshotMatches": true
+    },
+    {
+      "chapter": 29,
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第29章-纸扎街中.md",
+      "bodyNonWhitespace": 1944,
+      "beforeBackupMatches": true,
+      "afterSnapshotMatches": true
+    },
+    {
+      "chapter": 30,
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第30章-无名老人（上）.md",
+      "bodyNonWhitespace": 1902,
+      "beforeBackupMatches": true,
+      "afterSnapshotMatches": true
+    },
+    {
+      "chapter": 31,
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第31章-无名老人（下）.md",
+      "bodyNonWhitespace": 2044,
+      "beforeBackupMatches": true,
+      "afterSnapshotMatches": true
+    }
+  ],
+  "status": "工作稿自检已完成，独立复核未进行；字数和最终分章不宣称全部通过"
+}

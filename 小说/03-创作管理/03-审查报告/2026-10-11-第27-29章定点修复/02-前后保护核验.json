@@ -1,0 +1,135 @@
+{
+  "date": "2026-10-11",
+  "scope": [
+    "正文定点修改：第27章、第28章、第29章",
+    "新增本批执行说明与前后保护核验",
+    "不修改第25、26、30章及以后正文、核心大纲、五根台账、第四单旧自检包"
+  ],
+  "preWriteProjectSnapshot": {
+    "fileCount": 593,
+    "fullManifestSha256": "F023C523A7A24DA441ABA2E16D1F639F9A887446EB600326384B2F3218314950",
+    "temporaryManifest": "C:\\Users\\29207\\AppData\\Local\\Temp\\codex-27-29-prewrite-d29e8c2f1cdf4822a98286f7ec0d7eec.json",
+    "manifestDefinition": "按项目相对路径排序，逐文件记录路径、字节数和SHA-256。"
+  },
+  "chapterSnapshotsBeforeEdit": [
+    {
+      "chapter": 27,
+      "projectPath": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第27章-父亲的旧案（纸扎街篇）.md",
+      "backupPath": "03-创作管理/03-审查报告/2026-10-11-第27-29章定点修复/00-写前逐字节备份/第27章-父亲的旧案（纸扎街篇）.md",
+      "bytes": 6176,
+      "sourceSha256": "48E3B09F834006DAD94E03E93738B0381404B22871B64FB29F107CF1E5783B0F",
+      "backupSha256": "48E3B09F834006DAD94E03E93738B0381404B22871B64FB29F107CF1E5783B0F",
+      "byteIdentical": true
+    },
+    {
+      "chapter": 28,
+      "projectPath": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第28章-纸扎街上.md",
+      "backupPath": "03-创作管理/03-审查报告/2026-10-11-第27-29章定点修复/00-写前逐字节备份/第28章-纸扎街上.md",
+      "bytes": 5940,
+      "sourceSha256": "33A58A00F9D9658C9C63EA291C145D91CEA7B15DA5B4D9C5E321B5EFD3C39BA0",
+      "backupSha256": "33A58A00F9D9658C9C63EA291C145D91CEA7B15DA5B4D9C5E321B5EFD3C39BA0",
+      "byteIdentical": true
+    },
+    {
+      "chapter": 29,
+      "projectPath": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第29章-纸扎街中.md",
+      "backupPath": "03-创作管理/03-审查报告/2026-10-11-第27-29章定点修复/00-写前逐字节备份/第29章-纸扎街中.md",
+      "bytes": 6006,
+      "sourceSha256": "3E7A4EA9B3558F33393F67B318719F599DFFB80D5C391FF151B2D6CB2BFA9BA6",
+      "backupSha256": "3E7A4EA9B3558F33393F67B318719F599DFFB80D5C391FF151B2D6CB2BFA9BA6",
+      "byteIdentical": true
+    }
+  ],
+  "parallelChapter32Change": {
+    "status": "allowed_parallel_change_outside_this_batch",
+    "projectPath": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第32章-七年前的包裹.md",
+    "priorReviewSnapshotSha256": "CEE5D84B765EFBF0AFB4184AE0B3BFC6C904B7C78AB6974A34CB4884904E4D3F",
+    "preWriteSha256ForThisBatch": "A3F833070A2CE0B3A2C14C4B49496B22762C1C02C4DAAD55599171A66AE6E63E",
+    "postWriteSha256Observed": "65FE981FCF7EE8108884625AA36A83EDCDD1FD01F297E39C2C0BE86038216829",
+    "parallelBackup": "03-创作管理/03-审查报告/2026-10-11-第32章联系人回访修订/第32章-修订前备份.md",
+    "scopeNote": "只登记并行联系人句修订；本批不编辑第32章。"
+  },
+  "sincePriorReadOnlyReview": {
+    "changedBeforeThisBatch": [
+      "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第32章-七年前的包裹.md"
+    ],
+    "addedFiles": [
+      "03-创作管理/03-审查报告/2026-10-11-32-40只读连续性诊断/来源校验.json",
+      "03-创作管理/03-审查报告/2026-10-11-32-40只读连续性诊断/诊断报告.md",
+      "03-创作管理/03-审查报告/2026-10-11-第25-36章独立复核意见.md",
+      "03-创作管理/03-审查报告/2026-10-11-第25-36章只读保护核验.json",
+      "03-创作管理/03-审查报告/2026-10-11-第27-29章定点修复/00-写前逐字节备份/第27章-父亲的旧案（纸扎街篇）.md",
+      "03-创作管理/03-审查报告/2026-10-11-第27-29章定点修复/00-写前逐字节备份/第28章-纸扎街上.md",
+      "03-创作管理/03-审查报告/2026-10-11-第27-29章定点修复/00-写前逐字节备份/第29章-纸扎街中.md",
+      "03-创作管理/03-审查报告/2026-10-11-第32章联系人回访修订/第32章-修订前备份.md",
+      "03-创作管理/03-审查报告/2026-10-11-第27-29章定点修复/01-执行说明.md",
+      "03-创作管理/03-审查报告/2026-10-11-第27-29章定点修复/02-前后保护核验.json",
+      "03-创作管理/03-审查报告/2026-10-11-第32章联系人回访修订/第32章-修订差异.diff",
+      "03-创作管理/03-审查报告/2026-10-11-第32章联系人回访修订/第37-40章承接提纲-只读建议.md",
+      "03-创作管理/03-审查报告/2026-10-11-第32章联系人回访修订/第37单元与41前旧纲冲突补记-只读.md",
+      "03-创作管理/03-审查报告/2026-10-11-第32章联系人回访修订/修订核验.md"
+    ],
+    "changedInThisBatch": [
+      "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第27章-父亲的旧案（纸扎街篇）.md",
+      "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第28章-纸扎街上.md",
+      "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第29章-纸扎街中.md"
+    ],
+    "parallelChapter32UpdateAfterPreviousSnapshot": "registered",
+    "missingFiles": []
+  },
+  "postWriteVerification": {
+    "status": "pass_registered_parallel_changes",
+    "baselineProjectFileCount": 593,
+    "finalProjectFileCount": 599,
+    "baselineFullManifestSha256": "F023C523A7A24DA441ABA2E16D1F639F9A887446EB600326384B2F3218314950",
+    "expectedChangedFilesInThisBatch": [
+      "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第27章-父亲的旧案（纸扎街篇）.md",
+      "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第28章-纸扎街上.md",
+      "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第29章-纸扎街中.md"
+    ],
+    "registeredParallelChangedFiles": [
+      {
+        "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第32章-七年前的包裹.md",
+        "preWriteSha256": "A3F833070A2CE0B3A2C14C4B49496B22762C1C02C4DAAD55599171A66AE6E63E",
+        "postWriteSha256Observed": "65FE981FCF7EE8108884625AA36A83EDCDD1FD01F297E39C2C0BE86038216829"
+      }
+    ],
+    "unexpectedChangedFiles": [],
+    "missingFiles": [],
+    "expectedAddedFiles": [
+      "03-创作管理/03-审查报告/2026-10-11-第27-29章定点修复/01-执行说明.md",
+      "03-创作管理/03-审查报告/2026-10-11-第27-29章定点修复/02-前后保护核验.json"
+    ],
+    "registeredParallelAddedFiles": [
+      "03-创作管理/03-审查报告/2026-10-11-第32章联系人回访修订/第32章-修订差异.diff",
+      "03-创作管理/03-审查报告/2026-10-11-第32章联系人回访修订/第37-40章承接提纲-只读建议.md",
+      "03-创作管理/03-审查报告/2026-10-11-第32章联系人回访修订/第37单元与41前旧纲冲突补记-只读.md",
+      "03-创作管理/03-审查报告/2026-10-11-第32章联系人回访修订/修订核验.md"
+    ],
+    "unexpectedAddedFiles": [],
+    "chapterSnapshotsAfterEdit": [
+      {
+        "chapter": 27,
+        "bodyCharacters": 1921,
+        "bytes": 5988,
+        "sha256": "D759F6B47402E8CB404E2A4EA3B72C0DC715543D1F8EE242AADCDEC7468CB876"
+      },
+      {
+        "chapter": 28,
+        "bodyCharacters": 2042,
+        "bytes": 6350,
+        "sha256": "52756451B36C4203C3AB7506A794035402554304A461190A67398277C0117421"
+      },
+      {
+        "chapter": 29,
+        "bodyCharacters": 1837,
+        "bytes": 5677,
+        "sha256": "D60EDDDB5FF8D4C0C09B7B4FB1B5A6EBB255DEC173E5C22CDDD36AFFA5B3E8A7"
+      }
+    ],
+    "writeBeforeBackupsByteIdentical": true,
+    "coreOutlineFiveLedgersAndOldFourthBatchSelfCheckUnchanged": true,
+    "chapter25_26_30plusUnchanged": true,
+    "protectedFilesUnchanged": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "out_name": "CosyVoice3-情绪对照-v2",
+  "reference": "G:/创作/凌晨三点/电影/02_视觉开发/EP01-电影样片-20261018/配音/CosyVoice3-配送站-v1/男声音色参考-合成素材.wav",
+  "lines": [
+    ["01-直接生气指令", "到底哪一步违规？", "请非常生气地说一句话。"],
+    ["02-直接低声指令", "到底哪一步违规？", "Please say a sentence in a very soft voice."]
+  ]
+}

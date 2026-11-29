@@ -1,0 +1,118 @@
+{
+  "Date": "2026-10-02",
+  "Status": "动笔前基线；11—12原样前副本已保存，1—10冻结、13—15只读",
+  "Records": [
+    {
+      "Name": "第10章-多余乘客.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第10章-多余乘客.md",
+      "SHA256": "02A85E81DFFCD6626C3D6C41DDBAE70F403E5A819A08541B80E03A5CC9A8D26A",
+      "Bytes": 7592,
+      "Han": 1971,
+      "NonWhitespace": 2376
+    },
+    {
+      "Name": "第11章-公交规则.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第11章-公交规则.md",
+      "SHA256": "3545DC2713993DBECEC3CA6F256FDDC18BFB7084D8CA50711DB4548056CD7DC6",
+      "Bytes": 3078,
+      "Han": 688,
+      "NonWhitespace": 1018
+    },
+    {
+      "Name": "第1-3章-归档说明.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\00-卷首+黄金三章\\第1-3章-归档说明.md",
+      "SHA256": "B98005AA9F284CBCE2221F64B8B1A447BF4F40D2334ECD2458677F3BCDC513F5",
+      "Bytes": 5531,
+      "Han": 1222,
+      "NonWhitespace": 2199
+    },
+    {
+      "Name": "第4章-门牌向左值班表说谎.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第4章-门牌向左值班表说谎.md",
+      "SHA256": "2BA84C9469419289AB9241552230954A70314BED68D66BF447CC9CC3E9CCCEB2",
+      "Bytes": 7307,
+      "Han": 1991,
+      "NonWhitespace": 2357
+    },
+    {
+      "Name": "第1-3章-黄金三章.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\00-卷首+黄金三章\\第1-3章-黄金三章.md",
+      "SHA256": "9E1867751DC7FCC0796F4555D1CAA64D997D44F9016DE3F911205E9D59A660BF",
+      "Bytes": 23501,
+      "Han": 6214,
+      "NonWhitespace": 7735
+    },
+    {
+      "Name": "第5章-闭眼之后.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第5章-闭眼之后.md",
+      "SHA256": "FF65D7B11602F1BC6520DBF1669F4A93BD5C8E205368EB379DD81928AC0A430D",
+      "Bytes": 7035,
+      "Han": 1878,
+      "NonWhitespace": 2227
+    },
+    {
+      "Name": "第12章-司机没有车票.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第12章-司机没有车票.md",
+      "SHA256": "27323569025C2042C41804579A6348E28898D9660C5BCCEE15C195F3CD6B6B02",
+      "Bytes": 2598,
+      "Han": 572,
+      "NonWhitespace": 872
+    },
+    {
+      "Name": "第13章-父亲的旧案.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第13章-父亲的旧案.md",
+      "SHA256": "A82634D1921F52E5387AA9AB21D2FEDD03D8BB2FDAF9C12D0EF267E5EBB2BA11",
+      "Bytes": 3394,
+      "Han": 704,
+      "NonWhitespace": 1145
+    },
+    {
+      "Name": "第14章-第一次被调查.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第14章-第一次被调查.md",
+      "SHA256": "52A253E6D5D9A58DECB2785612952710B8EDF45D4D64C416287BC624203D6510",
+      "Bytes": 2187,
+      "Han": 471,
+      "NonWhitespace": 732
+    },
+    {
+      "Name": "第9章-追踪末班公交.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第9章-追踪末班公交.md",
+      "SHA256": "697F4A972BA5C25EF61C6339FE33C3D467D6FAB132F438435461195F796D425F",
+      "Bytes": 7386,
+      "Han": 1906,
+      "NonWhitespace": 2340
+    },
+    {
+      "Name": "第15章-她也是被留下的.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\02-第二单-末班公交\\第15章-她也是被留下的.md",
+      "SHA256": "CE1A35AE20E30E4BF5CF7BFAD39A53A77C29E1E377DAFA77626E47DAA19D18B8",
+      "Bytes": 2802,
+      "Han": 640,
+      "NonWhitespace": 938
+    },
+    {
+      "Name": "第6章-404病房的真相.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第6章-404病房的真相.md",
+      "SHA256": "8EA0358CA7EDE20390093D779D3C7F7414BEBA6714B3C6066DF24382D3D87609",
+      "Bytes": 7983,
+      "Han": 2088,
+      "NonWhitespace": 2591
+    },
+    {
+      "Name": "第7章-父亲的名字.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第7章-父亲的名字.md",
+      "SHA256": "60F40DEC6112D3162E248382BDF7A24622BA80EE356A705198C950CF5ECBDD7C",
+      "Bytes": 6783,
+      "Han": 1809,
+      "NonWhitespace": 2143
+    },
+    {
+      "Name": "第8章-订单完成.md",
+      "Path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第8章-订单完成.md",
+      "SHA256": "906810A1A272C15E0919AC377F5DC10FE98CDA5BC0439FC6F95B275645B0D23B",
+      "Bytes": 6809,
+      "Han": 1820,
+      "NonWhitespace": 2211
+    }
+  ]
+}

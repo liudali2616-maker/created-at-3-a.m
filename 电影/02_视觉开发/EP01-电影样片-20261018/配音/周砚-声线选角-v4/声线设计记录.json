@@ -1,0 +1,54 @@
+{
+  "engine": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "endpoint": "https://huggingface.co/spaces/Qwen/Qwen3-TTS",
+  "voice_origin": "Fictional adult male voices designed from descriptions; no real-person reference uploaded.",
+  "inference": "official public demo, anonymous",
+  "local_gpu_used": false,
+  "text": "我打了六次电话。退件也交回去了。到底哪一步违规？",
+  "quality_approved": false,
+  "takes": [
+    {
+      "name": "A-清亮自然",
+      "description": "三十岁左右的成年男性，普通话。干净清亮的中等声区，有自然胸声支撑，咬字清晰利落，精神清醒。声音自然、真实，不是少年音，没有播音腔。语速略快、利落，像日常对话。前两句讲清事实，最后一句带一点克制的不满，认真向对方追问，音量适中，句尾收住。",
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\周砚-声线选角-v4\\A-清亮自然-原始.wav",
+      "sha256": "30589cdb43bdd2f27ab08503720c407db8f42ff087185edc9750d674869cda1c",
+      "seconds_to_generate": 9.670419692993164,
+      "service_status": [
+        "Voice design generation completed successfully!"
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "duration_seconds": 4.136875,
+      "sample_width": 2,
+      "review_file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\周砚-声线选角-v4\\A-清亮自然-试听.wav",
+      "review_sha256": "6ad7fed0e86a080b15fd1e6404dc7d6a76bb4f952c4d84ead9fe6a44a0e68b46",
+      "review_duration": 4.136875,
+      "review_peak_dbfs": -2.003854360109651,
+      "processing": "Whole-track loudness normalized; no pitch shifting, tempo rescaling or silence surgery.",
+      "transcript_review": "Requested text recorded; listening review remains pending."
+    },
+    {
+      "name": "B-温和松弛",
+      "description": "三十岁左右的成年男性，普通话。中等声区，音色温润柔和，松弛亲近，有真实生活感，自然胸声带少许呼吸感。不压低嗓子，没有播音腔。语速略快、利落，像日常对话。前两句讲清事实，最后一句带一点克制的不满，认真向对方追问，音量适中，句尾收住。",
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\周砚-声线选角-v4\\B-温和松弛-原始.wav",
+      "sha256": "78905b73f88959da22aa7c3db63f8ea81eb13aa0d92c3c43b16e852f5d18258b",
+      "seconds_to_generate": 9.582942724227905,
+      "service_status": [
+        "Voice design generation completed successfully!"
+      ],
+      "sample_rate": 24000,
+      "channels": 1,
+      "duration_seconds": 4.696875,
+      "sample_width": 2,
+      "review_file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\周砚-声线选角-v4\\B-温和松弛-试听.wav",
+      "review_sha256": "0e087ae039b69415cef408fb3af95938d23beaf9ffdac0c6bced4444d988a279",
+      "review_duration": 4.696875,
+      "review_peak_dbfs": -1.9731939343545788,
+      "processing": "Whole-track loudness normalized; no pitch shifting, tempo rescaling or silence surgery.",
+      "transcript_review": "Requested text recorded; listening review remains pending."
+    }
+  ],
+  "casting_decision": "B 温和男声，用户明确选择",
+  "selected_take": "B-温和松弛",
+  "approved_scope": "timbre only; dialogue performance and animation remain candidates"
+}

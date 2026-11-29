@@ -1,0 +1,12 @@
+{
+  "http_status": 200,
+  "response": {
+    "requestId": "6485453e-7e1c-446a-ae7d-f7e64e492d12",
+    "error": {
+      "code": 500,
+      "message": "网络异常",
+      "status": "DEFAULT_FAILED"
+    },
+    "result": {}
+  }
+}

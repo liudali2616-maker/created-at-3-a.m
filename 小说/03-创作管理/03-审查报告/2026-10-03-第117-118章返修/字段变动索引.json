@@ -1,0 +1,3366 @@
+{
+  "batch": "117-118",
+  "status": "返修完整提交待独立复审",
+  "date": "2026-10-03",
+  "pre_snapshot": {
+    "path": "03-创作管理/03-审查报告/2026-10-03-第117-118章返修/第117-118章返修前快照.zip",
+    "bytes": 175725,
+    "sha256": "1399478D5E742CC9A5F4490DBA9371683B4476D015B27317130478123FFCB296"
+  },
+  "pre_manifest": {
+    "path": "03-创作管理/03-审查报告/2026-10-03-第117-118章返修/第117-118章返修前快照清单.json",
+    "bytes": 15396,
+    "sha256": "A5EB01B1AF2E0270CAE21980F0C12BFF429E663C2E84B42EC728B875115294E1"
+  },
+  "source_file_count_before": 24,
+  "source_file_count_after_with_report_and_index": 26,
+  "change_file_count": 7,
+  "change_group_count": 148,
+  "changes": [
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "before_bytes": 13363,
+      "before_sha256": "E8DA17AA55E926DEFA26D045DD048B93399D8A79B0D92C671AC47AE5F97CDB28",
+      "after_bytes": 7165,
+      "after_sha256": "738CA48C396A3FE8537EF54A7450717FFB01821CAD2436777927DD634EE7F920",
+      "change_group_count": 67,
+      "groups": [
+        {
+          "operation": "replace",
+          "before_range": [
+            1,
+            1
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            1,
+            1
+          ],
+          "after_insert_after": null,
+          "before_text": "# 第 117 章 白先生 1937 年——创建平台\n",
+          "after_text": "# 第 117 章 照片里的孩子\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            5,
+            9
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            5,
+            6
+          ],
+          "after_insert_after": null,
+          "before_text": "2026 年 9 月 1 日。\n\n凌晨 03:00。\n\n白走廊核心——金色走廊——白先生办公室。\n",
+          "after_text": "2026 年 9 月 1 日，下午 18:00。\n夜间层·解放路 13 号·真相房间。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            13,
+            13
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            10,
+            10
+          ],
+          "after_insert_after": null,
+          "before_text": "凌晨三点。\n",
+          "after_text": "周砚赶到邮局时，白先生已经等在侧门外，手里捏着一张照片。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            15,
+            15
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            12,
+            12
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚在金色走廊——他用\"全开\"钥匙开 12 条规则——开完——平台没崩——\n",
+          "after_text": "他用“真”字钥匙打开侧门，沿亮着壁灯的走廊走到档案室，敲了两下。真从门内应声，白先生才跟着他进去。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            17,
+            17
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            14,
+            14
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生走过来——白先生今天穿白大褂——白大褂和林小满的白大褂很像——\n",
+          "after_text": "照片被放在阅件桌中央，背面朝上。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            19,
+            19
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            16,
+            16
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚知道——白先生今天穿白大褂——是因为他母亲白守真是护士——白先生——想母亲。\n",
+          "after_text": "“创建留念。”周砚读出四个字。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            21,
+            21
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            18,
+            18
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "“给你留着。”白先生说，“早年的事，总得有人接下去。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            23,
+            23
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            20,
+            20
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生说：\n",
+          "after_text": "周砚没伸手接。他昨晚带走的是一页有限手抄件，柜钥早已还回，今天也没答应接一张创建证明。他将照片翻到正面，先看白先生指的地方。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            25,
+            25
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            22,
+            22
+          ],
+          "after_insert_after": null,
+          "before_text": "\"周砚——你昨晚 03:00 开 12 条规则——开对——平台没崩。\"\n",
+          "after_text": "人群中间，一个穿浅色衣服的女人抱着孩子。照片左角卷起，旁边半张脸陷在折痕里。女人身后的木牌只剩两道模糊笔画，看不清地点。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            27,
+            27
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            24,
+            24
+          ],
+          "after_insert_after": null,
+          "before_text": "\"今天——我给你讲——1937 年的事。\"\n",
+          "after_text": "“这是我母亲。怀里是我。”白先生说，“1937年。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            29,
+            29
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            26,
+            26
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1937 年——平台创建。\"\n",
+          "after_text": "真把医院名册和家庭登记分别放在桌两侧，没压在照片下面。白守真被列为护士兼早期记录员，周守一同年出生，这两项周砚已经看过。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            31,
+            31
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            28,
+            28
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1937 年——平台的'第 1 个守护者'——\"\n",
+          "after_text": "“照片能对上哪一项？”他问。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            33,
+            33
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            30,
+            30
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "“我在她怀里。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            35,
+            35
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            32,
+            32
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚说：\"白先生——1937 年——平台为什么创建？\"\n",
+          "after_text": "“能说你记得这是母子照。拍在哪儿，谁决定了什么，还得另找。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            37,
+            37
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            34,
+            34
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生没说话——白先生从口袋里拿出 1 张旧报纸——\n",
+          "after_text": "白先生用手指从左往右点：“十二个。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            39,
+            39
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            36,
+            36
+          ],
+          "after_insert_after": null,
+          "before_text": "旧报纸是 1937 年的——报纸头版——\n",
+          "after_text": "周砚取一条空白纸，压住照片下缘，随着白先生的手数。前排四个成人，后排七个；被折角遮住的半张脸只数一次。最后剩下女人怀里的婴儿。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            41,
+            41
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            38,
+            38
+          ],
+          "after_insert_after": null,
+          "before_text": "报纸上写着——**\"民国 26 年 12 月 13 日——江城沦陷——江城守军伤亡 3 万——平民伤亡 12 万——\"**\n",
+          "after_text": "“十一位成人，一个孩子。”周砚说。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            43,
+            43
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            40,
+            40
+          ],
+          "after_insert_after": null,
+          "before_text": "报纸上有 1 张照片——照片上——江城第一医院——医院门口——堆满尸体——\n",
+          "after_text": "“他也在。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            45,
+            45
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            42,
+            42
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生说：\n",
+          "after_text": "“在照片里。没有决定创建什么。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            47,
+            47
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            44,
+            44
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1937 年——江城沦陷——江城死了 15 万人。\"\n",
+          "after_text": "白先生的手停在婴儿上方，没碰到相纸。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            49,
+            49
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            46,
+            46
+          ],
+          "after_insert_after": null,
+          "before_text": "\"江城——所有人——都记得 1937 年——江城 1937 年死了 15 万人。\"\n",
+          "after_text": "周砚看了一眼自己的职责名单，随即合上本子。陆老、老周夫妇、小灯和小光各有各的岗位，不能照着名单往这些脸上贴名字。照片没有姓名，站在同一排也不能替他们认亲。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            51,
+            51
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            48,
+            48
+          ],
+          "after_insert_after": null,
+          "before_text": "\"但——\"\n",
+          "after_text": "“我不是说他们没做过事。”他说，“只是这张照片不能告诉我，他们各自做了什么。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            53,
+            53
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            50,
+            50
+          ],
+          "after_insert_after": null,
+          "before_text": "\"江城——1937 年——不只死了 15 万人——\"\n",
+          "after_text": "白先生将照片往回挪。背面的“1937”和“创建留念”都很整齐，墨色比照片的黄边深。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            55,
+            55
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            52,
+            52
+          ],
+          "after_insert_after": null,
+          "before_text": "\"江城——1937 年——还死了 1 个城市。\"\n",
+          "after_text": "“字是哪年写的？”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            57,
+            57
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            54,
+            54
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "“后来。我怕别人不知道。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            59,
+            59
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            56,
+            56
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚说：\"死了 1 个城市？\"\n",
+          "after_text": "“那是你后来给它的名字。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            61,
+            61
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            58,
+            58
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生说：\n",
+          "after_text": "真递来一张硬衬纸，让白先生托住原片。她没有给照片盖印，也没去取现役值守簿。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            63,
+            63
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            60,
+            60
+          ],
+          "after_insert_after": null,
+          "before_text": "\"是。1937 年——江城沦陷——江城的'日常层'——彻底崩——\"\n",
+          "after_text": "“有早期转送记录，可以看其中一页。”她从另一只柜子抽出薄册，“医院的材料，和家庭登记分开。无关姓名遮住，原页留这里。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            65,
+            65
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            62,
+            62
+          ],
+          "after_insert_after": null,
+          "before_text": "\"日常层的人——变成遗失层的人——遗失层的人——变成夜间层的人——\"\n",
+          "after_text": "薄册封面有医院旧印，年份写着民国二十六年。真翻到第六页，用硬卡挡住别行，只露出一项封口纸袋的取送记录，以及页尾接续的两行。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            67,
+            67
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            64,
+            64
+          ],
+          "after_insert_after": null,
+          "before_text": "\"江城——1937 年——3 个世界——合 1 个世界——3 个世界——都崩——\"\n",
+          "after_text": "周砚戴好访客手套，沿横线看下去。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            69,
+            69
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            66,
+            66
+          ],
+          "after_insert_after": null,
+          "before_text": "\"江城——1937 年——变成 1 个'死城'——\"\n",
+          "after_text": "取出处、经手、回执，三栏挤在窄纸上。记录员一栏列着白守真，收取一格却空着；送交地点写“二楼库房”，旁边另有一小段字：门封，未交。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            71,
+            71
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            68,
+            68
+          ],
+          "after_insert_after": null,
+          "before_text": "\"江城——1937 年——所有市民——都忘——江城——市民——忘自己是江城人——市民——忘江城有 3 个世界——\"\n",
+          "after_text": "白先生指着三个栏名：“和现在用的像。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            73,
+            73
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            70,
+            70
+          ],
+          "after_insert_after": null,
+          "before_text": "\"江城——1937 年——市民——只记得'今天'——市民——不记得'昨天'——市民——不记得'1937 年'——\"\n",
+          "after_text": "周砚点头，却没有把这句抄成平台创建史。他先盯住空着的回执格。这种空栏他太熟悉了，越熟悉，越不能随手填上结果。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            75,
+            75
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            72,
+            72
+          ],
+          "after_insert_after": null,
+          "before_text": "\"江城——1937 年——变成 1 个'活死人城市'——市民——像活死人——只记得'今天'——不记得'昨天'——\"\n",
+          "after_text": "“纸袋后来呢？”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            77,
+            77
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            74,
+            74
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "白先生看向下一项。真只允许看这项接续，其他内容仍遮着。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            79,
+            79
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            76,
+            76
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚知道——\n",
+          "after_text": "周砚把空白纸条移到行线下方。送交地点下面那句话字小，末尾又贴着页边，他差一点顺着横线读进下一条记录。纸条一抬，才看出“转下页”三个字属于纸袋这一项。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            81,
+            81
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            78,
+            78
+          ],
+          "after_insert_after": null,
+          "before_text": "——**1937 年——江城沦陷——江城死了 1 个城市。**——\n",
+          "after_text": "真应他的请求翻到第七页，只露出对应的续行。编号相同，文字写着：未交，退回经手者收存。下面有一处收回签名，和前面的接收空格隔开了。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            83,
+            83
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            80,
+            80
+          ],
+          "after_insert_after": null,
+          "before_text": "——**江城——1937 年——3 个世界——合 1 个世界——3 个世界——都崩。**——\n",
+          "after_text": "“这里是收到退件。”周砚指着签名，“不是库房收到了纸袋。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            85,
+            85
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            82,
+            82
+          ],
+          "after_insert_after": null,
+          "before_text": "——**江城——1937 年——市民——只记得\"今天\"——不记得\"昨天\"——不记得\"1937 年\"——**——\n",
+          "after_text": "他回翻核了一遍编号，才把两行连在一起看。取出了东西，到了库房门口，没有交成，原物退回；这册纸至少把送出去和送成功分开了。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            87,
+            87
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            84,
+            84
+          ],
+          "after_insert_after": null,
+          "before_text": "——**江城——1937 年——变成\"活死人城市\"——**——\n",
+          "after_text": "白先生低声说：“那时候也要留下回执。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            89,
+            89
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            86,
+            86
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "“这项留下的是没交成。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            91,
+            91
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            88,
+            88
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生说：\n",
+          "after_text": "周砚在自用纸上记下页号，忽然理解了自己为什么总想从空栏里找答案。父亲那张旧单空着，他会想接下去的每一件事；眼前这册医院记录也空着，却另有一行退回。如果只认一个空格，他就会漏掉后面的物品去向。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            93,
+            93
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            90,
+            90
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1937 年——江城——变成'活死人城市'——\"\n",
+          "after_text": "真让他重新核对：第六页取送，第七页退回。他把“早期医院转送记录”写在页头，没写“十二创建者名册”。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            95,
+            95
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            92,
+            92
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1937 年——12 月 25 日——有 12 个人——在江城第一医院的地下室——\"\n",
+          "after_text": "白先生看了一会儿：“你就记这些？”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            97,
+            97
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            94,
+            94
+          ],
+          "after_insert_after": null,
+          "before_text": "\"12 个人——决定——不让江城——变'活死人城市'——\"\n",
+          "after_text": "“这些有纸能查。是不是现在的平台从这里建起来，还缺中间的东西。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            99,
+            99
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            96,
+            96
+          ],
+          "after_insert_after": null,
+          "before_text": "\"12 个人——决定——让江城——重新有 3 个世界——\"\n",
+          "after_text": "“总不能什么都不记。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            101,
+            101
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            98,
+            98
+          ],
+          "after_insert_after": null,
+          "before_text": "\"12 个人——决定——创建 1 个'平台'——平台——让江城——重新记起来——\"\n",
+          "after_text": "“记了。”周砚将纸转给他，“1937年的医院记录里已经有取送、经手和回执。白守真列在记录员栏。这一项未交，后来退回。你那张照片，另外记。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            103,
+            103
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            100,
+            100
+          ],
+          "after_insert_after": null,
+          "before_text": "\"12 个人——12 月 25 日——创建平台——\"\n",
+          "after_text": "白先生没有再往照片上点十二个人。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            105,
+            105
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            102,
+            102
+          ],
+          "after_insert_after": null,
+          "before_text": "\"这 12 个人——是平台的'第 1 批守护者'——\"\n",
+          "after_text": "真核过页号和摘录范围。周砚只拍这项获准的两处文字，无关姓名和其他条目仍遮着，没有拍整册。他将两张照片分别标上第六、第七页，收好自己的笔记；薄册留在真手里，医院名册与家庭登记也各自合回原夹。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            107,
+            107
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            104,
+            104
+          ],
+          "after_insert_after": null,
+          "before_text": "\"这 12 个人——1937 年——守护平台——让江城——重新记起来——\"\n",
+          "after_text": "那张修缮铜牌没有被拿来作第三份证明。1937年的年份已经出现过几次，每次后面跟着的事都不同。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            109,
+            109
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            106,
+            106
+          ],
+          "after_insert_after": null,
+          "before_text": "\"这 12 个人——1937 年——是平台的'创建者'——\"\n",
+          "after_text": "白先生却一直没收起合影。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            111,
+            111
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            108,
+            108
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "“她那天应该很高兴。”他说。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            113,
+            113
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            110,
+            110
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚说：\"12 个人——是平台创建者——他们是谁？\"\n",
+          "after_text": "周砚放下手机。照片里的女人嘴角似乎向上，细处却被浅浅的白斑吃掉了。仅凭这张纸，他看不出她为什么笑，更不知道她是否知道后来会发生的事。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            115,
+            115
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            112,
+            112
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生说：\n",
+          "after_text": "“你想留下她高兴的样子，可以留下。”周砚说，“不用把我也放进这张照片里。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            117,
+            117
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            114,
+            114
+          ],
+          "after_insert_after": null,
+          "before_text": "\"这 12 个人——我告诉你——\"\n",
+          "after_text": "“你接下临时值守，不是也想让别人记得？”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            119,
+            119
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            116,
+            116
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生从口袋里又拿出 1 张旧纸——旧纸写\"1937\"——旧纸上写着 12 个名字——\n",
+          "after_text": "“我先学当次能做的事。第一轮结束还要复核，你没交清的仍由你负责。这张照片不能替我答完。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            121,
+            121
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            118,
+            118
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生说：\n",
+          "after_text": "白先生握着衬纸，指节慢慢松开。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            123,
+            123
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            120,
+            120
+          ],
+          "after_insert_after": null,
+          "before_text": "\"第 1 个——白守真——我母亲——江城第一医院的护士——\"\n",
+          "after_text": "“她抱着我。我后来讲这张照片，讲的总是平台。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            125,
+            125
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            122,
+            122
+          ],
+          "after_insert_after": null,
+          "before_text": "\"第 2 个——林守仁——林小满的祖父——纸扎街守门人——\"\n",
+          "after_text": "他说到这里停住了。周砚没有替他把话接成忏悔，也没从真桌上拿一页空白纸让他签。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            127,
+            127
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            124,
+            124
+          ],
+          "after_insert_after": null,
+          "before_text": "\"第 3 个——周守山——周远山的祖父——夜行配送员——\"\n",
+          "after_text": "照片翻回正面，十一位成人和那个婴儿仍在。刚才用来数人的纸条被周砚拿开，女人抱孩子的手露了出来，一只手托着后背，另一只藏在衣褶里。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            129,
+            129
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            126,
+            126
+          ],
+          "after_insert_after": null,
+          "before_text": "\"第 4 个——陆守路——守路人陆老的祖父——\"\n",
+          "after_text": "白先生将照片放进自己带来的硬封套。周砚没有收原片，也没有拍下那些未核姓名的脸。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            131,
+            131
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            128,
+            128
+          ],
+          "after_insert_after": null,
+          "before_text": "\"第 5 个——老周夫妇——废墟看守人老周夫妇的祖父祖母——\"\n",
+          "after_text": "真把访客手套接回去，柜门锁好。周砚带走的只有本场获准的摘录和两张局部照片，原册仍归真，那一页昨晚的手抄件仍在自己的本子里。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            133,
+            133
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            130,
+            130
+          ],
+          "after_insert_after": null,
+          "before_text": "\"第 6 个——小灯小光——路灯守小灯小光的祖父——\"\n",
+          "after_text": "两人走出档案室，白先生托着封套走得很慢。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            135,
+            135
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            132,
+            132
+          ],
+          "after_insert_after": null,
+          "before_text": "\"第 7 个——扎纸街守门人——我外祖父——\"\n",
+          "after_text": "“我有一个旧框，想把她放进去。”他看着周砚，“明早十点，你到办公室帮我看看？”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            137,
+            137
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            134,
+            134
+          ],
+          "after_insert_after": null,
+          "before_text": "\"第 8 个——守夜人长老——守夜人联盟的第 1 任长老——\"\n",
+          "after_text": "“只看怎么放照片。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            139,
+            139
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            136,
+            136
+          ],
+          "after_insert_after": null,
+          "before_text": "\"第 9 个——末班公交司机——张胜利的祖父——\"\n",
+          "after_text": "白先生点头，将封套护在胸前。到了侧门，他又把照片露出一点，借壁灯看了看母亲的脸。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            141,
+            421
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            138,
+            138
+          ],
+          "after_insert_after": null,
+          "before_text": "\"第 10 个——13 层公寓守门人——1301 老太太的祖母——\"\n\n\"第 11 个——调查处创始人——调查处的第 1 任处长——\"\n\n\"第 12 个——白先生——我——周守一——我 1937 年——我 0 岁——我母亲白守真刚生我——\"\n\n---\n\n周砚知道——\n\n——**1937 年 12 月 25 日——12 个人——在江城第一医院地下室——创建平台。**——\n\n——**第 1 个——白守真——白先生的母亲——江城第一医院的护士——**——\n\n——**第 2 个——林守仁——林小满的祖父——纸扎街守门人——**——\n\n——**第 3 个——周守山——周远山的祖父——夜行配送员——**——\n\n——**第 4-12 个——陆老、老周夫妇、小灯小光、扎纸街守门人、守夜人长老、末班公交司机、13 层公寓守门人、调查处创始人、白先生（0 岁）——**——\n\n——**这 12 个人——是平台创建者——是平台的\"第 1 批守护者\"。**——\n\n---\n\n白先生说：\n\n\"1937 年——12 个人——创建平台——平台让江城重新有 3 个世界——\"\n\n\"1937 年——平台创建——平台让江城市民——重新记起来——\"\n\n\"1937 年——平台创建——白守真——我母亲——她看到江城重新记起来——她笑了——\"\n\n\"1937 年——平台创建——我母亲——她以为——她救江城——她不再看到江城市民——像活死人——\"\n\n\"1937 年——平台创建——我母亲——她以为——平台——不会收江城市民的记忆——\"\n\n\"但——\"\n\n\"1937 年——平台创建后——平台——开始收江城市民的记忆——\"\n\n\"1937 年——平台——收江城市民的记忆——当作平台的'租金'——\"\n\n\"1937 年——我母亲——她发现——她创建的平台——收江城市民的记忆——\"\n\n\"1937 年——我母亲——她——无法接受——\"\n\n---\n\n周砚说：\"你母亲——无法接受？\"\n\n白先生说：\n\n\"是。我母亲——她无法接受——她创建的平台——收江城市民的记忆——\"\n\n\"我母亲——她——她 1950 年代——被城市收走 50 年记忆——\"\n\n\"我母亲——她——被收 50 年记忆——她——忘了一切——她——最后——死在江城第一医院——\"\n\n\"我母亲——她——被收 50 年记忆——是平台的'代价'——\"\n\n\"我母亲——她——创建平台——但——平台——收她的记忆——\"\n\n\"我母亲——她——被平台——收记忆——\"\n\n\"我母亲——她——是平台——收记忆的'第 1 个人'——\"\n\n---\n\n周砚知道——\n\n——**白守真——1937 年——创建平台——**——\n\n——**白守真——1950 年代——被平台收走 50 年记忆——**——\n\n——**白守真——是平台——收记忆的\"第 1 个人\"。**——\n\n——**白守真——死时——只有 1 张空白的脸——**——\n\n---\n\n白先生的白雾脸——抖——\n\n白先生说：\n\n\"周砚——我母亲——创建平台——但——平台收她记忆——\"\n\n\"我——1950 年代——我 0 岁——我母亲被收 50 年记忆——\"\n\n\"我——1960 年代——我 10 岁——我母亲——忘了我——\"\n\n\"我——1970 年代——我 20 岁——我母亲——死在江城第一医院——\"\n\n\"我——1980 年代——我 30 岁——我——我用'空'——让母亲——能记得我——\"\n\n\"我——1996 年——我 22 岁——我——重新变年轻——我——为母亲——创建'白走廊'——白走廊——不收记忆——\"\n\n\"我——1996 年——我——成为第 1 号守护者——白先生——\"\n\n\"我——1996 年——我——守护平台 30 年——不让平台收普通人记忆——\"\n\n\"我——2026 年——我——今天——能退——我母亲——是平台的'第 1 个理由'——我母亲——会有人记得——\"\n\n---\n\n周砚知道——\n\n——**白先生——为母亲——从 0 岁——等 66 年。**——\n\n——**白先生——为母亲——1996 年——变回 22 岁——创建\"白走廊\"。**——\n\n——**白先生——为母亲——守护平台 30 年。**——\n\n——**白先生——为母亲——等周砚 30 年。**——\n\n——**白先生——为母亲——能退——**——\n\n---\n\n白先生说：\n\n\"周砚——1937 年——平台创建——白守真是创建者——\"\n\n\"1950 年代——白守真被收 50 年记忆——是平台收记忆的'第 1 个人'——\"\n\n\"1996 年——我——为母亲——创建'白走廊'——白走廊——不收记忆——\"\n\n\"1996 年——我——成为第 1 号守护者——白先生——\"\n\n\"2026 年——你——接替我——你——让平台——不收普通人记忆——你——做到了我母亲——想做但没做成的事——\"\n\n\"周砚——我母亲——会记得你——\"\n\n\"周砚——我母亲——在天上——会看着你——\"\n\n\"周砚——我——能退——我母亲——会高兴——\"\n\n---\n\n然后白先生伸手——白先生把 1 张旧照片——给周砚。\n\n旧照片上——12 个人——站在江城第一医院地下室——12 个人——笑——\n\n白守真——在中间——白守真笑——白守真怀里抱着 0 岁的白先生。\n\n白先生说：\n\n\"周砚——这张照片——是平台创建的照片——\"\n\n\"这张照片——我母亲——抱着 0 岁的我——\"\n\n\"这张照片——平台的'创建照'——\"\n\n\"你——拿这张照片——你——是平台的'第 13 号守护者'——你——和这 12 个人——站一起——\"\n\n\"你——是平台——从 1937 年到现在——第 1 个新加的守护者——\"\n\n---\n\n周砚接过旧照片——\n\n周砚看旧照片——12 个人——笑——白守真——在中间——白守真——和林小满很像——\n\n周砚知道——这张旧照片——平台的\"创建照\"——平台的\"第 1 批守护者\"——12 个人——\n\n周砚——是平台的\"第 13 号守护者\"——\n\n周砚——是 1937 年到现在——第 1 个新加的守护者——\n\n周砚——和这 12 个人——站一起。\n\n---\n\n周砚说：\"白先生——我——会记你母亲——\"\n\n\"我——会记——平台的'第 1 批守护者'——\"\n\n\"我——会记——1937 年的事——\"\n\n\"我——会——让平台——不收普通人记忆——\"\n\n\"我——会——让平台——按 1937 年创建时的初心——守护江城——\"\n\n---\n\n白先生的白雾脸——在抖——白先生的眼睛——湿——\n\n白先生说：\n\n\"周砚——谢谢你。\"\n\n\"我——30 年——等——等你——\"\n\n\"你——做到了——\"\n\n\"我——能退——\"\n\n\"我——能——陪母亲了——\"\n\n---\n\n然后白先生转身——白先生往金色走廊深处走——\n\n白先生走的时候——白先生的背影——比 116 章——更轻松——\n\n白先生的背影——1937 年的旧灯光下——白先生的背影——终于——能退——\n\n白先生——66 年——为母亲——今天——能退——\n\n白先生——66 年——第一次——能陪母亲了。\n\n---\n\n周砚看着白先生的背影——\n\n周砚知道——\n\n——**白先生——66 年——为母亲。**——\n\n——**白先生——1937 年——母亲创建平台——1950 年代——母亲被收记忆。**——\n\n——**白先生——1996 年——为母亲——创建\"白走廊\"——成为第 1 号守护者。**——\n\n——**白先生——30 年——等周砚——今天——能退——**——\n\n——**白先生——66 年——第一次——能陪母亲了。**——\n\n---\n\n手机响了。\n\nAPP 推送——\n\n> **【白先生状态】**\n>\n> **白先生——66 年——为母亲——今天——能退。**\n>\n> **白先生——能陪母亲了。**\n>\n> **白先生的背影——比 30 年前——更轻松。**\n\n---\n\n> **【平台创建史】**\n>\n> **1937 年 12 月 25 日——12 个人——在江城第一医院地下室——创建平台。**\n>\n> **第 1 个创建者——白守真——白先生的母亲。**\n>\n> **白守真——是平台收记忆的\"第 1 个人\"。**\n>\n> **白守真——是平台的\"第 1 个理由\"。**\n\n---\n\n> **【周砚新标记】**\n>\n> **第 13 号（自己）——平台的真正守护者——**\n>\n> **获得\"创建照\"——和 12 个创建者站一起。**\n\n---\n\n**卷三——1937 年——白先生讲——平台创建史。**\n\n**白守真——平台创建者——平台收记忆的\"第 1 个人\"——平台的\"第 1 个理由\"。**\n\n**白先生——66 年——为母亲——今天——能退——能陪母亲了。**\n\n**周砚——获得\"创建照\"——是平台的\"第 13 号守护者\"——是 1937 年到现在第 1 个新加的守护者。**\n\n---\n\n**【下一章预告】**\n\n**第 118 章：白先生的母亲——白守真——详细揭**\n\n**白守真——怎么被收 50 年记忆。**\n\n**白守真——死时——怎么只有 1 张空白的脸。**\n\n**白守真——和林小满——为什么很像。**\n",
+          "after_text": "“你能看出她当时在看谁吗？”\n"
+        }
+      ]
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "before_bytes": 13683,
+      "before_sha256": "533F7FBD4B3A448E812B029816A7B73F9378E9F57E649F39F70E2D120D656139",
+      "after_bytes": 6821,
+      "after_sha256": "75C0AF099BA1EEE7A118910FE676581BA4A7FB1E2CA9CEC7586D54A2512CD1C5",
+      "change_group_count": 70,
+      "groups": [
+        {
+          "operation": "replace",
+          "before_range": [
+            1,
+            1
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            1,
+            1
+          ],
+          "after_insert_after": null,
+          "before_text": "# 第 118 章 白先生的母亲——白守真——详细揭\n",
+          "after_text": "# 第 118 章 装不下的照片\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            5,
+            9
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            5,
+            6
+          ],
+          "after_insert_after": null,
+          "before_text": "2026 年 9 月 2 日。\n\n凌晨 03:00。\n\n白走廊核心——金色走廊——白先生办公室。\n",
+          "after_text": "2026 年 9 月 2 日，上午 10:00。\n白走廊核心·白先生办公室。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            13,
+            13
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            10,
+            10
+          ],
+          "after_insert_after": null,
+          "before_text": "凌晨三点。\n",
+          "after_text": "窄相框里没有照片，只有一张沿框边剪好的白纸。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            15,
+            15
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            12,
+            12
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚用\"全开\"钥匙开 12 条规则——开完——\n",
+          "after_text": "周砚到核心外门时，父亲把自己的工牌嵌进外槽，按住机械销。周砚推门进去，拉正内侧扣。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            17,
+            17
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            14,
+            14
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生从金色走廊深处走出来——白先生今天穿白大褂——白大褂上有\"江城第一医院\"5 个字——\n",
+          "after_text": "门合平后，父亲取回工牌，说中午回家吃饭。周砚应了一声，听见父亲带着工牌沿外侧通道走远，才到办公室门前。白先生从里面开门。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            19,
+            19
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            16,
+            16
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生手里——拿着 1 本旧病历——旧病历是 1950 年代的——旧病历封面上写着\"白守真\"。\n",
+          "after_text": "桌上那只旧框横放着，昨晚的硬封套压在旁边。白先生已经抽出合影，将白纸盖到抱孩子的女人身上。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            21,
+            21
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            18,
+            18
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "周砚一看便明白：要装进这个框，得把周围的人裁掉，连女人托着孩子的手也只能留一半。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            23,
+            23
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            20,
+            20
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生说：\n",
+          "after_text": "“这框原来装什么？”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            25,
+            25
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            22,
+            22
+          ],
+          "after_insert_after": null,
+          "before_text": "\"周砚——今天——我讲我母亲——白守真——\"\n",
+          "after_text": "“一张空纸。”白先生说，“尺寸正好。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            27,
+            27
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            24,
+            24
+          ],
+          "after_insert_after": null,
+          "before_text": "\"我母亲——白守真——1950 年代——被城市收走 50 年记忆——\"\n",
+          "after_text": "“对空纸正好。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            29,
+            29
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            26,
+            26
+          ],
+          "after_insert_after": null,
+          "before_text": "\"我母亲——白守真——怎么被收——今天——我详细讲。\"\n",
+          "after_text": "白先生把白纸挪了挪，仍找不到能留下整只手的位置。他昨天问照片里母亲在看谁，今天却拿一块白纸遮住了她可能在看的方向。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            31,
+            31
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            28,
+            28
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "周砚没有去碰桌抽屉。待核纸夹仍在桌上的灯下，后面的蓝夹折角朝外，柜钥也没交给他。白先生取来剪刀，递到他面前。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            33,
+            33
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            30,
+            30
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚说：\"白先生——你母亲——怎么被收记忆？\"\n",
+          "after_text": "“帮我裁齐。我手不稳。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            35,
+            35
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            32,
+            32
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生没说话——白先生把旧病历——给周砚。\n",
+          "after_text": "“先把框打开看看。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            37,
+            37
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            34,
+            34
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚翻开旧病历——病历上写着——\n",
+          "after_text": "白先生翻过木框。背面的铁片锈着，压住一块硬底板。周砚问过能不能拆，才接过框，把铁片一枚一枚扳开。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            39,
+            57
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            36,
+            36
+          ],
+          "after_insert_after": null,
+          "before_text": "> **江城第一医院 病历**\n>\n> **姓名：白守真**\n>\n> **年龄：30 岁**\n>\n> **入院时间：1950 年 3 月 1 日**\n>\n> **入院原因：记忆异常——被城市收走 50 年记忆——从 1900 年到 1950 年——忘 50 年——**\n>\n> **症状：忘记自己是谁 / 忘记自己有几个孩子 / 忘记自己是护士 / 忘记江城 / 忘记纸扎街 / 忘记白走廊——**\n>\n> **1950 年 3 月 1 日——白守真——入院——**\n>\n> **1950 年 3 月 1 日——白守真——看着白先生——白守真说——\"你是谁？\"——**\n>\n> **1950 年 3 月 1 日——白守真——忘了一切——**\n>\n> **1950 年 3 月 1 日——白守真——只有 1 张空白的脸——**\n",
+          "after_text": "最后一枚没完全退出槽。白先生急着抽板，木边刮出一道细响，周砚托住底板，叫他先停。两人换了方向，铁片松开，底板才完整滑出来。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            59,
+            59
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            38,
+            38
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "合影没有塞进去，也没有被剪。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            61,
+            61
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            40,
+            40
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚看旧病历——\n",
+          "after_text": "周砚将底板平放，照片比它宽两指。若裁掉左右两边，白守真仍能留下半身；怀中的孩子会缺一角，原本托住他的那只手则会离开画面。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            63,
+            63
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            42,
+            42
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚知道——\n",
+          "after_text": "“你要留母亲，还是只留一个护士？”周砚问。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            65,
+            65
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            44,
+            44
+          ],
+          "after_insert_after": null,
+          "before_text": "——**白守真——1950 年 3 月 1 日——被城市收走 50 年记忆。**——\n",
+          "after_text": "白先生拿起剪刀，又放下。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            67,
+            67
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            46,
+            46
+          ],
+          "after_insert_after": null,
+          "before_text": "——**白守真——忘 1900 年到 1950 年——忘 50 年——**——\n",
+          "after_text": "“我记得她穿这种衣服。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            69,
+            69
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            48,
+            48
+          ],
+          "after_insert_after": null,
+          "before_text": "——**白守真——忘自己是谁 / 忘自己有几个孩子 / 忘自己是护士 / 忘江城 / 忘纸扎街 / 忘白走廊——**——\n",
+          "after_text": "“你记得，不一定只剩这一种。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            71,
+            71
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            50,
+            50
+          ],
+          "after_insert_after": null,
+          "before_text": "——**白守真——看着 0 岁的白先生——说\"你是谁？\"——**——\n",
+          "after_text": "房间很静。周砚从自己的本子里取出一张空白硬纸，请白先生把封套递来。他只想给卷起的左角加一道支撑，没打算翻其他东西。白先生没有把照片交出去，自己捏住上沿；周砚将衬纸送到下面，卷角缓缓平下去。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            73,
+            73
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            52,
+            52
+          ],
+          "after_insert_after": null,
+          "before_text": "——**白守真——只有 1 张空白的脸——**——\n",
+          "after_text": "女人和孩子都在。框仍小着。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            75,
+            75
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            54,
+            54
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "“1950年，她看我时就不是这样了。”白先生说。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            77,
+            77
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            56,
+            56
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生说：\n",
+          "after_text": "周砚没有拿旧卡出来。那张卡仍在真保管的材料里，自己手机里的已核照片写着此前五十年的记忆缺失；它没写一个孩子应当怎样理解母亲的目光。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            79,
+            79
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            58,
+            58
+          ],
+          "after_insert_after": null,
+          "before_text": "\"周砚——1950 年 3 月 1 日——我母亲——被收 50 年记忆——\"\n",
+          "after_text": "“那时你十三岁上下。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            81,
+            81
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            60,
+            60
+          ],
+          "after_insert_after": null,
+          "before_text": "\"我——1950 年 3 月 1 日——我 0 岁——我母亲看着我——说'你是谁？'——\"\n",
+          "after_text": "白先生看着婴儿：“是。不是这个年纪了。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            83,
+            83
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            62,
+            62
+          ],
+          "after_insert_after": null,
+          "before_text": "\"我——1950 年 3 月 1 日——我 0 岁——我不记得我母亲——\"\n",
+          "after_text": "“你总看着这张讲，就像她后来也只抱过这样小的你。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            85,
+            85
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            64,
+            64
+          ],
+          "after_insert_after": null,
+          "before_text": "\"我——1950 年 3 月 1 日——我 0 岁——我母亲——被收 50 年记忆——\"\n",
+          "after_text": "白雾在桌边停了一会儿。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            87,
+            87
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            66,
+            66
+          ],
+          "after_insert_after": null,
+          "before_text": "\"我——1950 年 3 月 1 日——我 0 岁——我——从这一天——开始——没母亲——\"\n",
+          "after_text": "“有一次她问病房往哪边走。”白先生说，“我以为她在叫我。走过去，她却问我是不是来送东西的。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            89,
+            89
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            68,
+            68
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "周砚抬起眼睛，等他继续。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            91,
+            91
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            70,
+            70
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚知道——\n",
+          "after_text": "“我说了名字，想让她再看看。她说，谢谢你。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            93,
+            93
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            72,
+            72
+          ],
+          "after_insert_after": null,
+          "before_text": "——**白先生——1950 年 3 月 1 日——0 岁——没母亲。**——\n",
+          "after_text": "白先生的手指沿照片上那道衣褶往下滑，滑到边缘又收回去。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            95,
+            95
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            74,
+            74
+          ],
+          "after_insert_after": null,
+          "before_text": "——**白先生——0 岁——开始——没母亲。**——\n",
+          "after_text": "“这些是我记得的。没写在那张卡上。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            97,
+            97
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            76,
+            76
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "周砚没有记成病历，也没有替白守真添一句“她忘了一切”。失去此前的记忆和后来四十多年再没认识过谁，是两件不同的事。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            99,
+            99
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            78,
+            78
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生说：\n",
+          "after_text": "“1950以后呢？”他问，“她1996年才去世。那些年，你们再没说过别的话？”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            101,
+            101
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            80,
+            80
+          ],
+          "after_insert_after": null,
+          "before_text": "\"周砚——我母亲——1950 年 3 月 1 日——被收 50 年记忆——\"\n",
+          "after_text": "白先生望着拆下来的框背。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            103,
+            103
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            82,
+            82
+          ],
+          "after_insert_after": null,
+          "before_text": "\"我母亲——被收 50 年记忆——是平台的'第 1 次收记忆'——\"\n",
+          "after_text": "“说过。杯子放高了，她会让我放低一点。有一回门闩松，我去修，她站在旁边让我别夹手。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            105,
+            105
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            84,
+            84
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1950 年 3 月 1 日——平台刚创建 13 年——平台需要'租金'——平台——收我母亲的记忆——\"\n",
+          "after_text": "“那也是你们的日子。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            107,
+            107
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            86,
+            86
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1950 年 3 月 1 日——我母亲——被收记忆——我母亲——忘了一切——\"\n",
+          "after_text": "“可我总想问，她叫的是不是儿子。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            109,
+            109
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            88,
+            88
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1950 年 3 月 1 日——我母亲——是平台收记忆的'第 1 个人'——\"\n",
+          "after_text": "周砚没有答案。他隔着衣料摸到自己的本子，里面那张临时参与的复写联还在。白先生想留住的东西与交给自己的职责，不能因为此刻都放在一张桌旁就混在一起。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            111,
+            111
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            90,
+            90
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1950 年 3 月 1 日——我——0 岁——我母亲——被收记忆——\"\n",
+          "after_text": "“你能不能让她再看我一次？”白先生突然问。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            113,
+            113
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            92,
+            92
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "周砚的手停了。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            115,
+            115
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            94,
+            94
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚说：\"白先生——你母亲——被收 50 年记忆——从 1900 年到 1950 年——为什么是 50 年？\"\n",
+          "after_text": "“你已经让小满的脸回来过。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            117,
+            117
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            96,
+            96
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生说：\n",
+          "after_text": "“我只修过一个档案头像，又打印一张。”周砚说，“她仍有不记得的事。我没有把她那一天的眼睛借来，看我想看的东西。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            119,
+            119
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            98,
+            98
+          ],
+          "after_insert_after": null,
+          "before_text": "\"周砚——1950 年——城市需要'租金'——\"\n",
+          "after_text": "白先生看着他，剪刀的两只圆环倒映在白雾里。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            121,
+            121
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            100,
+            100
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1950 年——城市——缺 50 年的记忆——\"\n",
+          "after_text": "“我也没说要取她全部。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            123,
+            123
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            102,
+            102
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1950 年——城市——从我母亲身上——收 50 年记忆——\"\n",
+          "after_text": "“现在手里是一张照片。她怎么想，不能从照片里剪出来。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            125,
+            125
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            104,
+            104
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1950 年——城市——把我母亲的 50 年记忆——给城市——\"\n",
+          "after_text": "白先生将剪刀往桌另一侧推开。周砚一直托着硬纸，手腕有些酸，便将纸落到桌面。照片还在白先生手下，没人动用五片，也没有打开任何人的记忆。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            127,
+            127
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            106,
+            106
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1950 年——城市——我母亲的 50 年记忆——变成城市的'租金'——\"\n",
+          "after_text": "“后来我怕她连这些也留不住。”白先生说，“我总觉得，只要东西在我这里，就还来得及。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            129,
+            129
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            108,
+            108
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1950 年——城市——我母亲的 50 年记忆——在城市的'循环'里——\"\n",
+          "after_text": "周砚想起日记里那两行。他不必再让白先生从头读一遍，眼前这只过小的相框已经让那种念头有了形状：先定好空格，再把一个人的经历裁到放得进去。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            131,
+            131
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            110,
+            110
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "“来得及问的时候，你没有问。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            133,
+            133
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            112,
+            112
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚说：\"城市的'循环'——用你母亲的 50 年记忆？\"\n",
+          "after_text": "白先生低头：“我怕她不肯。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            135,
+            135
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            114,
+            114
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生说：\n",
+          "after_text": "他没有再说母亲把什么留给了自己。周砚也没有因为他停下剪刀，就说过去可以算清了。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            137,
+            137
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            116,
+            116
+          ],
+          "after_insert_after": null,
+          "before_text": "\"是。城市的'循环'——从 1950 年开始——用我母亲的 50 年记忆——\"\n",
+          "after_text": "“我能理解你怕她不认你。”周砚说，“但我不是她，不能替她告诉你，后来那样做也可以。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            139,
+            139
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            118,
+            118
+          ],
+          "after_insert_after": null,
+          "before_text": "\"城市的'循环'——从 1950 年开始——每次城市'应激'——城市用'循环'——用我母亲的 50 年记忆——\"\n",
+          "after_text": "“所以你也不愿意记她？”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            141,
+            141
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            120,
+            120
+          ],
+          "after_insert_after": null,
+          "before_text": "\"1950 年到 2026 年——76 年——城市'循环'——76 年——一直在用我母亲的 50 年记忆——\"\n",
+          "after_text": "“我会记得白守真。她的姓名，她在医院做过的事，你刚才说的几句话，各有来处。”周砚看着照片，“不是只记她给平台留下什么。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            143,
+            143
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            122,
+            122
+          ],
+          "after_insert_after": null,
+          "before_text": "\"76 年——城市的'循环'——一直用我母亲的 50 年记忆——\"\n",
+          "after_text": "白先生握住相纸的手没有松，另一只手却去拿那张剪好的白纸。他将它从母亲身上移开，放回空框。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            145,
+            145
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            124,
+            124
+          ],
+          "after_insert_after": null,
+          "before_text": "\"76 年——我母亲的 50 年记忆——在城市的'循环'里——被城市用了 76 年——\"\n",
+          "after_text": "“这张先不裁。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            147,
+            147
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            126,
+            126
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "周砚替他将完整合影和衬纸放回硬封套，卷角朝里，避开封套的接缝。白先生自己合上封口，把封套竖在书架边，没有把原片赠给周砚。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            149,
+            149
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            128,
+            128
+          ],
+          "after_insert_after": null,
+          "before_text": "周砚知道——\n",
+          "after_text": "他们又将旧框装回去。最后那枚铁片仍有点松，白先生拿起小钳，捏正以后再压住底板。窄框里仍是白纸，完整照片另存，两个东西没有硬合成一件。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            151,
+            151
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            130,
+            130
+          ],
+          "after_insert_after": null,
+          "before_text": "——**城市的\"循环\"——从 1950 年开始——用白守真的 50 年记忆。**——\n",
+          "after_text": "周砚收回没用上的笔，将剪刀留在桌上。医院名册、1950卡片、家庭登记、1996死亡登记和日记原件都没离开真相房间；这间办公室里保存的，是白先生自己的照片。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            153,
+            153
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            132,
+            132
+          ],
+          "after_insert_after": null,
+          "before_text": "——**城市的\"循环\"——76 年——一直在用白守真的 50 年记忆。**——\n",
+          "after_text": "“你会把刚才的话写下来吗？”白先生问。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            155,
+            155
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            134,
+            134
+          ],
+          "after_insert_after": null,
+          "before_text": "——**白守真——是城市的\"循环\"的\"第 1 个来源\"。**——\n",
+          "after_text": "“写你今天说过。不写成她亲口说的。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            157,
+            157
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            136,
+            136
+          ],
+          "after_insert_after": null,
+          "before_text": "——**白守真——是城市的\"循环\"的\"第 1 个给养\"。**——\n",
+          "after_text": "白先生点了下头，随后望向那只封套。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            159,
+            159
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            138,
+            138
+          ],
+          "after_insert_after": null,
+          "before_text": "---\n",
+          "after_text": "“我还有日记。写过我怎么想，后来怎么做。”他说，“要去真那里看。我会自己翻开属于我的部分。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            161,
+            161
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            140,
+            140
+          ],
+          "after_insert_after": null,
+          "before_text": "白先生说：\n",
+          "after_text": "周砚看着他，没有接下更多页的默认许可。\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            163,
+            163
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            142,
+            142
+          ],
+          "after_insert_after": null,
+          "before_text": "\"周砚——我母亲的 50 年记忆——在城市的'循环'里——76 年——\"\n",
+          "after_text": "“那就从你做过的事讲。”\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            165,
+            423
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            144,
+            144
+          ],
+          "after_insert_after": null,
+          "before_text": "\"周砚——你写的规则 100——'城市不收普通人记忆——城市用循环'——\"\n\n\"周砚——你写的规则 100——城市的'循环'——还是用我母亲的 50 年记忆——\"\n\n\"周砚——你写的规则 100——城市的'循环'——你没说'城市的循环不用白守真的 50 年记忆'——\"\n\n\"周砚——你写的规则 100——城市的'循环'——还是用我母亲的 50 年记忆——\"\n\n\"周砚——你写的规则 100——我母亲的 50 年记忆——还是在城市的'循环'里——\"\n\n---\n\n周砚说：\"白先生——那——你母亲的 50 年记忆——会一直在城市的'循环'里？\"\n\n白先生说：\n\n\"是。我母亲的 50 年记忆——会一直在城市的'循环'里——\"\n\n\"但——周砚——我母亲——她——愿意——\"\n\n\"我母亲——她——创建平台时——她知道——平台需要'租金'——\"\n\n\"我母亲——她——她——愿意——她的记忆——变成城市的'循环'——\"\n\n\"我母亲——她——她——愿意——她的 50 年记忆——给城市——\"\n\n\"我母亲——她——她——愿意——为江城——给她的 50 年记忆——\"\n\n\"我母亲——她——她——她知道——她的 50 年记忆——能让江城——不收其他人的记忆——\"\n\n\"我母亲——她——她——愿意——\"\n\n---\n\n周砚知道——\n\n——**白守真——创建平台——愿意——她的 50 年记忆——给城市。**——\n\n——**白守真——创建平台——知道——平台需要\"租金\"——她愿意给。**——\n\n——**白守真——创建平台——愿意——为江城——给她的 50 年记忆。**——\n\n——**白守真——是平台的\"第 1 个理由\"——她愿意为江城。**——\n\n---\n\n白先生说：\n\n\"周砚——我母亲——她愿意——\"\n\n\"我母亲——她——创建平台——她——为江城——\"\n\n\"我母亲——她——忘了一切——但——她——愿意——\"\n\n\"我母亲——她——创建平台时——她——说——\"\n\n\"我母亲——她——说——'我愿意——我的记忆——给江城——只要江城不收其他人的记忆——'\"\n\n\"我母亲——她——说——'我愿意——我 50 年记忆——给江城——'\"\n\n\"我母亲——她——她——忘了一切——但——她——这句话——我记 66 年——\"\n\n---\n\n周砚说：\"白先生——你母亲——'我愿意——'——这句话——你记 66 年？\"\n\n白先生说：\n\n\"是。我母亲——创建平台时——她——说——'我愿意——我的记忆——给江城——'\"\n\n\"我母亲——1950 年——她——被收 50 年记忆——她——忘了一切——\"\n\n\"但——她——创建平台时——她说的——'我愿意——'——\"\n\n\"我——0 岁——我——记不住——但——\"\n\n\"我——1980 年——我 30 岁——我——找到——我母亲——创建平台时的记录——\"\n\n\"我——1980 年——我——找到——我母亲——说——'我愿意——我的记忆——给江城——'——\"\n\n\"我——1980 年——我——从这一天——开始——为母亲——\"\n\n\"我——1980 年——我 30 岁——我——为母亲——守护平台——\"\n\n\"我——1996 年——我 22 岁——变回 22 岁——我——为母亲——创建'白走廊'——\"\n\n\"我——2026 年——今天——我——能为母亲——退——\"\n\n\"我母亲——她说——'我愿意——'——我记 46 年——\"\n\n---\n\n周砚知道——\n\n——**白守真——创建平台时——说\"我愿意——我的记忆——给江城——\"**——\n\n——**白先生——1980 年——30 岁——找到这句话——**——\n\n——**白先生——1980 年——30 岁——开始——为母亲——守护平台——**——\n\n——**白先生——46 年——为母亲——记这句话——**——\n\n---\n\n白先生的白雾脸——在抖——白先生的眼睛——湿——\n\n白先生说：\n\n\"周砚——我母亲——说——'我愿意——'——\"\n\n\"周砚——我母亲——忘了一切——但——她——愿意——为江城——\"\n\n\"周砚——我母亲——是平台的'第 1 个理由'——她——愿意——\"\n\n\"周砚——我——30 年——为母亲——守护平台——\"\n\n\"周砚——你——接替我——你——让平台——不收普通人记忆——你——做到了——我母亲——想做的事——\"\n\n\"周砚——我母亲——她——在天上——她——会——对你笑——\"\n\n---\n\n然后白先生伸手——白先生把 1 张旧纸——给周砚——\n\n旧纸是 1950 年的——旧纸上写着\"我愿意\"——旧纸的笔迹是白守真的字——\n\n白先生说：\n\n\"周砚——这是——我母亲——创建平台时——写的——'我愿意'——\"\n\n\"我母亲——1950 年——她——写下——'我愿意——我的记忆——给江城——'——\"\n\n\"我母亲——她——忘了一切——但——她——写下——'我愿意'——\"\n\n\"你——拿——\"\n\n---\n\n周砚接过旧纸——\n\n周砚看旧纸——旧纸上的\"我愿意\"——笔迹——是白守真的字——\n\n周砚知道——这张旧纸——白守真——1950 年——写下\"我愿意\"——\n\n周砚——把这张旧纸——贴在工牌金属扣里——和父亲的\"砚\"字同意签字——放一起。\n\n---\n\n周砚说：\"白先生——'我愿意'——我——贴在工牌里——\"\n\n\"我——和父亲的'砚'字同意签字——放一起——\"\n\n\"我——带着你母亲的'我愿意'——守护平台——\"\n\n\"我——带着你母亲的'我愿意'——不收普通人记忆——\"\n\n\"我——带着你母亲的'我愿意'——让江城——按 1937 年创建时的初心——\"\n\n---\n\n白先生的白雾脸——在抖——白先生的眼睛——湿——白先生——第一次——在周砚面前——流泪。\n\n白先生说：\n\n\"周砚——谢谢你。\"\n\n\"我——66 年——为母亲——\"\n\n\"我——66 年——等——\"\n\n\"你——接替我——你——带着我母亲的'我愿意'——\"\n\n\"我——能退——\"\n\n\"我——能——陪母亲了——\"\n\n---\n\n然后白先生转身——白先生往金色走廊深处走——\n\n白先生走的时候——白先生的背影——比 117 章——更轻松——\n\n白先生的背影——1937 年的旧灯光下——白先生的背影——终于——能退——\n\n白先生——66 年——为母亲——今天——能退——\n\n白先生——66 年——第一次——能陪母亲了。\n\n---\n\n周砚看着白先生的背影——\n\n周砚伸手——周砚摸工牌——工牌金属扣里有\"砚\"字同意签字——和\"我愿意\"——\n\n周砚知道——\n\n——**白守真——1950 年——写下\"我愿意\"——**——\n\n——**白先生——66 年——为母亲——**——\n\n——**白先生——66 年——等周砚——**——\n\n——**白先生——今天——能退——能陪母亲了。**——\n\n——**周砚——带着\"我愿意\"——守护平台——**——\n\n---\n\n手机响了。\n\nAPP 推送——\n\n> **【白先生状态】**\n>\n> **白守真——1950 年——写下\"我愿意\"——平台的\"第 1 个理由\"。**\n>\n> **白守真——忘 50 年记忆——是平台收记忆的\"第 1 个人\"。**\n>\n> **白守真——和林小满——很像——都是江城第一医院的护士。**\n>\n> **白先生——66 年——为母亲——今天——能退。**\n>\n> **白先生——能陪母亲了。**\n\n---\n\n> **【周砚工牌】**\n>\n> **工牌金属扣里有\"砚\"字同意签字——父亲的——**\n>\n> **工牌金属扣里有\"我愿意\"——白守真的——**\n>\n> **周砚——带着父亲的\"砚\"字——和白守真的\"我愿意\"——守护平台。**\n\n---\n\n**卷三——白守真——详细揭。**\n\n**白守真——1950 年——被城市收走 50 年记忆——是平台收记忆的\"第 1 个人\"。**\n\n**白守真——创建平台时——写下\"我愿意——我的记忆——给江城——\"。**\n\n**白守真——和林小满——很像——都是江城第一医院的护士。**\n\n**白先生——66 年——为母亲——今天——能退——能陪母亲了。**\n\n**周砚——带着\"我愿意\"——守护平台。**\n\n---\n\n**【下一章预告】**\n\n**第 119 章：白先生的日记——卷大爽点**\n\n**白先生——他——为什么 30 年前——创建\"白走廊\"。**\n\n**白先生——他——为什么 30 年前——成为第 1 号守护者。**\n\n**白先生——他——30 年——怎么——为母亲——守平台。**\n",
+          "after_text": "白先生将旧框摆回桌角，白纸朝外。手离开时，他又碰了碰封套，确认照片还完整地留在里面。\n"
+        }
+      ]
+    },
+    {
+      "path": "03-创作管理/01-伏笔台账.md",
+      "before_bytes": 43443,
+      "before_sha256": "89A22B019D87C9819397AB7CDCA7915DCAEC3FB302801828A54DAD3C7559A2CC",
+      "after_bytes": 46182,
+      "after_sha256": "A20E0FDF328B4AA6913D35D10D0BED7072DCA8AB795FDD55B0250A66271B726C",
+      "change_group_count": 3,
+      "groups": [
+        {
+          "operation": "replace",
+          "before_range": [
+            85,
+            85
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            85,
+            85
+          ],
+          "after_insert_after": null,
+          "before_text": "| F092 | 白守真档案及记忆遭遇 | 长线 | 第102章 | 第118章 | 已揭档案；同意与否不可由后人代答 | 第118章 | 主线-白先生线 |\r\n",
+          "after_text": "| F092 | 白守真档案及记忆遭遇 | 长线 | 第102章 | 第118章 | 102已揭档案；118待审稿以装框及白本人回忆推进伦理，未新增本人同意或全病史 | 第102章已核；118待审 | 主线-白先生线 |\r\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            87,
+            87
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            87,
+            87
+          ],
+          "after_insert_after": null,
+          "before_text": "| F094 | 1937年平台创建记录 | 长线 | 第117章 | 待核实 | 已部分揭示，创建者历史不等于现役守护者名册 | — | 主线-平台真相线 |\r\n",
+          "after_text": "| F094 | 1937年平台创建记录 | 长线 | 第117章 | 待核实 | 117待审稿仅核有限医院取送原页与白自带合影/后写题注；完整创建史未证，三类名单不混 | — | 主线-平台真相线 |\r\n"
+        },
+        {
+          "operation": "insert",
+          "before_range": null,
+          "before_insert_after": 362,
+          "after_range": [
+            363,
+            376
+          ],
+          "after_insert_after": null,
+          "before_text": "",
+          "after_text": "\n\n## 第117—118章返修提交增量（2026-10-03，待独立复审）\n\nF094：117通过现场数合影十一成人/一婴儿、白承认背面“1937/创建留念”是后写，拒把照片十二身影认成十二创建者/现役职责/临时第十三任命。原片白自带自收，白称母子/1937不作独立影像年代与全部人物认证。真当场有限开放1937医院转送册6页的一项封口纸袋及7页续行，遮无关条目；同编号回执空、“门封，未交”及“未交，退回经手者收存”、收回签名与接收格分开，显示这册取送/经手/回执可追一项退件。白守真列记录员；仅该医院早期记录，不是平台精确创建日/完整名单/家谱。拍两处局部+自摘录，原册/102材料仍真，母子原片白；创建史仍部分核验，本场不新F号。\n\nF092：102已知母子/1950此前50年缺失/1996死亡年及未问日记两行；118不首次揭母亲。白讲1950约13岁的问路与后来放杯修闩只是本人陈述，未认证母亲全部病史/内心或新同意。窄框拟裁片后，白在共同拆框/支衬中选择完整保存在自己的硬封套；伦理人道理解与未问责任分开。未新增“我愿意”同意书或50年自愿/76年燃料、全城100/100补、1937首位收者；白守真生日/死日不补，手写伦理原件未新揭（131空间保留）。\n\nF097/F098/F102：不新增程序签字/职位/权能。身份12/12、RP11/11、小光未决定，第一轮仅临时，拒绝/停止、轮末复核再问与未交清仍白负责不变。115柜钥借还、116一页有限抄件/原件归白延续。118父本人牌仅外槽/机械销，周推入扣回合门，父取牌外侧走远不入核心；未借牌或移交钥。F100只留白邀请到真处看他自己的日记部分，不预读119日记；D/F分查和母亲单头像/一家庭件/记忆缺口均不动。\n\n\n## 2026-10-03 审查通知：开篇15—16通过，历史合并排队\n\n审查会话01a094ea-151f-7da2-8f66-892da3251ba9在本批进行中通知15—16最终正文/v2资料及候选历史增量已独立通过，冻结15=F2B38F9F9BC53D3D567130BB606B05C8106C29F080BC7EAD15E92631B4C7622D、16=F25E9C832CFE719ECFF4145A6C266B7F553AC942460468D9CCDBE1E189B79629。这只是验收状态补记，不合并15—16候选历史、不读取混入其资料，合并另等审查授权；原117—118批次范围不变，119以后只读。开篇现仅17—18并行写，本次所有稳定源/保护声明均不涵盖17/18；15/16仍不纳本批前后包及保护列表。后发通知不倒改已有前ZIP/清单或各历史包。\n"
+        }
+      ]
+    },
+    {
+      "path": "03-创作管理/02-创作记忆台账.md",
+      "before_bytes": 120584,
+      "before_sha256": "4C094E743C364363FD2AEE3097E3CC4F91DF8067039E541412B673CBB5A7D2D1",
+      "after_bytes": 124416,
+      "after_sha256": "46E97756165E67A6366EDE7E47E7A79C4E0D17AAC475D863E7F64558C1C0597D",
+      "change_group_count": 4,
+      "groups": [
+        {
+          "operation": "replace",
+          "before_range": [
+            17,
+            17
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            17,
+            17
+          ],
+          "after_insert_after": null,
+          "before_text": "| 创作状态 | 第1—120章有正文文件；第97—104章于2026-09-27独立复审通过；第105—106章于2026-10-02独立复审通过；开篇1—8首单阶段正文整体验收通过；1—8首单历史字段分批合并均已独立复核通过；9—10正文及历史字段与限定资料校正合并均已独立复核通过；11—12最终正文及交付资料、共享历史台账合并均已独立通过；13—14最终正文/v2资料、候选历史增量及共享历史合并/M13-01局修均已独立通过；15—16由开篇会话返修；第107—108章于2026-10-02独立复审通过并冻结；第109—110章于2026-10-02独立复审通过并冻结，第111—112章于2026-10-03独立复审通过并冻结，105—112整段已获完整连读通过；第113—114章于2026-10-03独立复审通过并冻结，115—116章于2026-10-03独立整批验收通过并冻结，117—120章留待后续复审；第121—144章未写 |\r\n",
+          "after_text": "| 创作状态 | 第1—120章有正文文件；第97—104章于2026-09-27独立复审通过；第105—106章于2026-10-02独立复审通过；开篇1—8首单阶段正文整体验收通过；1—8首单历史字段分批合并均已独立复核通过；9—10正文及历史字段与限定资料校正合并均已独立复核通过；11—12最终正文及交付资料、共享历史台账合并均已独立通过；13—14最终正文/v2资料、候选历史增量及共享历史合并/M13-01局修均已独立通过；15—16最终正文/v2及候选历史增量已独立通过、共享合并排队，17—18由开篇会话返修；第107—108章于2026-10-02独立复审通过并冻结；第109—110章于2026-10-02独立复审通过并冻结，第111—112章于2026-10-03独立复审通过并冻结，105—112整段已获完整连读通过；第113—114章于2026-10-03独立复审通过并冻结，115—116章于2026-10-03独立整批验收通过并冻结，117—118章完整返修提交待独立复审，119—120章只读待后批；第121—144章未写 |\r\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            24,
+            24
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            24,
+            24
+          ],
+          "after_insert_after": null,
+          "before_text": "- 第97—104章于2026-09-27经审阅方独立复审通过，是后续承接基线；曾有复审未通过的历史记录，现由终验通过结论取代。第95—96章已通过。第105—106章于2026-10-02独立复审通过，冻结当前正文；该次样章结论当时仅限105—106；105—112现已完整连读通过。开篇1—8首单阶段正文整体验收通过；1—8首单共享历史字段分批合并均已独立复核通过，9—10正文及历史字段与限定资料校正合并均已独立复核通过；11—12最终正文及交付资料、共享历史台账合并均已独立通过；13—14最终正文/v2资料、候选历史增量及共享历史合并/M13-01局修均已独立通过；15—16由开篇会话返修。第107—108章于2026-10-02独立复审通过并冻结；第109—110章于2026-10-02独立复审通过并冻结，第111—112章于2026-10-03独立复审通过并冻结，105—112整段已获完整连读通过；第113—114章于2026-10-03独立复审通过并冻结，115—116章于2026-10-03独立整批验收通过并冻结，117—120章留待后续复审；第121—144章未写。\r\n",
+          "after_text": "- 第97—104章于2026-09-27经审阅方独立复审通过，是后续承接基线；曾有复审未通过的历史记录，现由终验通过结论取代。第95—96章已通过。第105—106章于2026-10-02独立复审通过，冻结当前正文；该次样章结论当时仅限105—106；105—112现已完整连读通过。开篇1—8首单阶段正文整体验收通过；1—8首单共享历史字段分批合并均已独立复核通过，9—10正文及历史字段与限定资料校正合并均已独立复核通过；11—12最终正文及交付资料、共享历史台账合并均已独立通过；13—14最终正文/v2资料、候选历史增量及共享历史合并/M13-01局修均已独立通过；15—16最终正文/v2及候选历史增量已独立通过、共享合并排队，17—18由开篇会话返修。第107—108章于2026-10-02独立复审通过并冻结；第109—110章于2026-10-02独立复审通过并冻结，第111—112章于2026-10-03独立复审通过并冻结，105—112整段已获完整连读通过；第113—114章于2026-10-03独立复审通过并冻结，115—116章于2026-10-03独立整批验收通过并冻结，117—118章完整返修提交待独立复审，119—120章只读待后批；第121—144章未写。\r\n"
+        },
+        {
+          "operation": "replace",
+          "before_range": [
+            1100,
+            1100
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            1100,
+            1100
+          ],
+          "after_insert_after": null,
+          "before_text": "| 第113—120章 | 正文存在；113—114独立复审通过并冻结，115—116独立整批验收通过并冻结，117—120只读待后批；不因文件存在视为已通过 |\r\n",
+          "after_text": "| 第113—120章 | 正文存在；113—114独立复审通过并冻结，115—116独立整批验收通过并冻结，117—118完整返修提交待独立复审，119—120只读待后批；不因文件存在视为已通过 |\r\n"
+        },
+        {
+          "operation": "insert",
+          "before_range": null,
+          "before_insert_after": 1379,
+          "after_range": [
+            1380,
+            1397
+          ],
+          "after_insert_after": null,
+          "before_text": "",
+          "after_text": "\n\n## 第117—118章完整返修提交（2026-10-03，待独立复审）\n\n本批以115=B407F81F/116=5562D8FD冻结稿为接续，独立前快照已先保存；13—14共享历史/M13局修通过状态先补记，不回生成旧包。117当下改为9/1 18:00邮局真室，取消旧9/1 03全开/昨晚完成之说；118改为9/2 10:00白办公室，只修这两章。119—120及其他正文只读，15—16并行排除稳定保护。\n\n117实到邮局，“真”字侧门钥开廊、敲门真允入；白自带原合影、后写1937/创建留念题注自认。周实际数十一成人加婴儿，白称母子/年代不升级独立认证；不拿现役名单认祖先/完整十二创建名单，也不接受照片任命第十三。真新开放有限医院转送册6/7页同号纸袋一项：取送/经手/回执、库房门封未交、后页退回经手收存与收回签名，不是库房签收，逐页跨行核定位后才摘录拍两局部。纸证只支持所见早期医院交接与一次未交退件，平台谱系/创建日未知。医院、家庭、修缮牌仍分开，原册真、原照白；周只获准带本场自摘录及两照片，加原116自用本一页抄件，不带白原日志/历史原件。\n\n117末侧门外白自选把合影当自己的母子照，约次日10:00仅帮装旧框。118核心外门父将自己的同一牌入外槽/按销，周推入后拉正内扣、合平；父取牌沿外通道走远、不入核心。白从办公室内开门，周不碰柜/抽屉，蓝夹/待核纸夹仍白处。小框只容母亲局部/拟裁，周应允拆背板，白持照片、周托底并解铁片；加硬衬后白自选不裁，整片封套归白、窄框还装白纸，物件实际处置不作任何恢复权限或能力。\n\n118白说1950约13岁时母亲问路/致谢、后来放杯修闩，明说他记得/未在卡上；周分开此前50年缺失与其后仍活的日子，不认证她忘一切/婴儿同龄。1996死亡年/当年周守一约59来自102/05，本批不新增具体死日、死前台词或精准完整病史。白求再看自己，周澄清只修过林小满一个档案头像/打印一张、仍有不记得；未动五片/记忆，未借她的目光。理解害怕不代她许可，不全恕；原责任/临时第一轮范围照旧。白邀请到真处翻自己的日记，只留后批入口，不预读119。\n\n持续未知：1937完整创建者、代际谱系/全部照片身份、白守真母亲具体出生死日/本人同意、循环供给机制、D-01与F-01各来源。周30/Lv5，12/12与11/11/小光未决定保持；不100补、全开、全权日志/城市私忆、第十三永久守护者、白退休免责。125故障、126系统接受/本人同意字段、131母亲手写后添及循环/公开问责均未提前兑现。自检与本批提交不替代独立验收。\n\n\n## 2026-10-03 审查通知：开篇15—16通过，历史合并排队\n\n审查会话01a094ea-151f-7da2-8f66-892da3251ba9在本批进行中通知15—16最终正文/v2资料及候选历史增量已独立通过，冻结15=F2B38F9F9BC53D3D567130BB606B05C8106C29F080BC7EAD15E92631B4C7622D、16=F25E9C832CFE719ECFF4145A6C266B7F553AC942460468D9CCDBE1E189B79629。这只是验收状态补记，不合并15—16候选历史、不读取混入其资料，合并另等审查授权；原117—118批次范围不变，119以后只读。开篇现仅17—18并行写，本次所有稳定源/保护声明均不涵盖17/18；15/16仍不纳本批前后包及保护列表。后发通知不倒改已有前ZIP/清单或各历史包。\n"
+        }
+      ]
+    },
+    {
+      "path": "03-创作管理/04-时间线真源.md",
+      "before_bytes": 15939,
+      "before_sha256": "5861D8A674D84B56BFB9C6E5A9108022E1C65F11A95C0C399476134E08935FC6",
+      "after_bytes": 18125,
+      "after_sha256": "CD07EF21789C4685B63717D664F516892D706B8B497AAC7BFAC8923D055AC6E7",
+      "change_group_count": 1,
+      "groups": [
+        {
+          "operation": "insert",
+          "before_range": null,
+          "before_insert_after": 140,
+          "after_range": [
+            141,
+            157
+          ],
+          "after_insert_after": null,
+          "before_text": "",
+          "after_text": "\n\n## 第117—118章返修提交时点（2026-10-03，待独立复审）\n\n| 日期/时间 | 实际当下与边界 |\n|---|---|\n| 2026-09-01 18:00（117） | 实到邮局侧门，用已持“真”字钥进廊，敲档案室门真允入；有限阅早期医院册6/7页一项，白自带合影。不是凌晨独任全开，不将8/31带教说成昨晚03完成 |\n| 117末、18:00以后（分钟未给） | 原册真收柜、周仅带获准自摘录/两局部照片；白自收原片，出档案室到侧门，约9/2 10:00仅帮装框；未替白退休 |\n| 2026-09-02 10:00（118） | 核心外门父自己的工牌仅外槽/按机械销，周推入内扣合平、父取牌向外走；白办公室当场开门，拆框托片后白选择完整保存，周没有领新钥/原片/日记/记忆 |\n| 118末、10:00以后（分钟未给） | 白原片完整硬封套存书架边，窄框仍白纸，日记原件真保管；只提有限日记入口，未读119、未写本日首班运营/新结算 |\n\n原117与118的03:00段为旧稿，分别由18:00与10:00取代；本次不写9/3与9/4未来当下。1937医院纸本年份/白后写照片年份与1950/1996本人记忆、旧卡/死亡记录均历史，不能当本场日期或全部史实认证；出生/死日未给不补。原49以后18条日期行以及本文件前全文逐字节保留，此表仅追加实际时点。身份12/12与RP11/11不重计，9/2 20:00仍收集任务原截止，不从该期限推迟取送/装框。\n\n\n## 2026-10-03 审查通知：开篇15—16通过，历史合并排队\n\n审查会话01a094ea-151f-7da2-8f66-892da3251ba9在本批进行中通知15—16最终正文/v2资料及候选历史增量已独立通过，冻结15=F2B38F9F9BC53D3D567130BB606B05C8106C29F080BC7EAD15E92631B4C7622D、16=F25E9C832CFE719ECFF4145A6C266B7F553AC942460468D9CCDBE1E189B79629。这只是验收状态补记，不合并15—16候选历史、不读取混入其资料，合并另等审查授权；原117—118批次范围不变，119以后只读。开篇现仅17—18并行写，本次所有稳定源/保护声明均不涵盖17/18；15/16仍不纳本批前后包及保护列表。后发通知不倒改已有前ZIP/清单或各历史包。\n"
+        }
+      ]
+    },
+    {
+      "path": "03-创作管理/05-正史设定与连续性基准.md",
+      "before_bytes": 28259,
+      "before_sha256": "60E5DA95F38944717E5631BFFCF821F746EA8C665DAEF4A2965DDF0C997F0673",
+      "after_bytes": 30765,
+      "after_sha256": "8A8C0D3E09EC10E89269AD233CAA0A29FBEBE2C70D6B0CDAFF0D676180B6457C",
+      "change_group_count": 2,
+      "groups": [
+        {
+          "operation": "replace",
+          "before_range": [
+            52,
+            52
+          ],
+          "before_insert_after": null,
+          "after_range": [
+            52,
+            52
+          ],
+          "after_insert_after": null,
+          "before_text": "正文第1—120章均有文件；第97—104章经审阅方于2026-09-27独立复审通过，作为后续承接基线；第105—106章于2026-10-02独立复审通过并冻结；开篇1—8首单阶段正文整体验收通过，1—8首单历史字段分批合并均已独立复核通过；第9—10章正文及历史字段与限定资料校正合并均已独立复核通过，11—12最终正文/交付资料及共享历史台账合并均已独立通过，13—14最终正文/v2资料、候选增量及共享历史合并/M13-01局修均已独立通过，15—16由开篇会话返修；第107—108章于2026-10-02独立复审通过并冻结，第109—110章于2026-10-02独立复审通过并冻结，第111—112章于2026-10-03独立复审通过并冻结，105—112整段已获完整连读通过；第113—114章于2026-10-03独立复审通过并冻结，115—116章于2026-10-03独立整批验收通过并冻结，117—120章待后续复审；第121—144章未写。全书各卷、日期和真实读者数据不得从文件数量推断平台表现。\r\n",
+          "after_text": "正文第1—120章均有文件；第97—104章经审阅方于2026-09-27独立复审通过，作为后续承接基线；第105—106章于2026-10-02独立复审通过并冻结；开篇1—8首单阶段正文整体验收通过，1—8首单历史字段分批合并均已独立复核通过；第9—10章正文及历史字段与限定资料校正合并均已独立复核通过，11—12最终正文/交付资料及共享历史台账合并均已独立通过，13—14最终正文/v2资料、候选增量及共享历史合并/M13-01局修均已独立通过，15—16最终正文/v2及候选历史增量已独立通过、共享合并排队，17—18由开篇会话返修；第107—108章于2026-10-02独立复审通过并冻结，第109—110章于2026-10-02独立复审通过并冻结，第111—112章于2026-10-03独立复审通过并冻结，105—112整段已获完整连读通过；第113—114章于2026-10-03独立复审通过并冻结，115—116章于2026-10-03独立整批验收通过并冻结，117—118章完整返修提交待独立复审，119—120章只读待后批；第121—144章未写。全书各卷、日期和真实读者数据不得从文件数量推断平台表现。\r\n"
+        },
+        {
+          "operation": "insert",
+          "before_range": null,
+          "before_insert_after": 143,
+          "after_range": [
+            144,
+            157
+          ],
+          "after_insert_after": null,
+          "before_text": "",
+          "after_text": "\n\n## 第117—118章返修提交阶段（2026-10-03，待独立复审）\n\n117仅核白自带合影（十一成人/婴儿，白称母子/1937，后写题注自认）与真现场有限开放的1937医院转送册6/7页一项，所见取送/经手/回执、门封未交、退回收存及单独收回签名不能替代完整创建史/现役十二职责/第十三临时选择。白守真列医院记录员，家庭出生登记/修缮铜牌各归自己来源；没有确认1937全部家谱、创建日、首位收者或全城灾难数字。两局部照片/自摘录获准带周，原冊真/原片白，真室旧原件没有搬办公室。\n\n118仅装框保存白自己的照片及有限本人陈述。1950周守一约13，白说问路/修闩/放杯为个人记忆而非卡上原文；不1950零岁/1980三十/1996返22/周22同龄预演，不补母亲出生或准确死日。未问的已知责任、人道理解与母亲本人许可区分，不拿照片/伦理主张/守护年月补同意，无自愿50年/连续76年能源或100补。照片完整硬封套白保管，旧窄框仍白纸，日记留真，119未预读。\n\n118入核心继续仅父同一牌外槽按销、周推内扣合门，父取牌沿外侧离开，无父入核心或新通门权限。普通柜钥仍白、116有限自抄页仍周、日志/蓝夹待核归白；五片各袋、本体原位。临时第一轮范围、可拒绝/停止、轮末复核再问和未交清白负责保持；12/12、11/11、小光未决定不变。D/F分别未知，母亲单头像/一家庭件和灰档审计/记忆缺口不改。规范前缀及120关系不覆盖，119—120/121—144空间保留，提交待独立验收。\n\n\n## 2026-10-03 审查通知：开篇15—16通过，历史合并排队\n\n审查会话01a094ea-151f-7da2-8f66-892da3251ba9在本批进行中通知15—16最终正文/v2资料及候选历史增量已独立通过，冻结15=F2B38F9F9BC53D3D567130BB606B05C8106C29F080BC7EAD15E92631B4C7622D、16=F25E9C832CFE719ECFF4145A6C266B7F553AC942460468D9CCDBE1E189B79629。这只是验收状态补记，不合并15—16候选历史、不读取混入其资料，合并另等审查授权；原117—118批次范围不变，119以后只读。开篇现仅17—18并行写，本次所有稳定源/保护声明均不涵盖17/18；15/16仍不纳本批前后包及保护列表。后发通知不倒改已有前ZIP/清单或各历史包。\n"
+        }
+      ]
+    },
+    {
+      "path": "03-创作管理/06-人物关系台账.md",
+      "before_bytes": 15766,
+      "before_sha256": "67A0A8D90F57B39C74072C11FAE0A98C36AE9B31DBDB124C5CBA9FB27170E9F4",
+      "after_bytes": 17675,
+      "after_sha256": "2CBD24B598C2705E78FB79A4F439F29F824F392E8356A128E3439784C0598CC9",
+      "change_group_count": 1,
+      "groups": [
+        {
+          "operation": "insert",
+          "before_range": null,
+          "before_insert_after": 119,
+          "after_range": [
+            120,
+            131
+          ],
+          "after_insert_after": null,
+          "before_text": "",
+          "after_text": "\n\n## 第117—118章返修关系增量（2026-10-03，待独立复审）\n\n117周不接受旧照片作为创建名单/席位任命，却陪白核早期医院转送实物；双方从“谁来接传承”移到白自带母子合影和照片能支持的事实。白承认创建题注后写，收回自己的原片，真只开放有限医院记录，不放任全私档。原件权限与人物家谱不因合作而扩。\n\n118周依约帮装框，通过拆底板/支衬解决照片不合尺寸，白本人选择完整存封套、不裁别人/孩子；周听他对1950约13岁问路与其后相处的个人回忆，理解失去被认出的害怕，但不代白守真补愿意、不据此全恕。白求再看自己被周澄清头像修复不是借母亲记忆，五片不用；照片归白，日记原件真处只留有限本人展开入口。父同一工牌仅核心外侧有限门体协作，取回沿外侧走远，不重新入岗/签字/入核心；林小满恢复范围及记忆选择不扩。临时第一轮可拒绝/停止、结束复核再问、白未交清责任持续。旧第120章现行关系表和此前整份关系文件保持，开篇15—16不纳本批、自检不替代独立通过。\n\n\n## 2026-10-03 审查通知：开篇15—16通过，历史合并排队\n\n审查会话01a094ea-151f-7da2-8f66-892da3251ba9在本批进行中通知15—16最终正文/v2资料及候选历史增量已独立通过，冻结15=F2B38F9F9BC53D3D567130BB606B05C8106C29F080BC7EAD15E92631B4C7622D、16=F25E9C832CFE719ECFF4145A6C266B7F553AC942460468D9CCDBE1E189B79629。这只是验收状态补记，不合并15—16候选历史、不读取混入其资料，合并另等审查授权；原117—118批次范围不变，119以后只读。开篇现仅17—18并行写，本次所有稳定源/保护声明均不涵盖17/18；15/16仍不纳本批前后包及保护列表。后发通知不倒改已有前ZIP/清单或各历史包。\n"
+        }
+      ]
+    }
+  ],
+  "chapter_metrics": [
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "bytes": 7165,
+      "sha256": "738CA48C396A3FE8537EF54A7450717FFB01821CAD2436777927DD634EE7F920",
+      "raw_lines": 138,
+      "effective_chars_excluding_heading_separators_whitespace": 2347,
+      "body_han": 1975,
+      "all_nonwhitespace": 2365,
+      "all_han": 1983,
+      "longest_body_paragraph_chars": 95,
+      "first_300_effective": "2026年9月1日，下午18:00。夜间层·解放路13号·真相房间。周砚赶到邮局时，白先生已经等在侧门外，手里捏着一张照片。他用“真”字钥匙打开侧门，沿亮着壁灯的走廊走到档案室，敲了两下。真从门内应声，白先生才跟着他进去。照片被放在阅件桌中央，背面朝上。“创建留念。”周砚读出四个字。“给你留着。”白先生说，“早年的事，总得有人接下去。”周砚没伸手接。他昨晚带走的是一页有限手抄件，柜钥早已还回，今天也没答应接一张创建证明。他将照片翻到正面，先看白先生指的地方。人群中间，一个穿浅色衣服的女人抱着孩子。照片左角卷起，旁边半张脸陷在折痕里。女人身后的木牌只剩两道模糊笔画，看不清地点。“这是我母亲。怀里"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "bytes": 6821,
+      "sha256": "75C0AF099BA1EEE7A118910FE676581BA4A7FB1E2CA9CEC7586D54A2512CD1C5",
+      "raw_lines": 144,
+      "effective_chars_excluding_heading_separators_whitespace": 2232,
+      "body_han": 1876,
+      "all_nonwhitespace": 2250,
+      "all_han": 1884,
+      "longest_body_paragraph_chars": 94,
+      "first_300_effective": "2026年9月2日，上午10:00。白走廊核心·白先生办公室。窄相框里没有照片，只有一张沿框边剪好的白纸。周砚到核心外门时，父亲把自己的工牌嵌进外槽，按住机械销。周砚推门进去，拉正内侧扣。门合平后，父亲取回工牌，说中午回家吃饭。周砚应了一声，听见父亲带着工牌沿外侧通道走远，才到办公室门前。白先生从里面开门。桌上那只旧框横放着，昨晚的硬封套压在旁边。白先生已经抽出合影，将白纸盖到抱孩子的女人身上。周砚一看便明白：要装进这个框，得把周围的人裁掉，连女人托着孩子的手也只能留一半。“这框原来装什么？”“一张空纸。”白先生说，“尺寸正好。”“对空纸正好。”白先生把白纸挪了挪，仍找不到能留下整只手的位置。"
+    }
+  ],
+  "anchors": [
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "日期与新地点",
+      "line_start": 5,
+      "line_end": 5,
+      "needle": "2026 年 9 月 1 日，下午 18:00。",
+      "exact_line": "2026 年 9 月 1 日，下午 18:00。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "实际到门",
+      "line_start": 10,
+      "line_end": 10,
+      "needle": "周砚赶到邮局时",
+      "exact_line": "周砚赶到邮局时，白先生已经等在侧门外，手里捏着一张照片。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "侧门钥/敲门允许",
+      "line_start": 12,
+      "line_end": 12,
+      "needle": "他用“真”字钥匙打开侧门",
+      "exact_line": "他用“真”字钥匙打开侧门，沿亮着壁灯的走廊走到档案室，敲了两下。真从门内应声，白先生才跟着他进去。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "116有限抄件/柜钥已还",
+      "line_start": 20,
+      "line_end": 20,
+      "needle": "他昨晚带走的是一页有限手抄件",
+      "exact_line": "周砚没伸手接。他昨晚带走的是一页有限手抄件，柜钥早已还回，今天也没答应接一张创建证明。他将照片翻到正面，先看白先生指的地方。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "白的识认",
+      "line_start": 24,
+      "line_end": 24,
+      "needle": "“这是我母亲。怀里是我。”",
+      "exact_line": "“这是我母亲。怀里是我。”白先生说，“1937年。”"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "名册/家庭分开",
+      "line_start": 26,
+      "line_end": 26,
+      "needle": "真把医院名册和家庭登记分别放在桌两侧",
+      "exact_line": "真把医院名册和家庭登记分别放在桌两侧，没压在照片下面。白守真被列为护士兼早期记录员，周守一同年出生，这两项周砚已经看过。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "实际数人",
+      "line_start": 36,
+      "line_end": 36,
+      "needle": "前排四个成人，后排七个",
+      "exact_line": "周砚取一条空白纸，压住照片下缘，随着白先生的手数。前排四个成人，后排七个；被折角遮住的半张脸只数一次。最后剩下女人怀里的婴儿。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "婴儿未参与决定",
+      "line_start": 42,
+      "line_end": 42,
+      "needle": "没有决定创建什么",
+      "exact_line": "“在照片里。没有决定创建什么。”"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "三类名单不混",
+      "line_start": 46,
+      "line_end": 46,
+      "needle": "不能照着名单往这些脸上贴名字",
+      "exact_line": "周砚看了一眼自己的职责名单，随即合上本子。陆老、老周夫妇、小灯和小光各有各的岗位，不能照着名单往这些脸上贴名字。照片没有姓名，站在同一排也不能替他们认亲。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "后写题注",
+      "line_start": 54,
+      "line_end": 54,
+      "needle": "“后来。我怕别人不知道。”",
+      "exact_line": "“后来。我怕别人不知道。”"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "真当场有限允许",
+      "line_start": 60,
+      "line_end": 60,
+      "needle": "“有早期转送记录，可以看其中一页。”",
+      "exact_line": "“有早期转送记录，可以看其中一页。”她从另一只柜子抽出薄册，“医院的材料，和家庭登记分开。无关姓名遮住，原页留这里。”"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "页号与遮挡",
+      "line_start": 62,
+      "line_end": 62,
+      "needle": "真翻到第六页",
+      "exact_line": "薄册封面有医院旧印，年份写着民国二十六年。真翻到第六页，用硬卡挡住别行，只露出一项封口纸袋的取送记录，以及页尾接续的两行。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "取送/空栏/未交",
+      "line_start": 66,
+      "line_end": 66,
+      "needle": "送交地点写“二楼库房”",
+      "exact_line": "取出处、经手、回执，三栏挤在窄纸上。记录员一栏列着白守真，收取一格却空着；送交地点写“二楼库房”，旁边另有一小段字：门封，未交。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "跨行转下页",
+      "line_start": 76,
+      "line_end": 76,
+      "needle": "才看出“转下页”三个字属于纸袋这一项",
+      "exact_line": "周砚把空白纸条移到行线下方。送交地点下面那句话字小，末尾又贴着页边，他差一点顺着横线读进下一条记录。纸条一抬，才看出“转下页”三个字属于纸袋这一项。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "同号续行",
+      "line_start": 78,
+      "line_end": 78,
+      "needle": "真应他的请求翻到第七页",
+      "exact_line": "真应他的请求翻到第七页，只露出对应的续行。编号相同，文字写着：未交，退回经手者收存。下面有一处收回签名，和前面的接收空格隔开了。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "退件不冒接收",
+      "line_start": 80,
+      "line_end": 80,
+      "needle": "“这里是收到退件。”",
+      "exact_line": "“这里是收到退件。”周砚指着签名，“不是库房收到了纸袋。”"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "回翻核号",
+      "line_start": 82,
+      "line_end": 82,
+      "needle": "他回翻核了一遍编号",
+      "exact_line": "他回翻核了一遍编号，才把两行连在一起看。取出了东西，到了库房门口，没有交成，原物退回；这册纸至少把送出去和送成功分开了。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "纸证有限结果",
+      "line_start": 90,
+      "line_end": 90,
+      "needle": "他把“早期医院转送记录”写在页头",
+      "exact_line": "真让他重新核对：第六页取送，第七页退回。他把“早期医院转送记录”写在页头，没写“十二创建者名册”。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "不证完整创建链",
+      "line_start": 94,
+      "line_end": 94,
+      "needle": "是不是现在的平台从这里建起来",
+      "exact_line": "“这些有纸能查。是不是现在的平台从这里建起来，还缺中间的东西。”"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "有限摘录拍照/原册",
+      "line_start": 102,
+      "line_end": 102,
+      "needle": "真核过页号和摘录范围",
+      "exact_line": "真核过页号和摘录范围。周砚只拍这项获准的两处文字，无关姓名和其他条目仍遮着，没有拍整册。他将两张照片分别标上第六、第七页，收好自己的笔记；薄册留在真手里，医院名册与家庭登记也各自合回原夹。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "修缮牌分开",
+      "line_start": 104,
+      "line_end": 104,
+      "needle": "那张修缮铜牌没有被拿来作第三份证明",
+      "exact_line": "那张修缮铜牌没有被拿来作第三份证明。1937年的年份已经出现过几次，每次后面跟着的事都不同。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "白解释与笑意",
+      "line_start": 108,
+      "line_end": 108,
+      "needle": "“她那天应该很高兴。”",
+      "exact_line": "“她那天应该很高兴。”他说。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "临时第一轮责任",
+      "line_start": 116,
+      "line_end": 116,
+      "needle": "第一轮结束还要复核，你没交清的仍由你负责",
+      "exact_line": "“我先学当次能做的事。第一轮结束还要复核，你没交清的仍由你负责。这张照片不能替我答完。”"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "母子人道入口",
+      "line_start": 120,
+      "line_end": 120,
+      "needle": "“她抱着我。我后来讲这张照片",
+      "exact_line": "“她抱着我。我后来讲这张照片，讲的总是平台。”"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "原片白封套",
+      "line_start": 126,
+      "line_end": 126,
+      "needle": "白先生将照片放进自己带来的硬封套",
+      "exact_line": "白先生将照片放进自己带来的硬封套。周砚没有收原片，也没有拍下那些未核姓名的脸。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "最终物件链",
+      "line_start": 128,
+      "line_end": 128,
+      "needle": "真把访客手套接回去，柜门锁好",
+      "exact_line": "真把访客手套接回去，柜门锁好。周砚带走的只有本场获准的摘录和两张局部照片，原册仍归真，那一页昨晚的手抄件仍在自己的本子里。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "实际离室",
+      "line_start": 130,
+      "line_end": 130,
+      "needle": "两人走出档案室",
+      "exact_line": "两人走出档案室，白先生托着封套走得很慢。"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "仅装框约见",
+      "line_start": 132,
+      "line_end": 132,
+      "needle": "明早十点，你到办公室帮我看看",
+      "exact_line": "“我有一个旧框，想把她放进去。”他看着周砚，“明早十点，你到办公室帮我看看？”"
+    },
+    {
+      "chapter": 117,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "purpose": "章末问句",
+      "line_start": 138,
+      "line_end": 138,
+      "needle": "“你能看出她当时在看谁吗？”",
+      "exact_line": "“你能看出她当时在看谁吗？”"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "当下日期",
+      "line_start": 5,
+      "line_end": 5,
+      "needle": "2026 年 9 月 2 日，上午 10:00。",
+      "exact_line": "2026 年 9 月 2 日，上午 10:00。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "开篇窄框冲突",
+      "line_start": 10,
+      "line_end": 10,
+      "needle": "窄相框里没有照片",
+      "exact_line": "窄相框里没有照片，只有一张沿框边剪好的白纸。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "父牌有限外槽",
+      "line_start": 12,
+      "line_end": 12,
+      "needle": "周砚到核心外门时",
+      "exact_line": "周砚到核心外门时，父亲把自己的工牌嵌进外槽，按住机械销。周砚推门进去，拉正内侧扣。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "内扣合门/父归牌离开",
+      "line_start": 14,
+      "line_end": 14,
+      "needle": "门合平后，父亲取回工牌",
+      "exact_line": "门合平后，父亲取回工牌，说中午回家吃饭。周砚应了一声，听见父亲带着工牌沿外侧通道走远，才到办公室门前。白先生从里面开门。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "117封套接续",
+      "line_start": 16,
+      "line_end": 16,
+      "needle": "昨晚的硬封套压在旁边",
+      "exact_line": "桌上那只旧框横放着，昨晚的硬封套压在旁边。白先生已经抽出合影，将白纸盖到抱孩子的女人身上。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "裁片代价可见",
+      "line_start": 18,
+      "line_end": 18,
+      "needle": "得把周围的人裁掉",
+      "exact_line": "周砚一看便明白：要装进这个框，得把周围的人裁掉，连女人托着孩子的手也只能留一半。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "白纸遮住目光",
+      "line_start": 26,
+      "line_end": 26,
+      "needle": "白纸遮住了她可能在看的方向",
+      "exact_line": "白先生把白纸挪了挪，仍找不到能留下整只手的位置。他昨天问照片里母亲在看谁，今天却拿一块白纸遮住了她可能在看的方向。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "柜/日志边界",
+      "line_start": 28,
+      "line_end": 28,
+      "needle": "周砚没有去碰桌抽屉",
+      "exact_line": "周砚没有去碰桌抽屉。待核纸夹仍在桌上的灯下，后面的蓝夹折角朝外，柜钥也没交给他。白先生取来剪刀，递到他面前。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "共同拆框",
+      "line_start": 34,
+      "line_end": 34,
+      "needle": "背面的铁片锈着",
+      "exact_line": "白先生翻过木框。背面的铁片锈着，压住一块硬底板。周砚问过能不能拆，才接过框，把铁片一枚一枚扳开。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "机械阻碍与停手",
+      "line_start": 36,
+      "line_end": 36,
+      "needle": "最后一枚没完全退出槽",
+      "exact_line": "最后一枚没完全退出槽。白先生急着抽板，木边刮出一道细响，周砚托住底板，叫他先停。两人换了方向，铁片松开，底板才完整滑出来。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "实际尺寸",
+      "line_start": 40,
+      "line_end": 40,
+      "needle": "照片比它宽两指",
+      "exact_line": "周砚将底板平放，照片比它宽两指。若裁掉左右两边，白守真仍能留下半身；怀中的孩子会缺一角，原本托住他的那只手则会离开画面。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "支衬动作",
+      "line_start": 50,
+      "line_end": 50,
+      "needle": "将衬纸送到下面",
+      "exact_line": "房间很静。周砚从自己的本子里取出一张空白硬纸，请白先生把封套递来。他只想给卷起的左角加一道支撑，没打算翻其他东西。白先生没有把照片交出去，自己捏住上沿；周砚将衬纸送到下面，卷角缓缓平下去。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "卡原件/已核照片",
+      "line_start": 56,
+      "line_end": 56,
+      "needle": "那张卡仍在真保管的材料里",
+      "exact_line": "周砚没有拿旧卡出来。那张卡仍在真保管的材料里，自己手机里的已核照片写着此前五十年的记忆缺失；它没写一个孩子应当怎样理解母亲的目光。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "1950约13",
+      "line_start": 58,
+      "line_end": 58,
+      "needle": "“那时你十三岁上下。”",
+      "exact_line": "“那时你十三岁上下。”"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "白本人回忆问路",
+      "line_start": 66,
+      "line_end": 66,
+      "needle": "有一次她问病房往哪边走",
+      "exact_line": "“有一次她问病房往哪边走。”白先生说，“我以为她在叫我。走过去，她却问我是不是来送东西的。”"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "口述不作原卡",
+      "line_start": 74,
+      "line_end": 74,
+      "needle": "“这些是我记得的。没写在那张卡上。”",
+      "exact_line": "“这些是我记得的。没写在那张卡上。”"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "不全忘/其后日子",
+      "line_start": 76,
+      "line_end": 76,
+      "needle": "失去此前的记忆和后来四十多年",
+      "exact_line": "周砚没有记成病历，也没有替白守真添一句“她忘了一切”。失去此前的记忆和后来四十多年再没认识过谁，是两件不同的事。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "1996年非具体死日",
+      "line_start": 78,
+      "line_end": 78,
+      "needle": "她1996年才去世",
+      "exact_line": "“1950以后呢？”他问，“她1996年才去世。那些年，你们再没说过别的话？”"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "有限日常回忆",
+      "line_start": 82,
+      "line_end": 82,
+      "needle": "杯子放高了",
+      "exact_line": "“说过。杯子放高了，她会让我放低一点。有一回门闩松，我去修，她站在旁边让我别夹手。”"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "临时参与不扩大",
+      "line_start": 88,
+      "line_end": 88,
+      "needle": "里面那张临时参与的复写联还在",
+      "exact_line": "周砚没有答案。他隔着衣料摸到自己的本子，里面那张临时参与的复写联还在。白先生想留住的东西与交给自己的职责，不能因为此刻都放在一张桌旁就混在一起。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "修头像不是取母记忆",
+      "line_start": 96,
+      "line_end": 96,
+      "needle": "“我只修过一个档案头像",
+      "exact_line": "“我只修过一个档案头像，又打印一张。”周砚说，“她仍有不记得的事。我没有把她那一天的眼睛借来，看我想看的东西。”"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "不动五片/记忆",
+      "line_start": 104,
+      "line_end": 104,
+      "needle": "没人动用五片",
+      "exact_line": "白先生将剪刀往桌另一侧推开。周砚一直托着硬纸，手腕有些酸，便将纸落到桌面。照片还在白先生手下，没人动用五片，也没有打开任何人的记忆。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "责任仍是未问",
+      "line_start": 110,
+      "line_end": 110,
+      "needle": "“来得及问的时候，你没有问。”",
+      "exact_line": "“来得及问的时候，你没有问。”"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "理解不替母同意",
+      "line_start": 116,
+      "line_end": 116,
+      "needle": "“我能理解你怕她不认你。”",
+      "exact_line": "“我能理解你怕她不认你。”周砚说，“但我不是她，不能替她告诉你，后来那样做也可以。”"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "保存完整照片选择",
+      "line_start": 124,
+      "line_end": 124,
+      "needle": "“这张先不裁。”",
+      "exact_line": "“这张先不裁。”"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "白留原片",
+      "line_start": 126,
+      "line_end": 126,
+      "needle": "周砚替他将完整合影和衬纸放回硬封套",
+      "exact_line": "周砚替他将完整合影和衬纸放回硬封套，卷角朝里，避开封套的接缝。白先生自己合上封口，把封套竖在书架边，没有把原片赠给周砚。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "实际装回空框",
+      "line_start": 128,
+      "line_end": 128,
+      "needle": "他们又将旧框装回去",
+      "exact_line": "他们又将旧框装回去。最后那枚铁片仍有点松，白先生拿起小钳，捏正以后再压住底板。窄框里仍是白纸，完整照片另存，两个东西没有硬合成一件。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "各档未搬/照片归白",
+      "line_start": 130,
+      "line_end": 130,
+      "needle": "医院名册、1950卡片",
+      "exact_line": "周砚收回没用上的笔，将剪刀留在桌上。医院名册、1950卡片、家庭登记、1996死亡登记和日记原件都没离开真相房间；这间办公室里保存的，是白先生自己的照片。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "口述记录边界",
+      "line_start": 134,
+      "line_end": 134,
+      "needle": "“写你今天说过。不写成她亲口说的。”",
+      "exact_line": "“写你今天说过。不写成她亲口说的。”"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "日记留后批",
+      "line_start": 138,
+      "line_end": 138,
+      "needle": "“我还有日记。写过我怎么想，后来怎么做。”",
+      "exact_line": "“我还有日记。写过我怎么想，后来怎么做。”他说，“要去真那里看。我会自己翻开属于我的部分。”"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "没有默认更大许可",
+      "line_start": 140,
+      "line_end": 140,
+      "needle": "没有接下更多页的默认许可",
+      "exact_line": "周砚看着他，没有接下更多页的默认许可。"
+    },
+    {
+      "chapter": 118,
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "purpose": "结尾完整原照",
+      "line_start": 144,
+      "line_end": 144,
+      "needle": "白先生将旧框摆回桌角",
+      "exact_line": "白先生将旧框摆回桌角，白纸朝外。手离开时，他又碰了碰封套，确认照片还完整地留在里面。"
+    },
+    {
+      "path": "03-创作管理/01-伏笔台账.md",
+      "purpose": "实际台账增量",
+      "line_start": 365,
+      "line_end": 365,
+      "needle": "## 第117—118章返修提交增量",
+      "exact_line": "## 第117—118章返修提交增量（2026-10-03，待独立复审）"
+    },
+    {
+      "path": "03-创作管理/02-创作记忆台账.md",
+      "purpose": "实际台账增量",
+      "line_start": 1382,
+      "line_end": 1382,
+      "needle": "## 第117—118章完整返修提交",
+      "exact_line": "## 第117—118章完整返修提交（2026-10-03，待独立复审）"
+    },
+    {
+      "path": "03-创作管理/04-时间线真源.md",
+      "purpose": "实际台账增量",
+      "line_start": 143,
+      "line_end": 143,
+      "needle": "## 第117—118章返修提交时点",
+      "exact_line": "## 第117—118章返修提交时点（2026-10-03，待独立复审）"
+    },
+    {
+      "path": "03-创作管理/05-正史设定与连续性基准.md",
+      "purpose": "实际台账增量",
+      "line_start": 146,
+      "line_end": 146,
+      "needle": "## 第117—118章返修提交阶段",
+      "exact_line": "## 第117—118章返修提交阶段（2026-10-03，待独立复审）"
+    },
+    {
+      "path": "03-创作管理/06-人物关系台账.md",
+      "purpose": "实际台账增量",
+      "line_start": 122,
+      "line_end": 122,
+      "needle": "## 第117—118章返修关系增量",
+      "exact_line": "## 第117—118章返修关系增量（2026-10-03，待独立复审）"
+    }
+  ],
+  "source_version_mapping": [
+    {
+      "path": "03-创作管理/01-伏笔台账.md",
+      "before_bytes": 43443,
+      "before_sha256": "89A22B019D87C9819397AB7CDCA7915DCAEC3FB302801828A54DAD3C7559A2CC",
+      "after_bytes": 46182,
+      "after_sha256": "A20E0FDF328B4AA6913D35D10D0BED7072DCA8AB795FDD55B0250A66271B726C",
+      "changed": true
+    },
+    {
+      "path": "03-创作管理/02-创作记忆台账.md",
+      "before_bytes": 120584,
+      "before_sha256": "4C094E743C364363FD2AEE3097E3CC4F91DF8067039E541412B673CBB5A7D2D1",
+      "after_bytes": 124416,
+      "after_sha256": "46E97756165E67A6366EDE7E47E7A79C4E0D17AAC475D863E7F64558C1C0597D",
+      "changed": true
+    },
+    {
+      "path": "03-创作管理/04-时间线真源.md",
+      "before_bytes": 15939,
+      "before_sha256": "5861D8A674D84B56BFB9C6E5A9108022E1C65F11A95C0C399476134E08935FC6",
+      "after_bytes": 18125,
+      "after_sha256": "CD07EF21789C4685B63717D664F516892D706B8B497AAC7BFAC8923D055AC6E7",
+      "changed": true
+    },
+    {
+      "path": "03-创作管理/05-正史设定与连续性基准.md",
+      "before_bytes": 28259,
+      "before_sha256": "60E5DA95F38944717E5631BFFCF821F746EA8C665DAEF4A2965DDF0C997F0673",
+      "after_bytes": 30765,
+      "after_sha256": "8A8C0D3E09EC10E89269AD233CAA0A29FBEBE2C70D6B0CDAFF0D676180B6457C",
+      "changed": true
+    },
+    {
+      "path": "03-创作管理/06-人物关系台账.md",
+      "before_bytes": 15766,
+      "before_sha256": "67A0A8D90F57B39C74072C11FAE0A98C36AE9B31DBDB124C5CBA9FB27170E9F4",
+      "after_bytes": 17675,
+      "after_sha256": "2CBD24B598C2705E78FB79A4F439F29F824F392E8356A128E3439784C0598CC9",
+      "changed": true
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/01-卷首钩子-白先生反扑/第99章-48小时倒计时.md",
+      "before_bytes": 3746,
+      "before_sha256": "6534E1A8AE1194040F2D72C02EDC43A5E4C99CB026B5943BDB4849F452513BD1",
+      "after_bytes": 3746,
+      "after_sha256": "6534E1A8AE1194040F2D72C02EDC43A5E4C99CB026B5943BDB4849F452513BD1",
+      "changed": false
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第101章-真相房间的位置.md",
+      "before_bytes": 5571,
+      "before_sha256": "F2600A7A1091D7CF728684F5DB818F7AB32733F770E09964D606F0AA920AC7D7",
+      "after_bytes": 5571,
+      "after_sha256": "F2600A7A1091D7CF728684F5DB818F7AB32733F770E09964D606F0AA920AC7D7",
+      "changed": false
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第102章-白先生30年前.md",
+      "before_bytes": 4987,
+      "before_sha256": "BC13BA779457BF0FAFD4B47231FE0B69A7B684271E095C999DE4CEBBB1930435",
+      "after_bytes": 4987,
+      "after_sha256": "BC13BA779457BF0FAFD4B47231FE0B69A7B684271E095C999DE4CEBBB1930435",
+      "changed": false
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第114章-第12号守护者-空心圆.md",
+      "before_bytes": 6993,
+      "before_sha256": "B042E79576F4E9C7ABE4051EFBF21F8B8141886C487AC86830A4E2D997820DD7",
+      "after_bytes": 6993,
+      "after_sha256": "B042E79576F4E9C7ABE4051EFBF21F8B8141886C487AC86830A4E2D997820DD7",
+      "changed": false
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第115章-白先生交班第1步-开启.md",
+      "before_bytes": 7117,
+      "before_sha256": "B407F81F07203974607AF03B3D8A13677D9197C8DDC1064A870D2C896BA63371",
+      "after_bytes": 7117,
+      "after_sha256": "B407F81F07203974607AF03B3D8A13677D9197C8DDC1064A870D2C896BA63371",
+      "changed": false
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第116章-白先生交班第2步-记忆.md",
+      "before_bytes": 7259,
+      "before_sha256": "5562D8FD3EB942A7E69A697A8E2F8BD0BAB16DAB0B79D6E5AD3E8EE24707E6D6",
+      "after_bytes": 7259,
+      "after_sha256": "5562D8FD3EB942A7E69A697A8E2F8BD0BAB16DAB0B79D6E5AD3E8EE24707E6D6",
+      "changed": false
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第117章-白先生1937年-创建平台.md",
+      "before_bytes": 13363,
+      "before_sha256": "E8DA17AA55E926DEFA26D045DD048B93399D8A79B0D92C671AC47AE5F97CDB28",
+      "after_bytes": 7165,
+      "after_sha256": "738CA48C396A3FE8537EF54A7450717FFB01821CAD2436777927DD634EE7F920",
+      "changed": true
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第118章-白先生母亲-白守真.md",
+      "before_bytes": 13683,
+      "before_sha256": "533F7FBD4B3A448E812B029816A7B73F9378E9F57E649F39F70E2D120D656139",
+      "after_bytes": 6821,
+      "after_sha256": "75C0AF099BA1EEE7A118910FE676581BA4A7FB1E2CA9CEC7586D54A2512CD1C5",
+      "changed": true
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第119章-白先生的日记-卷大爽点.md",
+      "before_bytes": 17296,
+      "before_sha256": "63A153F895825313C8ABB4F23964227CC8002C33E289568788BE6CD02858185E",
+      "after_bytes": 17296,
+      "after_sha256": "63A153F895825313C8ABB4F23964227CC8002C33E289568788BE6CD02858185E",
+      "changed": false
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第120章-白先生与周砚的镜子前-过渡收尾.md",
+      "before_bytes": 13242,
+      "before_sha256": "B6D39013C497012671EA8DCFD187DABFCC019EAF47E890269624E4D459C9B30E",
+      "after_bytes": 13242,
+      "after_sha256": "B6D39013C497012671EA8DCFD187DABFCC019EAF47E890269624E4D459C9B30E",
+      "changed": false
+    },
+    {
+      "path": "01-核心设定/01-世界观设定.md",
+      "before_bytes": 14402,
+      "before_sha256": "BE89986C8941CAF55A7C20A90886F30FB845EBB9A34B0E734568DCA4FEDE627C",
+      "after_bytes": 14402,
+      "after_sha256": "BE89986C8941CAF55A7C20A90886F30FB845EBB9A34B0E734568DCA4FEDE627C",
+      "changed": false
+    },
+    {
+      "path": "02-大纲体系/02-首卷大纲.md",
+      "before_bytes": 22639,
+      "before_sha256": "52981DA3E7B48D67B9FEA5A0F9453D765FB84AB5E40F5E8A9D03A75E5BB091DC",
+      "after_bytes": 22639,
+      "after_sha256": "52981DA3E7B48D67B9FEA5A0F9453D765FB84AB5E40F5E8A9D03A75E5BB091DC",
+      "changed": false
+    },
+    {
+      "path": "02-大纲体系/04-第三卷大纲.md",
+      "before_bytes": 4532,
+      "before_sha256": "0EDE8BCBB055C8DFD4A71EAFEE320546288AB8B9B12583F5A14B339EBB97CF52",
+      "after_bytes": 4532,
+      "after_sha256": "0EDE8BCBB055C8DFD4A71EAFEE320546288AB8B9B12583F5A14B339EBB97CF52",
+      "changed": false
+    },
+    {
+      "path": "05-本项目专属Skill/SKILL.md",
+      "before_bytes": 2179,
+      "before_sha256": "4C58B0DD2153343E34F57D27D2350AD13337C26E406677A6833B7DD2B2236BBA",
+      "after_bytes": 2179,
+      "after_sha256": "4C58B0DD2153343E34F57D27D2350AD13337C26E406677A6833B7DD2B2236BBA",
+      "changed": false
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-10-03-第115-116章返修/第115-116章返修说明.md",
+      "before_bytes": 10559,
+      "before_sha256": "09F7726E7C73EF4942919E6D305CE379CBA99A79084D9C92752996950C69F59E",
+      "after_bytes": 10559,
+      "after_sha256": "09F7726E7C73EF4942919E6D305CE379CBA99A79084D9C92752996950C69F59E",
+      "changed": false
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-10-03-开篇13-14台账合并/第13-14章共享台账合并说明.md",
+      "before_bytes": 10190,
+      "before_sha256": "C3BA731FA0516A57C5E379BF07134B0C8BC154ECCB208DFB08F45653EF4556FD",
+      "after_bytes": 10190,
+      "after_sha256": "C3BA731FA0516A57C5E379BF07134B0C8BC154ECCB208DFB08F45653EF4556FD",
+      "changed": false
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-10-03-开篇13-14台账合并/第13-14章-M13-01时间词局修说明.md",
+      "before_bytes": 2023,
+      "before_sha256": "C96105F194B2CF3E46366B55DB15A34A23595CDE1E1E6874F466D676AECA4962",
+      "after_bytes": 2023,
+      "after_sha256": "C96105F194B2CF3E46366B55DB15A34A23595CDE1E1E6874F466D676AECA4962",
+      "changed": false
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-03-第13-14章-交付清单-v2.json",
+      "before_bytes": 31595,
+      "before_sha256": "7857570475C4B52DC27D05D3C802C301BF7C91ABD47DE1D9CC56B85195CF48D1",
+      "after_bytes": 31595,
+      "after_sha256": "7857570475C4B52DC27D05D3C802C301BF7C91ABD47DE1D9CC56B85195CF48D1",
+      "changed": false
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-10-03-第117-118章返修/第117-118章简纲与边界.md",
+      "before_bytes": 6458,
+      "before_sha256": "C70D2A74077E5D7DCDE4FE8F6448A00D44DF278B5A526A210ECF4FDDEFD81018",
+      "after_bytes": 6458,
+      "after_sha256": "C70D2A74077E5D7DCDE4FE8F6448A00D44DF278B5A526A210ECF4FDDEFD81018",
+      "changed": false
+    }
+  ],
+  "protected_manuscripts": [
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/00-卷首+黄金三章/第1-3章-黄金三章.md",
+      "bytes": 23501,
+      "sha256": "9E1867751DC7FCC0796F4555D1CAA64D997D44F9016DE3F911205E9D59A660BF"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/01-第一单-青山妇幼医院/第4章-门牌向左值班表说谎.md",
+      "bytes": 7307,
+      "sha256": "2BA84C9469419289AB9241552230954A70314BED68D66BF447CC9CC3E9CCCEB2"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/01-第一单-青山妇幼医院/第5章-闭眼之后.md",
+      "bytes": 7035,
+      "sha256": "FF65D7B11602F1BC6520DBF1669F4A93BD5C8E205368EB379DD81928AC0A430D"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/01-第一单-青山妇幼医院/第6章-404病房的真相.md",
+      "bytes": 7983,
+      "sha256": "8EA0358CA7EDE20390093D779D3C7F7414BEBA6714B3C6066DF24382D3D87609"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/01-第一单-青山妇幼医院/第7章-父亲的名字.md",
+      "bytes": 6783,
+      "sha256": "60F40DEC6112D3162E248382BDF7A24622BA80EE356A705198C950CF5ECBDD7C"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/01-第一单-青山妇幼医院/第8章-订单完成.md",
+      "bytes": 6809,
+      "sha256": "906810A1A272C15E0919AC377F5DC10FE98CDA5BC0439FC6F95B275645B0D23B"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/02-第二单-末班公交/第9章-追踪末班公交.md",
+      "bytes": 7386,
+      "sha256": "697F4A972BA5C25EF61C6339FE33C3D467D6FAB132F438435461195F796D425F"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/02-第二单-末班公交/第10章-多余乘客.md",
+      "bytes": 7592,
+      "sha256": "02A85E81DFFCD6626C3D6C41DDBAE70F403E5A819A08541B80E03A5CC9A8D26A"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/02-第二单-末班公交/第11章-公交规则.md",
+      "bytes": 7216,
+      "sha256": "73429F6D8DA7A5CE60618E316F2B2ED2BD84CB8E32D14957E7A33CD488A2CC0C"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/02-第二单-末班公交/第12章-司机没有车票.md",
+      "bytes": 8282,
+      "sha256": "F1176D9BF374833311CB02DD03D0457F8C4AFFFB69F7D19EF9B3EFA93A27DA39"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/02-第二单-末班公交/第13章-父亲的旧案.md",
+      "bytes": 6976,
+      "sha256": "2F825FBE6650C7F0FF80EF815C2521D3D4F9E0C3AF465F138155F76BAC5A75D6"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/02-第二单-末班公交/第14章-第一次被调查.md",
+      "bytes": 7280,
+      "sha256": "61E1285190A4285242794F281DF3F8BB663EA1DECC198FCDE13CAFBD972FFA2E"
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/07-卷末-配送员本人/第48章-拒绝成为货物.md",
+      "bytes": 9218,
+      "sha256": "068ADE06BFB89D57CAAF85705287AFEF1DB08FC2659E8744CD5A0CB5A296C061"
+    },
+    {
+      "path": "04-正文存稿/第二卷-地图上消失的街区/05-第三单-城市租金/第95章-周远山回家.md",
+      "bytes": 6381,
+      "sha256": "C11053BF678F72459B35AF4851C53F9B628878DF143D2CB06E48BB5DE8143D94"
+    },
+    {
+      "path": "04-正文存稿/第二卷-地图上消失的街区/06-卷高潮/第96章-姜迟父亲真相.md",
+      "bytes": 7565,
+      "sha256": "5F22BED1253B0DF302C19532398F80920D05F83F24A441862CC8283E906561C4"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/01-卷首钩子-白先生反扑/第97章-APP异常推送.md",
+      "bytes": 2216,
+      "sha256": "43F50884F6CC0733B68F03D11BE1AC9D6E24114049E5147E4E6668D4683B6398"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/01-卷首钩子-白先生反扑/第98章-父亲的警告.md",
+      "bytes": 2637,
+      "sha256": "6B65E96AD04A3FC761C06FC1BC9EB1E6CF05E0B2AE15A0FF2FBB9382724701A9"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/01-卷首钩子-白先生反扑/第99章-48小时倒计时.md",
+      "bytes": 3746,
+      "sha256": "6534E1A8AE1194040F2D72C02EDC43A5E4C99CB026B5943BDB4849F452513BD1"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第100章-白先生现身.md",
+      "bytes": 5855,
+      "sha256": "5B71D6553C58F6B5D994D43082027C0F18ED7FA76A5E3A5BDF8F9B11C39C4ADE"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第101章-真相房间的位置.md",
+      "bytes": 5571,
+      "sha256": "F2600A7A1091D7CF728684F5DB818F7AB32733F770E09964D606F0AA920AC7D7"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第102章-白先生30年前.md",
+      "bytes": 4987,
+      "sha256": "BC13BA779457BF0FAFD4B47231FE0B69A7B684271E095C999DE4CEBBB1930435"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第103章-白先生的动摇.md",
+      "bytes": 5603,
+      "sha256": "1C86E6C011436F28D60075D9DA1C1CD150154CB68BDC2B3F7AE90D31C38F7583"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第104章-12个守护者计划.md",
+      "bytes": 2770,
+      "sha256": "2DB270CC7F54B86B2510F2F95FCB1612ACAB50EDCB3C237CF9B1E4BF76767127"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第105章-第1号守路人陆老.md",
+      "bytes": 6112,
+      "sha256": "8B6FDC579851AF32712378FCD9322762C7F46C983A444F457CEEACB415E90235"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第106章-第3-4号废墟看守人老周夫妇.md",
+      "bytes": 6378,
+      "sha256": "F7BA4BBB0D9D2E84D9903D2A5B7B5476EB044AB16E5DE760DC05ABDD0006B967"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第107章-第5-6号路灯守小灯小光.md",
+      "bytes": 6373,
+      "sha256": "E75889477A9139BBDACC808A6288576B8092E33CFC582F5739829C2CBCCD6F32"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第108章-第7号父亲重新归位.md",
+      "bytes": 6793,
+      "sha256": "DF5C556EBB3A60479B779A12E57E4007178AB6C92D9D318D6FFA66642C09363C"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第109章-后5个守护者起.md",
+      "bytes": 6707,
+      "sha256": "8D28F0E8384FB3D7F4B23026A34315395D6523C50F335E94AAA7E7F09F62B7BB"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第110章-第8号守护者-眼睛.md",
+      "bytes": 7011,
+      "sha256": "B9ABE80985906B8BDB86DC68C155EBFAD4BC583D84F74A201C3028302E4DFAB7"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/02-第一单-白先生的最后通牒/第111章-第9号守护者-耳朵.md",
+      "bytes": 7594,
+      "sha256": "3387F2E4AD7A3A3E1A2721BB38FDDC59498560FF4A3A3DFFE0F40A8BF402F536"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第112章-母亲脸恢复-卷大爽点.md",
+      "bytes": 7209,
+      "sha256": "77CF053A6DFEECB6C8D2A30325058BC7B42C51D44C7BCAF597370376F13F5F5D"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第113章-第10-11号守护者-钥匙钟.md",
+      "bytes": 6428,
+      "sha256": "7C163E401E8FAE8D7DCF7986AF5D0EEA9A06FA3C6D6B30735D9C56502B6F2994"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第114章-第12号守护者-空心圆.md",
+      "bytes": 6993,
+      "sha256": "B042E79576F4E9C7ABE4051EFBF21F8B8141886C487AC86830A4E2D997820DD7"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第115章-白先生交班第1步-开启.md",
+      "bytes": 7117,
+      "sha256": "B407F81F07203974607AF03B3D8A13677D9197C8DDC1064A870D2C896BA63371"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第116章-白先生交班第2步-记忆.md",
+      "bytes": 7259,
+      "sha256": "5562D8FD3EB942A7E69A697A8E2F8BD0BAB16DAB0B79D6E5AD3E8EE24707E6D6"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第119章-白先生的日记-卷大爽点.md",
+      "bytes": 17296,
+      "sha256": "63A153F895825313C8ABB4F23964227CC8002C33E289568788BE6CD02858185E"
+    },
+    {
+      "path": "04-正文存稿/第三卷-白先生的反击/03-过渡-团队升级/第120章-白先生与周砚的镜子前-过渡收尾.md",
+      "bytes": 13242,
+      "sha256": "B6D39013C497012671EA8DCFD187DABFCC019EAF47E890269624E4D459C9B30E"
+    }
+  ],
+  "protected_core": [
+    {
+      "path": "01-核心设定/01-世界观设定.md",
+      "bytes": 14402,
+      "sha256": "BE89986C8941CAF55A7C20A90886F30FB845EBB9A34B0E734568DCA4FEDE627C"
+    },
+    {
+      "path": "02-大纲体系/02-首卷大纲.md",
+      "bytes": 22639,
+      "sha256": "52981DA3E7B48D67B9FEA5A0F9453D765FB84AB5E40F5E8A9D03A75E5BB091DC"
+    },
+    {
+      "path": "02-大纲体系/04-第三卷大纲.md",
+      "bytes": 4532,
+      "sha256": "0EDE8BCBB055C8DFD4A71EAFEE320546288AB8B9B12583F5A14B339EBB97CF52"
+    },
+    {
+      "path": "05-本项目专属Skill/SKILL.md",
+      "bytes": 2179,
+      "sha256": "4C58B0DD2153343E34F57D27D2350AD13337C26E406677A6833B7DD2B2236BBA"
+    }
+  ],
+  "preserved_invariants": {
+    "05_normative_prefix_bytes": 9946,
+    "05_normative_prefix_sha256": "2C6F7CE68797080AE801CB3811AEB45B68A62F071482DE9FACC01CA0883BD6F4",
+    "04_original_whole_bytes": 15939,
+    "04_original_whole_sha256": "5861D8A674D84B56BFB9C6E5A9108022E1C65F11A95C0C399476134E08935FC6",
+    "06_original_whole_bytes": 15766,
+    "06_original_whole_sha256": "67A0A8D90F57B39C74072C11FAE0A98C36AE9B31DBDB124C5CBA9FB27170E9F4",
+    "F_number_set_unchanged": true
+  },
+  "old_artifacts_unchanged": [
+    {
+      "path": "03-创作管理/03-审查报告/2026-10-03-开篇13-14台账合并/第13-14章台账合并前快照.zip",
+      "bytes": 180463,
+      "sha256": "8482C31934C75495EB9875939F9ACF499B1F74C0317586DA00C5418B626D1FD4"
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-10-03-开篇13-14台账合并/第13-14章台账合并快照.zip",
+      "bytes": 201313,
+      "sha256": "0664F31F23BC544EA945704374ACD9B23C290AFBC57D30B9CCFD33B16A3C714A"
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-10-03-开篇13-14台账合并/第13-14章-M13-01局修前-02创作记忆台账.md",
+      "bytes": 119424,
+      "sha256": "93BF0DF15D15DE17EC9E0BDC7D3BD5AEE4CE5848B5A9F954D97D4DA37E7A4A79"
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-10-03-开篇13-14台账合并/第13-14章-M13-01局修后-02创作记忆台账.md",
+      "bytes": 119454,
+      "sha256": "1F1DF7428C0DEDC200237E4FF9117B561A3A0436BAF17B344F49A4D41FDF4059"
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-10-03-开篇13-14台账合并/第13-14章-M13-01时间词局修说明.md",
+      "bytes": 2023,
+      "sha256": "C96105F194B2CF3E46366B55DB15A34A23595CDE1E1E6874F466D676AECA4962"
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-10-03-第115-116章返修/第115-116章返修前快照.zip",
+      "bytes": 132444,
+      "sha256": "47982F7DE96F0E720C63087B5FCB1659C296EB561474D8F154C71AFF6F276E4E"
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-10-03-第115-116章返修/第115-116章返修后快照.zip",
+      "bytes": 165957,
+      "sha256": "CC1D3BABC4807F380B52BF0784EB734EF1C212479C02F4C0ABFB59218895ED2C"
+    }
+  ],
+  "parallel_exclusions": "15—16历史候选仅排队不入包；17—18并行正文/新资料不入稳定源或保护",
+  "source_status_mapping": "13—14原后ZIP继续映射原提交版；M13真实前后副本不变。本批前ZIP收录已追加13—14通过补记后的共享台账及根报告，未覆盖原包。15—16审查通知仅当前状态文字，不合并候选事实。"
+}

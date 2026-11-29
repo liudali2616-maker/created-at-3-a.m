@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "batch": "2026-10-09-第22-23章局部返修-v2",
+  "status": "ready_for_independent_review",
+  "authorization": {
+    "reviewThread": "01a094ea-151f-7da2-8f66-892da3251ba9",
+    "scope": "仅第22—23章原路径局部返修",
+    "selectedScheme": "A",
+    "pathUnchanged": true,
+    "olderDeliveryPreserved": true
+  },
+  "chapters": [
+    {
+      "sourcePath": "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第22章-第一次封门.md",
+      "title": "第22章 信要交到手里",
+      "correctionBefore": {
+        "bytes": 6018,
+        "sha256": "A981C4346012D09C690064CB8206644AA36EDB3F57F67173FD61EB057C1DC2E6",
+        "trueCopy": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22章-局部返修前-v2.md"
+      },
+      "firstRepairAfter": {
+        "bytes": 6018,
+        "sha256": "A981C4346012D09C690064CB8206644AA36EDB3F57F67173FD61EB057C1DC2E6",
+        "effectiveNonWhitespace": 2013,
+        "han": 1618,
+        "snapshot": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22章-修复后.md"
+      },
+      "v2Final": {
+        "bytes": 5979,
+        "sha256": "CDC7C90DAC2E43862D2363AF95B46A9B6FD939B05A33B882747BB2A4B49DD4C9",
+        "effectiveNonWhitespace": 2002,
+        "deltaBytesFromFirstRepair": -39,
+        "deltaEffectiveFromFirstRepair": -11,
+        "han": 1603,
+        "deltaHanFromFirstRepair": -15,
+        "lf": 135,
+        "splitLines": 136,
+        "longestParagraphLines": 1,
+        "snapshot": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22章-局部返修后-v2.md"
+      },
+      "sourceAnchors": [
+        {"startLine": 73, "endLine": 75, "event": "本人接稳封信，周砚折好并收纳空袋"},
+        {"startLine": 83, "endLine": 91, "event": "实际接笔、拔帽、亲签与归还旧笔"},
+        {"startLine": 101, "endLine": 111, "event": "获许可分拍；门号本地留存，仅背面签字照提交"},
+        {"startLine": 117, "endLine": 129, "event": "平台结单后解锁Lv.2"}
+      ]
+    },
+    {
+      "sourcePath": "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第23章-第三单完成.md",
+      "title": "第23章 第一次封门",
+      "correctionBefore": {
+        "bytes": 7139,
+        "sha256": "83C44002D7CD7FC54F1CC3B279615EF6C4499D0561D3CD71CEFB9AE13A455818",
+        "trueCopy": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第23章-局部返修前-v2.md"
+      },
+      "firstRepairAfter": {
+        "bytes": 7139,
+        "sha256": "83C44002D7CD7FC54F1CC3B279615EF6C4499D0561D3CD71CEFB9AE13A455818",
+        "effectiveNonWhitespace": 2448,
+        "han": 1964,
+        "snapshot": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第23章-修复后.md"
+      },
+      "v2Final": {
+        "bytes": 6184,
+        "sha256": "C92B6251F18B3B681F0B46310D31C880A3B9D8D5FAEAA9DDF410CB32209E2412",
+        "effectiveNonWhitespace": 2127,
+        "deltaBytesFromFirstRepair": -955,
+        "deltaEffectiveFromFirstRepair": -321,
+        "han": 1688,
+        "deltaHanFromFirstRepair": -276,
+        "lf": 107,
+        "splitLines": 108,
+        "longestParagraphLines": 1,
+        "snapshot": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第23章-局部返修后-v2.md"
+      },
+      "sourceAnchors": [
+        {"startLine": 37, "endLine": 39, "event": "先完成实走，再在1203门前开始通话"},
+        {"startLine": 49, "endLine": 57, "event": "电话只涉及已发生路线和旧照片"},
+        {"startLine": 65, "endLine": 69, "event": "通话结束后实际回电梯框并召梯，新异常随后出现"},
+        {"startLine": 69, "endLine": 75, "event": "现场两侧证据、旧照对照及周砚自行选择"},
+        {"startLine": 77, "endLine": 81, "event": "触框前迟疑、机械门保持开启、同框局部反馈及身体反应"},
+        {"startLine": 85, "endLine": 95, "event": "连续下楼、出玻璃门并走下三石阶"},
+        {"startLine": 99, "endLine": 107, "event": "核对5800元、有限松弛、保留未联系陈东的钩子"}
+      ]
+    }
+  ],
+  "correctionSummary": {
+    "chapterIndexLeakage": "旧照片和路线以此前拍照、现场时间与亲历动作指代；正文搜索除章节标题外无章节序号索引。",
+    "chapter22PhysicalContinuity": "老人实际接笔和拔帽；空袋实际折好并收纳；签字、连续持信翻面和分拍提交顺序完整。",
+    "chapter23CallPosition": "通话点在1203门前；挂断后实际走回电梯框、召梯，才出现新异常。",
+    "narrativeNaturalization": "删去拼图否定句、重复位置核验和结尾物件清单；用现场观察与动作承载必要边界。",
+    "boundedEmotion": "补入触框前迟疑、手部冷麻、赵嘉树的可见反应及到账后的有限松弛。"
+  },
+  "snapshots": {
+    "correctionBeforeCopiesMatchedCurrentSourceBeforeEdit": true,
+    "v2AfterCopiesMatchCurrentSource": true,
+    "firstRepairAfterCopiesPreserved": true,
+    "originalWriteBeforeCopiesPreserved": true
+  },
+  "protectionAudit": {
+    "acceptedCoreV2ProtectedItems": 408,
+    "authorizedChapterPaths": 2,
+    "sharedLedgersExcludedAsAsynchronous": 5,
+    "otherItemsChecked": 401,
+    "otherItemDrift": 0,
+    "coreCorrectionDirectoryItems": {"count": 14, "drift": 0},
+    "approvedPlanAndCorrectionFiles": {"count": 3, "drift": 0},
+    "frozen19_20Artifacts": {"count": 9, "drift": 0},
+    "frozen21Bindings": {
+      "count": 261,
+      "exactMatches": 257,
+      "approvedCurrentReferences": 4
+    },
+    "manuscriptFiles": 127,
+    "sharedLedgerBaselineRefreshed": false
+  },
+  "batchBoundary": {
+    "sharedLedgersWritten": false,
+    "coreOrOutlineChanged": false,
+    "approvedPlansChanged": false,
+    "chapter21OrEarlierChanged": false,
+    "chapter24OrLaterChanged": false,
+    "globalFIdAdded": false,
+    "reviewStatus": "independent review pending"
+  },
+  "v2Documents": [
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-局部返修说明-v2.md",
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-返修执行与自检-v2.md",
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-局部候选-v2.md"
+  ]
+}

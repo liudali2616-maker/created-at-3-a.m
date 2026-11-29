@@ -1,0 +1,14 @@
+{
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "file": "桂花巷-无箱背景.png",
+      "prompt": "Use case: precise-object-edit. Asset type: clean background plate for 2D animation compositing. EDIT ONLY the supplied alley master image: remove the light blue newborn transport case sitting at lower right on the stone step, including its small contact shadow. Reconstruct ONLY the wall, bottom of wooden doors and stone step that were physically behind the case with matching texture, perspective and warm lamp lighting. Preserve EVERYTHING ELSE exactly: old Chinese alley, moon, plants, all visible bricks, wooden doors, door number 17, tungsten hanging bulb, damp paving, composition, camera and original illustration style. Do not add people or objects. This will be paired with a separate animated foreground case; background must be completely empty in the removed-case area. Same 16:9 dimensions, one frame, no text overlays or watermark."
+    },
+    {
+      "file": "保温箱-手握提手-透明层.png",
+      "transparent_background": true,
+      "prompt": "Use case: background-extraction / illustration-story. Asset type: foreground animation layer on REAL TRANSPARENT ALPHA, to composite over the supplied Chinese alley. References: image 1 defines the exact worn pale-blue metal insulated transport case, its angle, lighting and original placement; image 2 defines the young man's slim bare hand and fitted navy overshirt sleeve. Extract/redraw ONLY the SAME closed case plus ONE realistic male hand and navy-sleeved forearm reaching diagonally from the upper RIGHT edge and gripping the case's central brass carry handle firmly, fingers correctly curled around it. The case is CLOSED with two latches unchanged, chipped faded blue paint with yellow wear, short paper label '送404', smaller stencilled '新生儿科'. No windows, no wires, no child, no contents. For registration make a landscape 16:9 canvas matching image1, put case at exactly its original lower-right footprint about x=1145..1525, y=590..790 in a 1672x941-equivalent canvas. Forearm may continue up to the right edge; the sleeve/hand are a single natural arm with no extra limb. Case should keep its existing level angle so it can translate a few centimeters upward as a single group with the hand. Match warm tungsten top-right lighting and cool blue environment shadow, soft semi-realistic manhua painting, no heavy sticker outlines. The entire rest of canvas is truly transparent, including around the forearm. No background, floor, white field or checkerboard pattern; no separate labels or annotations."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "engine": "Fun-CosyVoice3-0.5B",
+  "device": "CPU",
+  "threads": 2,
+  "voice_reference": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v1\\男声音色参考-合成素材.wav",
+  "voice_reference_origin": "Existing project synthetic Kokoro zm_010 male voice, not a real-person recording",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "load_seconds": 32.003833293914795,
+  "quality_approved": false,
+  "lines": [
+    {
+      "name": "01-六次电话",
+      "text": "我打了六次电话。",
+      "instruction": "You are a helpful assistant. 用自然的成年男性声音说话，语速正常，克制地解释，略带不满，重读六次，不要拖长每个字。<|endofprompt|>",
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v1\\01-六次电话.wav",
+      "duration_seconds": 1.76,
+      "render_seconds": 59.58947825431824,
+      "peak": 0.5673879981040955
+    },
+    {
+      "name": "02-退件证据",
+      "text": "退件也交回去了。",
+      "instruction": "You are a helpful assistant. 用自然的成年男性声音说话，语速正常，陈述自己已经做完的事情，保持克制，语气坚定。<|endofprompt|>",
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v1\\02-退件证据.wav",
+      "duration_seconds": 1.84,
+      "render_seconds": 63.059321880340576,
+      "peak": 0.6794239282608032
+    },
+    {
+      "name": "03-要求解释",
+      "text": "到底哪一步违规？",
+      "instruction": "You are a helpful assistant. 用自然的成年男性声音说话，语速正常，压着不满认真追问，重读哪一步，疑问句尾收住，不要喊叫。<|endofprompt|>",
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v1\\03-要求解释.wav",
+      "duration_seconds": 2.12,
+      "render_seconds": 56.41107201576233,
+      "peak": 0.834649384021759
+    }
+  ],
+  "user_review": "声音仍机械，情绪不足",
+  "production_use": "rejected; not used for final dialogue"
+}

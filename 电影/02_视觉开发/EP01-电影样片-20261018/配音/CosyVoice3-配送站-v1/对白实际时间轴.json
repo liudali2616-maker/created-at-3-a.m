@@ -1,0 +1,40 @@
+{
+  "track": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v1\\周砚-克制追问-三句试听.wav",
+  "sample_rate": 24000,
+  "duration": 5.71,
+  "speech_speed_changed": false,
+  "segments": [
+    {
+      "index": 0,
+      "text": "我打了六次电话。",
+      "start": 0.35,
+      "end": 1.52,
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v1\\01-六次电话-清理.wav",
+      "duration": 1.17,
+      "characters_per_second": 5.982905982905983,
+      "source_instruction": "You are a helpful assistant. 用自然的成年男性声音说话，语速正常，克制地解释，略带不满，重读六次，不要拖长每个字。<|endofprompt|>"
+    },
+    {
+      "index": 1,
+      "text": "退件也交回去了。",
+      "start": 1.86,
+      "end": 2.99,
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v1\\02-退件证据-清理.wav",
+      "duration": 1.13,
+      "characters_per_second": 6.194690265486726,
+      "source_instruction": "You are a helpful assistant. 用自然的成年男性声音说话，语速正常，陈述自己已经做完的事情，保持克制，语气坚定。<|endofprompt|>"
+    },
+    {
+      "index": 2,
+      "text": "到底哪一步违规？",
+      "start": 3.25,
+      "end": 4.8100000000000005,
+      "file": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\配音\\CosyVoice3-配送站-v1\\03-要求解释-清理.wav",
+      "duration": 1.56,
+      "characters_per_second": 4.487179487179487,
+      "source_instruction": "You are a helpful assistant. 用自然的成年男性声音说话，语速正常，压着不满认真追问，重读哪一步，疑问句尾收住，不要喊叫。<|endofprompt|>"
+    }
+  ],
+  "voice_approval": "pending listening",
+  "alignment": "utterance boundaries measured; phoneme timing requires later review"
+}

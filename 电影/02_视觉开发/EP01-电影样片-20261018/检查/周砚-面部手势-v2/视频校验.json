@@ -1,0 +1,15 @@
+{
+  "video": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\周砚-面部手势控制检查-6秒-v2.mp4",
+  "sha256": "694257e8f8ffc9ed31040d680ebe844d6cd7e1b0027999b1f451223cf2a85056",
+  "duration": "6.000000",
+  "fps": "24/1",
+  "frames": "144",
+  "resolution": [
+    1280,
+    720
+  ],
+  "audio": false,
+  "scope": "Silent native facial/hand control-range review; no dialogue synchronization or film completion claim.",
+  "source_unique_drawings": 72,
+  "frame_sheet": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\检查\\周砚-面部手势-v2\\视频抽帧总览.png"
+}

@@ -1,0 +1,17 @@
+{
+  "resolution": "1920x1080",
+  "fps": 24,
+  "durationSeconds": 169.66637188208614,
+  "expectedFrames": 4072,
+  "video": "h264",
+  "audio": "aac 48kHz stereo",
+  "subtitleCount": 46,
+  "addedDialogue": {
+    "manager": 14.4,
+    "zhouYan": 17.080770975056687,
+    "driver": 139.85868480725625
+  },
+  "music": "no copyrighted source music; original low-level ambience and generated foley",
+  "sourceNarration": "existing 21 chapter voice stems",
+  "visualReview": "keyframe overview generated; full playback review pending"
+}

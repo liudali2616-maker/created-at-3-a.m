@@ -1,0 +1,207 @@
+{
+  "schema": "ch24-repair-delivery-manifest/v1",
+  "capturedAtLocal": "2026-10-09 Asia/Shanghai",
+  "projectRoot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说",
+  "approval": {
+    "threadId": "01a094ea-151f-7da2-8f66-892da3251ba9",
+    "userMessageId": "01a1213f-ab2e-74d2-8eff-e6d67f1470f0",
+    "userText": "一直继续即可",
+    "scope": "仅修第24章样章，完成后独立复核，通过前不写第25章"
+  },
+  "body": {
+    "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第24章-名字的代价.md",
+    "titleMap": {
+      "before": "第24章 名字的代价",
+      "after": "第24章 订单上的名字",
+      "filePathUnchanged": true
+    },
+    "before": {
+      "bytes": 3037,
+      "sha256": "C3DBBBCE36D47278F2A677C975E8C5B2F87505CC1BE57766FC911F2FE2119C97",
+      "copyPath": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-修复前.md"
+    },
+    "after": {
+      "bytes": 4977,
+      "sha256": "CDF539A9E37F39987169AF9323C95D03E2B735C54FBE97B7770E52BA26DE897D",
+      "characterCount": 1721,
+      "effectiveNonWhitespace": 1645,
+      "hanCount": 1438,
+      "crlfCount": 37,
+      "bareLfCount": 0,
+      "totalLfCount": 37,
+      "maxParagraphNonWhitespace": 185.0,
+      "targetRange": "2000-2500",
+      "shortfallAgainstMinimum": 355
+    },
+    "afterCopy": {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-修复后.md",
+      "bytes": 4977,
+      "sha256": "CDF539A9E37F39987169AF9323C95D03E2B735C54FBE97B7770E52BA26DE897D"
+    }
+  },
+  "prewriteSnapshot": {
+    "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-正文写前实时清单.json",
+    "sha256": "175E0A362EBB13B35B6D45C2DADEA4F073972A2EFACCF55547C6B6F077009E87",
+    "fileCount": 483,
+    "totalBytes": 301821626,
+    "capturedBeforeBodyEdit": true,
+    "containsApprovalAndOriginalCopy": true,
+    "filesAfterCapture": [
+      "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-正文写前实时清单.json",
+      "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-修复后.md",
+      "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-实际来源锚与连续性边界.md",
+      "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-局部待合历史候选.md",
+      "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-执行报告与自检.md"
+    ]
+  },
+  "protectionVerification": {
+    "prewriteNonTargetFiles": 482,
+    "prewriteNonTargetDrift": 0,
+    "unexpectedAddedFiles": 0,
+    "currentProjectFileCountBeforeThisManifest": 488,
+    "currentProjectBytesBeforeThisManifest": 301957496.0,
+    "legacyV1": {
+      "protectedRows": 476,
+      "onlyAuthorizedDrift": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第24章-名字的代价.md",
+      "otherRowsUnchanged": 475,
+      "deliverablesUnchanged": 1
+    },
+    "legacyV2": {
+      "protectedRows": 478,
+      "onlyAuthorizedDrift": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第24章-名字的代价.md",
+      "otherRowsUnchanged": 477,
+      "deliverablesUnchanged": 2
+    },
+    "protectedAnchors": [
+      {
+        "path": "03-创作管理/01-伏笔台账.md",
+        "bytes": 56496,
+        "sha256": "5D22FD5299E2BEA48E878DD68DDA36048B62F918478761D68AA67A525BEEA72D"
+      },
+      {
+        "path": "03-创作管理/02-创作记忆台账.md",
+        "bytes": 153741,
+        "sha256": "61B56C19586861F813182F624C5367244D6468D752DC11EE33FE91A2E5C88550"
+      },
+      {
+        "path": "03-创作管理/04-时间线真源.md",
+        "bytes": 31351,
+        "sha256": "B544BA5223E520AE923D52B4D3353BF8AE0D11AE7F186265181A90BE0CB3198A"
+      },
+      {
+        "path": "03-创作管理/05-正史设定与连续性基准.md",
+        "bytes": 49013,
+        "sha256": "F2656CB134C02FC98D7F3B777320FC7F4FBEF2B2193B34C68DD8DA4A2D72A8F7"
+      },
+      {
+        "path": "03-创作管理/06-人物关系台账.md",
+        "bytes": 29177,
+        "sha256": "B8EA350DF338FA76BCC40313E3596A8C0E818B1EB0BB9CA0C0D8D9DB5656CF95"
+      },
+      {
+        "path": "02-大纲体系/02-首卷大纲.md",
+        "bytes": 28831,
+        "sha256": "99E7967FCBB286689A3A02A1EFD6685556D7C15F47861EB9D51863EB640477FC"
+      },
+      {
+        "path": "02-大纲体系/04-第三卷大纲.md",
+        "bytes": 4532,
+        "sha256": "0EDE8BCBB055C8DFD4A71EAFEE320546288AB8B9B12583F5A14B339EBB97CF52"
+      },
+      {
+        "path": "05-本项目专属Skill/SKILL.md",
+        "bytes": 2179,
+        "sha256": "4C58B0DD2153343E34F57D27D2350AD13337C26E406677A6833B7DD2B2236BBA"
+      },
+      {
+        "path": "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第22章-第一次封门.md",
+        "bytes": 5979,
+        "sha256": "CDC7C90DAC2E43862D2363AF95B46A9B6FD939B05A33B882747BB2A4B49DD4C9"
+      },
+      {
+        "path": "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第23章-第三单完成.md",
+        "bytes": 6184,
+        "sha256": "C92B6251F18B3B681F0B46310D31C880A3B9D8D5FAEAA9DDF410CB32209E2412"
+      },
+      {
+        "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第25章-名字的代价（后部分）.md",
+        "bytes": 5254,
+        "sha256": "329B4268277EC1B86F2B82E3B5796C5A1AE10FBDBD0F41A513F0CA8C9E04E65A"
+      },
+      {
+        "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第26章-名字的代价（收尾）.md",
+        "bytes": 5927,
+        "sha256": "B1D40C80099B82A843C5E0FA845AA8C5C5DD86D409F1265F9DF345B72B0C12C4"
+      }
+    ],
+    "frozenPriorPlans": [
+      {
+        "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24-26章-只读备修场景简纲与披露边界-v1.md",
+        "bytes": 14156,
+        "sha256": "ABA392189C5857DF8146362A7941D0EAF1C907D2ACD9574CC04D8EDC0DA8602D"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24-26章-写前源元数据与保护清单-v1.json",
+        "bytes": 154350,
+        "sha256": "E21697F2116B6514130E127AF453D5EB09A4E2273E028F785A8EF5B17D2C680C"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24-26章-只读备修场景简纲与披露边界-v2.md",
+        "bytes": 14942,
+        "sha256": "5FC98DA2C86CA609D3A3ABC3D37DA561C35858238FA739724537AC66278388DD"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24-26章-v1审阅回应与v2修订说明.md",
+        "bytes": 3794,
+        "sha256": "13D9B7F81E9D28CE1EEFACBB9AF2CB891676EBDF974858F385909C82422201F7"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24-26章-v2写前源元数据与当前保护清单.json",
+        "bytes": 156542,
+        "sha256": "B0A7E872C93256940CEA87B1A8598C08603D75EB28318DBC7C839D4CE17B46D2"
+      }
+    ]
+  },
+  "newArtifacts": [
+    {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-人类批准与执行边界.md",
+      "bytes": 2863,
+      "sha256": "61D01DB7B6653D752AED8CA18A2D94FD8C26A034F3E21DF421CB20748D4B6E12"
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-修复前.md",
+      "bytes": 3037,
+      "sha256": "C3DBBBCE36D47278F2A677C975E8C5B2F87505CC1BE57766FC911F2FE2119C97"
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-正文写前实时清单.json",
+      "bytes": 118294,
+      "sha256": "175E0A362EBB13B35B6D45C2DADEA4F073972A2EFACCF55547C6B6F077009E87"
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-修复后.md",
+      "bytes": 4977,
+      "sha256": "CDF539A9E37F39987169AF9323C95D03E2B735C54FBE97B7770E52BA26DE897D"
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-实际来源锚与连续性边界.md",
+      "bytes": 4133,
+      "sha256": "4459175E13DE6E424B2665A0BE0BCF1097D7EC2169399DD4EC1FAF0979F24F4E"
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-局部待合历史候选.md",
+      "bytes": 1353,
+      "sha256": "02CEC68AA4AEDEE5A6F0846F8650953F49175C41F5E007D345C2D688059321BC"
+    },
+    {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-执行报告与自检.md",
+      "bytes": 5173,
+      "sha256": "77528856B5E41CE1CE015C618CD4779A4129389AA4D20579D0EEFC282A464E23"
+    }
+  ],
+  "self": {
+    "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第24章-本批交付清单.json",
+    "excludedFromOwnHashes": true
+  },
+  "status": "Chapter 24 repair delivered; waiting for independent 23-25 read-through; chapter 25+ remains read-only."
+}

@@ -1,0 +1,38 @@
+{
+  "source": "G:\\创作\\凌晨三点\\电影\\02_视觉开发\\EP01-电影样片-20261018\\美术基准\\02-周砚-前倾追问-v2-手绘.png",
+  "sd_controlnet": "Success",
+  "comfy_prompt_id": "3e818efe-14bd-4e5c-a4e1-3f4dc47b3177",
+  "comfy_status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "3e818efe-14bd-4e5c-a4e1-3f4dc47b3177",
+          "timestamp": 1792315193270
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "3e818efe-14bd-4e5c-a4e1-3f4dc47b3177",
+          "timestamp": 1792315193274
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "3e818efe-14bd-4e5c-a4e1-3f4dc47b3177",
+          "timestamp": 1792315193744
+        }
+      ]
+    ]
+  },
+  "files": [
+    "handdrawn-registration-1280_00001_.png",
+    "zhouyan-face-source-crop_00001_.png"
+  ],
+  "purpose": "Registration and pose-control guides only; no new art detail invented."
+}

@@ -1,0 +1,20 @@
+{
+  "status": "REFERENCE_FEATURES_CACHED",
+  "source_image": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\制作工程\\专项方案_角色还原\\验证输出\\静帧02_保真与姿态\\输入_原画保真底图.png",
+  "source_image_sha256": "c4541843fd50db0003b6ea91144a31b467b8890ecd0a21cbe77efc2bd265d791",
+  "clip_weight": "E:\\AI_Train\\IPAdapter_Reference\\clip_h_official.safetensors",
+  "clip_weight_sha256": "6ca9667da1ca9e0b0f75e46bb030f7e011f44f86cbfb8d5a36590fcd7507b030",
+  "embedding": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\制作工程\\专项方案_角色还原\\验证输出\\静帧02_保真与姿态\\原画_CLIP特征.pt",
+  "embedding_sha256": "c339da60b5c049855b98acba98401435be1c849a4f88e6a32792efe95c775ad2",
+  "precision": "fp16 GPU inference; cached tensors float32 CPU to match installed ControlNet output",
+  "hidden_state_count": 33,
+  "penultimate_shape": [
+    1,
+    257,
+    1280
+  ],
+  "missing_keys": [],
+  "elapsed_seconds": 13.81,
+  "torch": "2.3.1+cu121",
+  "full_clip_in_sd_server": false
+}

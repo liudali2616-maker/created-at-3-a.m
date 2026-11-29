@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "batch": "2026-10-09-第22-23章方案A正文修复",
+  "status": "ready_for_independent_review",
+  "authorization": {
+    "reviewThread": "01a094ea-151f-7da2-8f66-892da3251ba9",
+    "scope": "仅第22—23章正文返修",
+    "selectedScheme": "A",
+    "pathUnchanged": true
+  },
+  "coreAcceptedManifest": {
+    "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/Lv2方案A校正后快照清单-v2.json",
+    "bytes": 208653,
+    "sha256": "1003C6DDBCC0B77674BBBE00D3CE667987ACF81E7A5C17776EFF5D9407BD1A9E"
+  },
+  "chapters": [
+    {
+      "sourcePath": "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第22章-第一次封门.md",
+      "oldTitle": "第22章 第一次封门",
+      "newTitle": "第22章 信要交到手里",
+      "before": {
+        "bytes": 2096,
+        "sha256": "85EA0B8B33447554506010A4751834744FB201A0C11EC6D31BD27C7515B64E64",
+        "trueSnapshot": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22章-写前.md"
+      },
+      "after": {
+        "bytes": 6018,
+        "sha256": "A981C4346012D09C690064CB8206644AA36EDB3F57F67173FD61EB057C1DC2E6",
+        "trueSnapshot": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22章-修复后.md",
+        "han": 1618,
+        "effectiveNonWhitespace": 2013,
+        "lf": 133,
+        "splitLines": 134,
+        "longestParagraphLines": 1
+      },
+      "sourceAnchors": [
+        {"lines": "13-17", "event": "相机撤离及曝光边界"},
+        {"lines": "71-91", "event": "收件人自主接信与亲签"},
+        {"lines": "93-111", "event": "持续持信翻面、分拍及单面提交"},
+        {"lines": "115-126", "event": "平台结单后解锁"}
+      ]
+    },
+    {
+      "sourcePath": "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第23章-第三单完成.md",
+      "oldTitle": "第23章 第三单完成",
+      "newTitle": "第23章 第一次封门",
+      "before": {
+        "bytes": 6625,
+        "sha256": "B7408A59976DF64AD52047F3D7DFA80A0D28150C94546B5F018025C73901108F",
+        "trueSnapshot": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第23章-写前.md"
+      },
+      "after": {
+        "bytes": 7139,
+        "sha256": "83C44002D7CD7FC54F1CC3B279615EF6C4499D0561D3CD71CEFB9AE13A455818",
+        "trueSnapshot": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第23章-修复后.md",
+        "han": 1964,
+        "effectiveNonWhitespace": 2448,
+        "lf": 131,
+        "splitLines": 132,
+        "longestParagraphLines": 1
+      },
+      "sourceAnchors": [
+        {"lines": "7-39", "event": "乘梯、1203与12至11再返回的实走核验"},
+        {"lines": "41-69", "event": "实走之后通话并实际结束"},
+        {"lines": "71-87", "event": "返回同框后的新异常与两侧取证"},
+        {"lines": "89-105", "event": "本人选择、右手触框与同处反馈"},
+        {"lines": "107-125", "event": "连续下楼、出门及银行核验"}
+      ]
+    }
+  ],
+  "prewriteSnapshotVerification": {
+    "jsonParsed": true,
+    "bothSnapshotsExist": true,
+    "bothSnapshotsMatchedSourceBeforeEdit": true
+  },
+  "postwriteSnapshotVerification": {
+    "bothSnapshotsExist": true,
+    "bothSnapshotsMatchSource": true
+  },
+  "protectionAudit": {
+    "acceptedManifestProtectedProjectItems": 408,
+    "authorizedChapterExceptions": 2,
+    "otherItemsCompared": 406,
+    "exactMatches": 403,
+    "differentFromAcceptedManifest": [
+      {
+        "path": "03-创作管理/01-伏笔台账.md",
+        "baselineBytes": 53874,
+        "baselineSha256": "B2F8CAD8EBC5B6671B654BFC2A1E8AA9AC6E8E5DE9E41068657AFC377A7F2617",
+        "currentBytes": 54836,
+        "currentSha256": "654EC3C4A9B0289692AB7AEB5277C11AC9D56446C91CA1B1691C8B395227FDA5"
+      },
+      {
+        "path": "03-创作管理/04-时间线真源.md",
+        "baselineBytes": 28361,
+        "baselineSha256": "BD6E15C84FC77AE043A9FD109D920EACE2F576A3BBD9CAAAB492E2357A87DEBD",
+        "currentBytes": 29827,
+        "currentSha256": "9AF4971A9E5877E011F9E1AA716BEF2E8EEF09FBD344D57E89C56F36ED34C1B1"
+      },
+      {
+        "path": "03-创作管理/06-人物关系台账.md",
+        "baselineBytes": 26357,
+        "baselineSha256": "5116CFE3E22072E03CFDEB1EDF4141805AC7D5781055C5AF1D7DD71F43ABA8BA",
+        "currentBytes": 27871,
+        "currentSha256": "13C1E5766795634F04E9ED4104A566BEAC978C458903FA10C6BDEB1A842F6DC5"
+      }
+    ],
+    "frozenCoreDirectoryItems": {"count": 14, "drift": 0},
+    "approvedPlanAndCorrectionFiles": {"count": 3, "drift": 0},
+    "frozen19_20Artifacts": {"count": 9, "exactMatches": 9},
+    "frozen21BoundRecords": {
+      "count": 261,
+      "exactMatches": 257,
+      "acceptedCurrentReferenceExceptions": [
+        {
+          "path": "01-核心设定/01-世界观设定.md",
+          "reason": "方案A已通过的核心校正"
+        },
+        {
+          "path": "02-大纲体系/02-首卷大纲.md",
+          "reason": "方案A已通过的核心校正"
+        },
+        {
+          "path": "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第22章-第一次封门.md",
+          "reason": "本批授权正文修订，路径保持不变"
+        },
+        {
+          "path": "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第23章-第三单完成.md",
+          "reason": "本批授权正文修订，路径保持不变"
+        }
+      ]
+    },
+    "manuscriptDirectoryFiles": 127
+  },
+  "sharedLedgerReadTimeComparison": [
+    {
+      "path": "03-创作管理/01-伏笔台账.md",
+      "prewriteBytes": 53874,
+      "prewriteSha256": "B2F8CAD8EBC5B6671B654BFC2A1E8AA9AC6E8E5DE9E41068657AFC377A7F2617",
+      "currentBytes": 54836,
+      "currentSha256": "654EC3C4A9B0289692AB7AEB5277C11AC9D56446C91CA1B1691C8B395227FDA5"
+    },
+    {
+      "path": "03-创作管理/02-创作记忆台账.md",
+      "prewriteBytes": 148738,
+      "prewriteSha256": "726F7BB69925CB9D1A6BCFD374735C376DE24B17902B6A3CF33C145A66BB7572",
+      "currentBytes": 151658,
+      "currentSha256": "D3C8E9627C67ED479478EBA39695A25062B68F666853D926DBB918FC5F1FDA9B"
+    },
+    {
+      "path": "03-创作管理/04-时间线真源.md",
+      "prewriteBytes": 28361,
+      "prewriteSha256": "BD6E15C84FC77AE043A9FD109D920EACE2F576A3BBD9CAAAB492E2357A87DEBD",
+      "currentBytes": 29827,
+      "currentSha256": "9AF4971A9E5877E011F9E1AA716BEF2E8EEF09FBD344D57E89C56F36ED34C1B1"
+    },
+    {
+      "path": "03-创作管理/05-正史设定与连续性基准.md",
+      "prewriteBytes": 45210,
+      "prewriteSha256": "8245FB3A00D804F8F8E976E78D262BA700ADE5BEABF56BE460E5E8C727D46657",
+      "currentBytes": 47526,
+      "currentSha256": "23102BF5B3E7335853AE3865883313C7E30715895126BE8D8403BCE194AB5D62"
+    },
+    {
+      "path": "03-创作管理/06-人物关系台账.md",
+      "prewriteBytes": 26357,
+      "prewriteSha256": "5116CFE3E22072E03CFDEB1EDF4141805AC7D5781055C5AF1D7DD71F43ABA8BA",
+      "currentBytes": 27871,
+      "currentSha256": "13C1E5766795634F04E9ED4104A566BEAC978C458903FA10C6BDEB1A842F6DC5"
+    }
+  ],
+  "batchBoundary": {
+    "sharedLedgersWrittenByThisBatch": false,
+    "globalFIdAdded": false,
+    "outlineChanged": false,
+    "chapter24OrLaterWritten": false,
+    "reviewStatus": "independent review pending"
+  },
+  "deliveryDocuments": [
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-本次正文写前核查与边界.md",
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-修复前清单.json",
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22章-写前.md",
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第23章-写前.md",
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22章-修复后.md",
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第23章-修复后.md",
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-局部候选与外部待办.md",
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-修复交付.md",
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-执行与自检.md"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "status": "COMPLETED_TEST_NOT_PRODUCTION_APPROVED",
+  "submission_attempted": true,
+  "user_scope": "One 15-second JD Cloud chapter-one opening test requested by human; retain original 3D + SD route",
+  "apiId": "467",
+  "model": "MiniMax-H3",
+  "duration": 15,
+  "resolution": "768P",
+  "ratio": "16:9",
+  "source": "G:\\创作\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\00-卷首+黄金三章\\第1-3章-黄金三章.md",
+  "source_sha256": "9e1867751dc7fcc0796f4555d1caa64d997d44f9016de3f911205e9d59a660bf",
+  "prompt_file": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-京东云15秒测试-20261019\\提示词\\EP01_开场15秒_v1.txt",
+  "prompt_sha256": "573e8f230ff4861fbe9daad892fac4e6d76fe6511c2109c048b3cda60bc65dba",
+  "request_file": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-京东云15秒测试-20261019\\任务\\EP01_开场15秒_v1_请求参数.json",
+  "request_sha256": "d7928f6dffd7fbfe4def249399d9fd9be855aebb973589fd93abd52d27366b6f",
+  "input_type": "text only; character reference image not submitted",
+  "art_approved": false,
+  "submitted_epoch": 1792345151.4053576,
+  "genTaskId": "16710784",
+  "provider_error": null,
+  "provider_task_status": 4,
+  "last_checked_epoch": 1792345601.6457996,
+  "result_url": "https://s3.cn-north-1.jdcloud-oss.com/lingjing-open-plat-aigc/-lingjing-only/9deuonvgyo8ynrazhz9bg6jgezbswfdwbtnpeutckic-2m.mp4",
+  "watermarked": false,
+  "output": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-京东云15秒测试-20261019\\输出\\EP01_开场15秒_京东云H3_v1.mp4",
+  "output_sha256": "7bb21e51681fd23b5bd48e2ec441a65866469432d80a4d10b178c74e031ecb75",
+  "media_info": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1344,
+        "height": 768,
+        "avg_frame_rate": "24/1",
+        "nb_frames": "362"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "nb_frames": "473"
+      }
+    ],
+    "format": {
+      "duration": "15.083333"
+    }
+  },
+  "duration_matches_request": true,
+  "review_output": "G:\\创作\\凌晨三点\\电影\\06_生成与后期\\EP01-京东云15秒测试-20261019\\输出\\EP01_开场15秒_审片版_16x9_v1.mp4",
+  "review_output_sha256": "1045472ce8dfb077130bcf90c144a9b58fb4e7d2a2f9e52cc01142553e447bf2",
+  "quality_report": "日志/成片抽检与交付_v1.json"
+}

@@ -1,0 +1,13 @@
+{
+  "skin": {
+    "skin_material": "SKIN_肤色与绘制",
+    "skin_component": "01_SKIN_皮肤与连续人体",
+    "eyes": "smaller procedural brown iris and warm sclera",
+    "face_shape": "continuous base mesh coordinates revised for all expression shapes"
+  },
+  "hair": {
+    "volumetric_clumps": 65,
+    "hair_component": "03_HAIR_分区发束",
+    "material_count": 3
+  }
+}

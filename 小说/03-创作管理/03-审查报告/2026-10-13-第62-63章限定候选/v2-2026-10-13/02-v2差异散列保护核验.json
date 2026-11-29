@@ -1,0 +1,60 @@
+{
+  "verifiedAt": "2026-10-13T00:39:06.1057856+08:00",
+  "clientDate": "2026-10-13 Asia/Shanghai",
+  "scope": "62候选v2，仅两处指定修改",
+  "originalV1": {
+    "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-13-第62-63章限定候选\\第62章-屏幕上的十二行.md",
+    "unchanged": true,
+    "sha256": "716C6FCF926398159511E04204B5B1861D44333A0BDEA6099FB194344D572B07"
+  },
+  "originalProtection": {
+    "captured": 1048,
+    "unchanged": 1048,
+    "missing": [],
+    "changed": []
+  },
+  "v2Protection": {
+    "captured": 1096,
+    "unchanged": 1096,
+    "missing": [],
+    "changed": []
+  },
+  "frozenCopies": {
+    "v1CopyMatches": true,
+    "formalSourceCopyMatches": true
+  },
+  "candidateCount": {
+    "nonWhitespace": 1441,
+    "han": 1174,
+    "paragraphs": 52,
+    "maxParagraphNonWhitespace": 88
+  },
+  "files": [
+    {
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-13-第62-63章限定候选\\v2-2026-10-13\\第62章-屏幕上的十二行-v2.md",
+      "bytes": 4376,
+      "sha256": "5737C5155275A01C330D38ED14C55437836462E2F07DC4979688CD99635953B1"
+    },
+    {
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-13-第62-63章限定候选\\v2-2026-10-13\\62v1到v2.diff",
+      "bytes": 2968,
+      "sha256": "BC1A29141339DA325A03AD36DCE38A25D07B70DDCA23EE6521DB33F837408064"
+    },
+    {
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-13-第62-63章限定候选\\v2-2026-10-13\\正式源到v2.diff",
+      "bytes": 15529,
+      "sha256": "04D4B05C9FCF85965BA4070230AA528BDECC4A8E7EF1C610DD1AAE60E66DDBBF"
+    },
+    {
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-13-第62-63章限定候选\\v2-2026-10-13\\00-v1与正式源冻结副本\\62v1.md",
+      "bytes": 4399,
+      "sha256": "716C6FCF926398159511E04204B5B1861D44333A0BDEA6099FB194344D572B07"
+    },
+    {
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-13-第62-63章限定候选\\v2-2026-10-13\\00-v1与正式源冻结副本\\正式源62.md",
+      "bytes": 8799,
+      "sha256": "197C74CEC34AA9C593826119D4145E494497145E0EB91D316181C7F760A0913B"
+    }
+  ],
+  "note": "Only the requested page-hold beat and removal of the editorial sentence changed. v1 preserved."
+}

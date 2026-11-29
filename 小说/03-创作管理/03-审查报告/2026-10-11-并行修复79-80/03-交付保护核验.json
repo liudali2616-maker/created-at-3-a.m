@@ -1,0 +1,39 @@
+{
+  "changed": [],
+  "source_copies": [
+    {
+      "expected_sha256": "84B7433C83C15EB8DDBAAB84E0F09E690620EFBBA70B625952130C5B0E663C37",
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复79-80\\源稿字节副本-第79章-调查处的约谈.md",
+      "actual_sha256": "84B7433C83C15EB8DDBAAB84E0F09E690620EFBBA70B625952130C5B0E663C37",
+      "equal": true
+    },
+    {
+      "expected_sha256": "12BA6784F4A10C80E854CB0F89B3CC693703FE12452BEE0D78B0EB2D99F43818",
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复79-80\\源稿字节副本-第80章-姜迟的抉择.md",
+      "actual_sha256": "12BA6784F4A10C80E854CB0F89B3CC693703FE12452BEE0D78B0EB2D99F43818",
+      "equal": true
+    }
+  ],
+  "protected_count": 637,
+  "unchanged_count": 637,
+  "chapters": [
+    {
+      "max_paragraph_chars": 86,
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复79-80\\第79章-完整候选-v1.md",
+      "bytes": 7509,
+      "sha256": "54D164493C9C5BFE0FAC702796178445803FD6CC8B94B8AC4E34001B8D882E1C",
+      "han": 2051,
+      "total_non_whitespace": 2452,
+      "body_non_whitespace": 2441
+    },
+    {
+      "max_paragraph_chars": 79,
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-11-并行修复79-80\\第80章-完整候选-v1.md",
+      "bytes": 6741,
+      "sha256": "92E68973E79B51D712E7D55ACE6651BB8E201DFB09AF79FDFD7D0E696290EC7D",
+      "han": 1840,
+      "total_non_whitespace": 2202,
+      "body_non_whitespace": 2192
+    }
+  ]
+}

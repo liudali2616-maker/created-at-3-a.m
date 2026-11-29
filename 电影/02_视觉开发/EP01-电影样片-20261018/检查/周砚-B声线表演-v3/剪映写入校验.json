@@ -1,0 +1,73 @@
+{
+  "project_name": "EP01_ZhouYan_B_Acting_v3_20261018",
+  "draft_directory": "G:\\software\\JianyingPro Drafts\\EP01_ZhouYan_B_Acting_v3_20261018",
+  "duration_us": 6000000,
+  "fps": 24,
+  "canvas": {
+    "ratio": "16:9",
+    "width": 1280,
+    "height": 720,
+    "background": null
+  },
+  "segment_counts": {
+    "audio": 1,
+    "video": 2,
+    "text": 3
+  },
+  "tracks": [
+    {
+      "type": "video",
+      "segments": [
+        {
+          "id": "15CDDAD0-DFBD-429D-91A6-E788591E9AC4",
+          "start_us": 0,
+          "duration_us": 3750000,
+          "source_start_us": 0
+        },
+        {
+          "id": "1D210524-11F3-4AD9-83A0-B64068FD4FC5",
+          "start_us": 3750000,
+          "duration_us": 2250000,
+          "source_start_us": 3750000
+        }
+      ]
+    },
+    {
+      "type": "audio",
+      "segments": [
+        {
+          "id": "BA34296A-4E02-48EC-AA69-F584A0015214",
+          "start_us": 0,
+          "duration_us": 6000000,
+          "source_start_us": 0
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "segments": [
+        {
+          "id": "4FD0BD21-6486-41D5-81ED-64583670F797",
+          "start_us": 350000,
+          "duration_us": 1280000,
+          "source_start_us": null
+        },
+        {
+          "id": "A025AB14-07BF-42A9-85BF-717C20E7362E",
+          "start_us": 2350000,
+          "duration_us": 1120000,
+          "source_start_us": null
+        },
+        {
+          "id": "AC741775-8DE4-4B2E-85E0-3D8BB7263EA7",
+          "start_us": 3870000,
+          "duration_us": 960000,
+          "source_start_us": null
+        }
+      ]
+    }
+  ],
+  "native_editor_open_verified": false,
+  "native_editor_export_verified": false,
+  "draft_content_sha256": "70EB5464FAB8B2F8406C73987810F55B91DFB718F06ED16060CB019855926B7E"
+}

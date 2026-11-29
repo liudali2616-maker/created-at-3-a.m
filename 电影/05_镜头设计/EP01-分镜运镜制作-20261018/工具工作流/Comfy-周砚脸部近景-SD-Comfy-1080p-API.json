@@ -1,0 +1,56 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "ep01_e591a8e7a09ae8bf91e699af2d53442d45535247414e3278.png"
+    },
+    "_meta": {
+      "title": "Reusable scene master"
+    }
+  },
+  "2": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "4",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 1920,
+      "height": 1080,
+      "crop": "disabled"
+    },
+    "_meta": {
+      "title": "Cache exact render dimensions"
+    }
+  },
+  "3": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "2",
+        0
+      ],
+      "filename_prefix": "EP01_cache/周砚脸部近景-SD-Comfy-1080p"
+    },
+    "_meta": {
+      "title": "EP01 cached asset"
+    }
+  },
+  "4": {
+    "class_type": "ImageCrop",
+    "inputs": {
+      "image": [
+        "1",
+        0
+      ],
+      "width": 1024,
+      "height": 576,
+      "x": 0,
+      "y": 64
+    },
+    "_meta": {
+      "title": "16:9 close-up without stretching"
+    }
+  }
+}

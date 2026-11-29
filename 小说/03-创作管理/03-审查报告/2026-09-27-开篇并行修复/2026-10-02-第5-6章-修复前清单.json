@@ -1,0 +1,36 @@
+{
+  "status": "修复前",
+  "clientDate": "2026-10-02",
+  "files": [
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第5章-闭眼之后.md",
+      "beforeSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-02-第5章-修复前.md",
+      "beforeSHA256": "76ADCA0F3145BD8F8004C8D746212E00B8BBDE7BD32A23097435A030B62FD209",
+      "beforeBytes": 5592
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第6章-404病房的真相.md",
+      "beforeSnapshot": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-09-27-开篇并行修复\\2026-10-02-第6章-修复前.md",
+      "beforeSHA256": "731841EF2AEEF2DC72E133C37958D5F1208AC3DAE5D4BD7AB662A4A42A578FD0",
+      "beforeBytes": 5866
+    }
+  ],
+  "readOnlyHashes": [
+    {
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\00-卷首+黄金三章\\第1-3章-黄金三章.md",
+      "sha256": "9E1867751DC7FCC0796F4555D1CAA64D997D44F9016DE3F911205E9D59A660BF"
+    },
+    {
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第4章-门牌向左值班表说谎.md",
+      "sha256": "2BA84C9469419289AB9241552230954A70314BED68D66BF447CC9CC3E9CCCEB2"
+    },
+    {
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第7章-父亲的名字.md",
+      "sha256": "EF930B2012AE916EF43DC49ED37A7C772E8C9D0FFC6F2FA225DF3CD1FC9B981E"
+    },
+    {
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\04-正文存稿\\第一卷-最后一单没有收货人\\01-第一单-青山妇幼医院\\第8章-订单完成.md",
+      "sha256": "4CA0E7BB34F7318C0A3C4864D5A02305C6B81FE54DFBBF6553D43EE07E8995FD"
+    }
+  ]
+}

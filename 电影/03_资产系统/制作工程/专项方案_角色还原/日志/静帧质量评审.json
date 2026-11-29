@@ -1,0 +1,67 @@
+{
+  "reviewed_at": "2026-10-18T23:57:32.747339+08:00",
+  "reviewer": "agent visual inspection, not user approval",
+  "status": "REWORK_NOT_APPROVED",
+  "user_chosen_route": "先验证原画还原：3D动作＋SD手绘关键帧",
+  "reference": "01_参考/周砚_建模三视图_v015.png",
+  "candidate_A": {
+    "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\制作工程\\专项方案_角色还原\\验证输出\\静帧01_三维改绘\\SD_三维改绘_候选A.png",
+    "sha256": "4da647160413f65d2cd67f4ab24787025bb130aaaf4be4d8ad73adabf22c0b9f",
+    "elapsed_seconds": 84.98,
+    "method": "actual 3D beauty img2img + reference_only",
+    "improved": [
+      "hand-drawn hair and contour treatment"
+    ],
+    "problems": [
+      "head becomes more frontal than the guide",
+      "face and eyes drift from the selected reference",
+      "unrequested cyan background ornament"
+    ],
+    "art_status": "REWORK"
+  },
+  "candidate_B": {
+    "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\制作工程\\专项方案_角色还原\\验证输出\\静帧01_三维改绘\\SD_三维改绘_候选B.png",
+    "sha256": "eb19579c7e1edd90b683fdc1d41646c8acea757ef8f7f093f17b28b22aa6b7e5",
+    "elapsed_seconds": 97.45,
+    "method": "same seed/prompt/size/img2img settings + actual camera-depth ControlNet 0.7 until 0.75",
+    "improved": [
+      "more of the three-quarter orientation retained than A",
+      "drawn hair treatment instead of the original rigid clumps"
+    ],
+    "problems": [
+      "jaw proportions and narrow eye expression not yet matched",
+      "brow and nose shading too heavy",
+      "hair silhouette still differs",
+      "unrequested cyan background ornament",
+      "clothing only partially framed and not evaluated"
+    ],
+    "art_status": "REWORK"
+  },
+  "technical_result": "Blender guide -> SD img2img/reference/depth runs locally at 512x640 on 4GB GPU. This does not establish final likeness or temporal quality.",
+  "depth_test": {
+    "status": "GENERATED_AND_CONDITION_USED",
+    "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\制作工程\\专项方案_角色还原\\验证输出\\静帧01_三维改绘\\实际深度_来源.json",
+    "angle_assessment": "qualitative visual comparison only, no measured angular accuracy claim"
+  },
+  "ezsynth": {
+    "commit": "b198f2d7051eee542c4efc51c2d43dc442630bbf",
+    "dll_hash_match": true,
+    "core_smoke": "PASS",
+    "scope": "synthetic identical guides at 128x128, CPU",
+    "identity_guide_mae": 43.47239303588867,
+    "limitation": "Output is distorted and error is substantial under the tiny low-iteration smoke configuration. No reconstruction or propagation quality pass.",
+    "sequence_test": "NOT_RUN"
+  },
+  "next_bounded_test": "Improve reference likeness and isolate character from background before trying motion. Stronger reference conditioning or localized corrections must be compared to the selected reference; no full-episode batch.",
+  "not_validated": [
+    "cross-angle identity",
+    "full body and fitted clothing",
+    "joint motion",
+    "blink and mouth shape preservation",
+    "temporal propagation",
+    "lip sync",
+    "final output resolution"
+  ],
+  "story_shots_started": false,
+  "production_asset": null
+}

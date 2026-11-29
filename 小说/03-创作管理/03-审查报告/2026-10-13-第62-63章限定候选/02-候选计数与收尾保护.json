@@ -1,0 +1,43 @@
+{
+  "verifiedAt": "2026-10-13T00:22:58.2309506+08:00",
+  "clientDate": "2026-10-13 Asia/Shanghai",
+  "capturedFiles": 1048,
+  "unchanged": 1048,
+  "missing": [],
+  "changed": [],
+  "copiedSources": 20,
+  "badCopies": [],
+  "externalNewSinceCapture": [
+    {
+      "path": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-12-第103-104-108章物件局部候选\\v2-2026-10-13\\00-v2写前全项目SHA256清单.json",
+      "bytes": 282052,
+      "sha256": "AC45AB176FFE61316213902BF443D4BC35A00CC48C03F11B8C8C4C815B649C70",
+      "note": "捕获之后出现；来源未判定；未修改"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-13-第62-63章限定候选\\第62章-屏幕上的十二行.md",
+      "bytes": 4399,
+      "nonWhitespace": 1450,
+      "han": 1185,
+      "paragraphs": 50,
+      "maxParagraphNonWhitespace": 88,
+      "sha256": "716C6FCF926398159511E04204B5B1861D44333A0BDEA6099FB194344D572B07",
+      "diff": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-13-第62-63章限定候选\\第62章-源稿对候选v1.diff",
+      "diffBytes": 15514
+    },
+    {
+      "candidate": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-13-第62-63章限定候选\\第63章-没有送出的订单.md",
+      "bytes": 1418,
+      "nonWhitespace": 469,
+      "han": 384,
+      "paragraphs": 15,
+      "maxParagraphNonWhitespace": 69,
+      "sha256": "2284D37627DDBEA441E8BFCDB48BD86C64307766A73A8704BA56007F7DF7547B",
+      "diff": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\小说\\03-创作管理\\03-审查报告\\2026-10-13-第62-63章限定候选\\第63章-源稿对候选v1.diff",
+      "diffBytes": 6720
+    }
+  ],
+  "note": "Candidate versions only; no formal chapter replacement and no shared-ledger update. Earlier 10/12 snapshot is preserved separately."
+}

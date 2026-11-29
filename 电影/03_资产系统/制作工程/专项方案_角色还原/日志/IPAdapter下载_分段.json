@@ -1,0 +1,34 @@
+{
+  "status": "VERIFIED",
+  "connections": 8,
+  "chunk_bytes": 4194304,
+  "note": "CLIP weight SHA matches the original h94/IP-Adapter file exactly. First single-stream transfer ended short; prefix preserved and reused.",
+  "files": [
+    {
+      "repo": "h94/IP-Adapter",
+      "revision": "018e402774aeeddd60609b4ecdb7e298259dc729",
+      "source": "models/ip-adapter-plus_sd15.safetensors",
+      "target": "E:/AI_Train/sd-webui-aki-v4/models/ControlNet/ip-adapter-plus_sd15.safetensors",
+      "size": 98183288,
+      "sha256": "a1c250be40455cc61a43da1201ec3f1edaea71214865fb47f57927e06cbe4996",
+      "status": "VERIFIED",
+      "bytes": 98183288,
+      "percent": 100,
+      "elapsed_seconds": 259.5,
+      "actual_sha256": "a1c250be40455cc61a43da1201ec3f1edaea71214865fb47f57927e06cbe4996"
+    },
+    {
+      "repo": "Comfy-Org/CLIP-ViT-H-14-laion2B-s32B-b79K_repackaged",
+      "revision": "bec38de9a78794e1a992b775f94756b6cf9f2a61",
+      "source": "split_files/clip_vision/CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors",
+      "target": "E:/AI_Train/IPAdapter_Reference/clip_h_official.safetensors",
+      "size": 2528373448,
+      "sha256": "6ca9667da1ca9e0b0f75e46bb030f7e011f44f86cbfb8d5a36590fcd7507b030",
+      "status": "VERIFIED",
+      "bytes": 2528373448,
+      "percent": 100,
+      "elapsed_seconds": 2267.8,
+      "actual_sha256": "6ca9667da1ca9e0b0f75e46bb030f7e011f44f86cbfb8d5a36590fcd7507b030"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "frame_count": 144,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "character_coverage": 0.287,
+  "margins_px": {
+    "left": 641,
+    "right": 200,
+    "top": 75,
+    "bottom": 97
+  },
+  "character_luminance": 0.351,
+  "background_luminance": 0.418,
+  "rim_delta_vs_background": 0.084,
+  "mouth_area_diff": [
+    11.58,
+    12.03,
+    12.41,
+    12.87,
+    13.33,
+    13.61,
+    13.98,
+    14.3,
+    14.55,
+    14.88
+  ],
+  "blink_area_diff": 5.34,
+  "frame_delta_mean": 1.462,
+  "frame_delta_max": 1.775,
+  "frame_delta_spike_frame": 12,
+  "speaking_ratio": 0.715,
+  "black_frames": 0
+}

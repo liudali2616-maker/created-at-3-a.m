@@ -1,0 +1,34 @@
+{
+  "operation": "read-only auth/query probe with nonexistent task 0",
+  "http_status": 200,
+  "response": {
+    "requestId": "653ba1df-72a8-4012-8ab2-42ea0bc5e017",
+    "error": {
+      "code": 21,
+      "message": "task_not_exist"
+    },
+    "result": {
+      "result": {
+        "id": 0,
+        "pin": null,
+        "sceneCode": null,
+        "modelCode": null,
+        "reqParam": null,
+        "taskStatus": null,
+        "billingItemKey": null,
+        "billingItemValue": null,
+        "createTime": null,
+        "updateTime": null,
+        "finishedTime": null,
+        "taskResults": null,
+        "resultNum": null,
+        "targetNum": null,
+        "appId": null,
+        "error": "TASK_NOT_EXIST",
+        "errorParamName": null,
+        "success": false,
+        "errMsg": null
+      }
+    }
+  }
+}

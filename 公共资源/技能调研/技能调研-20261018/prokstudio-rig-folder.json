@@ -1,0 +1,34 @@
+[
+  {
+    "name": "SKILL.md",
+    "path": "skills/blender/blender-rigging-and-animation/SKILL.md",
+    "sha": "433963a41f02bb753921a70ba1bb0ea9a6dbf1cf",
+    "size": 7695,
+    "url": "https://api.github.com/repos/ProkStudio/skills/contents/skills/blender/blender-rigging-and-animation/SKILL.md?ref=main",
+    "html_url": "https://github.com/ProkStudio/skills/blob/main/skills/blender/blender-rigging-and-animation/SKILL.md",
+    "git_url": "https://api.github.com/repos/ProkStudio/skills/git/blobs/433963a41f02bb753921a70ba1bb0ea9a6dbf1cf",
+    "download_url": "https://raw.githubusercontent.com/ProkStudio/skills/main/skills/blender/blender-rigging-and-animation/SKILL.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/ProkStudio/skills/contents/skills/blender/blender-rigging-and-animation/SKILL.md?ref=main",
+      "git": "https://api.github.com/repos/ProkStudio/skills/git/blobs/433963a41f02bb753921a70ba1bb0ea9a6dbf1cf",
+      "html": "https://github.com/ProkStudio/skills/blob/main/skills/blender/blender-rigging-and-animation/SKILL.md"
+    }
+  },
+  {
+    "name": "references",
+    "path": "skills/blender/blender-rigging-and-animation/references",
+    "sha": "0fd08e6212d8fcd361674c7ea51f8f7564af4e43",
+    "size": 0,
+    "url": "https://api.github.com/repos/ProkStudio/skills/contents/skills/blender/blender-rigging-and-animation/references?ref=main",
+    "html_url": "https://github.com/ProkStudio/skills/tree/main/skills/blender/blender-rigging-and-animation/references",
+    "git_url": "https://api.github.com/repos/ProkStudio/skills/git/trees/0fd08e6212d8fcd361674c7ea51f8f7564af4e43",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/ProkStudio/skills/contents/skills/blender/blender-rigging-and-animation/references?ref=main",
+      "git": "https://api.github.com/repos/ProkStudio/skills/git/trees/0fd08e6212d8fcd361674c7ea51f8f7564af4e43",
+      "html": "https://github.com/ProkStudio/skills/tree/main/skills/blender/blender-rigging-and-animation/references"
+    }
+  }
+]

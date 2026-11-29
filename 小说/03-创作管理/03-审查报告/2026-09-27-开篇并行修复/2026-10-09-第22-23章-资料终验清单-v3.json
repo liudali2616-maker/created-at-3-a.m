@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "batch": "2026-10-09-第22-23章资料统计更正-v3",
+  "chapterTextStatus": "v2 independently approved",
+  "materialFinalReviewStatus": "statistics correction pending material final review",
+  "scope": "只新增资料更正、自检与清单；正文和此前资料均只读",
+  "countCorrection": {
+    "acceptedCoreManifest": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/Lv2方案A校正后快照清单-v2.json",
+    "protectedProjectFilesCount": 408,
+    "authorizedChapterPathsInSet": [
+      "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第22章-第一次封门.md",
+      "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第23章-第三单完成.md"
+    ],
+    "authorizedChapterCount": 2,
+    "globalAsynchronousLedgerPaths": [
+      "03-创作管理/01-伏笔台账.md",
+      "03-创作管理/02-创作记忆台账.md",
+      "03-创作管理/04-时间线真源.md",
+      "03-创作管理/05-正史设定与连续性基准.md",
+      "03-创作管理/06-人物关系台账.md"
+    ],
+    "globalAsynchronousLedgerCount": 5,
+    "asynchronousLedgersActuallyInProtectedSet": [
+      "03-创作管理/01-伏笔台账.md",
+      "03-创作管理/04-时间线真源.md",
+      "03-创作管理/06-人物关系台账.md"
+    ],
+    "asynchronousLedgersNotInProtectedSet": [
+      "03-创作管理/02-创作记忆台账.md",
+      "03-创作管理/05-正史设定与连续性基准.md"
+    ],
+    "stableProtectedSources": 403,
+    "stableProtectedSourceDrift": 0,
+    "previousV2Count": 401,
+    "previousV2CountCorrection": "The v2 report excluded all five global asynchronous ledgers from the 408-member set, although only three of those five occur in that set."
+  },
+  "currentApprovedChapters": [
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第22章-第一次封门.md",
+      "title": "第22章 信要交到手里",
+      "bytes": 5979,
+      "sha256": "CDC7C90DAC2E43862D2363AF95B46A9B6FD939B05A33B882747BB2A4B49DD4C9",
+      "effectiveNonWhitespace": 2002,
+      "han": 1603,
+      "lf": 135,
+      "v2AfterSnapshot": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22章-局部返修后-v2.md",
+      "sourceMatchesSnapshot": true
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第23章-第三单完成.md",
+      "title": "第23章 第一次封门",
+      "bytes": 6184,
+      "sha256": "C92B6251F18B3B681F0B46310D31C880A3B9D8D5FAEAA9DDF410CB32209E2412",
+      "effectiveNonWhitespace": 2127,
+      "han": 1688,
+      "lf": 107,
+      "v2AfterSnapshot": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第23章-局部返修后-v2.md",
+      "sourceMatchesSnapshot": true
+    }
+  ],
+  "frozenArtifactAudit": {
+    "coreCorrectionDirectory": {"count": 14, "drift": 0},
+    "approvedPlanAndCorrectionFiles": {"count": 3, "drift": 0},
+    "frozen19_20Artifacts": {"count": 9, "drift": 0},
+    "frozen21Bindings": {
+      "count": 261,
+      "matchingFrozenEntries": 257,
+      "approvedCurrentReferences": [
+        "01-核心设定/01-世界观设定.md",
+        "02-大纲体系/02-首卷大纲.md",
+        "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第22章-第一次封门.md",
+        "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第23章-第三单完成.md"
+      ]
+    },
+    "manuscriptFiles": 127
+  },
+  "ledgerHandling": {
+    "currentLedgerFingerprintsRead": false,
+    "historicalWriteBeforeRefreshed": false,
+    "sharedHistoryMerged": false
+  },
+  "v1AndV2MaterialsPreserved": [
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-本次正文写前核查与边界.md","bytes":7869,"sha256":"4E30F4342FB2A487FA5741B36B3FC7DFE36119B80804248BFEBBEDA958EA7311"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-修复前清单.json","bytes":11806,"sha256":"6CC911EF37A0777A8D745A3B2E37E5B8CB42829BE93675D4D5F444715572B94A"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22章-写前.md","bytes":2096,"sha256":"85EA0B8B33447554506010A4751834744FB201A0C11EC6D31BD27C7515B64E64"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第23章-写前.md","bytes":6625,"sha256":"B7408A59976DF64AD52047F3D7DFA80A0D28150C94546B5F018025C73901108F"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22章-修复后.md","bytes":6018,"sha256":"A981C4346012D09C690064CB8206644AA36EDB3F57F67173FD61EB057C1DC2E6"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第23章-修复后.md","bytes":7139,"sha256":"83C44002D7CD7FC54F1CC3B279615EF6C4499D0561D3CD71CEFB9AE13A455818"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-局部候选与外部待办.md","bytes":3019,"sha256":"9CEE592F84EEA2953C300F3F19D6CC552E1E4D275F6611EA8A18E423413CCA7D"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-修复交付.md","bytes":4056,"sha256":"E226A143331D4E1984447CEDFE563FD7119A8549ACBA888AA6FB960CDCE5063B"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-执行与自检.md","bytes":2359,"sha256":"3DE609147CEBBF7C54092A5A161B62331814616C1444A06D6009BF8ADC4FAE2C"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-修复交付清单.json","bytes":8482,"sha256":"490382C0A1C8CEDBF954CD5DAAF59E4A26F7CD3685E62F5568D0FFFF50FC4D58"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22章-局部返修前-v2.md","bytes":6018,"sha256":"A981C4346012D09C690064CB8206644AA36EDB3F57F67173FD61EB057C1DC2E6"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第23章-局部返修前-v2.md","bytes":7139,"sha256":"83C44002D7CD7FC54F1CC3B279615EF6C4499D0561D3CD71CEFB9AE13A455818"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22章-局部返修后-v2.md","bytes":5979,"sha256":"CDC7C90DAC2E43862D2363AF95B46A9B6FD939B05A33B882747BB2A4B49DD4C9"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第23章-局部返修后-v2.md","bytes":6184,"sha256":"C92B6251F18B3B681F0B46310D31C880A3B9D8D5FAEAA9DDF410CB32209E2412"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-局部返修说明-v2.md","bytes":2489,"sha256":"723AD7F0E628F3E497B324932FB4DC9CC3568507127A457A269FD1410E72C14C"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-返修执行与自检-v2.md","bytes":2373,"sha256":"6E265515B7DC7370CE0718FEA27B72877A646AC2C006106AD9262402DC753F3A"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-局部候选-v2.md","bytes":1829,"sha256":"17C4BD6AD2F369D2E29E425720689C12E57DE87E46B746ED315F54B80311A9E9"},
+    {"path":"03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-局部返修清单-v2.json","bytes":6443,"sha256":"058347953657E704EC73B5CC226E4A9B94243300EB1EE67E7A9DB4A66AF8F55A"}
+  ],
+  "newV3Documents": [
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-资料统计更正-v3.md",
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-资料自检-v3.md",
+    "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-资料终验清单-v3.json"
+  ],
+  "completionBoundary": {
+    "overallBatchPassed": false,
+    "chapterTextConclusionDoesNotExtendToAllMaterials": true,
+    "statusText": "正文v2独立通过；本统计更正待资料终验",
+    "chapter24Started": false,
+    "stopAfterChapter": 23
+  }
+}

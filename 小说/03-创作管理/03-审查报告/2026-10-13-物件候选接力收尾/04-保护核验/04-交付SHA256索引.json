@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-10-13T00:52:31.2642312+08:00",
+  "algorithm": "SHA256",
+  "note": "This index excludes itself and the write-after project manifest; the latter includes this index.",
+  "files": [
+    {
+      "path": "01-候选冻结/第103章-白先生的动摇-完整候选-v2.md",
+      "bytes": 6019,
+      "sha256": "8A3DBE593FF8FA48B87ADE2B43790DDC838444A6F0118A78B6D68DE8FB1ADF75"
+    },
+    {
+      "path": "01-候选冻结/第103章-白先生的动摇-完整候选-v3.md",
+      "bytes": 6028,
+      "sha256": "A26A24D05FC69DD556082CA59BFEA6F32DF6BA615822949AEB819F556625B662"
+    },
+    {
+      "path": "01-候选冻结/第104章-12个守护者计划-完整候选-v2.md",
+      "bytes": 2988,
+      "sha256": "B9609BD34320010337B0344B881ED5B0D99FD5A946E08FD21431521B93E650B2"
+    },
+    {
+      "path": "01-候选冻结/第108章-第7号父亲重新归位-完整候选-v2.md",
+      "bytes": 6970,
+      "sha256": "E17CE27A03D633663F092ED7ECC0F200841C8D68924167E2175DE3F1D1147ED5"
+    },
+    {
+      "path": "02-参照冻结/99v1-第99章.md",
+      "bytes": 3926,
+      "sha256": "9B233C6CBEDB72125E979702E90394DD1BADB571C5B77CF69B3185CF3ADD163F"
+    },
+    {
+      "path": "02-参照冻结/100v3-第100章.md",
+      "bytes": 6367,
+      "sha256": "39843141273FED174DB51310E32149541E210C036A3751D0F2CD4920430EB10B"
+    },
+    {
+      "path": "02-参照冻结/当前-05-正史设定与连续性基准.md",
+      "bytes": 53718,
+      "sha256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1"
+    },
+    {
+      "path": "03-差异/第103章-v2到v3.diff",
+      "bytes": 3358,
+      "sha256": "1276F4C635278EAEB7643C894B4450DEDB12F491764173314B0FE5B2B15C4403"
+    },
+    {
+      "path": "03-差异/第103章-官方正文到v3.diff",
+      "bytes": 4574,
+      "sha256": "B51FFF950E3406F77BE3F39FB6E0521FD819856280AB17A02D05B915A06C50D0"
+    },
+    {
+      "path": "04-保护核验/03-保护核验与既往差异说明.md",
+      "bytes": 1965,
+      "sha256": "35352F49134D163726DF3068FD7A4F95AE30F2BCCF75C4901C187207BC21A2A5"
+    },
+    {
+      "path": "05-收尾报告.md",
+      "bytes": 1493,
+      "sha256": "B327CC0775AF5B3D2295FBBF92467B906884DEA084348E0E88C1083B99AF2F3A"
+    }
+  ]
+}

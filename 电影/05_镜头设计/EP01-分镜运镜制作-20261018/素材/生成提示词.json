@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-18",
+  "mode": "built-in image_gen",
+  "purpose": "第一章分镜运镜制作所需新人物机位；现有背景复用，视频采用2D有限动画工程",
+  "assets": [
+    {
+      "file": "素材/出租屋-周砚-半写实母版.png",
+      "width": 1672,
+      "height": 941,
+      "prompt": "Use case: compositing / illustration-story. Asset type: 16:9 cinematic 2D limited-animation master plate, WITHOUT captions or panel borders. INPUT ROLES: first image is the EXACT rental-room background/edit target; second image is the protagonist face, outfit and rendering style reference from the same project. Preserve the first image's room layout, table geometry, warm left desk lamp, bottle, keys, bed and cool blue right window. Insert the SAME lean Chinese man Zhou Yan from image two, age 30, short tousled black hair, slim navy overshirt and off-white crew-neck T-shirt, no uniform, no lanyard. He sits naturally on the existing chair at the right half of the table, medium waist-up composition, shoulders relaxed, both forearms contacting the tabletop, holding one black smartphone near the table, tense thoughtful closed mouth, eyes down at phone. Head centered around 61 percent width, 39 percent height, wrists roughly 70 percent height. Make his face large enough for subtle eye and lip animation, with natural anatomy and restrained semi-realistic manhua shading, reduced heavy outlines; accurately match image two's identity and slim build. Warm tungsten light from left and cool window rim from right, believable contact shadows, quiet financial pressure at night. Keep visible room around him for camera reframing. Natural background detail, cinematic painting with realistic material textures, not live-action photograph, not 3D render. 16:9 landscape, high detail. No additional people, no added props, no overlaid texts, no borders, no watermark.",
+      "references": [
+        "EP01-全片重制/素材/出租屋-背景.png",
+        "EP01-全片重制/素材/配送站-半写实风格测试-01.png"
+      ]
+    },
+    {
+      "file": "素材/配送站-主管反打.png",
+      "width": 1672,
+      "height": 941,
+      "prompt": "Use case: illustration-story. Asset type: reverse-shot cinematic master plate for a 2D limited-animation Chinese drama. Two reference images: Image 1 is the established delivery-depot location and realistic environment; Image 2 is its accepted half-realistic Chinese manhua art/lighting STYLE reference, NOT the subject to reproduce. Create a NEW camera setup inside this SAME modest neighborhood parcel depot: a waist-up medium close shot of the depot supervisor seated behind the counter, computer monitor edge in lower left, shelves of parcels and paper notices softly out of focus behind. This is the opposite side of the conversation axis from the young protagonist, keeping supervisor gaze screen RIGHT toward the offscreen protagonist. Supervisor: ordinary Chinese man age 43, short neat black hair with slight recession, rectangular thin dark glasses, lean average build, grey short-sleeve collared polo, no branded logo or lanyard, weary bureaucratic expression, lips closed at rest, he avoids direct eye contact by glancing down toward screen before looking to the right. Hands may rest at edge of keyboard in bottom of frame, anatomically natural. Head around 44 percent of frame width and 39 percent height, room for a small push-in. Subtle expressive eyes, restrained semi-realistic manhua painting, natural face proportions, soft thin contours, believable cloth folds and realistic worn depot material textures. Fluorescent cool ceiling lighting with cloudy daylight at frame right, match existing depot palette and rainy afternoon; no dramatic villain lighting. One supervisor only; do NOT include the young protagonist or any extra people. 16:9 landscape, one continuous frame. No captions, labels, speech bubbles, panels, watermarks or giant floating UI.",
+      "references": [
+        "EP01-全片重制/素材/配送站-退单回忆.png",
+        "EP01-全片重制/素材/配送站-半写实风格测试-01.png"
+      ]
+    }
+  ]
+}

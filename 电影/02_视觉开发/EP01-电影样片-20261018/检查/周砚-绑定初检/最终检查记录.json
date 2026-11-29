@@ -1,0 +1,33 @@
+{
+  "browser_automation": "disabled by Work settings",
+  "saved_project_reopened": true,
+  "video": {
+    "seconds": 4.0,
+    "width": 960,
+    "height": 540,
+    "fps": 24,
+    "frames": 96
+  },
+  "packed_images": 7,
+  "quality_stage": "binding and acting prototype, not film-ready",
+  "previous_scene_backup": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\检查\\用户启动场景备份-20261018-a19f.blend",
+  "reviewed": [
+    "first frame",
+    "blink peak",
+    "hand gesture peak",
+    "settle",
+    "16-frame sequence sheet"
+  ],
+  "comfy_api": "healthy",
+  "shape_controls": [
+    "Blink_test",
+    "Brow_focus",
+    "Jaw_set",
+    "Eye_aim"
+  ],
+  "bone_count": 9,
+  "checked_at": "2026-10-18T17:39:14.2063369+08:00",
+  "sd_api": "healthy",
+  "skill_discovery": "available next user turn",
+  "live_file_opened": true
+}

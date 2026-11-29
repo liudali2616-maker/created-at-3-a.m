@@ -1,0 +1,23 @@
+{
+  "file": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\动画工程\\周砚-B声线对白表演候选-v3-Blender54.blend",
+  "blender": "5.4.0 Alpha",
+  "frames": 144,
+  "fps": 24,
+  "voice": "B-温和松弛, user selected timbre",
+  "voice_pitch_and_pace_changed": false,
+  "source_audio_in_blend_packed": true,
+  "packed_images": 14,
+  "right_wrist_contact_max_error": 6.747199057739037e-07,
+  "mouth_visibility_errors": [],
+  "silent_open_errors": [],
+  "camera_cut_frame": 91,
+  "camera_scope": "Two orthographic shot sizes from the same side of the dialogue axis; no 3D turn or physical dolly claim.",
+  "phoneme_sync_verified": false,
+  "character_timing_measured": true,
+  "limitations": [
+    "Character alignment has a homophone transcription ambiguity and one bounded manual timing repair.",
+    "Six drawn visemes with native jaw/lid/gaze/body/hand keys; connected-speech transitions remain draft.",
+    "Finger group controls are not individual finger rigging; smartphone is still a provisional prop.",
+    "This six-second acting candidate is not an animation-film-quality approval or a completed episode."
+  ]
+}

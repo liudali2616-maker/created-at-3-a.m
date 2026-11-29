@@ -1,0 +1,116 @@
+{
+  "prompt": [
+    4,
+    "b4efd19f-10b3-4fad-8cd2-cef879d0a953",
+    {
+      "1": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "ep01_e591a8e7a09ae8bf91e699af2d53442d45535247414e3278.png"
+        },
+        "_meta": {
+          "title": "Reusable scene master"
+        }
+      },
+      "2": {
+        "class_type": "ImageScale",
+        "inputs": {
+          "image": [
+            "4",
+            0
+          ],
+          "upscale_method": "lanczos",
+          "width": 1920,
+          "height": 1080,
+          "crop": "disabled"
+        },
+        "_meta": {
+          "title": "Cache exact render dimensions"
+        }
+      },
+      "3": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "2",
+            0
+          ],
+          "filename_prefix": "EP01_cache/周砚脸部近景-SD-Comfy-1080p"
+        },
+        "_meta": {
+          "title": "EP01 cached asset"
+        }
+      },
+      "4": {
+        "class_type": "ImageCrop",
+        "inputs": {
+          "image": [
+            "1",
+            0
+          ],
+          "width": 1024,
+          "height": 576,
+          "x": 0,
+          "y": 64
+        },
+        "_meta": {
+          "title": "16:9 close-up without stretching"
+        }
+      }
+    },
+    {
+      "client_id": "ep01_asset_pipeline",
+      "create_time": 1792303153383
+    },
+    [
+      "3"
+    ]
+  ],
+  "outputs": {
+    "3": {
+      "images": [
+        {
+          "filename": "周砚脸部近景-SD-Comfy-1080p_00001_.png",
+          "subfolder": "EP01_cache",
+          "type": "output"
+        }
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "b4efd19f-10b3-4fad-8cd2-cef879d0a953",
+          "timestamp": 1792303153384
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "b4efd19f-10b3-4fad-8cd2-cef879d0a953",
+          "timestamp": 1792303153385
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "b4efd19f-10b3-4fad-8cd2-cef879d0a953",
+          "timestamp": 1792303153926
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "3": {
+      "node_id": "3",
+      "display_node": "3",
+      "parent_node": null,
+      "real_node_id": "3"
+    }
+  }
+}

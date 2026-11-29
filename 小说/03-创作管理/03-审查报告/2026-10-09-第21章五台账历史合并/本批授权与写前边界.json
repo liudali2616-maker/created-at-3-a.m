@@ -1,0 +1,273 @@
+{
+  "date": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "batch": "第21章五共享台账历史合并",
+  "status": "获授权写入并提交独立审查，不自报独立通过",
+  "authorization_source": {
+    "review_thread": "01a094ea-151f-7da2-8f66-892da3251ba9",
+    "source": "2026-10-09正式独立结论与五台账历史合并派工",
+    "human_authorized_batch_notifications_and_continuation": true
+  },
+  "approved_core": {
+    "version": "LV2-A-v1.0",
+    "core_and_P23_order_review": "2026-10-09正式独立通过并冻结",
+    "all_four_core_roots_unchanged_this_batch": true,
+    "artifact_records": [
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/Lv2方案A写前边界核查.md",
+        "bytes": 3542,
+        "sha256": "BE034AA0ED3952CAF29B6AC2A2874B7D226861154FA05DC53E6F263493A9C66F"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/Lv2方案A校正前快照.zip",
+        "bytes": 2881276,
+        "sha256": "4F64F012C6F05B921FB17A57AB3861953FF01921E0765AB4C462523C3C1F2310"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/Lv2方案A校正前快照清单.json",
+        "bytes": 202929,
+        "sha256": "0D8F2341DDD3AF5F3F8E990C06EB9DCB3A32D5FD6E45B9C38CDA05ACA059457A"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/Lv2方案A校正后快照-v2.zip",
+        "bytes": 2945092,
+        "sha256": "DA1E692D96CA2F1F407B215BE85D24B2EDF1F04D589D5B7609E8B46C9E41C0EE"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/Lv2方案A校正后快照.zip",
+        "bytes": 2940630,
+        "sha256": "6B667356A0E02214AA2D341922A07F5B53812AE902FAA607666BA79D6D2FAA2E"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/Lv2方案A校正后快照清单-v2.json",
+        "bytes": 208653,
+        "sha256": "1003C6DDBCC0B77674BBBE00D3CE667987ACF81E7A5C17776EFF5D9407BD1A9E"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/Lv2方案A校正后快照清单.json",
+        "bytes": 204900,
+        "sha256": "2C06B97D845EB1D9F575565EEDF1FBDDE36715F4D610408A081758DFDD6F816E"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/Lv2方案A自检与能力基准核查-v2.md",
+        "bytes": 3194,
+        "sha256": "14B7C9924BB240AC51B441438D3658825B0B85DB31F42B336EBD89170A9B82A2"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/Lv2方案A自检与能力基准核查.md",
+        "bytes": 3839,
+        "sha256": "C8BB3B5B564B9BCDF77F21DDDD3723128E16A05422C9262CE0C3D13B13421106"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/Lv2方案A设定校正交付说明-v2.md",
+        "bytes": 7497,
+        "sha256": "47BED2335D8DFE470397EAAC4C627E1BDD2AF2B052DACA330CC7928D2E01F79F"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/Lv2方案A设定校正交付说明.md",
+        "bytes": 6824,
+        "sha256": "78BAC89BDED0DDCF0EC6A9CA04938043C3889CBE80F0FD11577D1FC1E6F6FE32"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/方案A人类批准与执行边界.json",
+        "bytes": 2832,
+        "sha256": "E58418465B8DE67CCFBF64E3D2E23F75EE99CF37D36D54BFEEB6BC184EF07E4A"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/逐组变动与来源索引-v2.json",
+        "bytes": 301761,
+        "sha256": "C81D42F456754C29A43CFF0448BC3E6FAF06B56AC5F829E859580B42B07EF49E"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-10-08-Lv2门槛方案A设定校正/逐组变动与来源索引.json",
+        "bytes": 292200,
+        "sha256": "1EC0758F507789C1CBD7080819C69FBB7A3AAC12617DB070A5F6C65D67B8895D"
+      }
+    ]
+  },
+  "allowed_existing_targets": [
+    {
+      "path": "03-创作管理/01-伏笔台账.md",
+      "before": {
+        "path": "03-创作管理/01-伏笔台账.md",
+        "bytes": 53874,
+        "sha256": "B2F8CAD8EBC5B6671B654BFC2A1E8AA9AC6E8E5DE9E41068657AFC377A7F2617"
+      }
+    },
+    {
+      "path": "03-创作管理/02-创作记忆台账.md",
+      "before": {
+        "path": "03-创作管理/02-创作记忆台账.md",
+        "bytes": 148738,
+        "sha256": "726F7BB69925CB9D1A6BCFD374735C376DE24B17902B6A3CF33C145A66BB7572"
+      }
+    },
+    {
+      "path": "03-创作管理/04-时间线真源.md",
+      "before": {
+        "path": "03-创作管理/04-时间线真源.md",
+        "bytes": 28361,
+        "sha256": "BD6E15C84FC77AE043A9FD109D920EACE2F576A3BBD9CAAAB492E2357A87DEBD"
+      }
+    },
+    {
+      "path": "03-创作管理/05-正史设定与连续性基准.md",
+      "before": {
+        "path": "03-创作管理/05-正史设定与连续性基准.md",
+        "bytes": 45210,
+        "sha256": "8245FB3A00D804F8F8E976E78D262BA700ADE5BEABF56BE460E5E8C727D46657"
+      }
+    },
+    {
+      "path": "03-创作管理/06-人物关系台账.md",
+      "before": {
+        "path": "03-创作管理/06-人物关系台账.md",
+        "bytes": 26357,
+        "sha256": "5116CFE3E22072E03CFDEB1EDF4141805AC7D5781055C5AF1D7DD71F43ABA8BA"
+      }
+    }
+  ],
+  "allowed_scope": "仅把已独立通过21章实际历史与必要最新状态合入01/02/04/05/06五共享台账。",
+  "forbidden_scope": [
+    "任何正文",
+    "世界观/纲要/README/项目Skill/五台账以外文件",
+    "旧审查包及十四件核心v2",
+    "22/23正文与未验摘要",
+    "新增F号或修改旧F状态",
+    "倒填签收/结单/升级/直播成因/传播规模"
+  ],
+  "parallel_exclusion": {
+    "policy": "仅两份现行22/23正文与本并行任务现有三份2026-10-08已审计划材料和三份2026-10-09并行写前资料；这些仅元数据捕获，非稳定源、历史输入、事实锚或保护；前值不可刷新。旧2026-10-03计划均受保护。",
+    "metadata_only_records": [
+      {
+        "path": "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第22章-第一次封门.md",
+        "bytes": 2096,
+        "sha256": "85EA0B8B33447554506010A4751834744FB201A0C11EC6D31BD27C7515B64E64",
+        "capture_role": "parallel-read-only-metadata",
+        "stable_source": false,
+        "history_import": false,
+        "content_archived": false,
+        "post_capture_refresh": "forbidden"
+      },
+      {
+        "path": "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第23章-第三单完成.md",
+        "bytes": 6625,
+        "sha256": "B7408A59976DF64AD52047F3D7DFA80A0D28150C94546B5F018025C73901108F",
+        "capture_role": "parallel-read-only-metadata",
+        "stable_source": false,
+        "history_import": false,
+        "content_archived": false,
+        "post_capture_refresh": "forbidden"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-08-第22-23章-只读备修联合场景简纲与披露边界-v2.md",
+        "bytes": 28285,
+        "sha256": "940DCDC4BF0825121859E9F6B330C5ABCDAFF8E15006CA4268E472C4E3EE14CB",
+        "capture_role": "parallel-read-only-metadata",
+        "stable_source": false,
+        "history_import": false,
+        "content_archived": false,
+        "post_capture_refresh": "forbidden"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-08-第22-23章-计划v2凭证链局部更正.md",
+        "bytes": 4278,
+        "sha256": "C65A40E0E025B0A7960D3F93042D41A2E20A739EAE7D1CC7DB04A5EB429A05A1",
+        "capture_role": "parallel-read-only-metadata",
+        "stable_source": false,
+        "history_import": false,
+        "content_archived": false,
+        "post_capture_refresh": "forbidden"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-08-第22-23章-计划v2短修订说明.md",
+        "bytes": 4074,
+        "sha256": "9E2A718AFD7FCAF1027F14F3A6896EB87AB1217DC0393963218C6CCCA93EB5BD",
+        "capture_role": "parallel-read-only-metadata",
+        "stable_source": false,
+        "history_import": false,
+        "content_archived": false,
+        "post_capture_refresh": "forbidden"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22-23章-本次正文写前核查与边界.md",
+        "bytes": 7869,
+        "sha256": "4E30F4342FB2A487FA5741B36B3FC7DFE36119B80804248BFEBBEDA958EA7311",
+        "capture_role": "parallel-read-only-metadata",
+        "stable_source": false,
+        "history_import": false,
+        "content_archived": false,
+        "post_capture_refresh": "forbidden"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第22章-写前.md",
+        "bytes": 2096,
+        "sha256": "85EA0B8B33447554506010A4751834744FB201A0C11EC6D31BD27C7515B64E64",
+        "capture_role": "parallel-read-only-metadata",
+        "stable_source": false,
+        "history_import": false,
+        "content_archived": false,
+        "post_capture_refresh": "forbidden"
+      },
+      {
+        "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-09-第23章-写前.md",
+        "bytes": 6625,
+        "sha256": "B7408A59976DF64AD52047F3D7DFA80A0D28150C94546B5F018025C73901108F",
+        "capture_role": "parallel-read-only-metadata",
+        "stable_source": false,
+        "history_import": false,
+        "content_archived": false,
+        "post_capture_refresh": "forbidden"
+      }
+    ]
+  },
+  "approved_21_source_records": {
+    "body": {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/03-第三单-十三层公寓/第21章-手机里的直播.md",
+      "bytes": 6314,
+      "sha256": "0F1B7CE76C50D97EEDB08DF0F91F06C98408F775A5FC884EA12BCEE17287E531"
+    },
+    "manifest": {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-03-第21章-交付清单.json",
+      "bytes": 127132,
+      "sha256": "D5669B03003260AB7DA12011D7D7E970BCFC903649EC43149D8F56E272107210"
+    },
+    "report": {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-03-第21章-修复交付.md",
+      "bytes": 10098,
+      "sha256": "64309F1934E2C9CA85D12AD13F36A9DD7ABDD6A61FF5CC38FDB2D40C7F876337"
+    },
+    "candidate": {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-03-第21章-局部记忆与外部待办.md",
+      "bytes": 10547,
+      "sha256": "DD6119AE31C158F6FFE376675A68B8ACA3162C9DBEE06CA288F04B5DD06AE7C4"
+    },
+    "passnote": {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-03-第21章-整批独立终验通过补记.md",
+      "bytes": 1974,
+      "sha256": "D4E1B61F63241A40EE5F986387BCC4221EEB39837B2656EFD74787584D5C394D"
+    },
+    "plan_v2": {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-03-第21章-只读备修场景简纲与披露边界-v2.md",
+      "bytes": 13185,
+      "sha256": "A6C8D08E48410F502DCF4B8AAE2F77B8DE61CDAA59FEDCCC49AB022342818F04"
+    },
+    "plan_revision": {
+      "path": "03-创作管理/03-审查报告/2026-09-27-开篇并行修复/2026-10-03-第21章-计划v2短修订说明.md",
+      "bytes": 2682,
+      "sha256": "B20EB7FDF6B1D72F10102EBCDCED00DAD6D5053BB7B81F241F019B38B079B9BE"
+    }
+  },
+  "facts": "5/15 03:26回1301、老太愿接但未接；赵收相机、另用手机直播；周听第一句后立即护信挡镜头，赵本人结束；00:09/00:26为页面计时/时长，图标3和一条评论不证规模；03:30拍主动展示结束页，未查设备/私片；未发布/未上传只属页面/自述；老太撤手拒递并关门落锁；03:33同一出口同一走廊，旧照牌13/现牌12疑问；NY0003待送达，5800未付，周Lv1。",
+  "pre_capture": {
+    "project_file_count_before_output_directory": 432,
+    "archived_source_file_count": 424,
+    "protected_project_file_count": 419,
+    "all_nonparallel_project_files_captured": true,
+    "parallel_content_archived": false
+  },
+  "core14_protected_project_records": 408,
+  "core14_protected_manuscript_records": 127,
+  "prior19_reference_mapping_count": 38,
+  "prior21_binding_mapping_count": 261
+}

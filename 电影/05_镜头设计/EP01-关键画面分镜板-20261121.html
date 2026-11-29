@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《凌晨三点》第一章 · 关键画面分镜板</title>
+<style>
+  :root{
+    --bg:#0a0b0d; --panel:#111318; --panel2:#0e1015; --line:#23272f;
+    --ink:#e8eaed; --dim:#8b929c; --faint:#5a616b;
+    --cold:#5aa9d6; --amber:#d6a45a; --blood:#c65a5a; --ok:#6fb98f;
+    --safe:#2f3641; --focus:#d6a45a;
+    --mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    line-height:1.55; -webkit-font-smoothing:antialiased;
+    padding:32px 20px 80px;
+  }
+  .wrap{max-width:1180px;margin:0 auto}
+  header.top{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:8px}
+  .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--faint);text-transform:uppercase}
+  h1{font-size:26px;margin:8px 0 4px;font-weight:650;letter-spacing:.01em}
+  .sub{color:var(--dim);font-size:14px}
+  .spec{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-family:var(--mono);font-size:12px;color:var(--dim)}
+  .spec b{color:var(--ink);font-weight:600}
+  .legend{display:flex;flex-wrap:wrap;gap:14px;margin:18px 0 30px;padding:14px 16px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;font-size:12.5px;color:var(--dim)}
+  .legend .item{display:flex;align-items:center;gap:7px}
+  .swatch{width:22px;height:0;border-top-width:2px;border-top-style:solid;display:inline-block}
+  .curve{margin:0 0 34px}
+  .curve h2,.board h2{font-size:13px;font-family:var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 12px;font-weight:600}
+  .track{display:flex;height:38px;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel2)}
+  .seg{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:10.5px;font-family:var(--mono);color:var(--dim);border-right:1px solid var(--line);position:relative}
+  .seg:last-child{border-right:0}
+  .seg .t{font-weight:700;font-size:12px}
+  .temp1{color:var(--cold)} .temp2{color:#8fb98f} .temp3{color:var(--amber)} .temp4{color:var(--blood)}
+
+  .board{display:grid;grid-template-columns:1fr;gap:26px}
+  .shot{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:minmax(320px,46%) 1fr}
+  @media(max-width:820px){.shot{grid-template-columns:1fr}}
+  .frame{background:var(--panel2);border-right:1px solid var(--line);padding:16px;display:flex;flex-direction:column;gap:10px}
+  @media(max-width:820px){.frame{border-right:0;border-bottom:1px solid var(--line)}}
+  .frame svg{width:100%;height:auto;display:block;border-radius:6px;background:#07080a}
+  .frametag{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--faint)}
+
+  .meta{padding:18px 20px}
+  .idline{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:2px}
+  .sid{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--amber);letter-spacing:.06em}
+  .stime{font-family:var(--mono);font-size:12px;color:var(--dim)}
+  .sname{font-size:17px;font-weight:650;margin:2px 0 12px}
+  .kv{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-size:13px;margin-bottom:14px}
+  .kv dt{font-family:var(--mono);color:var(--faint);font-size:11.5px;white-space:nowrap;padding-top:1px}
+  .kv dd{margin:0;color:var(--ink)}
+  .kv dd .mono{font-family:var(--mono);font-size:12.5px;color:var(--cold)}
+  .quote{border-left:2px solid var(--line);padding:6px 0 6px 12px;margin:2px 0 12px;color:var(--dim);font-size:13.5px;font-style:italic}
+  .quote.dial{border-left-color:var(--amber);color:var(--ink);font-style:normal}
+  .onscreen{background:#07080a;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:12px}
+  .onscreen .lbl{font-family:var(--mono);font-size:10.5px;color:var(--faint);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+  .onscreen .val{font-family:var(--mono);font-size:13px;color:var(--ink);line-height:1.7}
+  .onscreen .val .hl{color:var(--amber)} .onscreen .val .bl{color:var(--blood)}
+  .foot{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--dim);border-top:1px solid var(--line);padding-top:10px}
+  .foot span b{font-family:var(--mono);color:var(--faint);font-weight:600;margin-right:5px;font-size:11px;text-transform:uppercase}
+  .pill{display:inline-block;padding:1px 7px;border-radius:20px;font-family:var(--mono);font-size:11px;border:1px solid var(--line)}
+  .pill.t1{color:var(--cold);border-color:#2a3f4d}.pill.t2{color:#8fb98f;border-color:#2c3f30}
+  .pill.t3{color:var(--amber);border-color:#4a3f28}.pill.t4{color:var(--blood);border-color:#4d2e2e}
+  footer.note{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;color:var(--faint);font-size:12.5px;line-height:1.7}
+  footer.note b{color:var(--dim)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div class="eyebrow">Storyboard · Key Frames</div>
+  <h1>《凌晨三点》第一章 · 关键画面分镜板</h1>
+  <div class="sub">每场一镜 · 8 镜覆盖全部八场 · 构图示意（SVG，非成片、非 AI 生图）· 遵循项目“禁止视频模型 / 分层素材”规则</div>
+  <div class="spec">
+    <span><b>规格</b> 1920×1080 · 24fps · 两格曝光</span>
+    <span><b>全片</b> 43 镜 / 4072 帧 / 02:49.67</span>
+    <span><b>本板</b> 每场一镜 8/43 · S001 · S006 · S007 · S015 · S024 · S033 · S034 · S043</span>
+    <span><b>时码源</b> shotplan.json / 分镜与运镜表 20261018</span>
+    <span><b>版本</b> v1 · 2026-11-21</span>
+  </div>
+</header>
+
+<div class="legend">
+  <div class="item"><span class="swatch" style="border-top-color:var(--safe);border-top-style:dashed"></span> 动作安全框 90%</div>
+  <div class="item"><span class="swatch" style="border-top-color:var(--focus)"></span> 焦点/构图意图</div>
+  <div class="item"><span class="swatch" style="border-top-color:var(--cold)"></span> 运镜方向</div>
+  <div class="item"><span class="swatch" style="border-top-color:var(--amber)"></span> 主光方向</div>
+  <div class="item"><span class="swatch" style="border-top-color:var(--blood)"></span> 异常/危险元素</div>
+</div>
+
+<section class="curve">
+  <h2>情绪曲线 · 八场一镜</h2>
+  <div class="track">
+    <div class="seg"><span class="t temp1">1</span>A·S001 余额</div>
+    <div class="seg"><span class="t temp3">3</span>B·S006 质问</div>
+    <div class="seg"><span class="t temp2">2</span>C·S007 废墟</div>
+    <div class="seg"><span class="t temp2">2</span>D·S015 工牌</div>
+    <div class="seg"><span class="t temp3">3</span>E·S024 周远山</div>
+    <div class="seg"><span class="t temp3">3</span>F·S033 异常</div>
+    <div class="seg"><span class="t temp2">2</span>G·S034 没喝的酒</div>
+    <div class="seg"><span class="t temp4">4</span>H·S043 切黑</div>
+  </div>
+</section>
+
+<div class="board">
+
+  <!-- S001 -->
+  <article class="shot">
+    <div class="frame">
+      <svg viewBox="0 0 320 180" role="img" aria-label="S001 手机大特写构图">
+        <rect x="1" y="1" width="318" height="178" fill="none" stroke="#1a1e25"/>
+        <rect x="16" y="9" width="288" height="162" fill="none" stroke="var(--safe)" stroke-dasharray="4 4"/>
+        <!-- phone screen fills frame -->
+        <rect x="70" y="34" width="180" height="112" rx="6" fill="#0d1620" stroke="#24405a"/>
+        <text x="82" y="52" font-family="monospace" font-size="9" fill="#6f8ba3">2026-05-13 01:08</text>
+        <text x="82" y="86" font-family="monospace" font-size="16" fill="var(--amber)">¥ 287.30</text>
+        <rect x="82" y="100" width="156" height="30" rx="4" fill="#141a22" stroke="#2a323d"/>
+        <text x="90" y="113" font-family="monospace" font-size="8" fill="#8b929c">房东：天亮前能转房租吗？</text>
+        <!-- thumb -->
+        <path d="M210 150 q18 -6 26 -22" fill="none" stroke="#3a4653" stroke-width="8" stroke-linecap="round"/>
+        <!-- focus reticle on balance -->
+        <rect x="76" y="70" width="80" height="24" fill="none" stroke="var(--focus)" stroke-width="1.2"/>
+        <text x="76" y="66" font-family="monospace" font-size="8" fill="var(--focus)">focus: phone_screen</text>
+        <!-- push arrows -->
+        <g stroke="var(--cold)" stroke-width="1.4" fill="none">
+          <path d="M40 30 L54 44"/><path d="M280 30 L266 44"/><path d="M40 150 L54 136"/><path d="M280 150 L266 136"/>
+        </g>
+        <text x="240" y="174" font-family="monospace" font-size="8" fill="var(--cold)">push 1.025→1.085</text>
+        <!-- light from screen (up-low) -->
+        <g stroke="var(--amber)" stroke-width="1" opacity=".7"><path d="M160 146 L160 168" marker-end="url(#a)"/></g>
+        <defs><marker id="a" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="var(--amber)"/></marker></defs>
+      </svg>
+      <div class="frametag"><span>场 A · 出租屋</span><span>16:9 · 两格</span></div>
+    </div>
+    <div class="meta">
+      <div class="idline"><span class="sid">S001</span><span class="stime">00:00:00–00:03:05 · 3.2s · 77帧</span><span class="pill t1">温度 1</span></div>
+      <div class="sname">手机大特写 · 把观众按进现实</div>
+      <dl class="kv">
+        <dt>景别</dt><dd>大特写（屏幕占满）</dd>
+        <dt>运镜</dt><dd><span class="mono">push</span> 1.025→1.085，末 0.6s 停</dd>
+        <dt>焦点</dt><dd>phone_screen（余额 287.30）</dd>
+        <dt>表演</dt><dd>手稳握机，拇指关节发白，不滑动</dd>
+      </dl>
+      <div class="onscreen">
+        <div class="lbl">屏显（可编辑 UI）</div>
+        <div class="val">2026-05-13 01:08 · 余额 <span class="hl">¥287.30</span> · 房东“天亮前能转房租吗？”</div>
+      </div>
+      <div class="quote">n01：凌晨一点零八分，我的银行卡里，只剩两百八十七块三毛。</div>
+      <div class="foot">
+        <span><b>声音</b>灯管电流 + 远处车流</span>
+        <span><b>口型</b>闭口</span>
+        <span><b>转场</b>硬切到眼睛</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- S006 -->
+  <article class="shot">
+    <div class="frame">
+      <svg viewBox="0 0 320 180" role="img" aria-label="S006 周砚质问构图">
+        <rect x="1" y="1" width="318" height="178" fill="none" stroke="#1a1e25"/>
+        <rect x="16" y="9" width="288" height="162" fill="none" stroke="var(--safe)" stroke-dasharray="4 4"/>
+        <!-- depot backdrop: boxes waist-high -->
+        <g fill="#12161d" stroke="#232a34"><rect x="196" y="96" width="110" height="70"/><rect x="206" y="80" width="46" height="16"/><rect x="256" y="84" width="42" height="12"/></g>
+        <!-- subject standing center-left -->
+        <ellipse cx="120" cy="60" rx="20" ry="24" fill="#1c2530" stroke="#33414f"/>
+        <path d="M100 84 q20 -10 40 0 l6 82 h-52 z" fill="#161d26" stroke="#2c3742"/>
+        <!-- right hand small open gesture -->
+        <path d="M150 120 q16 4 24 -4" fill="none" stroke="#3a4653" stroke-width="6" stroke-linecap="round"/>
+        <!-- eyes focus -->
+        <rect x="104" y="52" width="34" height="16" fill="none" stroke="var(--focus)"/>
+        <text x="104" y="48" font-family="monospace" font-size="8" fill="var(--focus)">focus: hero_eyes</text>
+        <!-- push -->
+        <g stroke="var(--cold)" stroke-width="1.4" fill="none"><path d="M30 24 L44 38"/><path d="M290 24 L276 38"/><path d="M30 156 L44 142"/><path d="M290 156 L276 142"/></g>
+        <text x="230" y="174" font-family="monospace" font-size="8" fill="var(--cold)">push 1.025→1.085</text>
+        <!-- key light from upper-right (depot white lamp) -->
+        <g stroke="var(--amber)" opacity=".75"><path d="M250 20 L170 54" marker-end="url(#b)"/></g>
+        <defs><marker id="b" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="var(--amber)"/></marker></defs>
+        <text x="20" y="20" font-family="monospace" font-size="8" fill="#6f8ba3">5/12 昨天 · 色温偏冷</text>
+      </svg>
+      <div class="frametag"><span>场 B · 配送站（昨日）</span><span>唯一正面冲突</span></div>
+    </div>
+    <div class="meta">
+      <div class="idline"><span class="sid">S006</span><span class="stime">00:17:00–00:25:12 · 8.5s · 204帧</span><span class="pill t3">温度 3</span></div>
+      <div class="sname">周砚中近景 · 先压住，再抬眼追问</div>
+      <dl class="kv">
+        <dt>景别</dt><dd>中近景（背景堆到腰高的纸箱）</dd>
+        <dt>运镜</dt><dd><span class="mono">push</span> 1.025→1.085 聚焦眼睛</dd>
+        <dt>表演</dt><dd>“六次电话”右手小幅摊开→“退件交回”手收身前→末句头前倾&lt;2°</dd>
+        <dt>口型</dt><dd>六嘴型按音素切换，停顿处闭口</dd>
+      </dl>
+      <div class="quote dial">周砚：我打了六次电话。退件也交回去了。到底哪一步违规？</div>
+      <div class="foot">
+        <span><b>起点</b>d_hero 17.080771s</span>
+        <span><b>声音</b>站内环境压低让路台词</span>
+        <span><b>转场</b>硬切废墟</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- S007 -->
+  <article class="shot">
+    <div class="frame">
+      <svg viewBox="0 0 320 180" role="img" aria-label="S007 旧址全景构图">
+        <rect x="1" y="1" width="318" height="178" fill="none" stroke="#1a1e25"/>
+        <rect x="16" y="9" width="288" height="162" fill="none" stroke="var(--safe)" stroke-dasharray="4 4"/>
+        <!-- skeleton of the demolished hospital -->
+        <rect x="126" y="44" width="118" height="84" fill="#10141b" stroke="#2c3742"/>
+        <g stroke="#1e2630" fill="none"><path d="M126 66 h118 M126 88 h118 M126 110 h118 M156 44 v84 M186 44 v84 M214 44 v84"/></g>
+        <path d="M126 44 l16 -12 12 9 18 -13 14 10 20 -12 16 11 22 -9" fill="none" stroke="#33414f" stroke-width="2"/>
+        <!-- faded hospital sign, tilted -->
+        <g transform="rotate(-4 90 68)">
+          <rect x="50" y="56" width="80" height="24" rx="2" fill="#171c24" stroke="#33414f"/>
+          <text x="57" y="72" font-family="monospace" font-size="9" fill="#6f8ba3">青山妇幼医院</text>
+        </g>
+        <!-- hoarding fence with plastic flaps pressed by wind -->
+        <rect x="16" y="126" width="288" height="45" fill="#10141b" stroke="#232a34"/>
+        <path d="M16 126 h288" stroke="#2a323d" stroke-width="1.5"/>
+        <g stroke="#39434f" fill="none" opacity=".85"><path d="M64 126 q7 18 -4 32"/><path d="M152 126 q8 20 -3 34"/><path d="M242 126 q7 16 -4 30"/></g>
+        <text x="22" y="142" font-family="monospace" font-size="7" fill="#4a5462">围挡 · 塑料布被风压在铁丝网上</text>
+        <!-- focus on sign -->
+        <rect x="46" y="50" width="90" height="36" fill="none" stroke="var(--focus)"/>
+        <text x="46" y="46" font-family="monospace" font-size="8" fill="var(--focus)">focus: ruins_sign</text>
+        <!-- lateral move -->
+        <g stroke="var(--cold)" stroke-width="1.4" fill="none"><path d="M238 20 L268 20" marker-end="url(#farr)"/></g>
+        <defs><marker id="farr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="var(--cold)"/></marker></defs>
+        <text x="182" y="174" font-family="monospace" font-size="8" fill="var(--cold)">lateral 1.10 · 0.485→0.515 · 不改透视</text>
+        <text x="20" y="18" font-family="monospace" font-size="8" fill="#6f8ba3">5/12 昨日所见 · 无超自然显影</text>
+      </svg>
+      <div class="frametag"><span>场 C · 旧址（昨日）</span><span>废墟成为悬念</span></div>
+    </div>
+    <div class="meta">
+      <div class="idline"><span class="sid">S007</span><span class="stime">00:25:12–00:29:05 · 3.7s · 89帧</span><span class="pill t2">温度 2</span></div>
+      <div class="sname">旧址全景 · 送货目的地只剩骨架</div>
+      <dl class="kv">
+        <dt>景别</dt><dd>全景（围挡 + 拆到骨架的楼体）</dd>
+        <dt>运镜</dt><dd><span class="mono">lateral</span> 1.10 安全裁切，原图内有限横移，不改变透视</dd>
+        <dt>焦点</dt><dd>ruins_sign（褪色调斜的院牌）</dd>
+        <dt>红线</dt><dd>无超自然显影、无人物、无院内情节</dd>
+      </dl>
+      <div class="quote">n03：那张订单，让我把东西送到青山妇幼医院。可那里，早就只剩废墟。</div>
+      <div class="foot">
+        <span><b>声音</b>风穿铁皮 + 塑料布拍打</span>
+        <span><b>口型</b>闭口</span>
+        <span><b>转场</b>S006 硬切进来 → 切手机存证 S008</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- S015 -->
+  <article class="shot">
+    <div class="frame">
+      <svg viewBox="0 0 320 180" role="img" aria-label="S015 工牌背面构图">
+        <rect x="1" y="1" width="318" height="178" fill="none" stroke="#1a1e25"/>
+        <rect x="16" y="9" width="288" height="162" fill="none" stroke="var(--safe)" stroke-dasharray="4 4"/>
+        <!-- badge back, extreme close, slightly perspective-flattened -->
+        <g transform="translate(160 90)">
+          <rect x="-92" y="-52" width="184" height="104" rx="6" fill="#171310" stroke="#3a3128"/>
+          <rect x="-92" y="-52" width="184" height="104" rx="6" fill="none" stroke="#000" opacity=".4"/>
+          <text x="-78" y="-14" font-family="monospace" font-size="12" fill="var(--amber)">有些单，</text>
+          <text x="-78" y="10" font-family="monospace" font-size="12" fill="var(--amber)">送到就回不来了。</text>
+          <!-- dust in engraved letters -->
+          <g fill="#4a4033" opacity=".6"><circle cx="-40" cy="24" r="1.4"/><circle cx="10" cy="-24" r="1.2"/><circle cx="52" cy="18" r="1.5"/></g>
+        </g>
+        <!-- fingers holding edge, avoiding text -->
+        <path d="M250 150 q-14 -14 -30 -18" fill="none" stroke="#3a4653" stroke-width="9" stroke-linecap="round"/>
+        <!-- focus -->
+        <rect x="70" y="60" width="180" height="60" fill="none" stroke="var(--focus)"/>
+        <text x="70" y="56" font-family="monospace" font-size="8" fill="var(--focus)">focus: badge_text</text>
+        <!-- push -->
+        <g stroke="var(--cold)" stroke-width="1.4" fill="none"><path d="M34 26 L48 40"/><path d="M286 26 L272 40"/><path d="M34 154 L48 140"/><path d="M286 154 L272 140"/></g>
+        <text x="228" y="174" font-family="monospace" font-size="8" fill="var(--cold)">push 1.025→1.085</text>
+        <!-- lamp light top -->
+        <g stroke="var(--amber)" opacity=".7"><path d="M160 14 L160 34" marker-end="url(#c)"/></g>
+        <defs><marker id="c" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="var(--amber)"/></marker></defs>
+      </svg>
+      <div class="frametag"><span>场 D · 工牌</span><span>全片最静的情感落点</span></div>
+    </div>
+    <div class="meta">
+      <div class="idline"><span class="sid">S015</span><span class="stime">00:56:05–01:00:06 · 4.0s · 97帧</span><span class="pill t2">温度 2</span></div>
+      <div class="sname">工牌背面极近 · 那句警告落下</div>
+      <dl class="kv">
+        <dt>景别</dt><dd>极近特写（背面刻字）</dd>
+        <dt>运镜</dt><dd><span class="mono">push</span> 1.025→1.085，末 0.6s 留阅读时间</dd>
+        <dt>翻牌</dt><dd>透视压扁过渡 + 背面替换，<b>不做纯 2D 水平镜像</b></dd>
+        <dt>连续性</dt><dd>不挂脖子、不加编号</dd>
+      </dl>
+      <div class="onscreen">
+        <div class="lbl">工牌背面（刻字，字口积灰）</div>
+        <div class="val"><span class="hl">有些单，送到就回不来了。</span></div>
+      </div>
+      <div class="quote">n07：周远山，夜班配送组。背面刻着，有些单，送到就回不来了。</div>
+      <div class="foot">
+        <span><b>声音</b>金属轻响 + 单音钢琴进</span>
+        <span><b>口型</b>闭口</span>
+        <span><b>转场</b>切胸前</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- S024 -->
+  <article class="shot">
+    <div class="frame">
+      <svg viewBox="0 0 320 180" role="img" aria-label="S024 来源周远山构图">
+        <rect x="1" y="1" width="318" height="178" fill="none" stroke="#1a1e25"/>
+        <rect x="16" y="9" width="288" height="162" fill="none" stroke="var(--safe)" stroke-dasharray="4 4"/>
+        <!-- dimmed UI around, name lit -->
+        <rect x="60" y="30" width="200" height="120" rx="6" fill="#0b0f14" stroke="#1c2530"/>
+        <g fill="#141a22"><rect x="72" y="42" width="176" height="14"/><rect x="72" y="118" width="176" height="12"/><rect x="72" y="134" width="120" height="10"/></g>
+        <!-- the name -->
+        <text x="160" y="88" text-anchor="middle" font-family="monospace" font-size="22" fill="var(--amber)" font-weight="700">周远山</text>
+        <text x="160" y="104" text-anchor="middle" font-family="monospace" font-size="8" fill="#6f8ba3">来源：订单来源字段</text>
+        <!-- vignette darkening UI, name not flickering -->
+        <rect x="60" y="30" width="200" height="120" rx="6" fill="url(#vig)"/>
+        <defs><radialGradient id="vig" cx="50%" cy="45%" r="60%"><stop offset="45%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".72"/></radialGradient></defs>
+        <!-- focus -->
+        <rect x="118" y="70" width="84" height="24" fill="none" stroke="var(--focus)"/>
+        <text x="118" y="66" font-family="monospace" font-size="8" fill="var(--focus)">focus: father_name</text>
+        <!-- push, last 1s locked -->
+        <g stroke="var(--cold)" stroke-width="1.4" fill="none"><path d="M34 26 L48 40"/><path d="M286 26 L272 40"/><path d="M34 154 L48 140"/><path d="M286 154 L272 140"/></g>
+        <text x="214" y="174" font-family="monospace" font-size="8" fill="var(--cold)">push→末1秒锁死</text>
+      </svg>
+      <div class="frametag"><span>场 E · 陌生订单</span><span>本章最大信息钩子</span></div>
+    </div>
+    <div class="meta">
+      <div class="idline"><span class="sid">S024</span><span class="stime">01:30:19–01:34:06 · 3.5s · 83帧</span><span class="pill t3">温度 3</span></div>
+      <div class="sname">来源姓名极近 · 父亲的名字追到家里</div>
+      <dl class="kv">
+        <dt>景别</dt><dd>极近特写（订单来源字段）</dd>
+        <dt>运镜</dt><dd><span class="mono">push</span> 1.025→1.085，<b>末 1 秒停止</b>锁住姓名</dd>
+        <dt>画面</dt><dd>周围 UI 暗下成 vignette，名字亮且<b>不闪烁</b></dd>
+        <dt>钩子</dt><dd>信息型 · 全章最强</dd>
+      </dl>
+      <div class="quote">n12：接单后，不能取消。附带权益，死亡回执一次。来源，周远山。</div>
+      <div class="foot">
+        <span><b>声音</b>环境降到几乎无声</span>
+        <span><b>口型</b>闭口</span>
+        <span><b>转场</b>切眼睛 S025</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- S033 -->
+  <article class="shot">
+    <div class="frame">
+      <svg viewBox="0 0 320 180" role="img" aria-label="S033 异常警告构图">
+        <rect x="1" y="1" width="318" height="178" fill="none" stroke="#1a1e25"/>
+        <rect x="16" y="9" width="288" height="162" fill="none" stroke="var(--safe)" stroke-dasharray="4 4"/>
+        <!-- order card -->
+        <rect x="56" y="26" width="208" height="128" rx="6" fill="#0c1016" stroke="#1e2833"/>
+        <!-- blood thin lines seeping from edges -->
+        <g stroke="var(--blood)" stroke-width="1.2" opacity=".85" fill="none">
+          <path d="M56 40 q-6 20 0 40 q6 20 0 40"/>
+          <path d="M264 44 q6 22 0 44 q-6 20 0 40"/>
+          <path d="M90 154 q20 6 40 0 q22 -6 40 0"/>
+        </g>
+        <text x="72" y="58" font-family="monospace" font-size="10" fill="var(--blood)">⚠ 部分规则可能由异常编写</text>
+        <text x="72" y="94" font-family="monospace" font-size="10" fill="#c98a8a">订单失败：异常扩散至</text>
+        <text x="72" y="110" font-family="monospace" font-size="12" fill="var(--blood)" font-weight="700">三个街区</text>
+        <!-- three-block hint -->
+        <g fill="none" stroke="var(--blood)" opacity=".5"><rect x="180" y="120" width="18" height="18"/><rect x="202" y="120" width="18" height="18"/><rect x="224" y="120" width="18" height="18"/></g>
+        <!-- focus -->
+        <rect x="66" y="48" width="150" height="26" fill="none" stroke="var(--focus)"/>
+        <text x="66" y="44" font-family="monospace" font-size="8" fill="var(--focus)">focus: warning</text>
+        <!-- push, last 1s stop -->
+        <g stroke="var(--cold)" stroke-width="1.4" fill="none"><path d="M34 22 L48 36"/><path d="M286 22 L272 36"/><path d="M34 158 L48 144"/><path d="M286 158 L272 144"/></g>
+        <text x="222" y="174" font-family="monospace" font-size="8" fill="var(--cold)">push→末1秒停</text>
+      </svg>
+      <div class="frametag"><span>场 F · 七条守则</span><span>规则恐怖顶点</span></div>
+    </div>
+    <div class="meta">
+      <div class="idline"><span class="sid">S033</span><span class="stime">02:06:04–02:11:10 · 5.3s · 126帧</span><span class="pill t3">温度 3</span></div>
+      <div class="sname">警告特写 · 规则可能由“异常”编写</div>
+      <dl class="kv">
+        <dt>景别</dt><dd>特写（订单警告层）</dd>
+        <dt>运镜</dt><dd><span class="mono">push</span> 1.025→1.085，末 1 秒停形成出发前犹豫</dd>
+        <dt>画面</dt><dd>血色细线从屏幕边缘渗出；警告句颜色比正文冷，单独一层</dd>
+        <dt>扩散</dt><dd>三个街区清晰可读，不模糊</dd>
+      </dl>
+      <div class="onscreen">
+        <div class="lbl">屏显（可编辑 UI）</div>
+        <div class="val"><span class="bl">部分规则可能由异常编写</span> · 订单失败：<span class="bl">异常扩散至三个街区</span></div>
+      </div>
+      <div class="quote">n17：但下面还有一句，部分规则，可能由异常编写。</div>
+      <div class="foot">
+        <span><b>声音</b>n17+n18 · 低频持续</span>
+        <span><b>口型</b>闭口</span>
+        <span><b>转场</b>切酒瓶 S034</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- S034 -->
+  <article class="shot">
+    <div class="frame">
+      <svg viewBox="0 0 320 180" role="img" aria-label="S034 酒瓶与手部构图">
+        <rect x="1" y="1" width="318" height="178" fill="none" stroke="#1a1e25"/>
+        <rect x="16" y="9" width="288" height="162" fill="none" stroke="var(--safe)" stroke-dasharray="4 4"/>
+        <!-- desk surface + lamp pool -->
+        <path d="M16 140 h288" stroke="#232a34" stroke-width="1.5"/>
+        <ellipse cx="162" cy="140" rx="96" ry="12" fill="#1a160e" opacity=".6"/>
+        <!-- bottle, still full -->
+        <rect x="142" y="62" width="42" height="78" rx="5" fill="#12180f" stroke="#2e3a2c"/>
+        <rect x="153" y="40" width="20" height="24" fill="#12180f" stroke="#2e3a2c"/>
+        <rect x="150" y="32" width="26" height="10" rx="3" fill="#1d251b" stroke="#39434f"/>
+        <text x="146" y="122" font-family="monospace" font-size="7" fill="#5a6b58">满瓶 · 未喝</text>
+        <!-- hand screwing the cap back -->
+        <path d="M214 48 q-16 -10 -34 -8" fill="none" stroke="#3a4653" stroke-width="11" stroke-linecap="round"/>
+        <!-- clockwise motion -->
+        <path d="M158 20 q18 2 24 14" fill="none" stroke="var(--amber)" stroke-width="1.4" marker-end="url(#garr)"/>
+        <defs><marker id="garr" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="var(--amber)"/></marker></defs>
+        <!-- accepted order glowing at left -->
+        <rect x="52" y="118" width="44" height="24" rx="3" fill="#0d1620" stroke="#24405a"/>
+        <text x="52" y="112" font-family="monospace" font-size="7" fill="#6f8ba3">01:12 订单已接受</text>
+        <!-- focus -->
+        <rect x="138" y="26" width="52" height="26" fill="none" stroke="var(--focus)"/>
+        <text x="196" y="36" font-family="monospace" font-size="8" fill="var(--focus)">focus: bottle</text>
+        <text x="20" y="174" font-family="monospace" font-size="8" fill="var(--cold)">hold 1.045 · 2.3s · 55帧</text>
+        <text x="204" y="174" font-family="monospace" font-size="8" fill="var(--amber)">瓶口始终低于下巴</text>
+      </svg>
+      <div class="frametag"><span>场 G · 出发</span><span>一口没喝的酒</span></div>
+    </div>
+    <div class="meta">
+      <div class="idline"><span class="sid">S034</span><span class="stime">02:11:10–02:13:17 · 2.3s · 55帧</span><span class="pill t2">温度 2</span></div>
+      <div class="sname">酒瓶与手部特写 · 拧回瓶盖，一口没喝</div>
+      <dl class="kv">
+        <dt>景别</dt><dd>特写（手 + 瓶盖，桌面台灯光域内）</dd>
+        <dt>运镜</dt><dd><span class="mono">hold</span> 1.045</dd>
+        <dt>表演</dt><dd>+0.10s 瓶盖放回 → +0.60s 拧紧一次放手 → +1.90s 切前停顿</dd>
+        <dt>连续性</dt><dd>瓶口从未接近嘴部；与 S017 开瓶动作首尾呼应</dd>
+      </dl>
+      <div class="quote">n18：我拧回酒瓶盖，一口没喝，打车去了桂花巷。</div>
+      <div class="foot">
+        <span><b>声音</b>瓶盖螺纹声 + 旁白 n18 续段</span>
+        <span><b>口型</b>闭口</span>
+        <span><b>转场</b>S033 警告落下后切进来 → 切出租车车窗 S035</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- S043 -->
+  <article class="shot">
+    <div class="frame">
+      <svg viewBox="0 0 320 180" role="img" aria-label="S043 婴儿啼哭切黑构图">
+        <rect x="1" y="1" width="318" height="178" fill="none" stroke="#1a1e25"/>
+        <rect x="16" y="9" width="288" height="162" fill="none" stroke="var(--safe)" stroke-dasharray="4 4"/>
+        <!-- half fade to black on right -->
+        <rect x="160" y="1" width="159" height="178" fill="url(#blk)"/>
+        <defs><linearGradient id="blk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="1"/></linearGradient></defs>
+        <!-- face half-profile, eyes toward box -->
+        <ellipse cx="96" cy="78" rx="26" ry="30" fill="#141b24" stroke="#2c3742"/>
+        <path d="M70 104 q26 -12 52 0 l4 46 h-60 z" fill="#101620" stroke="#242e38"/>
+        <!-- eyes lowered toward box (down-right) -->
+        <circle cx="104" cy="82" r="2.4" fill="var(--focus)"/>
+        <circle cx="114" cy="84" r="2.4" fill="var(--focus)"/>
+        <!-- closed box, lid sealed, off-frame lower-right implied -->
+        <rect x="150" y="120" width="46" height="34" rx="3" fill="#12202a" stroke="#2a4a5e"/>
+        <text x="153" y="140" font-family="monospace" font-size="6" fill="#5f8296">新生儿科</text>
+        <!-- cry waves from box -->
+        <g stroke="var(--blood)" fill="none" opacity=".8"><path d="M198 130 q10 -6 0 -12"/><path d="M206 134 q16 -10 0 -20"/><path d="M214 138 q22 -14 0 -28"/></g>
+        <text x="196" y="112" font-family="monospace" font-size="8" fill="var(--blood)">◗ 婴儿啼哭</text>
+        <!-- focus -->
+        <rect x="70" y="66" width="52" height="24" fill="none" stroke="var(--focus)"/>
+        <text x="70" y="62" font-family="monospace" font-size="8" fill="var(--focus)">focus: hero_eyes</text>
+        <!-- hold -->
+        <text x="20" y="174" font-family="monospace" font-size="8" fill="var(--cold)">hold 1.045 · 1.6s</text>
+        <text x="252" y="174" font-family="monospace" font-size="8" fill="var(--blood)">硬切黑 + 余声0.5s</text>
+      </svg>
+      <div class="frametag"><span>场 H · 桂花巷</span><span>章末钩子 · 切黑</span></div>
+    </div>
+    <div class="meta">
+      <div class="idline"><span class="sid">S043</span><span class="stime">02:48:01–02:49:16 · 1.6s · 39帧</span><span class="pill t4">温度 4</span></div>
+      <div class="sname">反应近景 → 切黑 · 箱里传来哭声</div>
+      <dl class="kv">
+        <dt>景别</dt><dd>反应近景（半侧脸）</dd>
+        <dt>运镜</dt><dd><span class="mono">hold</span> 1.045</dd>
+        <dt>表演</dt><dd>先停手再移视线；头低 2°；嘴仍闭着</dd>
+        <dt>红线</dt><dd>箱盖<b>始终闭合</b>，不给箱内，不提前出现医院/护士/红鞋女孩</dd>
+      </dl>
+      <div class="quote">n21：我把工牌收回去，提起箱子。里面，忽然传出一声，很细的婴儿啼哭。</div>
+      <div class="foot">
+        <span><b>触发</b>哭声 168.046372s · 提箱动作冻结</span>
+        <span><b>声音</b>哭声清晰，切黑后余声 0.5s</span>
+        <span><b>转场</b>硬切黑进下集</span>
+      </div>
+    </div>
+  </article>
+
+</div>
+
+<footer class="note">
+  <p><b>本板性质。</b>这是每场一镜的构图示意（分镜板），用于机位、运镜、焦点、光向与安全框的沟通对齐，<b>不是成片画面，也不是 AI 生成图</b>。项目规则要求分层素材 + 关键帧 + 蒙皮/口型合成，禁止视频模型；人物形象以既有 周砚 v3 立绘与场景母版为准，本板不新生成角色形象。</p>
+  <p><b>数据一致性。</b>8 镜的时码、帧数、运镜比例、焦点与 <span style="font-family:var(--mono)">EP01-分镜运镜制作-20261018/分镜与运镜表.md</span> 及 <span style="font-family:var(--mono)">shotplan.json</span> 对齐；屏显文字（287.30 / 01:08 / 周远山 / 三个街区 / 新生儿科）均为可编辑 UI，不得用生图文字替代。</p>
+  <p><b>未覆盖。</b>本板为每场一镜（8/43）。其余 35 镜（含 S002 面部反应、S009 申诉三个工作日、S011–S013 工牌取出、S018–S020 陌生订单、S027 接单、S037–S042 巷口取件等）在同一份完整脚本 <span style="font-family:var(--mono)">EP01-第一章分镜视频脚本-20261121.md</span> 中逐镜给出。需要扩至全 43 镜或更换某场的代表镜，可继续。</p>
+</footer>
+
+</div>
+</body>
+</html>

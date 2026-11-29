@@ -1,0 +1,28 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "art_variant": "simplified-line hand-drawn v2",
+  "project": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\动画工程\\EP01-电影样片-前期工程-v2-手绘.blend",
+  "project_role": "preproduction references and provisional camera blocking",
+  "reference_scenes": [
+    "01_ART_空间关系",
+    "02_ART_前倾追问",
+    "03_ART_闭口等待",
+    "04_POSES_关键姿势设计",
+    "05_COSTUME_场景穿搭"
+  ],
+  "reference_images_packed": true,
+  "layout_cameras": [
+    "CAM_01_MASTER",
+    "CAM_02_ZHOU_MEDIUM",
+    "CAM_03_ZHOU_CLOSE"
+  ],
+  "diagnostic": {
+    "armature_and_shape_keys": true,
+    "base_motion": 0.0,
+    "tip_motion": 0.5994285013056122,
+    "cpu_background_render": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点漫剧项目\\EP01-电影样片-20261018\\检查\\Blender-后台渲染-技术验证.png"
+  },
+  "production_character_rig_completed": false,
+  "final_voice_completed": false,
+  "final_animation_completed": false
+}

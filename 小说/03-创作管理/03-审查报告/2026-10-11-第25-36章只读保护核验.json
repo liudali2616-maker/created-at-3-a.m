@@ -1,0 +1,110 @@
+{
+  "date": "2026-10-11",
+  "scope": "本次独立复核只读正文、提纲与台账；在审查报告目录新增复核意见和保护核验两份文件",
+  "baseline": {
+    "projectFileCount": 585,
+    "fullInventorySha256": "932D1DF4E8586DB6C0BF7FB18931929D6C73896C50C6E7B18B1B0C99C71FF1D5",
+    "fullInventoryTemporaryPath": "C:\\Users\\29207\\AppData\\Local\\Temp\\codex-readonly-audit-b7ee3266436b4535b0b120c803d6826c.json",
+    "manifestNote": "项目文件按相对路径排序，逐项记录长度和SHA-256"
+  },
+  "chapterSnapshots": [
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第25章-名字的代价（后部分）.md",
+      "bytes": 2378,
+      "sha256": "708F25870DBECF33AA9EDCD5C5E9EB795E7A635290E440AFCF198E9FE5F6B6C2",
+      "matchesPreWriteSnapshot": true
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第26章-名字的代价（收尾）.md",
+      "bytes": 6223,
+      "sha256": "873D2D135AE524913080C28C3CBE0D342C345ADEEFB93E5AD57A72FE0E1E99C0",
+      "matchesPreWriteSnapshot": true
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第27章-父亲的旧案（纸扎街篇）.md",
+      "bytes": 6176,
+      "sha256": "48E3B09F834006DAD94E03E93738B0381404B22871B64FB29F107CF1E5783B0F",
+      "matchesPreWriteSnapshot": true
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第28章-纸扎街上.md",
+      "bytes": 5940,
+      "sha256": "33A58A00F9D9658C9C63EA291C145D91CEA7B15DA5B4D9C5E321B5EFD3C39BA0",
+      "matchesPreWriteSnapshot": true
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第29章-纸扎街中.md",
+      "bytes": 6006,
+      "sha256": "3E7A4EA9B3558F33393F67B318719F599DFFB80D5C391FF151B2D6CB2BFA9BA6",
+      "matchesPreWriteSnapshot": true
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第30章-无名老人（上）.md",
+      "bytes": 5940,
+      "sha256": "2F3EE9F96E5CA32D7AECD922FC41B8C485F9C4A8A6E7390F19F5623686F20D03",
+      "matchesPreWriteSnapshot": true
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/04-第四单-纸扎街/第31章-无名老人（下）.md",
+      "bytes": 6321,
+      "sha256": "493FB5730608B8CC96E33CEE46DC84A64449A7F6A15B64CAC0AC9109E7B21B26",
+      "matchesPreWriteSnapshot": true
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第32章-七年前的包裹.md",
+      "bytes": 6211,
+      "sha256": "CEE5D84B765EFBF0AFB4184AE0B3BFC6C904B7C78AB6974A34CB4884904E4D3F",
+      "matchesPreWriteSnapshot": true
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第33章-11号宿舍楼.md",
+      "bytes": 6380,
+      "sha256": "AB06525C1F575B01645770B006F013D79B55E7D619B1C10DE22F79411EAA2C36",
+      "matchesPreWriteSnapshot": true
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第34章-6楼天台.md",
+      "bytes": 6212,
+      "sha256": "08102ED249C71B9CA1428DEAFAA252C7129AE9FD33CC0D92020653D544CA3F9B",
+      "matchesPreWriteSnapshot": true
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第35章-守夜人的回复.md",
+      "bytes": 6207,
+      "sha256": "868DF3523C071840DEEAD58EC30B47D5FA39DE97E89FF3D9D8A41E73755A532B",
+      "matchesPreWriteSnapshot": true
+    },
+    {
+      "path": "04-正文存稿/第一卷-最后一单没有收货人/05-第五单-大学宿舍/第36章-4个女生的回家路.md",
+      "bytes": 6584,
+      "sha256": "00BDC3F28FBAAD2B0A7359476F11FDCA99498E9A3003D097AC71B254B2469452",
+      "matchesPreWriteSnapshot": true
+    }
+  ],
+  "expectedAddedFiles": [
+    "03-创作管理/03-审查报告/2026-10-11-第25-36章独立复核意见.md",
+    "03-创作管理/03-审查报告/2026-10-11-第25-36章只读保护核验.json"
+  ],
+  "observedOtherAddedFiles": [
+    "03-创作管理/03-审查报告/2026-10-11-32-40只读连续性诊断/来源校验.json",
+    "03-创作管理/03-审查报告/2026-10-11-32-40只读连续性诊断/诊断报告.md"
+  ],
+  "finalVerification": {
+    "status": "pass",
+    "changedExistingFiles": 0,
+    "missingExistingFiles": 0,
+    "addedFiles": [
+      "03-创作管理/03-审查报告/2026-10-11-32-40只读连续性诊断/来源校验.json",
+      "03-创作管理/03-审查报告/2026-10-11-32-40只读连续性诊断/诊断报告.md",
+      "03-创作管理/03-审查报告/2026-10-11-第25-36章独立复核意见.md",
+      "03-创作管理/03-审查报告/2026-10-11-第25-36章只读保护核验.json"
+    ],
+    "chapterSnapshotsMatchBaseline": true,
+    "expectedAuthoredFilesPresent": true,
+    "otherAddedFiles": [
+      "03-创作管理/03-审查报告/2026-10-11-32-40只读连续性诊断/来源校验.json",
+      "03-创作管理/03-审查报告/2026-10-11-32-40只读连续性诊断/诊断报告.md"
+    ]
+  },
+  "opinionSha256": "9E6AC09E8238930151E37C2E259BE407B3A47B81206D35DB00E13570808A4A09"
+}

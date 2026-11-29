@@ -1,0 +1,178 @@
+{
+  "checkedAt": "2026-10-13 00:03:23 +08:00",
+  "status": "方案准备；不含42正文",
+  "sourceCopies": [
+    {
+      "key": "approved37to39",
+      "role": "已验收候选，连续性背景",
+      "sourcePath": "03-创作管理\\03-审查报告\\2026-10-12-第37-39单元合章候选\\01-第37-39单元合章候选.md",
+      "copyPath": "00-来源原字节副本\\01-37-39合章候选.md",
+      "bytes": 7000,
+      "sourceSha256": "7843CC65920CAC25EA2EF0102CA33BF6B9181389ABA05725F065125C4B1E7509",
+      "copySha256": "7843CC65920CAC25EA2EF0102CA33BF6B9181389ABA05725F065125C4B1E7509",
+      "exactCopy": true
+    },
+    {
+      "key": "approved40v2",
+      "role": "已验收候选，拟作为章首场景",
+      "sourcePath": "03-创作管理\\03-审查报告\\2026-10-12-工作单元40回访候选\\02-工作单元40候选短场景-v2.md",
+      "copyPath": "00-来源原字节副本\\02-工作单元40候选短场景-v2.md",
+      "bytes": 2865,
+      "sourceSha256": "260ACD0B5550FA960E708DE2DF1FBE0633138A191650E89835FE7AE2F7965318",
+      "copySha256": "260ACD0B5550FA960E708DE2DF1FBE0633138A191650E89835FE7AE2F7965318",
+      "exactCopy": true
+    },
+    {
+      "key": "approved41",
+      "role": "已验收素材场景，查询结果待回应",
+      "sourcePath": "03-创作管理\\03-审查报告\\2026-10-12-工作单元41本人记录查询候选\\01-工作单元41本人记录查询候选短场景.md",
+      "copyPath": "00-来源原字节副本\\03-工作单元41本人记录查询候选短场景.md",
+      "bytes": 2031,
+      "sourceSha256": "D2B1868362BC69BB352E317D40C70613CDE8C1F9DB223517CA2156808F8964A3",
+      "copySha256": "D2B1868362BC69BB352E317D40C70613CDE8C1F9DB223517CA2156808F8964A3",
+      "exactCopy": true
+    },
+    {
+      "key": "chapter25",
+      "role": "现行正文参考",
+      "sourcePath": "04-正文存稿\\第一卷-最后一单没有收货人\\04-第四单-纸扎街\\第25章-名字的代价（后部分）.md",
+      "copyPath": "00-来源原字节副本\\04-第25章-名字的代价（后部分）.md",
+      "bytes": 2378,
+      "sourceSha256": "708F25870DBECF33AA9EDCD5C5E9EB795E7A635290E440AFCF198E9FE5F6B6C2",
+      "copySha256": "708F25870DBECF33AA9EDCD5C5E9EB795E7A635290E440AFCF198E9FE5F6B6C2",
+      "exactCopy": true
+    },
+    {
+      "key": "chapter26",
+      "role": "现行正文参考",
+      "sourcePath": "04-正文存稿\\第一卷-最后一单没有收货人\\04-第四单-纸扎街\\第26章-名字的代价（收尾）.md",
+      "copyPath": "00-来源原字节副本\\05-第26章-名字的代价（收尾）.md",
+      "bytes": 6223,
+      "sourceSha256": "873D2D135AE524913080C28C3CBE0D342C345ADEEFB93E5AD57A72FE0E1E99C0",
+      "copySha256": "873D2D135AE524913080C28C3CBE0D342C345ADEEFB93E5AD57A72FE0E1E99C0",
+      "exactCopy": true
+    },
+    {
+      "key": "chapter27",
+      "role": "现行正文参考：小满提出保管名字并说明代价",
+      "sourcePath": "04-正文存稿\\第一卷-最后一单没有收货人\\04-第四单-纸扎街\\第27章-父亲的旧案（纸扎街篇）.md",
+      "copyPath": "00-来源原字节副本\\06-第27章-父亲的旧案（纸扎街篇）.md",
+      "bytes": 5988,
+      "sourceSha256": "D759F6B47402E8CB404E2A4EA3B72C0DC715543D1F8EE242AADCDEC7468CB876",
+      "copySha256": "D759F6B47402E8CB404E2A4EA3B72C0DC715543D1F8EE242AADCDEC7468CB876",
+      "exactCopy": true
+    },
+    {
+      "key": "chapter28",
+      "role": "现行正文参考：自愿选择及对当下记忆的确认",
+      "sourcePath": "04-正文存稿\\第一卷-最后一单没有收货人\\04-第四单-纸扎街\\第28章-纸扎街上.md",
+      "copyPath": "00-来源原字节副本\\07-第28章-纸扎街上.md",
+      "bytes": 6350,
+      "sourceSha256": "52756451B36C4203C3AB7506A794035402554304A461190A67398277C0117421",
+      "copySha256": "52756451B36C4203C3AB7506A794035402554304A461190A67398277C0117421",
+      "exactCopy": true
+    },
+    {
+      "key": "chapter29",
+      "role": "现行正文参考",
+      "sourcePath": "04-正文存稿\\第一卷-最后一单没有收货人\\04-第四单-纸扎街\\第29章-纸扎街中.md",
+      "copyPath": "00-来源原字节副本\\08-第29章-纸扎街中.md",
+      "bytes": 5704,
+      "sourceSha256": "F6BBED7866FC8C8F0DB4454A729F8DC27840D48FECF8C42C1ED8AB22BD944209",
+      "copySha256": "F6BBED7866FC8C8F0DB4454A729F8DC27840D48FECF8C42C1ED8AB22BD944209",
+      "exactCopy": true
+    },
+    {
+      "key": "chapter30",
+      "role": "现行正文参考：老人转述的证言边界",
+      "sourcePath": "04-正文存稿\\第一卷-最后一单没有收货人\\04-第四单-纸扎街\\第30章-无名老人（上）.md",
+      "copyPath": "00-来源原字节副本\\09-第30章-无名老人（上）.md",
+      "bytes": 5940,
+      "sourceSha256": "2F3EE9F96E5CA32D7AECD922FC41B8C485F9C4A8A6E7390F19F5623686F20D03",
+      "copySha256": "2F3EE9F96E5CA32D7AECD922FC41B8C485F9C4A8A6E7390F19F5623686F20D03",
+      "exactCopy": true
+    },
+    {
+      "key": "chapter31",
+      "role": "现行正文参考：父亲两句话、小满名字归还、记忆未恢复",
+      "sourcePath": "04-正文存稿\\第一卷-最后一单没有收货人\\04-第四单-纸扎街\\第31章-无名老人（下）.md",
+      "copyPath": "00-来源原字节副本\\10-第31章-无名老人（下）.md",
+      "bytes": 6321,
+      "sourceSha256": "493FB5730608B8CC96E33CEE46DC84A64449A7F6A15B64CAC0AC9109E7B21B26",
+      "copySha256": "493FB5730608B8CC96E33CEE46DC84A64449A7F6A15B64CAC0AC9109E7B21B26",
+      "exactCopy": true
+    },
+    {
+      "key": "canon05",
+      "role": "作者侧连续性真源，不作为人物现场知识",
+      "sourcePath": "03-创作管理\\05-正史设定与连续性基准.md",
+      "copyPath": "00-来源原字节副本\\11-05正史设定与连续性基准.md",
+      "bytes": 53718,
+      "sourceSha256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1",
+      "copySha256": "D6E54F04EB2AEE3005BC462F73FEB777287B665063E6E2BC3B3B6D0F5FD78AC1",
+      "exactCopy": true
+    }
+  ],
+  "plan": {
+    "path": "01-工作单元42可见推进方案.md",
+    "sha256": "C6775D64043A5C520928CF7497793BEEF3BB2458AC2746A8C9F2A8D14279BB0E",
+    "proposedRoutes": 1,
+    "chapter42ProseWritten": false
+  },
+  "sequence40and41": {
+    "scene40": {
+      "sha256": "260ACD0B5550FA960E708DE2DF1FBE0633138A191650E89835FE7AE2F7965318",
+      "bodyCharsIncludingPunctuation": 902,
+      "bodyLettersAndNumbers": 769
+    },
+    "scene41": {
+      "sha256": "D2B1868362BC69BB352E317D40C70613CDE8C1F9DB223517CA2156808F8964A3",
+      "bodyCharsIncludingPunctuation": 639,
+      "bodyLettersAndNumbers": 566
+    },
+    "combinedBodyCharsIncludingPunctuation": 1541,
+    "combinedBodyLettersAndNumbers": 1335,
+    "mechanicallyMergedInThisTask": false
+  },
+  "preWriteManifest": {
+    "path": "00-写前保护清单.json",
+    "fileCount": 1033
+  },
+  "scopeGuards": {
+    "approved37to39Modified": false,
+    "approved40v2Modified": false,
+    "approved41Modified": false,
+    "formalChapterModified": false,
+    "ledgersUpdated": false,
+    "old41to48DraftsReused": false,
+    "chapter56UsedAsFactSource": false,
+    "motherIdentityDisclosed": false,
+    "birthplaceOrSenderInvented": false,
+    "newAudioOrRulesInvented": false
+  },
+  "outsideSnapshot": {
+    "beforeFileCount": 1033,
+    "firstPostWriteCheck": {
+      "fileCount": 1033,
+      "added": 0,
+      "missing": 0,
+      "modifiedExisting": 0
+    },
+    "afterFileCount": 1034,
+    "added": 1,
+    "missing": 0,
+    "modifiedExisting": 0,
+    "addedGroups": [
+      {
+        "directory": "2026-10-12-第62-63章接力前置边界",
+        "files": 1
+      }
+    ],
+    "addedPaths": [
+      "03-创作管理\\03-审查报告\\2026-10-12-第62-63章接力前置边界\\05-通知发送回执补记.md"
+    ],
+    "missingPaths": [],
+    "modifiedPaths": [],
+    "allTaskWritesAreInsideTarget": true
+  }
+}

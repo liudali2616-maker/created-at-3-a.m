@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "check": "MCP initialize and tools/list",
+      "status": "passed",
+      "count": 24
+    },
+    {
+      "tool": "capcut_create_project",
+      "status": "passed"
+    },
+    {
+      "tool": "capcut_add_video_clip",
+      "status": "passed"
+    },
+    {
+      "tool": "capcut_add_subtitles",
+      "status": "passed"
+    },
+    {
+      "tool": "capcut_get_project",
+      "status": "passed"
+    },
+    {
+      "tool": "capcut_add_keyframe",
+      "status": "passed"
+    },
+    {
+      "tool": "capcut_add_keyframe",
+      "status": "passed"
+    },
+    {
+      "tool": "capcut_add_audio_clip",
+      "status": "passed"
+    },
+    {
+      "tool": "capcut_generate_preview",
+      "status": "passed"
+    },
+    {
+      "tool": "capcut_list_projects",
+      "status": "passed"
+    }
+  ],
+  "project": "Codex_MCP_Test_1791821537746"
+}

@@ -1,0 +1,399 @@
+{
+  "native": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\02_资产\\角色\\周砚\\周砚_角色主资产_v008.blend",
+  "version": "5.4.0 Alpha",
+  "face_action": "baseAction",
+  "checks": {
+    "GEO_ZhouYan_连续人体": {
+      "surface_vertices": 13380,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 4.866160452365875e-08
+    },
+    "COSTUME_炭灰长裤": {
+      "surface_vertices": 886,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 4.470348358154297e-08
+    },
+    "COSTUME_敞开修身外套": {
+      "surface_vertices": 2244,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 4.470348358154297e-08
+    },
+    "COSTUME_翻领_-1": {
+      "surface_vertices": 4,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 2.0489096641540527e-08
+    },
+    "COSTUME_翻领_1": {
+      "surface_vertices": 4,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 4.738103598356247e-08
+    },
+    "COSTUME_米白内搭": {
+      "surface_vertices": 820,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 4.470348358154297e-08
+    },
+    "COSTUME_日常鞋": {
+      "surface_vertices": 1722,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 3.748573362827301e-08
+    },
+    "ZY_Hair_根部体积": {
+      "surface_vertices": 833,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_00": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_01": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_02": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_03": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_04": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_05": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_06": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_07": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_08": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_09": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_10": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_11": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_12": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_13": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_14": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_15": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_16": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_17": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_18": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_19": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_20": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_21": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_22": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_23": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_24": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_25": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_束_26": {
+      "surface_vertices": 70,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_碎发_00": {
+      "surface_vertices": 5,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_碎发_01": {
+      "surface_vertices": 5,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_碎发_02": {
+      "surface_vertices": 5,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_碎发_03": {
+      "surface_vertices": 5,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_碎发_04": {
+      "surface_vertices": 5,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_碎发_05": {
+      "surface_vertices": 5,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_碎发_06": {
+      "surface_vertices": 5,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_碎发_07": {
+      "surface_vertices": 5,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_碎发_08": {
+      "surface_vertices": 5,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_碎发_09": {
+      "surface_vertices": 5,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_碎发_10": {
+      "surface_vertices": 5,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "ZY_Hair_碎发_11": {
+      "surface_vertices": 5,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "FACE_眼球": {
+      "surface_vertices": 96,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "FACE_牙齿": {
+      "surface_vertices": 3868,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 0
+    },
+    "FACE_舌头": {
+      "surface_vertices": 226,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 4.470348358154297e-08
+    },
+    "FACE_眉_-1": {
+      "surface_vertices": 96,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 3.8300640881061554e-08
+    },
+    "FACE_上眼线_-1": {
+      "surface_vertices": 96,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 2.9802322387695312e-08
+    },
+    "FACE_眉_1": {
+      "surface_vertices": 96,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 2.991873770952225e-08
+    },
+    "FACE_上眼线_1": {
+      "surface_vertices": 96,
+      "unweighted": 0,
+      "max_def_weight_sum_error": 2.9802322387695312e-08
+    }
+  },
+  "samples": [
+    {
+      "image": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\06_渲染\\动作检查\\v008\\01_陈述与手势.png",
+      "frame": 31,
+      "face": {
+        "ACT_A": 0.0,
+        "ACT_EI": 0.4596,
+        "ACT_O": 0.0,
+        "ACT_U": 0.0,
+        "ACT_MBP": 0.0,
+        "ACT_blink.L": 0.0,
+        "ACT_blink.R": 0.0,
+        "ACT_brow.L": 0.05,
+        "ACT_brow.R": 0.05
+      }
+    },
+    {
+      "image": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\06_渲染\\动作检查\\v008\\02_追问与转头.png",
+      "frame": 101,
+      "face": {
+        "ACT_A": 0.0975,
+        "ACT_EI": 0.2875,
+        "ACT_O": 0.0,
+        "ACT_U": 0.0,
+        "ACT_MBP": 0.0,
+        "ACT_blink.L": 0.0,
+        "ACT_blink.R": 0.0,
+        "ACT_brow.L": 0.21,
+        "ACT_brow.R": 0.21
+      }
+    },
+    {
+      "image": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\06_渲染\\动作检查\\v008\\03_双眼闭合.png",
+      "frame": 1,
+      "face": {
+        "ACT_A": 0.0,
+        "ACT_EI": 0.0,
+        "ACT_O": 0.0,
+        "ACT_U": 0.0,
+        "ACT_MBP": 0.0,
+        "ACT_blink.L": 1.0,
+        "ACT_blink.R": 1.0,
+        "ACT_brow.L": 0.0,
+        "ACT_brow.R": 0.0
+      }
+    },
+    {
+      "image": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\06_渲染\\动作检查\\v008\\04_闭眼侧面.png",
+      "frame": 1,
+      "face": {
+        "ACT_A": 0.0,
+        "ACT_EI": 0.0,
+        "ACT_O": 0.0,
+        "ACT_U": 0.0,
+        "ACT_MBP": 0.0,
+        "ACT_blink.L": 1.0,
+        "ACT_blink.R": 1.0,
+        "ACT_brow.L": 0.0,
+        "ACT_brow.R": 0.0
+      }
+    }
+  ],
+  "topology": {
+    "skin_vertices": 13380,
+    "components": [
+      13380
+    ],
+    "landmark_components": {
+      "head": {
+        "vertex": 8002,
+        "component": 0
+      },
+      "neck": {
+        "vertex": 676,
+        "component": 0
+      },
+      "torso": {
+        "vertex": 1401,
+        "component": 0
+      },
+      "upper_arm.L": {
+        "vertex": 8106,
+        "component": 0
+      },
+      "forearm.L": {
+        "vertex": 10114,
+        "component": 0
+      },
+      "hand.L": {
+        "vertex": 10339,
+        "component": 0
+      },
+      "upper_arm.R": {
+        "vertex": 1418,
+        "component": 0
+      },
+      "forearm.R": {
+        "vertex": 3446,
+        "component": 0
+      },
+      "hand.R": {
+        "vertex": 3671,
+        "component": 0
+      }
+    },
+    "head_neck_torso_arms_hands_same_component": true
+  },
+  "old_cutout_objects": [],
+  "invalid_face_drivers": [],
+  "audio": [
+    {
+      "filepath": "//..\\..\\..\\05_配音\\周砚_B\\配送站_对白_6秒.wav",
+      "exists": true,
+      "packed": true
+    }
+  ],
+  "status": "TECHNICAL_SAMPLE_CHECKED_VISUAL_REVIEW_REQUIRED",
+  "limits": [
+    "Only four acting/eye frames sampled; no full-range deformation approval.",
+    "Visual likeness and hand-drawn quality remain unapproved.",
+    "GUI rig panel and live currently-open Blender scene not verified."
+  ]
+}

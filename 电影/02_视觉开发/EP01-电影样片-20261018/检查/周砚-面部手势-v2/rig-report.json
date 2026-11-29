@@ -1,0 +1,46 @@
+{
+  "blender": "5.4.0 Alpha",
+  "bones": 11,
+  "frames": 144,
+  "fps": 24,
+  "duration": 6.0,
+  "packed_images": 15,
+  "visemes": [
+    "REST",
+    "A",
+    "EI",
+    "O",
+    "U",
+    "MBP"
+  ],
+  "drawn_blink": true,
+  "jaw_and_lip_follow": true,
+  "hand_shape_controls": [
+    "Basis",
+    "Thumb_release",
+    "Fingers_relax"
+  ],
+  "right_wrist_contact_max_error": 8.596626991685375e-07,
+  "unweighted_vertices": {
+    "ART_forearm_hand_L_v2": 0,
+    "ART_forearm_hand_R": 0,
+    "ART_head": 0,
+    "ART_torso": 0,
+    "ART_upper_arm_L": 0,
+    "ART_upper_arm_R": 0,
+    "FACE_mouth_A": 0,
+    "FACE_mouth_EI": 0,
+    "FACE_mouth_MBP": 0,
+    "FACE_mouth_O": 0,
+    "FACE_mouth_REST": 0,
+    "FACE_mouth_U": 0
+  },
+  "voice_locked": false,
+  "phoneme_sync_verified": false,
+  "scope": "Facial and hand control range inspection; no rejected voice take is attached.",
+  "limitations": [
+    "Thumb and finger group deformation, not a complete individual finger rig",
+    "Camera remains fixed for control review",
+    "Final dialogue and timing are not approved"
+  ]
+}

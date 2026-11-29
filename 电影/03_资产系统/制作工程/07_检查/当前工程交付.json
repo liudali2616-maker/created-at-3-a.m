@@ -1,0 +1,67 @@
+{
+  "updated_at": "2026-10-18T23:47:57.986704+08:00",
+  "metadata_backup": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\90_历史入口\\混合验证前说明\\20261018-234757",
+  "backups": [
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\project.json",
+      "backup": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\90_历史入口\\混合验证前说明\\20261018-234757\\project.json",
+      "sha256": "4cbc7227ea015642f809233c18858424b85bec940657acacff506c65a91bfcf3"
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\README.md",
+      "backup": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\90_历史入口\\混合验证前说明\\20261018-234757\\README.md",
+      "sha256": "7c238f602e5d95a6d991523ade9033e5e16423dd425095edef53527384d46b8e"
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\打开周砚制作工程.bat",
+      "backup": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\90_历史入口\\混合验证前说明\\20261018-234757\\打开周砚制作工程.bat",
+      "sha256": "b6665ec2fa67c0045604e8380ccf3ebd8b7afd8e30f08b37069bd52f32429e7d"
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\04_镜头\\EP01\\SH020_配送站.json",
+      "backup": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\90_历史入口\\混合验证前说明\\20261018-234757\\04_镜头\\EP01\\SH020_配送站.json",
+      "sha256": "a7d06c706269752aa950e031167dbb046fb90fb6498743e4ebc15a6b157c548c"
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\00_制作说明\\周砚_造型评审.md",
+      "backup": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\90_历史入口\\混合验证前说明\\20261018-234757\\00_制作说明\\周砚_造型评审.md",
+      "sha256": "62f1c7d9bc94151effdbd590a3aa1606bc858c8e183401235ddae2fe6ead86a3"
+    },
+    {
+      "source": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\项目说明.md",
+      "backup": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\90_历史入口\\混合验证前说明\\20261018-234757\\项目根说明\\项目说明.md",
+      "sha256": "819f789807b84cff5f34f4c248cbad08c3f6b6eee32c8c0fedb1609bde7ed1be"
+    }
+  ],
+  "protected_assets": {
+    "01_参考/周砚_手绘造型基准.png": {
+      "sha256": "91909e07c3c91060484818c74fa3cc536ea5d5d38d14d1480cb51a23ac7b532f",
+      "unchanged": true
+    },
+    "01_参考/周砚_建模三视图_v015.png": {
+      "sha256": "deac303610aace8cb02cd6a6fcb5a573bf43cd872f082bd5740767fb3a11ca5a",
+      "unchanged": true
+    },
+    "03_场景/配送站/配送站_空场.png": {
+      "sha256": "a0d93e3ae3a24dc410d46c3a450c9673952c9ea586582717fa2420c7b4b809d2",
+      "unchanged": true
+    },
+    "05_配音/周砚_B/配送站_对白_6秒.wav": {
+      "sha256": "b144f79982551c9c8f5841aa6d2e08a986f62cdd02c4bbf5158c2b53752636e0",
+      "unchanged": true
+    },
+    "02_资产/角色/周砚/周砚_角色主资产_v010.blend": {
+      "sha256": "cd63ea20551164d2e7499824621f4799b21f2610ad631f8b1df412c082e7b5aa",
+      "unchanged": true
+    },
+    "02_资产/角色/周砚/在制/周砚_头部重建工作稿_v020.blend": {
+      "sha256": "83fccdb2941c14d7cb0d5efda7151b3f5f163239df7e33bd950fc8cd0148482b",
+      "unchanged": true
+    }
+  },
+  "production_approved": false,
+  "production_asset": null,
+  "strategy": "先验证原画还原：3D动作＋SD手绘关键帧",
+  "novel_and_ledgers": "not in this script write scope",
+  "blender_gui_reloaded": false
+}

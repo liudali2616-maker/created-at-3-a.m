@@ -1,0 +1,65 @@
+{
+  "blender_version": "5.4.0 Alpha",
+  "skill_source_commit": "2c03822b33152cebe2f8fce2dded39de4ad8265c",
+  "imported_modules": [
+    "bx_audit",
+    "bx_review",
+    "bx_rig",
+    "bx_anim",
+    "bx_gp",
+    "bx_previs",
+    "bx_light"
+  ],
+  "drawing_match": [
+    "sculpted",
+    "same strokes and points: interpolable"
+  ],
+  "fcurve_count": 3,
+  "gp_report": {
+    "object": "COMPAT_GP_only_not_a_character",
+    "view_transform": "Standard",
+    "px_size": 0.008333333333333333,
+    "layers": [
+      {
+        "name": "Fills",
+        "use_lights": false,
+        "blend": "REGULAR",
+        "opacity": 1.0,
+        "hide": false,
+        "lock": false,
+        "masks": [],
+        "keys": [
+          1,
+          5,
+          9,
+          13
+        ]
+      },
+      {
+        "name": "Lines",
+        "use_lights": false,
+        "blend": "REGULAR",
+        "opacity": 1.0,
+        "hide": false,
+        "lock": false,
+        "masks": [],
+        "keys": [
+          1,
+          5,
+          9,
+          13
+        ]
+      }
+    ],
+    "issues": [],
+    "info": []
+  },
+  "scope": "Module imports, GP fills/lines, data inbetweens, action slots, Workbench stills, save/reopen only.",
+  "not_verified": [
+    "Rigify production binding",
+    "Full helper API surface",
+    "Final character animation",
+    "Final film rendering"
+  ],
+  "saved_file_reopened": true
+}

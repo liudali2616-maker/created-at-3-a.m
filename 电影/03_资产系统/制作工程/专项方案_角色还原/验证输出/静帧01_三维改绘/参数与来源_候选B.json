@@ -1,0 +1,75 @@
+{
+  "init_images": [
+    "输入_实际三维渲染.png"
+  ],
+  "prompt": "(best quality:1.1), one adult Chinese man, solo, head and shoulders portrait, three quarter view looking slightly to the left, (mature angular lean face:1.15), defined straight eyebrows, alert narrow brown eyes, small natural irises, slim jaw, (short tousled layered black hair:1.2), irregular wispy hair tufts, fitted open dark navy shirt, ivory crew neck t-shirt, clean expressive thin ink contours, hand drawn anime film keyframe, restrained flat cel shading, subtle warm skin colors, simple cream background, serious composed expression, closed mouth",
+  "negative_prompt": "child, little boy, baby face, chubby, round face, oversized eyes, doll, female, long hair, smooth helmet hair, shiny plastic, glossy, photorealistic, 3d render, CGI, blurry face, duplicate eyes, double eyebrows, distorted face, deformed neck, text, watermark, signature, multiple views, multiple people",
+  "seed": 213003,
+  "sampler_name": "DPM++ 2M",
+  "steps": 24,
+  "cfg_scale": 6.0,
+  "width": 512,
+  "height": 640,
+  "denoising_strength": 0.64,
+  "batch_size": 1,
+  "n_iter": 1,
+  "resize_mode": 0,
+  "restore_faces": false,
+  "include_init_images": false,
+  "save_images": false,
+  "alwayson_scripts": {
+    "ControlNet": {
+      "args": [
+        {
+          "enabled": true,
+          "module": "none",
+          "model": "control_depth-fp16 [400750f6]",
+          "image": "输入_实际三维深度.png",
+          "weight": 0.7,
+          "resize_mode": "Crop and Resize",
+          "low_vram": true,
+          "processor_res": 512,
+          "pixel_perfect": false,
+          "guidance_start": 0.0,
+          "guidance_end": 0.75,
+          "control_mode": "Balanced",
+          "save_detected_map": false
+        },
+        {
+          "enabled": true,
+          "module": "reference_only",
+          "model": "None",
+          "image": "输入_原画四分之三裁切.png",
+          "weight": 1.0,
+          "resize_mode": "Crop and Resize",
+          "low_vram": true,
+          "processor_res": 512,
+          "threshold_a": 0.5,
+          "threshold_b": 0.5,
+          "guidance_start": 0.0,
+          "guidance_end": 1.0,
+          "control_mode": "Balanced",
+          "save_detected_map": false
+        }
+      ]
+    }
+  },
+  "started_at": "2026-10-18T23:50:44.545609+08:00",
+  "source_reference": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\01_参考\\周砚_建模三视图_v015.png",
+  "source_reference_sha256": "deac303610aace8cb02cd6a6fcb5a573bf43cd872f082bd5740767fb3a11ca5a",
+  "source_3d_beauty": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\06_渲染\\角色造型\\当前头部工作稿\\四分之三.png",
+  "source_3d_beauty_sha256": "70a796410e7d37319784b2feb91b2fff5aabe91a4fcea6981edfa6215114a2e5",
+  "reference_crop_xyxy": [
+    679,
+    0,
+    1358,
+    726
+  ],
+  "scope": "single still img2img + reference_only + actual Blender camera depth; no temporal consistency test",
+  "art_review": "REWORK_NOT_APPROVED",
+  "status": "GENERATED_NOT_APPROVED",
+  "elapsed_seconds": 97.45,
+  "output": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\专项方案_角色还原\\验证输出\\静帧01_三维改绘\\SD_三维改绘_候选B.png",
+  "output_sha256": "eb19579c7e1edd90b683fdc1d41646c8acea757ef8f7f093f17b28b22aa6b7e5",
+  "review_file": "C:\\Users\\29207\\Documents\\Codex\\2026-10-12\\w\\outputs\\凌晨三点\\电影\\03_资产系统\\制作工程\\专项方案_角色还原\\日志\\静帧质量评审.json"
+}

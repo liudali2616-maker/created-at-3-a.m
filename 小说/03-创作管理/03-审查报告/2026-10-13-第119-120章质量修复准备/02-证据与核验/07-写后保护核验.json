@@ -1,0 +1,14 @@
+{
+  "capturedAt": "2026-10-13",
+  "algorithm": "SHA256",
+  "preexistingProjectFiles": 1125,
+  "preexistingFilesMatchedAfterPreparation": 1125,
+  "changedPreexistingFiles": 0,
+  "missingPreexistingFiles": 0,
+  "newFilesOutsideTargetDirectory": 0,
+  "frozenSourceCopies": 13,
+  "frozenSourceCopiesMatchingSourcesAndRecordedHashes": 13,
+  "chapter119SourceSHA256": "63A153F895825313C8ABB4F23964227CC8002C33E289568788BE6CD02858185E",
+  "chapter120SourceSHA256": "B6D39013C497012671EA8DCFD187DABFCC019EAF47E890269624E4D459C9B30E",
+  "note": "This preparation contains a route proposal only. The final project manifest is generated after the report and the delivery hash index, and excludes itself to avoid self-reference."
+}

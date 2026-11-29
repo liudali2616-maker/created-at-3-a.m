@@ -1,0 +1,2 @@
+rows (top first): arm_down.L, arm_up.L, elbow_120.L, wrist_twist_80.L, head_turn, head_nod
+columns: front, threequarter for arm joints, front, threequarter otherwise

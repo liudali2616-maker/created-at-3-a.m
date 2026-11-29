@@ -1,0 +1,15 @@
+{
+  "apiId": "468",
+  "model_name": "MiniMax-H3",
+  "duration": "5",
+  "resolution": "768P",
+  "input": "G:\\创作\\凌晨三点\\电影\\03_资产系统\\制作工程\\专项方案_角色还原\\云端对照_京东云\\输入\\周砚_云端对照首帧.png",
+  "input_sha256": "c4541843fd50db0003b6ea91144a31b467b8890ecd0a21cbe77efc2bd265d791",
+  "prompt": "以首帧人物为唯一角色，保持脸型、眉眼间距、鼻唇、黑色短碎发、藏青色翻领衬衫和米白圆领内搭一致。固定镜头的胸部以上近景，浅米色纯背景不变，清爽细线手绘动漫质感。0到1秒平静呼吸，视线略偏画面左侧；1到3秒头部缓慢向画面左侧转动约8度，眼神先行，自然眨眼一次；3到4秒眉峰轻微收紧，像克制地追问，嘴唇小幅张开再闭合一次；4到5秒停住视线。动作幅度小，肩颈连贯，保持成人清瘦体型、同一发型和衣领。不切镜，不换衣服，不添加物体、花纹、胡须或文字。",
+  "status": "WAITING_PUBLIC_REFERENCE_URL",
+  "submission_attempted": false,
+  "user_scope": "Exactly one 5-second JD Cloud comparison; retain original 3D + SD pipeline",
+  "upload_error": "Provider uploadMaterials returned error 500 DEFAULT_FAILED 网络异常",
+  "input_required": "A publicly accessible image URL; requested from user",
+  "browser_status": "Local browser use disabled in Work settings"
+}
