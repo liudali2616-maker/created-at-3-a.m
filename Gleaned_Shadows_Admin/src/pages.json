@@ -1,0 +1,67 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "数据概览",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "管理员登录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/novels/novels",
+			"style": {
+				"navigationBarTitleText": "小说管理",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/novel-edit/novel-edit",
+			"style": {
+				"navigationBarTitleText": "小说编辑",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/import/import",
+			"style": {
+				"navigationBarTitleText": "导入小说",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/chapters/chapters",
+			"style": {
+				"navigationBarTitleText": "章节管理",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/categories/categories",
+			"style": {
+				"navigationBarTitleText": "分类管理",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/members/members",
+			"style": {
+				"navigationBarTitleText": "成员列表",
+				"navigationStyle": "custom"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "凌晨三点管理后台",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#f5f3ee"
+	},
+	"uniIdRouter": {}
+}

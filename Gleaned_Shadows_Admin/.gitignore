@@ -1,0 +1,10 @@
+node_modules/
+dist/
+unpackage/
+.hbuilderx/
+.hbuilderv/
+.vite/
+*.log
+.env
+.env.*
+.DS_Store

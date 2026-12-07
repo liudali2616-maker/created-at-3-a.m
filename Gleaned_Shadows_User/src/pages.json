@@ -1,0 +1,92 @@
+{
+	"pages": [
+		{
+			"path": "pages/home/home",
+			"style": {
+				"navigationBarTitleText": "凌晨三点",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/library/library",
+			"style": {
+				"navigationBarTitleText": "书库",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/search/search",
+			"style": {
+				"navigationBarTitleText": "搜索",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/novel-detail/novel-detail",
+			"style": {
+				"navigationBarTitleText": "作品详情",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/reader/reader",
+			"style": {
+				"navigationBarTitleText": "阅读",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/bookshelf/bookshelf",
+			"style": {
+				"navigationBarTitleText": "书架",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/mine/mine",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"navigationStyle": "custom"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "凌晨三点",
+		"navigationBarBackgroundColor": "#0D1219",
+		"backgroundColor": "#0D1219"
+	},
+	"tabBar": {
+		"color": "#98A1AE",
+		"selectedColor": "#C9A35F",
+		"backgroundColor": "#141B26",
+		"borderStyle": "black",
+		"list": [
+			{
+				"pagePath": "pages/home/home",
+				"text": "首页",
+				"iconPath": "static/tabbar/home.png",
+				"selectedIconPath": "static/tabbar/home-active.png"
+			},
+			{
+				"pagePath": "pages/library/library",
+				"text": "书库",
+				"iconPath": "static/tabbar/library.png",
+				"selectedIconPath": "static/tabbar/library-active.png"
+			},
+			{
+				"pagePath": "pages/bookshelf/bookshelf",
+				"text": "书架",
+				"iconPath": "static/tabbar/shelf.png",
+				"selectedIconPath": "static/tabbar/shelf-active.png"
+			},
+			{
+				"pagePath": "pages/mine/mine",
+				"text": "我的",
+				"iconPath": "static/tabbar/mine.png",
+				"selectedIconPath": "static/tabbar/mine-active.png"
+			}
+		]
+	},
+	"uniIdRouter": {}
+}

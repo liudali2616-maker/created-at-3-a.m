@@ -1,0 +1,63 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: gs-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${GS_DB_ROOT_PASSWORD:-root123456}
+      MYSQL_DATABASE: ${GS_DB_NAME:-gleaned_shadows}
+      MYSQL_USER: ${GS_DB_USER:-gs}
+      MYSQL_PASSWORD: ${GS_DB_PASSWORD:-gs123456}
+      TZ: Asia/Shanghai
+    ports:
+      - "3306:3306"
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+      - --default-time-zone=+08:00
+    volumes:
+      - gs_mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p${GS_DB_ROOT_PASSWORD:-root123456}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: gs-redis
+    restart: unless-stopped
+    command: ["redis-server", "--requirepass", "${GS_REDIS_PASSWORD:-gs_redis_123456}", "--appendonly", "yes"]
+    ports:
+      - "6379:6379"
+    volumes:
+      - gs_redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "${GS_REDIS_PASSWORD:-gs_redis_123456}", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  minio:
+    image: minio/minio:latest
+    container_name: gs-minio
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${GS_OSS_ACCESS_KEY:-gsminio}
+      MINIO_ROOT_PASSWORD: ${GS_OSS_SECRET_KEY:-gsminio123456}
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - gs_minio_data:/data
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  gs_mysql_data:
+  gs_redis_data:
+  gs_minio_data:

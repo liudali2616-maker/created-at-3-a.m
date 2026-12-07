@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>凌晨三点 · 用户端原型</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="user.css">
+<style>
+  .searchbar.inline { margin: 0; flex: 1; }
+  .detail-body-wrap { display: flex; flex-direction: column; }
+  .reco-title { padding: 0 20px; margin: 20px 0 10px; font-family: var(--font-display); font-size: 15px; }
+</style>
+</head>
+<body class="user-page">
+<div class="proto-stage">
+  <aside class="proto-side" id="proto-side">
+    <div class="proto-brand">
+      <div class="proto-moon" aria-hidden="true"></div>
+      <div>
+        <div class="proto-brand-name">凌晨三点</div>
+        <span class="proto-brand-en">GLEANED SHADOWS</span>
+      </div>
+    </div>
+
+    <p class="proto-intro">
+      深夜文学阅读 App 一期原型。<strong>游客可直接阅读</strong>，微信登录后同步书架与阅读进度。
+      所有数据为演示数据，交互与真实接口一一对应。
+    </p>
+
+    <div class="proto-divider"></div>
+
+    <div>
+      <div class="proto-nav-label">SCREENS / 页面</div>
+      <nav class="proto-nav" id="proto-nav">
+        <button data-jump="home" class="active"><span class="idx">01</span>首页</button>
+        <button data-jump="library"><span class="idx">02</span>书库</button>
+        <button data-jump="search"><span class="idx">03</span>搜索</button>
+        <button data-jump="detail"><span class="idx">04</span>小说详情</button>
+        <button data-jump="reader"><span class="idx">05</span>阅读器</button>
+        <button data-jump="bookshelf"><span class="idx">06</span>书架</button>
+        <button data-jump="mine"><span class="idx">07</span>我的</button>
+        <button data-jump="login"><span class="idx">08</span>登录抽屉</button>
+      </nav>
+    </div>
+
+    <div class="proto-side-foot">
+      <button class="proto-reset" id="reset-demo">
+        <span data-icon="rotate-ccw"></span> 重置演示数据
+      </button>
+      <div class="proto-side-note">
+        一期范围：小说 / 书库 / 阅读器 / 书架 / 进度。<br>
+        相册、手绘与 AI 生成仅做二期规划，不在本原型中提供入口。
+      </div>
+    </div>
+  </aside>
+
+  <main class="proto-phone-area">
+    <div class="phone" id="phone">
+      <div class="phone-screen" id="phone-screen" data-mode="night">
+        <div class="dynamic-island"></div>
+        <div class="statusbar">
+          <span>03:00</span>
+          <span class="statusbar-right">
+            <span data-icon="signal"></span>
+            <span data-icon="wifi"></span>
+            <span data-icon="battery"></span>
+          </span>
+        </div>
+
+        <div class="app-viewport" id="app-viewport">
+          <!-- 首页 -->
+          <section class="screen active has-tab" data-screen="home">
+            <header class="app-head">
+              <div class="app-brand">
+                <span class="cn">凌晨三点</span>
+                <span class="en">GLEANED SHADOWS</span>
+              </div>
+              <button class="icon-btn" data-action="open-search" aria-label="搜索">
+                <span data-icon="search"></span>
+              </button>
+            </header>
+            <p class="app-quote"><span class="dot">·</span>写给还醒着的人。今夜有十二个故事，等你翻开。</p>
+            <div id="home-body">
+              <div class="loading-wrap">
+                <div class="loading-row">
+                  <div class="skeleton sk sk-cover"></div>
+                  <div style="flex:1;display:flex;flex-direction:column;gap:10px">
+                    <div class="skeleton sk-line short"></div>
+                    <div class="skeleton sk-line"></div>
+                    <div class="skeleton sk-line"></div>
+                  </div>
+                </div>
+                <div class="skeleton" style="height:160px;border-radius:14px;margin-top:8px"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 书库 -->
+          <section class="screen has-tab" data-screen="library">
+            <div class="page-head">
+              <div class="grow">
+                <div class="page-title">书库</div>
+                <div class="page-sub">十二个故事，按你今晚的心情挑一本</div>
+              </div>
+            </div>
+            <div class="searchbar">
+              <span data-icon="search"></span>
+              <input id="library-search" type="text" placeholder="搜书名、作者或标签" autocomplete="off">
+            </div>
+            <div class="chips" id="library-chips"></div>
+            <div class="section-head" style="margin-top:16px">
+              <span class="section-title" style="font-size:14px" id="library-count">共 12 本</span>
+              <button class="section-more" id="sort-toggle">
+                最新上架 <span data-icon="chevron-down"></span>
+              </button>
+            </div>
+            <div class="book-grid" id="library-grid"></div>
+          </section>
+
+          <!-- 搜索 -->
+          <section class="screen" data-screen="search">
+            <div class="page-head">
+              <button class="back" data-action="back" aria-label="返回"><span data-icon="chevron-left"></span></button>
+              <div class="searchbar inline">
+                <span data-icon="search"></span>
+                <input id="search-input" type="text" placeholder="搜书名、作者或标签" autocomplete="off">
+              </div>
+            </div>
+            <div id="search-body"></div>
+          </section>
+
+          <!-- 详情 -->
+          <section class="screen" data-screen="detail">
+            <div id="detail-body" class="detail-body-wrap"></div>
+          </section>
+
+          <!-- 阅读器 -->
+          <section class="screen reader-screen theme-paper" data-screen="reader" id="reader-screen">
+            <div class="reader-top">
+              <button class="back" data-action="reader-back" aria-label="返回详情">
+                <span data-icon="chevron-left"></span>
+              </button>
+              <div class="reader-top-main">
+                <div class="reader-top-title" id="reader-novel-title">雾港来信</div>
+                <div class="reader-top-sub" id="reader-top-sub">第 1 章</div>
+              </div>
+              <button class="back" data-action="reader-catalog" aria-label="目录">
+                <span data-icon="list"></span>
+              </button>
+            </div>
+            <div class="reader-scroll" id="reader-scroll">
+              <div class="reader-chapter-title" id="reader-title">灯塔熄灭的十三秒</div>
+              <div class="reader-chapter-meta" id="reader-meta">第 1 章 · 4,210 字</div>
+              <div class="reader-body" id="reader-body"></div>
+              <div class="reader-end">— 本章完 —</div>
+            </div>
+            <div class="reader-counter" id="reader-counter">1 / 42</div>
+            <div class="reader-bottom">
+              <div class="reader-progress"><span id="reader-progress-bar" style="width:2%"></span></div>
+              <div class="reader-tools">
+                <button class="reader-tool" data-action="reader-prev">
+                  <span data-icon="chevron-left"></span>上一章
+                </button>
+                <button class="reader-tool" data-action="reader-catalog">
+                  <span data-icon="list"></span>目录
+                </button>
+                <button class="reader-tool" data-action="reader-next">
+                  <span data-icon="chevron-right"></span>下一章
+                </button>
+                <button class="reader-tool" data-action="reader-settings">
+                  <span data-icon="type"></span>设置
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- 书架 -->
+          <section class="screen has-tab" data-screen="bookshelf">
+            <div id="shelf-body"></div>
+          </section>
+
+          <!-- 我的 -->
+          <section class="screen has-tab" data-screen="mine">
+            <div class="mine-head" id="mine-card"></div>
+            <div class="mine-menu">
+              <button class="mine-row" data-action="reader-settings">
+                <span data-icon="type"></span>阅读设置
+                <span class="ico chev" data-icon="chevron-right"></span>
+              </button>
+              <button class="mine-row" data-action="clear-cache">
+                <span data-icon="rotate-ccw"></span>清除缓存
+                <span class="ico chev" data-icon="chevron-right"></span>
+              </button>
+              <button class="mine-row" data-action="about">
+                <span data-icon="book-open"></span>关于凌晨三点
+                <span class="ico chev" data-icon="chevron-right"></span>
+              </button>
+              <button class="mine-row" data-action="feedback">
+                <span data-icon="message-circle"></span>意见反馈
+                <span class="ico chev" data-icon="chevron-right"></span>
+              </button>
+              <button class="mine-row hidden" id="logout-row" data-action="logout">
+                <span data-icon="log-out"></span>退出登录
+                <span class="ico chev" data-icon="chevron-right"></span>
+              </button>
+            </div>
+            <div class="mine-version">凌晨三点 V1.0.0 · GLEANED SHADOWS</div>
+          </section>
+        </div>
+
+        <nav class="tabbar visible" id="tabbar">
+          <button class="tab active" data-tab="home">
+            <span data-icon="home"></span>首页
+          </button>
+          <button class="tab" data-tab="library">
+            <span data-icon="library"></span>书库
+          </button>
+          <button class="tab" data-tab="bookshelf">
+            <span data-icon="bookmark"></span>书架
+          </button>
+          <button class="tab" data-tab="mine">
+            <span data-icon="user"></span>我的
+          </button>
+        </nav>
+
+        <div class="sheet-mask" id="sheet-mask"></div>
+        <section class="sheet" id="sheet" aria-hidden="true">
+          <div class="sheet-handle"></div>
+          <div class="sheet-head">
+            <div>
+              <div class="sheet-title" id="sheet-title">目录</div>
+              <div class="sheet-sub" id="sheet-sub"></div>
+            </div>
+            <button class="sheet-close" data-action="close-sheet" aria-label="关闭">
+              <span data-icon="x"></span>
+            </button>
+          </div>
+          <div class="sheet-body" id="sheet-body"></div>
+        </section>
+
+        <div class="phone-toast-host" id="phone-toast-host"></div>
+      </div>
+    </div>
+    <p class="phone-hint">390 × 844 · 点击左侧可跳转页面 · 离线原型</p>
+  </main>
+</div>
+
+<script src="icons.js"></script>
+<script src="mock.js"></script>
+<script src="api.js"></script>
+<script src="user.js"></script>
+</body>
+</html>

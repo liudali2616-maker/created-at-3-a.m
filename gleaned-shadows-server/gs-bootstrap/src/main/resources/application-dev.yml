@@ -1,0 +1,31 @@
+spring:
+  datasource:
+    url: ${GS_DB_URL:jdbc:mysql://localhost:3306/gleaned_shadows?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false}
+    username: ${GS_DB_USER:gs}
+    password: ${GS_DB_PASSWORD:gs123456}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: false
+  data:
+    redis:
+      host: ${GS_REDIS_HOST:localhost}
+      port: ${GS_REDIS_PORT:6379}
+      password: ${GS_REDIS_PASSWORD:123456}
+      repositories:
+        enabled: false
+
+management:
+  health:
+    redis:
+      enabled: true
+
+gs:
+  storage:
+    type: local
+    local-root: ./data/uploads
+  wechat:
+    mock: ${GS_WX_MOCK:true}
+    app-id: ${GS_WX_APP_ID:}
+    app-secret: ${GS_WX_APP_SECRET:}

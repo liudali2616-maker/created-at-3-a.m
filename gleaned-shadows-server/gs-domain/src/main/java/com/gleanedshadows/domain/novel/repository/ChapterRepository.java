@@ -1,0 +1,44 @@
+package com.gleanedshadows.domain.novel.repository;
+
+import com.gleanedshadows.domain.novel.model.Chapter;
+import com.gleanedshadows.domain.novel.model.ChapterDetail;
+import com.gleanedshadows.domain.novel.model.ChapterDraft;
+
+import java.util.List;
+import java.util.Optional;
+
+/**
+ * 章节仓储端口。章节元数据与正文分表存储，由同一仓储维护一致性。
+ */
+public interface ChapterRepository {
+
+    void insertAll(Long novelId, List<ChapterDraft> drafts);
+
+    void insert(Long novelId, ChapterDraft draft);
+
+    void updateTitle(Long chapterId, String title);
+
+    void updateContent(Long chapterId, String content, int wordCount);
+
+    void deleteById(Long chapterId);
+
+    void deleteByNovelId(Long novelId);
+
+    List<Chapter> findByNovelId(Long novelId);
+
+    Optional<ChapterDetail> findDetailById(Long chapterId);
+
+    Optional<String> findContentById(Long chapterId);
+
+    int maxSeq(Long novelId);
+
+    /**
+     * 按当前顺序将序号重排为 1..N，用于删除章节后消除空号。
+     */
+    void renumber(Long novelId);
+
+    /**
+     * 交换两章序号，用于上下移动。实现需规避 (novel_id, seq) 唯一约束冲突。
+     */
+    void swapSeq(Long novelId, Long firstChapterId, Long secondChapterId);
+}

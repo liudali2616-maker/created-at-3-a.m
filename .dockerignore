@@ -1,0 +1,12 @@
+# 生产镜像构建上下文仅保留后端与管理端 H5 源码
+*
+!gleaned-shadows-server
+!gleaned-shadows-server/**
+!Gleaned_Shadows_Admin
+!Gleaned_Shadows_Admin/**
+
+# 排除构建产物与依赖缓存
+gleaned-shadows-server/**/target
+Gleaned_Shadows_Admin/node_modules
+Gleaned_Shadows_Admin/dist
+Gleaned_Shadows_Admin/.hbuilderx

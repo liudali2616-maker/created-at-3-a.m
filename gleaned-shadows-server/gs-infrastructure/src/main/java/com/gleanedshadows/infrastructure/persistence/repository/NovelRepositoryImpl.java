@@ -1,0 +1,183 @@
+package com.gleanedshadows.infrastructure.persistence.repository;
+
+import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
+import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
+import com.baomidou.mybatisplus.core.toolkit.Wrappers;
+import com.gleanedshadows.common.util.TextUtils;
+import com.gleanedshadows.domain.novel.model.Novel;
+import com.gleanedshadows.domain.novel.model.NovelQuery;
+import com.gleanedshadows.domain.novel.model.NovelStatus;
+import com.gleanedshadows.domain.novel.repository.NovelRepository;
+import com.gleanedshadows.infrastructure.persistence.converter.NovelConverter;
+import com.gleanedshadows.infrastructure.persistence.entity.NovelDO;
+import com.gleanedshadows.infrastructure.persistence.mapper.NovelMapper;
+import org.springframework.stereotype.Repository;
+
+import java.time.LocalDateTime;
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+
+@Repository
+public class NovelRepositoryImpl implements NovelRepository {
+
+    private final NovelMapper novelMapper;
+
+    public NovelRepositoryImpl(NovelMapper novelMapper) {
+        this.novelMapper = novelMapper;
+    }
+
+    @Override
+    public void insert(Novel novel) {
+        novelMapper.insert(NovelConverter.toDO(novel));
+    }
+
+    @Override
+    public boolean update(Novel novel) {
+        int rows = novelMapper.update(null, Wrappers.<NovelDO>lambdaUpdate()
+                .eq(NovelDO::getId, novel.id())
+                .eq(NovelDO::getVersion, novel.version())
+                .eq(NovelDO::getDeleted, 0)
+                .set(NovelDO::getTitle, novel.title())
+                .set(NovelDO::getAuthorName, novel.authorName())
+                .set(NovelDO::getCoverUrl, novel.coverUrl())
+                .set(NovelDO::getSummary, novel.summary())
+                .set(NovelDO::getCategoryId, novel.categoryId())
+                .set(NovelDO::getTags, NovelConverter.toDO(novel).getTags())
+                .set(NovelDO::getStatus, novel.status().name())
+                .set(NovelDO::getWordCount, novel.wordCount())
+                .set(NovelDO::getChapterCount, novel.chapterCount())
+                .set(NovelDO::getViewCount, novel.viewCount())
+                .set(NovelDO::getBookshelfCount, novel.bookshelfCount())
+                .set(NovelDO::getLatestChapterId, novel.latestChapterId())
+                .set(NovelDO::getLatestChapterSeq, novel.latestChapterSeq())
+                .set(NovelDO::getLatestChapterTitle, novel.latestChapterTitle())
+                .set(NovelDO::getPublishedAt, novel.publishedAt())
+                .set(NovelDO::getUpdatedAt, novel.updatedAt())
+                .set(NovelDO::getVersion, novel.version() + 1));
+        return rows > 0;
+    }
+
+    @Override
+    public Optional<Novel> findById(Long id) {
+        NovelDO record = novelMapper.selectOne(Wrappers.<NovelDO>lambdaQuery()
+                .eq(NovelDO::getId, id)
+                .eq(NovelDO::getDeleted, 0));
+        return Optional.ofNullable(record).map(NovelConverter::toDomain);
+    }
+
+    @Override
+    public Optional<Novel> findByTitle(String title) {
+        List<NovelDO> records = novelMapper.selectList(Wrappers.<NovelDO>lambdaQuery()
+                .eq(NovelDO::getTitle, title)
+                .eq(NovelDO::getDeleted, 0)
+                .last("LIMIT 1"));
+        return records.stream().findFirst().map(NovelConverter::toDomain);
+    }
+
+    @Override
+    public boolean existsByTitle(String title) {
+        return novelMapper.selectCount(Wrappers.<NovelDO>lambdaQuery()
+                .eq(NovelDO::getTitle, title)
+                .eq(NovelDO::getDeleted, 0)) > 0;
+    }
+
+    @Override
+    public List<Novel> findPage(NovelQuery query, long offset, long limit) {
+        LambdaQueryWrapper<NovelDO> wrapper = buildQuery(query);
+        if (query != null && query.hot()) {
+            wrapper.orderByDesc(NovelDO::getViewCount).orderByDesc(NovelDO::getUpdatedAt);
+        } else {
+            wrapper.orderByDesc(NovelDO::getUpdatedAt);
+        }
+        wrapper.last("LIMIT " + Math.max(1, limit) + " OFFSET " + Math.max(0, offset));
+        return novelMapper.selectList(wrapper).stream()
+                .map(NovelConverter::toDomain)
+                .toList();
+    }
+
+    @Override
+    public long count(NovelQuery query) {
+        return novelMapper.selectCount(buildQuery(query));
+    }
+
+    @Override
+    public long countByStatus(NovelStatus status) {
+        return novelMapper.selectCount(Wrappers.<NovelDO>lambdaQuery()
+                .eq(NovelDO::getStatus, status.name())
+                .eq(NovelDO::getDeleted, 0));
+    }
+
+    @Override
+    public long countByCategory(Long categoryId) {
+        return novelMapper.selectCount(Wrappers.<NovelDO>lambdaQuery()
+                .eq(NovelDO::getCategoryId, categoryId)
+                .eq(NovelDO::getDeleted, 0));
+    }
+
+    @Override
+    public long sumChapterCount() {
+        return sum("COALESCE(SUM(chapter_count),0)");
+    }
+
+    @Override
+    public long sumViewCount() {
+        return sum("COALESCE(SUM(view_count),0)");
+    }
+
+    @Override
+    public List<Novel> findHot(int limit) {
+        return novelMapper.selectList(Wrappers.<NovelDO>lambdaQuery()
+                        .eq(NovelDO::getDeleted, 0)
+                        .eq(NovelDO::getStatus, NovelStatus.PUBLISHED.name())
+                        .orderByDesc(NovelDO::getViewCount)
+                        .last("LIMIT " + Math.max(1, limit)))
+                .stream()
+                .map(NovelConverter::toDomain)
+                .toList();
+    }
+
+    @Override
+    public void deleteById(Long id) {
+        novelMapper.update(null, Wrappers.<NovelDO>lambdaUpdate()
+                .eq(NovelDO::getId, id)
+                .eq(NovelDO::getDeleted, 0)
+                .set(NovelDO::getDeleted, 1)
+                .set(NovelDO::getUpdatedAt, LocalDateTime.now()));
+    }
+
+    private LambdaQueryWrapper<NovelDO> buildQuery(NovelQuery query) {
+        LambdaQueryWrapper<NovelDO> wrapper = Wrappers.<NovelDO>lambdaQuery()
+                .eq(NovelDO::getDeleted, 0);
+        if (query == null) {
+            return wrapper;
+        }
+        if (query.status() != null) {
+            wrapper.eq(NovelDO::getStatus, query.status().name());
+        }
+        if (query.categoryId() != null) {
+            wrapper.eq(NovelDO::getCategoryId, query.categoryId());
+        }
+        if (TextUtils.isNotBlank(query.keyword())) {
+            String keyword = query.keyword();
+            wrapper.and(inner -> inner.like(NovelDO::getTitle, keyword)
+                    .or().like(NovelDO::getAuthorName, keyword)
+                    .or().like(NovelDO::getSummary, keyword));
+        }
+        return wrapper;
+    }
+
+    private long sum(String expression) {
+        List<Map<String, Object>> rows = novelMapper.selectMaps(
+                new QueryWrapper<NovelDO>().select(expression + " AS total").eq("deleted", 0));
+        if (rows.isEmpty() || rows.get(0).isEmpty()) {
+            return 0L;
+        }
+        Object value = rows.get(0).values().iterator().next();
+        if (value == null) {
+            return 0L;
+        }
+        return value instanceof Number number ? number.longValue()
+                : Long.parseLong(value.toString());
+    }
+}

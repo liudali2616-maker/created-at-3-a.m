@@ -1,0 +1,60 @@
+server:
+  port: ${GS_SERVER_PORT:9200}
+
+spring:
+  application:
+    name: gleaned-shadows-server
+  threads:
+    virtual:
+      enabled: true
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 21MB
+  datasource:
+    url: jdbc:h2:mem:gs;MODE=MySQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  flyway:
+    enabled: false
+  data:
+    redis:
+      repositories:
+        enabled: false
+
+sa-token:
+  token-name: Authorization
+  token-prefix: Bearer
+  timeout: 604800
+  active-timeout: -1
+  is-concurrent: true
+  is-share: false
+  token-style: uuid
+  is-log: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+  health:
+    redis:
+      enabled: false
+
+gs:
+  storage:
+    type: ${GS_STORAGE_TYPE:local}
+    local-root: ${GS_STORAGE_ROOT:./data/uploads}
+    endpoint: ${GS_STORAGE_ENDPOINT:}
+    region: ${GS_STORAGE_REGION:us-east-1}
+    bucket: ${GS_STORAGE_BUCKET:}
+    access-key: ${GS_STORAGE_ACCESS_KEY:}
+    secret-key: ${GS_STORAGE_SECRET_KEY:}
+  wechat:
+    mock: ${GS_WX_MOCK:true}
+    app-id: ${GS_WX_APP_ID:}
+    app-secret: ${GS_WX_APP_SECRET:}

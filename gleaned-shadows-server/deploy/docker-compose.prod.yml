@@ -1,0 +1,109 @@
+name: gleaned-shadows
+
+services:
+  mysql:
+    image: mysql:8.0.32
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-change-me-root}
+      MYSQL_DATABASE: gleaned_shadows
+      MYSQL_USER: gs
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-change-me-gs}
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--requirepass", "${REDIS_PASSWORD:-change-me-redis}"]
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a $$REDIS_PASSWORD ping | grep PONG"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD:-change-me-redis}
+
+  minio:
+    image: minio/minio:latest
+    restart: unless-stopped
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-gs-minio}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-change-me-minio}
+    volumes:
+      - minio-data:/data
+
+  minio-init:
+    image: minio/mc:latest
+    depends_on:
+      - minio
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-gs-minio}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-change-me-minio}
+    entrypoint:
+      - /bin/sh
+      - -c
+      - >-
+        until mc alias set local http://minio:9000 $$MINIO_ROOT_USER $$MINIO_ROOT_PASSWORD;
+        do sleep 2; done;
+        mc mb -p local/gs-imports || true
+    restart: "no"
+
+  server:
+    build:
+      context: ../..
+      dockerfile: gleaned-shadows-server/deploy/Dockerfile
+      target: server
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
+      SPRING_PROFILES_ACTIVE: prod
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/gleaned_shadows?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+      SPRING_DATASOURCE_USERNAME: gs
+      SPRING_DATASOURCE_PASSWORD: ${MYSQL_PASSWORD:-change-me-gs}
+      SPRING_DATA_REDIS_HOST: redis
+      SPRING_DATA_REDIS_PORT: "6379"
+      SPRING_DATA_REDIS_PASSWORD: ${REDIS_PASSWORD:-change-me-redis}
+      GS_STORAGE_TYPE: s3
+      GS_STORAGE_ENDPOINT: http://minio:9000
+      GS_STORAGE_BUCKET: gs-imports
+      GS_STORAGE_ACCESS_KEY: ${MINIO_ROOT_USER:-gs-minio}
+      GS_STORAGE_SECRET_KEY: ${MINIO_ROOT_PASSWORD:-change-me-minio}
+      GS_WX_MOCK: ${GS_WX_MOCK:-true}
+      GS_WX_APP_ID: ${GS_WX_APP_ID:-}
+      GS_WX_APP_SECRET: ${GS_WX_APP_SECRET:-}
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      minio:
+        condition: service_started
+
+  nginx:
+    build:
+      context: ../..
+      dockerfile: gleaned-shadows-server/deploy/Dockerfile
+      target: console
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    depends_on:
+      - server
+
+volumes:
+  mysql-data:
+  redis-data:
+  minio-data:
