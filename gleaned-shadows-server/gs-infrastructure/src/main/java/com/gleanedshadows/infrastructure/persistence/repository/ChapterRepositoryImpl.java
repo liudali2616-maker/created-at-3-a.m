@@ -38,6 +38,7 @@ public class ChapterRepositoryImpl implements ChapterRepository {
             ChapterDO chapter = new ChapterDO();
             chapter.setId(draft.id());
             chapter.setNovelId(novelId);
+            chapter.setVolumeId(draft.volumeId());
             chapter.setSeq(draft.seq());
             chapter.setTitle(draft.title());
             chapter.setWordCount(draft.wordCount());
@@ -65,6 +66,7 @@ public class ChapterRepositoryImpl implements ChapterRepository {
         ChapterDO chapter = new ChapterDO();
         chapter.setId(draft.id());
         chapter.setNovelId(novelId);
+        chapter.setVolumeId(draft.volumeId());
         chapter.setSeq(draft.seq());
         chapter.setTitle(draft.title());
         chapter.setWordCount(draft.wordCount());
@@ -101,6 +103,22 @@ public class ChapterRepositoryImpl implements ChapterRepository {
                 .eq(ChapterDO::getId, chapterId)
                 .set(ChapterDO::getWordCount, wordCount)
                 .set(ChapterDO::getUpdatedAt, now));
+    }
+
+    @Override
+    public void updateVolume(Long chapterId, Long volumeId) {
+        chapterMapper.update(null, Wrappers.<ChapterDO>lambdaUpdate()
+                .eq(ChapterDO::getId, chapterId)
+                .set(ChapterDO::getVolumeId, volumeId)
+                .set(ChapterDO::getUpdatedAt, LocalDateTime.now()));
+    }
+
+    @Override
+    public void clearVolume(Long volumeId) {
+        chapterMapper.update(null, Wrappers.<ChapterDO>lambdaUpdate()
+                .eq(ChapterDO::getVolumeId, volumeId)
+                .set(ChapterDO::getVolumeId, null)
+                .set(ChapterDO::getUpdatedAt, LocalDateTime.now()));
     }
 
     @Override

@@ -71,6 +71,23 @@
 					<view v-if="chapters.length === 0" class="empty-tip">
 						<text class="empty-tip-text">暂无章节</text>
 					</view>
+					<view v-else-if="hasVolumes" class="volume-list">
+						<view v-for="group in catalogGroups" :key="group.key" class="volume-block">
+							<view class="volume-head" @click="toggleVolume(group.key)">
+								<text class="volume-seq">{{ group.volume == null ? '·' : '卷 ' + group.volume.seq }}</text>
+								<text class="volume-title">{{ group.volume == null ? '未分卷' : group.volume.title }}</text>
+								<text class="volume-count">{{ group.chapters.length }} 章</text>
+								<text class="volume-arrow">{{ isExpanded(group.key) ? '收起' : '展开' }}</text>
+							</view>
+							<view v-if="isExpanded(group.key)" class="chapter-list volume-chapters">
+								<view v-for="chapter in group.chapters" :key="chapter.id" class="chapter-row" @click="openChapter(chapter)">
+									<text class="chapter-seq">{{ chapter.seq }}</text>
+									<text class="chapter-title">{{ chapter.title }}</text>
+									<text class="chapter-words">{{ chapter.wordCount }} 字</text>
+								</view>
+							</view>
+						</view>
+					</view>
 					<view v-else class="chapter-list">
 						<view v-for="chapter in visibleChapters" :key="chapter.id" class="chapter-row" @click="openChapter(chapter)">
 							<text class="chapter-seq">{{ chapter.seq }}</text>
@@ -125,11 +142,18 @@
 	import { loadProgress } from '../../common/storage'
 	import { PAGE_TOP_STYLE } from '../../common/layout'
 	import { themeStyle } from '../../stores/theme'
-	import type { Category, Chapter, Novel, PageResult, ReadingProgress } from '../../common/types'
+	import type { Category, Chapter, Novel, PageResult, ReadingProgress, Volume } from '../../common/types'
+
+	interface CatalogGroup {
+		key: string
+		volume: Volume | null
+		chapters: Chapter[]
+	}
 
 	const novelId = ref('')
 	const novel = ref<Novel | null>(null)
 	const chapters = ref<Chapter[]>([])
+	const volumes = ref<Volume[]>([])
 	const categories = ref<Category[]>([])
 	const recommendations = ref<Novel[]>([])
 	const progress = ref<ReadingProgress | null>(null)
@@ -138,6 +162,33 @@
 	const loginVisible = ref(false)
 	const showAll = ref(false)
 	const inShelf = ref(false)
+	const expandedVolumes = ref<Record<string, boolean>>({})
+
+	const hasVolumes = computed(() => volumes.value.length > 0)
+
+	const catalogGroups = computed<CatalogGroup[]>(() => {
+		if (volumes.value.length === 0) {
+			return [{ key: 'all', volume: null, chapters: chapters.value }]
+		}
+		const groups: CatalogGroup[] = volumes.value.map((volume) => ({
+			key: volume.id,
+			volume: volume,
+			chapters: chapters.value.filter((chapter) => chapter.volumeId === volume.id)
+		}))
+		const loose = chapters.value.filter((chapter) => chapter.volumeId == null)
+		if (loose.length > 0) {
+			groups.push({ key: 'loose', volume: null, chapters: loose })
+		}
+		return groups
+	})
+
+	function isExpanded(key: string): boolean {
+		return expandedVolumes.value[key] === true
+	}
+
+	function toggleVolume(key: string) {
+		expandedVolumes.value[key] = !isExpanded(key)
+	}
 
 	const categoryName = computed(() => {
 		if (novel.value == null) {
@@ -173,6 +224,16 @@
 			})
 			.then((list) => {
 				chapters.value = list
+				return request<Volume[]>('GET', '/api/v1/novels/' + novelId.value + '/volumes')
+					.catch(() => [] as Volume[])
+			})
+			.then((list) => {
+				volumes.value = list
+				const expanded: Record<string, boolean> = {}
+				if (list.length > 0) {
+					expanded[list[0].id] = true
+				}
+				expandedVolumes.value = expanded
 			})
 			.catch((error: any) => {
 				errorText.value = error.message
@@ -451,6 +512,54 @@
 		border-radius: 16px;
 		padding: 4px 16px;
 		box-shadow: 0 4px 16px -8px rgba(0, 0, 0, 0.06);
+	}
+
+	.volume-list {
+		flex-direction: column;
+		gap: 12px;
+	}
+
+	.volume-block {
+		flex-direction: column;
+	}
+
+	.volume-head {
+		flex-direction: row;
+		align-items: center;
+		padding: 12px 16px;
+		border-radius: 14px;
+		background-color: rgba(var(--gs-accent-rgb), 0.1);
+	}
+
+	.volume-seq {
+		font-size: 11px;
+		color: var(--gs-accent);
+		margin-right: 10px;
+	}
+
+	.volume-title {
+		flex: 1;
+		font-size: 13.5px;
+		font-weight: 600;
+		color: var(--gs-text);
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
+	.volume-count {
+		font-size: 11.5px;
+		color: var(--gs-muted);
+		margin-right: 10px;
+	}
+
+	.volume-arrow {
+		font-size: 11.5px;
+		color: var(--gs-accent);
+	}
+
+	.volume-chapters {
+		margin-top: 8px;
 	}
 
 	.chapter-row {

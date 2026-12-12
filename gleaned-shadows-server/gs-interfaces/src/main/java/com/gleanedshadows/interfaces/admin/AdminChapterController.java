@@ -52,7 +52,7 @@ public class AdminChapterController {
     public Result<ChapterDetailDTO> create(@PathVariable Long novelId,
                                            @Valid @RequestBody ChapterRequest request) {
         return Result.ok(chapterCommandService.create(novelId,
-                new CreateChapterCmd(request.title(), request.content())));
+                new CreateChapterCmd(request.title(), request.content(), request.volumeId())));
     }
 
     @PutMapping("/{chapterId}")
@@ -60,7 +60,7 @@ public class AdminChapterController {
                                            @PathVariable Long chapterId,
                                            @Valid @RequestBody ChapterRequest request) {
         return Result.ok(chapterCommandService.update(novelId, chapterId,
-                new UpdateChapterCmd(request.title(), request.content())));
+                new UpdateChapterCmd(request.title(), request.content(), request.volumeId())));
     }
 
     @DeleteMapping("/{chapterId}")

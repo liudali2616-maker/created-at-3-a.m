@@ -12,6 +12,7 @@ public class ChapterDO {
     @TableId(type = IdType.INPUT)
     private Long id;
     private Long novelId;
+    private Long volumeId;
     private Integer seq;
     private String title;
     private Integer wordCount;
@@ -33,6 +34,14 @@ public class ChapterDO {
 
     public void setNovelId(Long novelId) {
         this.novelId = novelId;
+    }
+
+    public Long getVolumeId() {
+        return volumeId;
+    }
+
+    public void setVolumeId(Long volumeId) {
+        this.volumeId = volumeId;
     }
 
     public Integer getSeq() {

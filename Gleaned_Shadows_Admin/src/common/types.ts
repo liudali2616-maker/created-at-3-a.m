@@ -34,9 +34,20 @@ export interface Novel {
 export interface Chapter {
 	id: string
 	novelId: string
+	volumeId: string | null
 	seq: number
 	title: string
 	wordCount: number
+	createdAt: string
+	updatedAt: string
+}
+
+export interface Volume {
+	id: string
+	novelId: string
+	seq: number
+	title: string
+	chapterCount: number
 	createdAt: string
 	updatedAt: string
 }

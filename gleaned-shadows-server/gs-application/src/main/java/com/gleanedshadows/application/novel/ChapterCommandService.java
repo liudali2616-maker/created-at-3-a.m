@@ -12,8 +12,10 @@ import com.gleanedshadows.domain.novel.model.ChapterDetail;
 import com.gleanedshadows.domain.novel.model.ChapterDraft;
 import com.gleanedshadows.domain.novel.model.Novel;
 import com.gleanedshadows.domain.novel.model.NovelStats;
+import com.gleanedshadows.domain.novel.model.Volume;
 import com.gleanedshadows.domain.novel.repository.ChapterRepository;
 import com.gleanedshadows.domain.novel.repository.NovelRepository;
+import com.gleanedshadows.domain.novel.repository.VolumeRepository;
 import com.gleanedshadows.domain.novel.service.WordCounter;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -26,10 +28,13 @@ public class ChapterCommandService {
 
     private final NovelRepository novelRepository;
     private final ChapterRepository chapterRepository;
+    private final VolumeRepository volumeRepository;
 
-    public ChapterCommandService(NovelRepository novelRepository, ChapterRepository chapterRepository) {
+    public ChapterCommandService(NovelRepository novelRepository, ChapterRepository chapterRepository,
+                                 VolumeRepository volumeRepository) {
         this.novelRepository = novelRepository;
         this.chapterRepository = chapterRepository;
+        this.volumeRepository = volumeRepository;
     }
 
     @Transactional
@@ -39,6 +44,7 @@ public class ChapterCommandService {
         if (content.isEmpty()) {
             throw new BizException(ErrorCode.BAD_REQUEST, "正文不能为空", null);
         }
+        Long volumeId = checkVolume(novelId, normalizeVolumeId(cmd.volumeId()));
         int seq = chapterRepository.maxSeq(novelId) + 1;
         String title = TextUtils.trimToEmpty(cmd.title());
         if (title.isEmpty()) {
@@ -48,7 +54,7 @@ public class ChapterCommandService {
         int wordCount = WordCounter.count(content);
         long chapterId = Ids.nextId();
         chapterRepository.insert(novelId,
-                new ChapterDraft(chapterId, seq, title, content, wordCount));
+                new ChapterDraft(chapterId, volumeId, seq, title, content, wordCount));
         refreshStats(novel);
         return getDetail(novelId, chapterId);
     }
@@ -76,6 +82,13 @@ public class ChapterCommandService {
             if (!cmd.content().equals(detail.content())) {
                 chapterRepository.updateContent(chapterId, cmd.content(),
                         WordCounter.count(cmd.content()));
+                changed = true;
+            }
+        }
+        if (cmd.volumeId() != null) {
+            Long volumeId = checkVolume(novelId, normalizeVolumeId(cmd.volumeId()));
+            if (volumeId == null ? detail.volumeId() != null : !volumeId.equals(detail.volumeId())) {
+                chapterRepository.updateVolume(chapterId, volumeId);
                 changed = true;
             }
         }
@@ -157,5 +170,22 @@ public class ChapterCommandService {
         if (title.length() > 120) {
             throw new BizException(ErrorCode.BAD_REQUEST, "章节标题不超过 120 字", null);
         }
+    }
+
+    private Long checkVolume(Long novelId, Long volumeId) {
+        if (volumeId == null) {
+            return null;
+        }
+        return volumeRepository.findById(volumeId)
+                .filter(volume -> volume.novelId().equals(novelId))
+                .map(Volume::id)
+                .orElseThrow(() -> new BizException(ErrorCode.BAD_REQUEST, "卷不存在", null));
+    }
+
+    /**
+     * 小于等于 0 视为「未分卷」，null 表示未指定。
+     */
+    private Long normalizeVolumeId(Long volumeId) {
+        return volumeId == null || volumeId <= 0 ? null : volumeId;
     }
 }

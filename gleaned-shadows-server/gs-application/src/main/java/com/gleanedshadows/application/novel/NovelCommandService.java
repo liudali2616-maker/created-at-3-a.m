@@ -11,6 +11,7 @@ import com.gleanedshadows.domain.novel.model.Novel;
 import com.gleanedshadows.domain.novel.model.NovelStatus;
 import com.gleanedshadows.domain.novel.repository.ChapterRepository;
 import com.gleanedshadows.domain.novel.repository.NovelRepository;
+import com.gleanedshadows.domain.novel.repository.VolumeRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -19,12 +20,14 @@ public class NovelCommandService {
 
     private final NovelRepository novelRepository;
     private final ChapterRepository chapterRepository;
+    private final VolumeRepository volumeRepository;
     private final CategoryRepository categoryRepository;
 
     public NovelCommandService(NovelRepository novelRepository, ChapterRepository chapterRepository,
-                               CategoryRepository categoryRepository) {
+                               VolumeRepository volumeRepository, CategoryRepository categoryRepository) {
         this.novelRepository = novelRepository;
         this.chapterRepository = chapterRepository;
+        this.volumeRepository = volumeRepository;
         this.categoryRepository = categoryRepository;
     }
 
@@ -64,6 +67,7 @@ public class NovelCommandService {
             throw new BizException(ErrorCode.CONFLICT, "仅草稿或已下线状态可删除，已发布小说请先下线", null);
         }
         chapterRepository.deleteByNovelId(id);
+        volumeRepository.deleteByNovelId(id);
         novelRepository.deleteById(id);
     }
 

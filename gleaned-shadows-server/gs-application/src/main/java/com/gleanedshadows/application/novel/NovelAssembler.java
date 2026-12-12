@@ -21,12 +21,12 @@ public final class NovelAssembler {
     }
 
     public static ChapterDTO toDTO(Chapter chapter) {
-        return new ChapterDTO(chapter.id(), chapter.novelId(), chapter.seq(), chapter.title(),
+        return new ChapterDTO(chapter.id(), chapter.novelId(), chapter.volumeId(), chapter.seq(), chapter.title(),
                 chapter.wordCount(), chapter.createdAt(), chapter.updatedAt());
     }
 
     public static ChapterDetailDTO toDTO(ChapterDetail detail) {
-        return new ChapterDetailDTO(detail.id(), detail.novelId(), detail.seq(), detail.title(),
+        return new ChapterDetailDTO(detail.id(), detail.novelId(), detail.volumeId(), detail.seq(), detail.title(),
                 detail.wordCount(), detail.content(), detail.createdAt(), detail.updatedAt());
     }
 }

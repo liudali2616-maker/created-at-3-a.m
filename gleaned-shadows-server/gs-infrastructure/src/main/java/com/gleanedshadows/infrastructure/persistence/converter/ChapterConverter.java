@@ -11,13 +11,13 @@ public final class ChapterConverter {
     }
 
     public static Chapter toDomain(ChapterDO record) {
-        return new Chapter(record.getId(), record.getNovelId(), nvl(record.getSeq()),
+        return new Chapter(record.getId(), record.getNovelId(), record.getVolumeId(), nvl(record.getSeq()),
                 record.getTitle(), nvl(record.getWordCount()),
                 record.getCreatedAt(), record.getUpdatedAt());
     }
 
     public static ChapterDetail toDetail(ChapterDO record, ChapterContentDO content) {
-        return new ChapterDetail(record.getId(), record.getNovelId(), nvl(record.getSeq()),
+        return new ChapterDetail(record.getId(), record.getNovelId(), record.getVolumeId(), nvl(record.getSeq()),
                 record.getTitle(), nvl(record.getWordCount()),
                 content == null ? "" : content.getContent(),
                 record.getCreatedAt(), record.getUpdatedAt());
@@ -27,6 +27,7 @@ public final class ChapterConverter {
         ChapterDO record = new ChapterDO();
         record.setId(chapter.id());
         record.setNovelId(chapter.novelId());
+        record.setVolumeId(chapter.volumeId());
         record.setSeq(chapter.seq());
         record.setTitle(chapter.title());
         record.setWordCount(chapter.wordCount());

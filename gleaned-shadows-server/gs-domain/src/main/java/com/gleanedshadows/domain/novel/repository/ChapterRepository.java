@@ -20,6 +20,16 @@ public interface ChapterRepository {
 
     void updateContent(Long chapterId, String content, int wordCount);
 
+    /**
+     * 调整章节所属卷，volumeId 为 null 表示移出卷。
+     */
+    void updateVolume(Long chapterId, Long volumeId);
+
+    /**
+     * 清空某卷下所有章节的归属，用于删除卷。
+     */
+    void clearVolume(Long volumeId);
+
     void deleteById(Long chapterId);
 
     void deleteByNovelId(Long novelId);

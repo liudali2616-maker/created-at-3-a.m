@@ -187,7 +187,7 @@ public class ImportApplicationService {
                         "章节「" + title + "」标题超过 120 字", null);
             }
             seq++;
-            drafts.add(new ChapterDraft(Ids.nextId(), seq, title,
+            drafts.add(new ChapterDraft(Ids.nextId(), null, seq, title,
                     chapter.content(), chapter.wordCount()));
             totalWords += chapter.wordCount();
         }

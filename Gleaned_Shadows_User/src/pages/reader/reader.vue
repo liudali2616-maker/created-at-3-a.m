@@ -106,9 +106,15 @@
 					<text class="catalog-close" :style="{ color: vars.sub }" @click="catalogVisible = false">关闭</text>
 				</view>
 				<scroll-view class="catalog-list" scroll-y="true">
-					<view v-for="(item, index) in chapters" :key="item.id" :class="index === currentIndex ? 'catalog-row catalog-row-active' : 'catalog-row'" :style="{ borderBottomColor: borderColor }" @click="jumpTo(index)">
-						<text class="catalog-seq" :style="{ color: index === currentIndex ? '#A67534' : vars.sub }">{{ item.seq }}</text>
-						<text :class="index === currentIndex ? 'catalog-title-text catalog-title-active' : 'catalog-title-text'" :style="index === currentIndex ? { color: '#A67534' } : { color: vars.text }">{{ item.title }}</text>
+					<view v-for="group in catalogGroups" :key="group.key">
+						<view v-if="group.title.length > 0" class="catalog-vol" :style="{ backgroundColor: vars.bar }">
+							<text class="catalog-vol-text" :style="{ color: vars.sub }">{{ group.title }}</text>
+							<text class="catalog-vol-count" :style="{ color: vars.sub }">{{ group.rows.length }} 章</text>
+						</view>
+						<view v-for="row in group.rows" :key="row.chapter.id" :class="row.index === currentIndex ? 'catalog-row catalog-row-active' : 'catalog-row'" :style="{ borderBottomColor: borderColor }" @click="jumpTo(row.index)">
+							<text class="catalog-seq" :style="{ color: row.index === currentIndex ? '#A67534' : vars.sub }">{{ row.chapter.seq }}</text>
+							<text :class="row.index === currentIndex ? 'catalog-title-text catalog-title-active' : 'catalog-title-text'" :style="row.index === currentIndex ? { color: '#A67534' } : { color: vars.text }">{{ row.chapter.title }}</text>
+						</view>
 					</view>
 				</scroll-view>
 			</view>
@@ -123,7 +129,18 @@
 	import { flushProgress, recordProgress } from '../../common/progress'
 	import { CAPSULE_AVOID_STYLE, TOP_INSET_STYLE } from '../../common/layout'
 	import { readerState, setFontSize, setTheme, themeVars } from '../../stores/reader'
-	import type { Chapter, ChapterDetail, Novel } from '../../common/types'
+	import type { Chapter, ChapterDetail, Novel, Volume } from '../../common/types'
+
+	interface CatalogRow {
+		index: number
+		chapter: Chapter
+	}
+
+	interface CatalogGroup {
+		key: string
+		title: string
+		rows: CatalogRow[]
+	}
 
 	const novelId = ref('')
 	const chapterId = ref('')
@@ -132,6 +149,7 @@
 	const wordCount = ref(0)
 	const content = ref('')
 	const chapters = ref<Chapter[]>([])
+	const volumes = ref<Volume[]>([])
 	const currentIndex = ref(0)
 	const loading = ref(true)
 	const errorText = ref('')
@@ -167,6 +185,32 @@
 		return Math.round(((currentIndex.value + 1) / chapters.value.length) * 100)
 	})
 
+	const catalogGroups = computed<CatalogGroup[]>(() => {
+		if (volumes.value.length === 0) {
+			return [{
+				key: 'all',
+				title: '',
+				rows: chapters.value.map((chapter, index) => ({ index: index, chapter: chapter }))
+			}]
+		}
+		const groups: CatalogGroup[] = volumes.value.map((volume) => ({
+			key: volume.id,
+			title: '卷 ' + volume.seq + ' · ' + volume.title,
+			rows: []
+		}))
+		for (let index = 0; index < chapters.value.length; index++) {
+			const chapter = chapters.value[index]
+			const key = chapter.volumeId == null ? 'loose' : chapter.volumeId
+			let group = groups.find((item) => item.key === key)
+			if (group == null) {
+				group = { key: 'loose', title: '未分卷', rows: [] }
+				groups.push(group)
+			}
+			group.rows.push({ index: index, chapter: chapter })
+		}
+		return groups.filter((group) => group.key !== 'loose' || group.rows.length > 0)
+	})
+
 	onLoad((options: any) => {
 		novelId.value = options == null || options.novelId == null ? '' : String(options.novelId)
 		chapterId.value = options == null || options.chapterId == null ? '' : String(options.chapterId)
@@ -177,6 +221,7 @@
 		}
 		loadNovel()
 		loadChapters()
+		loadVolumes()
 		loadChapter(chapterId.value)
 	})
 
@@ -200,6 +245,16 @@
 				syncIndex()
 			})
 			.catch(() => {
+			})
+	}
+
+	function loadVolumes() {
+		request<Volume[]>('GET', '/api/v1/novels/' + novelId.value + '/volumes')
+			.then((list) => {
+				volumes.value = list
+			})
+			.catch(() => {
+				volumes.value = []
 			})
 	}
 
@@ -632,6 +687,25 @@
 	.catalog-list {
 		flex: 1;
 		height: 56vh;
+	}
+
+	.catalog-vol {
+		flex-direction: row;
+		align-items: center;
+		padding: 8px 0;
+		margin-top: 8px;
+		border-bottom: 1px solid rgba(140, 130, 110, 0.14);
+	}
+
+	.catalog-vol-text {
+		flex: 1;
+		font-size: 11.5px;
+		font-weight: 600;
+		letter-spacing: 0.04em;
+	}
+
+	.catalog-vol-count {
+		font-size: 11px;
 	}
 
 	.catalog-row {
