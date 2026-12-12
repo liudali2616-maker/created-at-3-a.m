@@ -76,9 +76,17 @@
 						<view v-if="isFlipping" class="book-left-shadow" :style="leftShadowStyle"></view>
 					</view>
 
-					<!-- 翻页舞台：静止态单层直出（零额外 DOM），翻页态切换为 10 段 3D 曲面折带 -->
+					<!-- 3D WebGL 60fps 翻页画布：静止时移出视口，翻页时零 setData 渲染软纸曲面 -->
+					<canvas
+						type="webgl"
+						id="flipGlCanvas"
+						:class="glActive ? 'book-gl-canvas book-gl-active' : 'book-gl-canvas book-gl-idle'"
+						:style="boardStyle"
+					></canvas>
+
+					<!-- 翻页舞台：静止态单层直出（零额外 DOM），WebGL 不可用时自动降级为 10 段 CSS 3D 曲面折带 -->
 					<view class="book-sheet" :style="sheetContainerStyle">
-						<template v-if="!isFlipping">
+						<template v-if="!isFlipping || glReady">
 							<view class="book-spread book-static-front" :style="sheetPaperStyle">
 								<template v-if="isCurrentInlineEnd">
 									<view class="book-inline-end">
@@ -128,7 +136,7 @@
 						</view>
 					</view>
 
-					<view v-if="isEndScreen" class="book-end" :style="endStyle">
+					<view v-if="isEndScreen && !glActive && !isFlipping" class="book-end" :style="endStyle">
 						<text class="chapter-end-text" :style="{ color: vars.sub }">— 本章完 —</text>
 						<view class="end-nav">
 							<view v-if="hasPrev" class="end-btn" :style="{ borderColor: borderColor }" @click.stop="prevChapter">
@@ -274,6 +282,8 @@
 	import { flushProgress, recordProgress } from '../../common/progress'
 	import { CAPSULE_AVOID_STYLE, TOP_INSET_STYLE } from '../../common/layout'
 	import { readerState, setFontSize, setMode, setTheme, themeVars } from '../../stores/reader'
+	import { ThreePageFlipEngine } from '../../common/page-flip-gl'
+	import type { FlipConfig, FlipPageData, FlipScenePages } from '../../common/page-flip-gl'
 	import type { Chapter, ChapterDetail, Novel, Volume } from '../../common/types'
 
 	interface CatalogRow {
@@ -574,6 +584,158 @@
 		}
 	}
 
+	// Three.js WebGL 60fps 翻页引擎状态（高频拖动与动画变量保持非响应式，确保翻页过程 0 次 setData）
+	const glReady = ref(false)
+	const glActive = ref(false)
+	let glEngine: ThreePageFlipEngine | null = null
+	let glInitRunning = false
+	let glProgress = 0
+	let glAnimating = false
+	let glSceneReady = false
+	let glOriginY = 50
+	let devicePixelRatio = 2
+
+	function getGlConfig(): FlipConfig {
+		const boardW = measureWidth.value * columns.value + (landscape.value ? 26 : 0)
+		const boardH = pagerUsable.value
+		return {
+			boardWidth: boardW,
+			boardHeight: boardH,
+			pageWidth: measureWidth.value,
+			pageHeight: boardH,
+			landscape: landscape.value,
+			fontSize: fontSize.value,
+			dpr: devicePixelRatio,
+			palette: {
+				bg: vars.value.bg,
+				text: vars.value.text,
+				sub: vars.value.sub,
+				isNight: theme.value === 'night'
+			}
+		}
+	}
+
+	function bootGlEngine(canvas: any) {
+		const engine = new ThreePageFlipEngine(canvas, getGlConfig())
+		glEngine = engine
+		engine.init().then((ok) => {
+			glInitRunning = false
+			if (ok && glEngine === engine) {
+				glReady.value = true
+				return
+			}
+			if (glEngine === engine) {
+				engine.dispose()
+				glEngine = null
+				glReady.value = false
+			}
+		}).catch(() => {
+			glInitRunning = false
+			if (glEngine === engine) {
+				engine.dispose()
+				glEngine = null
+				glReady.value = false
+			}
+		})
+	}
+
+	// 按需懒加载 Three.js 引擎：在分页测量完成后才触发，不阻塞首屏与滚动模式
+	function initGlEngine() {
+		if (mode.value !== 'page' || loading.value || errorText.value.length > 0) {
+			return
+		}
+		if (glEngine != null || glInitRunning) {
+			return
+		}
+		glInitRunning = true
+		// #ifdef MP-WEIXIN
+		const query = uni.createSelectorQuery()
+		query.select('#flipGlCanvas').fields({ node: true, size: true }, () => {})
+		query.exec((res: any[]) => {
+			const item = res == null ? null : res[0]
+			const canvas = item == null ? null : item.node
+			if (canvas == null) {
+				glInitRunning = false
+				return
+			}
+			bootGlEngine(canvas)
+		})
+		// #endif
+		// #ifdef H5
+		const doc: any = (globalThis as any).document
+		const el = doc == null ? null : doc.getElementById('flipGlCanvas')
+		const canvas = el == null
+			? null
+			: (el.tagName === 'CANVAS' ? el : (el.querySelector ? el.querySelector('canvas') : null))
+		if (canvas == null) {
+			glInitRunning = false
+			return
+		}
+		bootGlEngine(canvas)
+		// #endif
+	}
+
+	function syncGlConfig() {
+		if (glEngine != null && glReady.value) {
+			glEngine.resize(getGlConfig())
+		}
+	}
+
+	function resetGlFlip() {
+		if (glEngine != null) {
+			glEngine.stopAnimation()
+		}
+		glAnimating = false
+		glSceneReady = false
+		glProgress = 0
+		glActive.value = false
+	}
+
+	function disposeGlEngine() {
+		resetGlFlip()
+		glInitRunning = false
+		if (glEngine != null) {
+			glEngine.dispose()
+			glEngine = null
+		}
+		glReady.value = false
+	}
+
+	function makeFlipPage(screenIdx: number, colIdx: number, list: string[], isEnd: boolean): FlipPageData {
+		return {
+			key: chapterId.value + ':' + screenIdx + ':' + colIdx + (isEnd ? ':end' : ''),
+			paragraphs: list == null ? [] : list,
+			isEnd
+		}
+	}
+
+	function buildScenePages(fromIdx: number): FlipScenePages {
+		const toIdx = fromIdx + 1
+		const fromPages = screenPagesAt(fromIdx)
+		const toPages = screenPagesAt(toIdx)
+
+		if (landscape.value) {
+			const fromInlineEnd = hasInlineLandscapeEnd.value && fromIdx === screenTotal.value - 1
+			const toInlineEnd = hasInlineLandscapeEnd.value && toIdx === screenTotal.value - 1
+			const toFullEnd = !hasInlineLandscapeEnd.value && toIdx * 2 >= pagerPages.value.length
+			return {
+				staticLeft: makeFlipPage(fromIdx, 0, fromPages[0] || [], false),
+				front: makeFlipPage(fromIdx, 1, fromPages[1] || [], fromInlineEnd),
+				back: makeFlipPage(toIdx, 0, toPages[0] || [], toFullEnd),
+				under: makeFlipPage(toIdx, 1, toPages[1] || [], toInlineEnd || toFullEnd)
+			}
+		}
+
+		const fromIsEnd = !hasInlineLandscapeEnd.value && fromIdx >= pagerPages.value.length
+		const toIsEnd = !hasInlineLandscapeEnd.value && toIdx >= pagerPages.value.length
+		const nextPage = makeFlipPage(toIdx, 0, toPages[0] || [], toIsEnd)
+		return {
+			front: makeFlipPage(fromIdx, 0, fromPages[0] || [], fromIsEnd),
+			back: nextPage,
+			under: nextPage
+		}
+	}
+
 	function refreshPagerSize(windowWidth: number, windowHeight: number) {
 		pagerWidth.value = windowWidth
 		pagerHeight.value = windowHeight
@@ -587,6 +749,7 @@
 		const info: any = uni.getSystemInfoSync()
 		const width = info == null || info.windowWidth == null ? 375 : info.windowWidth
 		const height = info == null || info.windowHeight == null ? 667 : info.windowHeight
+		devicePixelRatio = info == null || info.pixelRatio == null ? 2 : info.pixelRatio
 		refreshPagerSize(width, height)
 	})()
 
@@ -595,13 +758,17 @@
 			return
 		}
 		stopFlipTimer()
+		resetGlFlip()
 		flipAnimating.value = false
 		flipDirection.value = 'next'
 		flipProgress.value = 0
 		refreshPagerSize(res.size.windowWidth, res.size.windowHeight)
 		pagerPages.value = []
 		pagerIndex.value = 0
-		nextTick(() => setTimeout(() => measurePager(0), 140))
+		nextTick(() => {
+			syncGlConfig()
+			setTimeout(() => measurePager(0), 140)
+		})
 	})
 
 	watch([paragraphs, fontSize, mode], () => {
@@ -611,6 +778,12 @@
 		nextTick(() => {
 			setTimeout(() => measurePager(0), 80)
 		})
+	})
+
+	watch([theme, fontSize], () => {
+		if (mode.value === 'page' && glReady.value) {
+			nextTick(() => syncGlConfig())
+		}
 	})
 
 	// 用隐藏测量层取每段真实高度，再按可用高度切页
@@ -645,11 +818,18 @@
 				pages.push(page)
 			}
 			stopFlipTimer()
+			resetGlFlip()
 			flipAnimating.value = false
 			flipDirection.value = 'next'
 			pagerPages.value = pages
 			pagerIndex.value = 0
 			flipProgress.value = 0
+			if (glEngine != null && glReady.value) {
+				glEngine.clearTexCache()
+				syncGlConfig()
+			} else {
+				nextTick(() => initGlEngine())
+			}
 		})
 	}
 
@@ -657,6 +837,10 @@
 	let touchStartY = 0
 	let touchStartAt = 0
 	let lastMoveAt = 0
+	let lastTouchX = 0
+	let lastTouchAt = 0
+	let velocityX = 0 // px/ms：>0 向右滑（上一页），<0 向左滑（下一页）
+	let dragLocked: '' | 'next' | 'prev' = ''
 	let ignoreTouch = false
 	const touchOriginY = ref(50)
 
@@ -669,8 +853,17 @@
 		touchStartY = touch.clientY
 		touchStartAt = Date.now()
 		lastMoveAt = 0
-		// 翻页轴心与弯曲形态跟随手指高度
-		touchOriginY.value = Math.min(88, Math.max(12, (touch.clientY / pagerHeight.value) * 100))
+		lastTouchX = touch.clientX
+		lastTouchAt = touchStartAt
+		velocityX = 0
+		dragLocked = ''
+		glSceneReady = false
+		// 翻页轴心与弯曲形态跟随手指高度（WebGL 模式写纯 JS 变量避免无谓 setData）
+		const originY = Math.min(88, Math.max(12, (touch.clientY / pagerHeight.value) * 100))
+		glOriginY = originY
+		if (!glReady.value) {
+			touchOriginY.value = originY
+		}
 		// 顶部栏、底部栏与设置面板区域内不参与翻页，点击交给按钮自己处理
 		const inTopBar = touch.clientY < 120
 		const panelHeight = settingsVisible.value ? 360 : 140
@@ -678,30 +871,75 @@
 		ignoreTouch = (chromeVisible.value || settingsVisible.value) && (inTopBar || inBottomBar)
 	}
 
-	// 手指跟手翻起纸页（带 22ms 节流与进度增量过滤，降低小程序 setData 频率）
+	// 手指跟手翻起纸页：WebGL 模式全程 0 setData 实时渲染，降级态走 22ms 节流 CSS 折带
 	function onPagerTouchMove(event: any) {
-		if (ignoreTouch || flipAnimating.value) {
-			return
-		}
-		const now = Date.now()
-		if (now - lastMoveAt < MOVE_THROTTLE_MS) {
+		if (ignoreTouch || flipAnimating.value || glAnimating) {
 			return
 		}
 		const touch = event.touches == null ? null : event.touches[0]
 		if (touch == null) {
 			return
 		}
+		const now = Date.now()
+		const dt = now - lastTouchAt
+		if (dt > 0 && dt < 120) {
+			const instV = (touch.clientX - lastTouchX) / dt
+			velocityX = velocityX * 0.4 + instV * 0.6
+		}
+		lastTouchX = touch.clientX
+		lastTouchAt = now
+
 		const movedX = touch.clientX - touchStartX
 		const movedY = touch.clientY - touchStartY
-		if (Math.abs(movedX) < 8 || Math.abs(movedX) < Math.abs(movedY)) {
+
+		// 放宽水平锁定容差（0.65 倍纵向位移），解决单手拇指斜向往右滑不易触发上一页的问题
+		if (dragLocked === '') {
+			if (Math.abs(movedX) < 6 || Math.abs(movedX) < Math.abs(movedY) * 0.65) {
+				return
+			}
+			if (movedX < 0) {
+				if (!canFlipNext.value) {
+					return
+				}
+				dragLocked = 'next'
+			} else if (movedX > 0) {
+				if (pagerIndex.value <= 0) {
+					return
+				}
+				dragLocked = 'prev'
+			} else {
+				return
+			}
+		}
+
+		// WebGL 60fps 快路径：仅启动瞬间 1 次 setData 显示画布，整个拖动过程 0 次 setData
+		if (glReady.value && glEngine != null) {
+			const dragRange = pagerWidth.value * 0.68
+			const fromIdx = dragLocked === 'prev' ? pagerIndex.value - 1 : pagerIndex.value
+			if (!glSceneReady) {
+				const ok = glEngine.setPages(buildScenePages(fromIdx))
+				if (ok) {
+					glSceneReady = true
+					glActive.value = true
+				}
+			}
+			if (glSceneReady) {
+				glProgress = dragLocked === 'next'
+					? Math.min(1, Math.max(0, -movedX / dragRange))
+					: Math.min(1, Math.max(0, 1 - movedX / dragRange))
+				glOriginY = Math.min(88, Math.max(12, (touch.clientY / pagerHeight.value) * 100))
+				glEngine.renderState(glProgress, glOriginY)
+				return
+			}
+		}
+
+		// CSS 10 段折带降级路径
+		if (now - lastMoveAt < MOVE_THROTTLE_MS) {
 			return
 		}
 		const dragRange = pagerWidth.value * 0.72
-		if (movedX < 0) {
-			if (!canFlipNext.value) {
-				return
-			}
-			const nextProgress = Math.min(1, -movedX / dragRange)
+		if (dragLocked === 'next') {
+			const nextProgress = Math.min(1, Math.max(0, -movedX / dragRange))
 			if (flipDirection.value === 'next' && Math.abs(nextProgress - flipProgress.value) < 0.012) {
 				return
 			}
@@ -710,8 +948,8 @@
 			flipProgress.value = nextProgress
 			return
 		}
-		if (movedX > 0 && pagerIndex.value > 0) {
-			const nextProgress = Math.max(0, 1 - movedX / dragRange)
+		if (dragLocked === 'prev') {
+			const nextProgress = Math.min(1, Math.max(0, 1 - movedX / dragRange))
 			if (flipDirection.value === 'prev' && Math.abs(nextProgress - flipProgress.value) < 0.012) {
 				return
 			}
@@ -744,8 +982,11 @@
 		const movedX = touch.clientX - touchStartX
 		const movedY = touch.clientY - touchStartY
 		const elapsed = Date.now() - touchStartAt
+		const locked = dragLocked
+		dragLocked = ''
+
 		// 轻点：左三分之一上一页，右三分之一下一页，中间呼出工具栏
-		if (Math.abs(movedX) <= 12 && Math.abs(movedY) <= 12 && elapsed < 400) {
+		if (locked === '' && Math.abs(movedX) <= 12 && Math.abs(movedY) <= 12 && elapsed < 400) {
 			const third = pagerWidth.value / 3
 			if (touch.clientX < third) {
 				turnPage(-1)
@@ -758,15 +999,27 @@
 			toggleChrome()
 			return
 		}
-		if (movedX > 0) {
+
+		// 上一页判定：降低往右滑门槛（16% 屏宽 / 0.22 进度）并支持轻拂惯性（velocityX > 0.28）
+		if (locked === 'prev' || (locked === '' && movedX > 0)) {
 			if (pagerIndex.value <= 0) {
-				if (Math.abs(movedX) / pagerWidth.value > 0.22) {
+				if (movedX / pagerWidth.value > 0.18 || velocityX > 0.35) {
 					prevChapter()
 				}
 				return
 			}
+			if (glReady.value && glEngine != null && glSceneReady) {
+				const prevProgress = 1 - glProgress
+				const passedPrev = prevProgress > 0.22 || movedX / pagerWidth.value > 0.16 || velocityX > 0.28
+				if (passedPrev) {
+					completeGlFlipPrev()
+					return
+				}
+				cancelGlFlipPrev()
+				return
+			}
 			const prevProgress = 1 - flipProgress.value
-			const passedPrev = prevProgress > 0.28 || Math.abs(movedX) / pagerWidth.value > 0.22
+			const passedPrev = prevProgress > 0.22 || movedX / pagerWidth.value > 0.16 || velocityX > 0.28
 			if (passedPrev) {
 				completeFlipPrev()
 				return
@@ -774,13 +1027,24 @@
 			cancelFlipPrev()
 			return
 		}
+
+		// 下一页判定：22% 屏宽 / 0.28 进度 / 轻拂速度 -0.32
 		if (!canFlipNext.value) {
-			if (Math.abs(movedX) / pagerWidth.value > 0.22) {
+			if (Math.abs(movedX) / pagerWidth.value > 0.20 || velocityX < -0.35) {
 				nextChapter()
 			}
 			return
 		}
-		const passed = flipProgress.value > 0.28 || Math.abs(movedX) / pagerWidth.value > 0.22
+		if (glReady.value && glEngine != null && glSceneReady) {
+			const passed = glProgress > 0.28 || -movedX / pagerWidth.value > 0.22 || -velocityX > 0.32
+			if (passed) {
+				completeGlFlipNext()
+				return
+			}
+			cancelGlFlipNext()
+			return
+		}
+		const passed = flipProgress.value > 0.28 || Math.abs(movedX) / pagerWidth.value > 0.22 || -velocityX > 0.32
 		if (passed) {
 			completeFlip()
 			return
@@ -788,7 +1052,95 @@
 		cancelFlip()
 	}
 
-	// 帧步进缓动推进 flipProgress，确保 10 段折带每一帧都在真实三角圆弧上，无 CSS 直线插值错缝
+	function completeGlFlipNext() {
+		if (glAnimating || glEngine == null) {
+			return
+		}
+		if (!canFlipNext.value) {
+			nextChapter()
+			return
+		}
+		if (!glSceneReady) {
+			const ok = glEngine.setPages(buildScenePages(pagerIndex.value))
+			if (!ok) {
+				completeFlip()
+				return
+			}
+			glSceneReady = true
+			glProgress = 0
+			glEngine.renderState(0, glOriginY)
+			glActive.value = true
+		}
+		glAnimating = true
+		glEngine.animateTo(1, 380, () => {
+			pagerIndex.value = pagerIndex.value + 1
+			glAnimating = false
+			glSceneReady = false
+			glProgress = 0
+			nextTick(() => {
+				glActive.value = false
+			})
+		})
+	}
+
+	function cancelGlFlipNext() {
+		if (glAnimating || glEngine == null) {
+			return
+		}
+		glAnimating = true
+		glEngine.animateTo(0, 220, () => {
+			glAnimating = false
+			glSceneReady = false
+			glProgress = 0
+			glActive.value = false
+		})
+	}
+
+	function completeGlFlipPrev() {
+		if (glAnimating || glEngine == null) {
+			return
+		}
+		if (pagerIndex.value <= 0) {
+			prevChapter()
+			return
+		}
+		if (!glSceneReady) {
+			const ok = glEngine.setPages(buildScenePages(pagerIndex.value - 1))
+			if (!ok) {
+				completeFlipPrev()
+				return
+			}
+			glSceneReady = true
+			glProgress = 1
+			glEngine.renderState(1, glOriginY)
+			glActive.value = true
+		}
+		glAnimating = true
+		glEngine.animateTo(0, 380, () => {
+			pagerIndex.value = pagerIndex.value - 1
+			glAnimating = false
+			glSceneReady = false
+			glProgress = 0
+			nextTick(() => {
+				glActive.value = false
+			})
+		})
+	}
+
+	function cancelGlFlipPrev() {
+		if (glAnimating || glEngine == null) {
+			return
+		}
+		glAnimating = true
+		glEngine.animateTo(1, 220, () => {
+			glAnimating = false
+			glSceneReady = false
+			glProgress = 0
+			glActive.value = false
+		})
+	}
+
+	// CSS 降级态：帧步进缓动推进 flipProgress，确保 10 段折带每一帧都在真实三角圆弧上
 	function animateFlipTo(target: number, duration: number, onDone: () => void) {
 		stopFlipTimer()
 		const startVal = flipProgress.value
@@ -877,6 +1229,10 @@
 			prevChapter()
 			return
 		}
+		if (glReady.value && glEngine != null) {
+			completeGlFlipPrev()
+			return
+		}
 		completeFlipPrev()
 	}
 
@@ -887,6 +1243,10 @@
 		}
 		if (!canFlipNext.value) {
 			nextChapter()
+			return
+		}
+		if (glReady.value && glEngine != null) {
+			completeGlFlipNext()
 			return
 		}
 		completeFlip()
@@ -900,6 +1260,7 @@
 			})
 			return
 		}
+		disposeGlEngine()
 		uni.pageScrollTo({ scrollTop: 0, duration: 0 })
 	}
 
@@ -968,6 +1329,7 @@
 
 	onUnload(() => {
 		stopFlipTimer()
+		disposeGlEngine()
 		flushProgress()
 	})
 
@@ -1002,6 +1364,7 @@
 
 	function loadChapter(id: string) {
 		stopFlipTimer()
+		disposeGlEngine()
 		flipAnimating.value = false
 		flipDirection.value = 'next'
 		flipProgress.value = 0
@@ -1309,6 +1672,25 @@
 		top: 0;
 		z-index: 2;
 		height: 100%;
+	}
+
+	/* WebGL 翻页画布层级：高于纸页(.book-sheet z-index: 6)，严格低于书脊(14)与装订铁圈(20) */
+	.book-gl-canvas {
+		position: absolute;
+		left: 0;
+		top: 0;
+		z-index: 8;
+		pointer-events: none;
+	}
+
+	.book-gl-idle {
+		opacity: 0;
+		transform: translate3d(-200vw, 0, 0);
+	}
+
+	.book-gl-active {
+		opacity: 1;
+		transform: translate3d(0, 0, 0);
 	}
 
 	.book-sheet {
