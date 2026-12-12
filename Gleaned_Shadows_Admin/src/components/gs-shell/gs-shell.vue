@@ -2,7 +2,7 @@
 	<view class="shell">
 		<view class="sidebar">
 			<view class="brand">
-				<text class="brand-title">凌晨三点</text>
+				<text class="brand-title">页间拾影</text>
 				<text class="brand-sub">GLEANED SHADOWS</text>
 			</view>
 			<view class="nav">
@@ -69,7 +69,7 @@
 	const today = new Date().toISOString().substring(0, 10)
 
 	function go(url: string) {
-		uni.reLaunch({ url: url })
+		uni.redirectTo({ url: url })
 	}
 
 	function onLogout() {

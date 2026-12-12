@@ -416,7 +416,7 @@
 						confirmText: '去查看',
 						success: (res: any) => {
 							if (res.confirm) {
-								uni.reLaunch({ url: '/pages/chapters/chapters?novelId=' + existingId })
+								uni.redirectTo({ url: '/pages/chapters/chapters?novelId=' + existingId })
 							}
 						}
 					})
@@ -428,11 +428,11 @@
 	}
 
 	function openChapters() {
-		uni.reLaunch({ url: '/pages/chapters/chapters?novelId=' + (result.value == null ? '' : result.value.novelId) })
+		uni.redirectTo({ url: '/pages/chapters/chapters?novelId=' + (result.value == null ? '' : result.value.novelId) })
 	}
 
 	function goNovels() {
-		uni.reLaunch({ url: '/pages/novels/novels' })
+		uni.redirectTo({ url: '/pages/novels/novels' })
 	}
 
 	function reset() {

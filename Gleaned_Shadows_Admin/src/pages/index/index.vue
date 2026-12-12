@@ -155,19 +155,19 @@
 	}
 
 	function goImport() {
-		uni.reLaunch({ url: '/pages/import/import' })
+		uni.redirectTo({ url: '/pages/import/import' })
 	}
 
 	function goNovels() {
-		uni.reLaunch({ url: '/pages/novels/novels' })
+		uni.redirectTo({ url: '/pages/novels/novels' })
 	}
 
 	function goCreateNovel() {
-		uni.reLaunch({ url: '/pages/novel-edit/novel-edit' })
+		uni.redirectTo({ url: '/pages/novel-edit/novel-edit' })
 	}
 
 	function goCategories() {
-		uni.reLaunch({ url: '/pages/categories/categories' })
+		uni.redirectTo({ url: '/pages/categories/categories' })
 	}
 </script>
 

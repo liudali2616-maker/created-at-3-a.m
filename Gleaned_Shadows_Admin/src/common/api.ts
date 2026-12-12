@@ -31,7 +31,7 @@ export function clearAuth() {
 
 export function requireLogin(): boolean {
 	if (getToken().length === 0) {
-		uni.reLaunch({ url: '/pages/login/login' })
+		uni.redirectTo({ url: '/pages/login/login' })
 		return false
 	}
 	return true
@@ -39,7 +39,7 @@ export function requireLogin(): boolean {
 
 export function logout() {
 	clearAuth()
-	uni.reLaunch({ url: '/pages/login/login' })
+	uni.redirectTo({ url: '/pages/login/login' })
 }
 
 function authHeader(): any {
@@ -55,7 +55,7 @@ function authHeader(): any {
 
 function handleUnauthorized() {
 	clearAuth()
-	uni.reLaunch({ url: '/pages/login/login' })
+	uni.redirectTo({ url: '/pages/login/login' })
 }
 
 export function request<T>(method: string, path: string, data: any = null): Promise<T> {

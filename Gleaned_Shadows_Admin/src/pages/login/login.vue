@@ -3,7 +3,7 @@
 		<view class="hero">
 			<view class="hero-glow"></view>
 			<view class="hero-content">
-				<text class="hero-brand">凌晨三点</text>
+				<text class="hero-brand">页间拾影</text>
 				<text class="hero-en">GLEANED SHADOWS</text>
 				<view class="hero-line"></view>
 				<text class="hero-quote">「每个故事，都值得被认真读完。」</text>
@@ -31,7 +31,7 @@
 				</view>
 				<text class="login-hint">初始账号由 V3 迁移脚本创建，首次登录后请及时修改密码。</text>
 			</view>
-			<text class="copyright">© 2026 凌晨三点 · 内容管理后台</text>
+			<text class="copyright">© 2026 页间拾影 · 内容管理后台</text>
 		</view>
 	</view>
 </template>
@@ -49,7 +49,7 @@
 
 	onLoad(() => {
 		if (getToken().length > 0) {
-			uni.reLaunch({ url: '/pages/index/index' })
+			uni.redirectTo({ url: '/pages/index/index' })
 		}
 	})
 
@@ -72,7 +72,7 @@
 			password: password.value
 		}).then((result) => {
 			saveAuth(result.token, result.admin)
-			uni.reLaunch({ url: '/pages/index/index' })
+			uni.redirectTo({ url: '/pages/index/index' })
 		}).catch((error: any) => {
 			errorText.value = error.message == null ? '登录失败，请稍后重试' : error.message
 		}).finally(() => {

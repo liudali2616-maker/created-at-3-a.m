@@ -205,11 +205,11 @@
 	}
 
 	function editNovel() {
-		uni.reLaunch({ url: '/pages/novel-edit/novel-edit?id=' + novelId.value })
+		uni.redirectTo({ url: '/pages/novel-edit/novel-edit?id=' + novelId.value })
 	}
 
 	function back() {
-		uni.reLaunch({ url: '/pages/novels/novels' })
+		uni.redirectTo({ url: '/pages/novels/novels' })
 	}
 </script>
 

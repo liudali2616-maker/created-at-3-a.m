@@ -189,7 +189,7 @@
 		const path = isEdit.value ? '/admin/v1/novels/' + novelId.value : '/admin/v1/novels'
 		request<Novel>(method, path, body).then(() => {
 			uni.showToast({ title: '已保存', icon: 'success' })
-			uni.reLaunch({ url: '/pages/novels/novels' })
+			uni.redirectTo({ url: '/pages/novels/novels' })
 		}).catch((error: any) => {
 			errorText.value = error.message
 		}).finally(() => {
@@ -198,11 +198,11 @@
 	}
 
 	function openChapters() {
-		uni.reLaunch({ url: '/pages/chapters/chapters?novelId=' + novelId.value })
+		uni.redirectTo({ url: '/pages/chapters/chapters?novelId=' + novelId.value })
 	}
 
 	function back() {
-		uni.reLaunch({ url: '/pages/novels/novels' })
+		uni.redirectTo({ url: '/pages/novels/novels' })
 	}
 </script>
 

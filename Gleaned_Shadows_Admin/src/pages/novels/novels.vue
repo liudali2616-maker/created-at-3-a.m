@@ -168,15 +168,15 @@
 	}
 
 	function createNovel() {
-		uni.reLaunch({ url: '/pages/novel-edit/novel-edit' })
+		uni.redirectTo({ url: '/pages/novel-edit/novel-edit' })
 	}
 
 	function editNovel(id: string) {
-		uni.reLaunch({ url: '/pages/novel-edit/novel-edit?id=' + id })
+		uni.redirectTo({ url: '/pages/novel-edit/novel-edit?id=' + id })
 	}
 
 	function openChapters(id: string) {
-		uni.reLaunch({ url: '/pages/chapters/chapters?novelId=' + id })
+		uni.redirectTo({ url: '/pages/chapters/chapters?novelId=' + id })
 	}
 
 	function publish(novel: Novel) {
