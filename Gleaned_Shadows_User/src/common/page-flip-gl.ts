@@ -52,9 +52,9 @@ const SEG_Y = 20
 const FOV_DEG = 32
 // 同时驻留 5 张页纹理：一次翻页最多用到 4 张（正/背/底/左页），留 1 张给下一次翻页复用
 const MAX_TEX_CACHE = 5
-// 纹理长边上限：真机普遍支持 4096，1600 在清晰度与显存之间折中
-const MAX_TEX_SIZE = 2048
-// 纸面纹理放大上限，超过 1.8 倍肉眼看不出差别，却要多占一半显存
+// 纹理长边上限：真机普遍支持 4096，3072 可覆盖高刷 3x 全面屏实现 1:1 物理像素渲染（仍受设备 maxTextureSize 约束）
+const MAX_TEX_SIZE = 3072
+// 纸面纹理放大上限（最高 3x 视网膜屏 1:1 清晰度）
 const MAX_TEX_SCALE = 3
 
 const PAGE_VERTEX_SHADER = `
@@ -68,7 +68,7 @@ void main() {
 }
 `
 
-// 纸张着色：法线明暗 + 卷边高光 + 外缘透光 + 纸纤维颗粒
+// 纸张着色：法线明暗 + 卷边高光 + 外缘透光 + 弯曲态纸纤维颗粒（平坦态严格保持 1.0 无色差无噪点）
 const PAGE_FRAGMENT_SHADER = `
 uniform sampler2D uMap;
 uniform sampler2D uNoise;
@@ -90,28 +90,28 @@ void main() {
 		n = -n;
 	}
 
-	// 主光来自右上前方；平坦态严格归一到 1.0，静止时与 DOM 页面完全一致不闪
+	// 主光来自右上前方；平坦态(uWave=0)严格归一到 1.0，起止瞬间与 DOM 页面完全一致不闪
 	vec3 L = normalize(vec3(0.42, 0.34, 0.84));
 	float diff = clamp(dot(n, L), 0.0, 1.0);
-	float lit = 1.0 + (diff - L.z) * 0.42;
+	float lit = 1.0 + (diff - L.z) * 0.42 * uWave;
 
 	// 法线越偏离镜头说明越贴近卷边：卷峰提亮、折谷压低
 	float tilt = 1.0 - clamp(abs(n.z), 0.0, 1.0);
 	float crest = smoothstep(0.12, 0.52, tilt) * (1.0 - smoothstep(0.74, 0.98, tilt));
 	float bleed = smoothstep(0.68, 1.0, tilt);
-	lit += crest * uWave * (uBack > 0.5 ? 0.05 : 0.17);
+	lit += crest * uWave * (uBack > 0.5 ? 0.05 : 0.16);
 	lit -= bleed * uWave * (uBack > 0.5 ? 0.0 : 0.10);
 
 	// 纸张外缘透光：薄纸翻起时边缘会被光透亮
 	float rim = smoothstep(0.90, 1.0, vUv.x);
-	lit += rim * uWave * (uBack > 0.5 ? 0.05 : 0.13);
+	lit += rim * uWave * (uBack > 0.5 ? 0.05 : 0.12);
 
-	// 纸纤维颗粒：均值居中，只做极轻微明暗扰动
+	// 纸纤维颗粒仅在纸面弯曲时微弱浮现，避免平坦态文字与背景发花发糊
 	float grain = texture2D(uNoise, vUv * vec2(64.0, 132.0)).r;
-	lit += (grain - 0.5) * uGrain;
+	lit += (grain - 0.5) * uGrain * uWave;
 
 	color *= lit;
-	color *= uNight > 0.5 ? 0.94 : 1.0;
+	color *= mix(1.0, 0.96, uNight * uWave);
 
 	gl_FragColor = vec4(color, tex.a);
 }
@@ -165,6 +165,29 @@ function createOffscreen2D(width: number, height: number): { canvas: any; ctx: a
 	return null
 }
 
+// 模拟 CSS text-align: justify，使非末行两端与 DOM 排版像素对齐
+function drawJustifiedLine(ctx: any, line: string, x: number, yCenter: number, maxLineW: number) {
+	const chars = Array.from(line)
+	if (chars.length <= 1) {
+		ctx.fillText(line, x, yCenter)
+		return
+	}
+	const rawW = ctx.measureText(line).width
+	const extra = maxLineW - rawW
+	// 行尾余白很小或异常大时直接左对齐，避免极端拉伸
+	if (extra <= 0.5 || extra > maxLineW * 0.28) {
+		ctx.fillText(line, x, yCenter)
+		return
+	}
+	const gap = extra / (chars.length - 1)
+	let curX = x
+	for (let i = 0; i < chars.length; i++) {
+		const ch = chars[i]
+		ctx.fillText(ch, curX, yCenter)
+		curX += ctx.measureText(ch).width + gap
+	}
+}
+
 function drawPageToRgba(
 	page: FlipPageData,
 	pageW: number,
@@ -191,20 +214,22 @@ function drawPageToRgba(
 
 	if (page.isEnd) {
 		ctx.fillStyle = palette.sub
-		ctx.font = '400 13px "PingFang SC", "Noto Serif SC", serif'
+		ctx.font = '400 13px "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", serif'
 		ctx.textAlign = 'center'
 		ctx.textBaseline = 'middle'
 		ctx.fillText('— 本章完 —', pageW / 2, pageH * 0.44)
 	} else if (page.paragraphs.length > 0) {
 		const lineHeight = fontSize + 13
 		const paragraphGap = 16
-		const maxLineW = pageW - 2 * padX - 2
+		const maxLineW = pageW - 2 * padX
 		ctx.fillStyle = palette.text
-		ctx.font = '400 ' + fontSize + 'px "Noto Serif SC", "Songti SC", "PingFang SC", serif'
+		// 与 App.vue .gs-serif 字体栈保持完全一致，避免字宽差异导致换行错位
+		ctx.font = '400 ' + fontSize + 'px "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", serif'
 		ctx.textAlign = 'left'
-		ctx.textBaseline = 'top'
+		// 用 middle 基线绘制在 y + lineHeight/2，精确对齐 CSS line-height 的上下半行距(half-leading)
+		ctx.textBaseline = 'middle'
 
-		let y = padTop + 2
+		let y = padTop
 		for (let p = 0; p < page.paragraphs.length; p++) {
 			const text = page.paragraphs[p]
 			let line = ''
@@ -212,7 +237,7 @@ function drawPageToRgba(
 				const ch = text[idx]
 				const test = line + ch
 				if (line.length > 0 && ctx.measureText(test).width > maxLineW) {
-					ctx.fillText(line, padX + 2, y)
+					drawJustifiedLine(ctx, line, padX, y + lineHeight * 0.5, maxLineW)
 					y += lineHeight
 					line = ch
 					if (y > pageH) {
@@ -223,7 +248,7 @@ function drawPageToRgba(
 				}
 			}
 			if (line.length > 0 && y <= pageH) {
-				ctx.fillText(line, padX + 2, y)
+				ctx.fillText(line, padX, y + lineHeight * 0.5)
 				y += lineHeight
 			}
 			y += paragraphGap
@@ -284,7 +309,7 @@ export class ThreePageFlipEngine {
 			const THREE = createScopedThreejs(this.canvas)
 			this.THREE = THREE
 
-			const dpr = Math.min(2, Math.max(1, this.config.dpr || 2))
+			const dpr = Math.min(3, Math.max(1, this.config.dpr || 2))
 			const w = Math.max(100, this.config.boardWidth)
 			const h = Math.max(100, this.config.boardHeight)
 
@@ -341,7 +366,7 @@ export class ThreePageFlipEngine {
 		if (!this.ready || this.disposed) {
 			return
 		}
-		const dpr = Math.min(2, Math.max(1, config.dpr || 2))
+		const dpr = Math.min(3, Math.max(1, config.dpr || 2))
 		const w = Math.max(100, config.boardWidth)
 		const h = Math.max(100, config.boardHeight)
 		this.canvas.width = Math.round(w * dpr)
@@ -365,19 +390,20 @@ export class ThreePageFlipEngine {
 		const pw = this.config.pageWidth
 		const ph = this.config.pageHeight
 		const landscape = this.config.landscape
+		const halfGap = landscape ? 13 : 0
 
-		// 1. 底层露出的下一页
+		// 1. 底层露出的下一页（紧贴 z=0 像素平面，消除透视微缩导致的双线性插值发虚）
 		const underGeo = new THREE.PlaneBufferGeometry(pw, ph, 1, 1)
 		const underMat = new THREE.MeshBasicMaterial({ color: 0xffffff })
 		this.underMesh = new THREE.Mesh(underGeo, underMat)
-		this.underMesh.position.set(landscape ? pw / 2 : 0, 0, -0.8)
+		this.underMesh.position.set(landscape ? pw / 2 + halfGap : 0, 0, -0.02)
 		this.scene.add(this.underMesh)
 
-		// 2. 横屏左侧静止页
+		// 2. 横屏左侧静止页（与 DOM .book-under 左右贴边布局精确对齐）
 		const leftGeo = new THREE.PlaneBufferGeometry(pw, ph, 1, 1)
 		const leftMat = new THREE.MeshBasicMaterial({ color: 0xffffff })
 		this.staticLeftMesh = new THREE.Mesh(leftGeo, leftMat)
-		this.staticLeftMesh.position.set(-pw / 2, 0, -0.5)
+		this.staticLeftMesh.position.set(-(pw / 2 + halfGap), 0, -0.015)
 		this.staticLeftMesh.visible = landscape
 		this.scene.add(this.staticLeftMesh)
 
@@ -391,7 +417,7 @@ export class ThreePageFlipEngine {
 			depthWrite: false
 		})
 		this.shadowMesh = new THREE.Mesh(shadowGeo, shadowMat)
-		this.shadowMesh.position.set(0, 0, -0.4)
+		this.shadowMesh.position.set(0, 0, -0.01)
 		this.scene.add(this.shadowMesh)
 
 		// 4. 横屏左页被覆盖时的阴影
@@ -404,7 +430,7 @@ export class ThreePageFlipEngine {
 			depthWrite: false
 		})
 		this.leftShadowMesh = new THREE.Mesh(leftShadowGeo, leftShadowMat)
-		this.leftShadowMesh.position.set(-pw * 0.325, 0, -0.3)
+		this.leftShadowMesh.position.set(-(pw * 0.325 + halfGap), 0, -0.008)
 		this.leftShadowMesh.visible = landscape
 		this.scene.add(this.leftShadowMesh)
 
@@ -425,7 +451,7 @@ export class ThreePageFlipEngine {
 				uWave: { value: 0 },
 				uBack: { value: back },
 				uNight: { value: this.config.palette.isNight ? 1 : 0 },
-				uGrain: { value: 0.07 }
+				uGrain: { value: 0.04 }
 			},
 			vertexShader: PAGE_VERTEX_SHADER,
 			fragmentShader: PAGE_FRAGMENT_SHADER,
@@ -512,13 +538,16 @@ export class ThreePageFlipEngine {
 		const capBySize = this.maxTexSize / longEdge
 		const safeDpr = typeof dpr === 'number' && isFinite(dpr) && dpr > 0 ? dpr : 2
 		const userQuality = typeof this.config.renderScale === 'number' && this.config.renderScale > 0 ? this.config.renderScale : 2
-		const scale = Math.max(0.5, Math.min(MAX_TEX_SCALE, userQuality, capBySize))
+		// 默认「高清(2)」在 3x 视网膜屏自动匹配原生 dpr 实现 1:1 物理像素渲染；「标准(1.5)」保持省电，「极清(3)」强制 3x
+		const targetScale = userQuality >= 2 && userQuality < 3 ? Math.max(userQuality, safeDpr) : userQuality
+		const scale = Math.max(0.5, Math.min(MAX_TEX_SCALE, targetScale, capBySize))
 		const cacheKey = [
 			page.key,
 			page.isEnd ? 'E' : 'T',
 			flipX ? 'B' : 'F',
 			palette.bg,
 			fontSize,
+			scale.toFixed(2),
 			Math.round(pageWidth),
 			Math.round(pageHeight)
 		].join('|')
@@ -597,7 +626,7 @@ export class ThreePageFlipEngine {
 	}
 
 	/**
-	 * 以原生 60fps canvas.requestAnimationFrame 播放平滑翻页或回弹动画。
+	 * 以原生 canvas.requestAnimationFrame 跟随屏幕最高刷新率（60/90/120Hz）播放平滑翻页或回弹动画。
 	 */
 	animateTo(target: number, durationMs: number, onDone: () => void) {
 		this.stopAnimation()
@@ -614,7 +643,9 @@ export class ThreePageFlipEngine {
 			return
 		}
 		this.animActive = true
-		const startTime = Date.now()
+		const perf: any = (globalThis as any).performance
+		const nowMs = () => (perf != null && typeof perf.now === 'function' ? perf.now() : Date.now())
+		const startTime = nowMs()
 		const scaledDuration = Math.max(140, Math.round(durationMs * Math.max(0.38, Math.abs(delta))))
 		const raf = typeof this.canvas.requestAnimationFrame === 'function'
 			? (cb: () => void) => this.canvas.requestAnimationFrame(cb)
@@ -624,7 +655,7 @@ export class ThreePageFlipEngine {
 			if (!this.animActive || this.disposed) {
 				return
 			}
-			const elapsed = Date.now() - startTime
+			const elapsed = nowMs() - startTime
 			const raw = Math.min(1, elapsed / scaledDuration)
 			// easeOutQuart：起手干脆，落纸轻柔无回弹抖动
 			const eased = 1 - Math.pow(1 - raw, 4)
@@ -657,6 +688,7 @@ export class ThreePageFlipEngine {
 		const pw = this.config.pageWidth
 		const ph = this.config.pageHeight
 		const landscape = this.config.landscape
+		const halfGap = landscape ? 13 : 0
 		const t = this.progress
 		const wave = Math.sin(Math.PI * t)
 		const night = this.config.palette.isNight ? 1 : 0
@@ -669,7 +701,8 @@ export class ThreePageFlipEngine {
 
 		// GL 坐标系：Y 向上为正，所以将屏幕 originY(上0~下100) 转为 fy(下0~上1)
 		const fy = 1 - this.originY / 100
-		const pivotX = landscape ? 0 : -pw / 2
+		// 横屏起止对齐左右贴边（+13px -> -13px），翻到中点正好经过书脊中心 x=0
+		const pivotX = landscape ? halfGap * (1 - 2 * t) : -pw / 2
 		const du = pw / SEG_X
 
 		const posAttr = this.turningGeo.attributes.position
@@ -686,7 +719,8 @@ export class ThreePageFlipEngine {
 			const rowCurlRad = (0.56 + 0.36 * verticalLead) * wave
 
 			let cumX = pivotX
-			let cumZ = 0.2
+			// 平坦态(wave=0)严格落在 z=0 平面，与屏幕 1:1 像素对齐无透视微缩发虚
+			let cumZ = wave * 0.15
 
 			for (let ix = 0; ix <= SEG_X; ix++) {
 				const u = ix / SEG_X

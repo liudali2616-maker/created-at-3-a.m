@@ -740,7 +740,7 @@
 
 	// 预热：在用户开始拖动前完成纹理生成与一帧渲染，消除首次翻页的首帧抖动
 	function warmupGlScene() {
-		if (mode.value !== 'page' || !glReady.value || glEngine == null || glSceneReady) {
+		if (mode.value !== 'page' || !glReady.value || glEngine == null || glAnimating || glActive.value) {
 			return
 		}
 		if (pagerPages.value.length === 0) {
@@ -751,10 +751,9 @@
 			if (!ok) {
 				return
 			}
-			glSceneReady = true
-			glEngine.renderState(0, 0.5)
+			glEngine.renderState(0, 50)
 		} catch (e) {
-			glSceneReady = false
+			// 预热失败不影响正常翻页
 		}
 	}
 
@@ -965,15 +964,16 @@
 			}
 		}
 
-		// WebGL 60fps 快路径：仅启动瞬间 1 次 setData 显示画布，整个拖动过程 0 次 setData
+		// WebGL 快路径：先渲染好当前首帧再显示画布，消除起手瞬间旧帧闪烁；整个拖动过程 0 次 setData
 		if (glReady.value && glEngine != null) {
 			const dragRange = pagerWidth.value * 0.68
 			const fromIdx = dragLocked === 'prev' ? pagerIndex.value - 1 : pagerIndex.value
+			let justPrepared = false
 			if (!glSceneReady) {
 				const ok = glEngine.setPages(buildScenePages(fromIdx))
 				if (ok) {
 					glSceneReady = true
-					glActive.value = true
+					justPrepared = true
 				}
 			}
 			if (glSceneReady) {
@@ -982,6 +982,9 @@
 					: Math.min(1, Math.max(0, 1 - movedX / dragRange))
 				glOriginY = Math.min(88, Math.max(12, (touch.clientY / pagerHeight.value) * 100))
 				glEngine.renderState(glProgress, glOriginY)
+				if (justPrepared && !glActive.value) {
+					glActive.value = true
+				}
 				return
 			}
 		}
@@ -1130,8 +1133,14 @@
 			glAnimating = false
 			glSceneReady = false
 			glProgress = 0
+			// 等小程序 WebView 完成新页 DOM 重绘后再隐去 WebGL 画布，避免翻页结束瞬间闪帧抖动
 			nextTick(() => {
-				glActive.value = false
+				setTimeout(() => {
+					if (!glAnimating && !glSceneReady) {
+						glActive.value = false
+						setTimeout(warmupGlScene, 160)
+					}
+				}, 32)
 			})
 		})
 	}
@@ -1175,7 +1184,12 @@
 			glSceneReady = false
 			glProgress = 0
 			nextTick(() => {
-				glActive.value = false
+				setTimeout(() => {
+					if (!glAnimating && !glSceneReady) {
+						glActive.value = false
+						setTimeout(warmupGlScene, 160)
+					}
+				}, 32)
 			})
 		})
 	}
@@ -1735,7 +1749,7 @@
 
 	.book-static-left {
 		position: absolute;
-		left: 13px;
+		left: 0;
 		top: 0;
 		z-index: 2;
 		height: 100%;
@@ -1857,8 +1871,8 @@
 	}
 
 	.book-landscape .book-sheet {
-		left: 50%;
-		width: 50%;
+		left: calc(50% + 13px);
+		width: calc(50% - 13px);
 	}
 
 	.book-end {
