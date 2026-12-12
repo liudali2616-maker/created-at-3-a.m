@@ -32,7 +32,8 @@
 			"path": "pages/reader/reader",
 			"style": {
 				"navigationBarTitleText": "阅读",
-				"navigationStyle": "custom"
+				"navigationStyle": "custom",
+				"pageOrientation": "auto"
 			}
 		},
 		{
@@ -47,6 +48,37 @@
 			"style": {
 				"navigationBarTitleText": "我的",
 				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/creator/list",
+			"style": {
+				"navigationBarTitleText": "创作中心"
+			}
+		},
+		{
+			"path": "pages/creator/edit",
+			"style": {
+				"navigationBarTitleText": "作品信息"
+			}
+		},
+		{
+			"path": "pages/creator/chapters",
+			"style": {
+				"navigationBarTitleText": "章节管理",
+				"disableScroll": true
+			}
+		},
+		{
+			"path": "pages/creator/chapter-edit",
+			"style": {
+				"navigationBarTitleText": "编辑章节"
+			}
+		},
+		{
+			"path": "pages/creator/import",
+			"style": {
+				"navigationBarTitleText": "导入小说"
 			}
 		}
 	],

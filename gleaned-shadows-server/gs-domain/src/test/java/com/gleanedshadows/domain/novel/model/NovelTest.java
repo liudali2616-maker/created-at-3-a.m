@@ -61,6 +61,6 @@ class NovelTest {
 
     private Novel draft() {
         return Novel.create(1L, "凌晨三点", "陈默", "", "一个发生在凌晨三点的故事",
-                1L, List.of("悬疑"), NovelStatus.DRAFT);
+                1L, List.of("悬疑"), NovelStatus.DRAFT, null);
     }
 }

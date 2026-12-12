@@ -39,6 +39,16 @@ const APP_ENV: AppEnv = resolveAppEnv()
 export { APP_ENV }
 export const BASE_URL = ENV_CONFIG[APP_ENV].baseUrl
 
+/**
+ * 后端返回的相对地址（如 /api/v1/covers/x.jpg）补全为完整地址，绝对地址原样返回。
+ */
+export function resolveAssetUrl(url: string): string {
+	if (url == null || url.length === 0) {
+		return ''
+	}
+	return url.charAt(0) === '/' ? BASE_URL + url : url
+}
+
 export const MEMBER_TOKEN_KEY = 'gs_member_token'
 export const MEMBER_KEY = 'gs_member_info'
 export const READER_SETTINGS_KEY = 'gs_reader_settings'

@@ -43,7 +43,7 @@ public class AdminImportController {
         } catch (IOException exception) {
             throw new BizException(ErrorCode.IMPORT_FILE_INVALID, "文件读取失败，请重试", null);
         }
-        long adminId = StpAdminUtil.getLoginIdAsLong();
+        long adminId = StpAdminUtil.operatorId();
         return Result.ok(importApplicationService.preview(file.getOriginalFilename(), content, adminId));
     }
 
@@ -54,7 +54,7 @@ public class AdminImportController {
                 : request.chapters().stream()
                         .map(this::toCommand)
                         .toList();
-        long adminId = StpAdminUtil.getLoginIdAsLong();
+        long adminId = StpAdminUtil.operatorId();
         return Result.ok(importApplicationService.confirm(new ImportConfirmCmd(
                 request.fileKey(), request.novelId(), request.title(), request.authorName(),
                 request.coverUrl(), request.summary(), request.categoryId(), request.tags(),

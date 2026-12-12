@@ -6,19 +6,30 @@ const initial = loadSettings()
 
 export const readerState = reactive<ReaderSettings>({
 	fontSize: initial.fontSize,
-	theme: initial.theme
+	theme: initial.theme,
+	mode: initial.mode
 })
 
 export const FONT_SIZES = [14, 16, 18, 20, 22, 24]
 
+function persist() {
+	saveSettings({ fontSize: readerState.fontSize, theme: readerState.theme, mode: readerState.mode })
+}
+
 export function setFontSize(size: number) {
 	readerState.fontSize = Math.min(24, Math.max(14, size))
-	saveSettings({ fontSize: readerState.fontSize, theme: readerState.theme })
+	persist()
 }
 
 export function setTheme(theme: string) {
 	readerState.theme = theme
-	saveSettings({ fontSize: readerState.fontSize, theme: readerState.theme })
+	persist()
+}
+
+// scroll 上下滚动；page 左右翻页
+export function setMode(mode: string) {
+	readerState.mode = mode === 'page' ? 'page' : 'scroll'
+	persist()
 }
 
 export function themeVars(): any {

@@ -57,6 +57,11 @@ public interface NovelRepository {
     void incrementViewCount(Long novelId);
 
     /**
+     * 批量回写阅读量增量（Redis 缓冲落库用）。
+     */
+    void addViewCount(Long novelId, long delta);
+
+    /**
      * 原子调整书架收藏数（delta 可为正或负，最小不低于 0）。
      */
     void adjustBookshelfCount(Long novelId, int delta);

@@ -15,6 +15,13 @@
 			}
 		},
 		{
+			"path": "pages/creator/creator",
+			"style": {
+				"navigationBarTitleText": "创作中心",
+				"navigationStyle": "custom"
+			}
+		},
+		{
 			"path": "pages/novels/novels",
 			"style": {
 				"navigationBarTitleText": "小说管理",

@@ -71,6 +71,10 @@
 			</view>
 
 			<view class="list-card">
+				<view class="list-row" @click="openCreator">
+					<text class="list-label">创作中心</text>
+					<text class="list-value">{{ loggedIn ? '写小说 · 管理作品' : '登录后开启' }} ›</text>
+				</view>
 				<view class="list-row" @click="clearCache">
 					<text class="list-label">清除阅读缓存</text>
 					<text class="list-value">只清除本机进度</text>
@@ -104,7 +108,7 @@
 	import { clearAllProgress } from '../../common/storage'
 	import { PAGE_TOP_STYLE } from '../../common/layout'
 	import { THEME_PRESETS, choosePreset, themeState, themeStyle } from '../../stores/theme'
-	import { logout, session } from '../../stores/session'
+	import { logout, refreshProfile, session } from '../../stores/session'
 	import { readerState, setFontSize, setTheme } from '../../stores/reader'
 	import type { ReaderSettings } from '../../common/types'
 
@@ -121,8 +125,21 @@
 	})
 
 	onShow(() => {
-		refreshStats()
+		syncSession()
 	})
+
+	/**
+	 * 每次进入「我的」都拉一次成员资料：既刷新昵称头像，也验证 token 是否仍然有效。
+	 */
+	function syncSession() {
+		const wasLoggedIn = loggedIn.value
+		refreshProfile().then((alive) => {
+			if (wasLoggedIn && !alive) {
+				uni.showToast({ title: '登录已过期，请重新登录', icon: 'none' })
+			}
+			refreshStats()
+		})
+	}
 
 	function refreshStats() {
 		const info = uni.getStorageInfoSync()
@@ -158,6 +175,17 @@
 		choosePreset(id)
 		// 同步阅读器纸张主题：深夜/墨绿对应夜间阅读，暖页对应暖色纸张，纸白对应纸白
 		setTheme(id === 'night' || id === 'moss' ? 'night' : id === 'moon' ? 'moon' : 'paper')
+	}
+
+	/**
+	 * 创作入口：登录后进入小程序原生创作中心（作品、章节与导入）。
+	 */
+	function openCreator() {
+		if (!loggedIn.value) {
+			loginVisible.value = true
+			return
+		}
+		uni.navigateTo({ url: '/pages/creator/list' })
 	}
 
 	function clearCache() {

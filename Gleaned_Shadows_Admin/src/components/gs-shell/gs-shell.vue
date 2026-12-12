@@ -1,5 +1,5 @@
 <template>
-	<view class="shell" :style="adminThemeStyle" @click="tabMenuOpen = false">
+	<view class="shell" :class="{ 'nav-open': mobileNavOpen }" :style="adminThemeStyle" @click="tabMenuOpen = false">
 		<!-- 双列菜单模式：左侧主轨 + 右侧二级面板 -->
 		<template v-if="layoutPrefs.menuMode === 'dual'">
 			<view class="dual-rail">
@@ -54,7 +54,7 @@
 					</view>
 				</view>
 				<view class="sub-footer">
-					<text class="sub-footer-text">{{ adminName }} · 管理员</text>
+					<text class="sub-footer-text">{{ adminName }} · {{ roleLabel }}</text>
 				</view>
 			</view>
 		</template>
@@ -98,7 +98,7 @@
 					</view>
 					<view v-if="!layoutPrefs.collapsed" class="admin-box">
 						<text class="admin-name">{{ adminName }}</text>
-						<text class="admin-role">管理员</text>
+						<text class="admin-role">{{ roleLabel }}</text>
 					</view>
 					<view v-if="!layoutPrefs.collapsed" class="logout-icon-btn" title="退出登录" @click="onLogout">
 						<gs-icon name="logout" :size="15" color="var(--sidebar-text)"></gs-icon>
@@ -111,7 +111,7 @@
 		<view class="main">
 			<view class="header">
 				<view class="header-left">
-					<view class="icon-btn" title="展开/收起导航" @click="toggleCollapsed">
+					<view class="icon-btn" title="展开/收起导航" @click="toggleNav">
 						<gs-icon name="panel-left" :size="16" color="var(--ink-soft)"></gs-icon>
 					</view>
 					<view class="breadcrumb">
@@ -174,6 +174,7 @@
 			</scroll-view>
 		</view>
 
+		<view v-if="mobileNavOpen" class="nav-mask" @click="mobileNavOpen = false"></view>
 		<gs-theme-drawer :visible="drawerVisible" @close="drawerVisible = false"></gs-theme-drawer>
 	</view>
 </template>
@@ -228,7 +229,13 @@
 		}
 	})
 
-	const menuGroups: MenuGroup[] = [
+	const admin = getAdmin()
+	const isCreator = admin != null && admin.role === 'CREATOR'
+	const adminName = admin == null ? '管理员' : admin.nickname
+	const roleLabel = isCreator ? '创作者' : '管理员'
+	const today = new Date().toISOString().substring(0, 10)
+
+	const ADMIN_MENU_GROUPS: MenuGroup[] = [
 		{
 			key: 'overview',
 			label: '运营工作台',
@@ -260,9 +267,26 @@
 		}
 	]
 
+	// 创作端来自小程序成员，只开放本人作品与导入，不展示运营类菜单
+	const CREATOR_MENU_GROUPS: MenuGroup[] = [
+		{
+			key: 'creator',
+			label: '我的创作',
+			shortLabel: '创作',
+			icon: 'book',
+			items: [
+				{ key: 'novels', icon: 'book', label: '我的作品', url: '/pages/novels/novels' },
+				{ key: 'import', icon: 'upload', label: '导入小说', url: '/pages/import/import' }
+			]
+		}
+	]
+
+	const menuGroups: MenuGroup[] = isCreator ? CREATOR_MENU_GROUPS : ADMIN_MENU_GROUPS
+
 	const allMenuItems = menuGroups.flatMap((g) => g.items)
 	const drawerVisible = ref(false)
 	const tabMenuOpen = ref(false)
+	const mobileNavOpen = ref(false)
 
 	function findGroupKeyByActive(activeKey: string): string {
 		const found = menuGroups.find((g) => g.items.some((i) => i.key === activeKey))
@@ -341,15 +365,26 @@
 		registerCurrentTab()
 	})
 
-	const admin = getAdmin()
-	const adminName = admin == null ? '管理员' : admin.nickname
-	const today = new Date().toISOString().substring(0, 10)
-
 	function go(url: string) {
+		mobileNavOpen.value = false
 		if (url === currentRouteUrl.value) {
 			return
 		}
 		uni.redirectTo({ url })
+	}
+
+	function toggleNav() {
+		let narrow = false
+		try {
+			narrow = uni.getSystemInfoSync().windowWidth <= 900
+		} catch (e) {
+			narrow = false
+		}
+		if (narrow) {
+			mobileNavOpen.value = !mobileNavOpen.value
+			return
+		}
+		toggleCollapsed()
 	}
 
 	function onSelectGroup(group: MenuGroup) {
@@ -1002,10 +1037,110 @@
 		background-color: transparent;
 	}
 
+	.nav-mask {
+		position: fixed;
+		left: 0;
+		right: 0;
+		top: 0;
+		bottom: 0;
+		background-color: rgba(24, 23, 21, 0.42);
+		z-index: 78;
+	}
+
 	@media (max-width: 960px) {
 		.crumb-sub,
 		.header-date {
 			display: none;
+		}
+	}
+
+	/* 手机端：侧栏改为抽屉，主区占满宽度 */
+	@media (max-width: 900px) {
+		.dual-rail,
+		.sidebar {
+			position: fixed;
+			left: 0;
+			top: 0;
+			bottom: 0;
+			height: 100vh;
+			z-index: 82;
+			transform: translateX(-100%);
+			transition: transform 0.22s ease;
+			box-shadow: var(--shadow-md);
+		}
+
+		.dual-sub {
+			position: fixed;
+			left: 66px;
+			top: 0;
+			bottom: 0;
+			width: 196px;
+			height: 100vh;
+			z-index: 81;
+			transform: translateX(-282px);
+			transition: transform 0.22s ease;
+			box-shadow: var(--shadow-md);
+		}
+
+		.sidebar {
+			width: 246px;
+		}
+
+		.nav-open .dual-rail,
+		.nav-open .dual-sub,
+		.nav-open .sidebar {
+			transform: translateX(0);
+		}
+
+		.header {
+			height: 54px;
+			padding-left: 12px;
+			padding-right: 12px;
+			gap: 8px;
+		}
+
+		.header-left {
+			flex: 1;
+			min-width: 0;
+		}
+
+		.breadcrumb {
+			min-width: 0;
+			flex-wrap: nowrap;
+			overflow: hidden;
+		}
+
+		.crumb-group,
+		.crumb-sep,
+		.quick-pill {
+			display: none;
+		}
+
+		.crumb-title {
+			font-size: 14px;
+			overflow: hidden;
+			text-overflow: ellipsis;
+			white-space: nowrap;
+		}
+
+		.header-right {
+			gap: 6px;
+		}
+
+		.pref-btn {
+			padding: 0 9px;
+		}
+
+		.pref-btn-text {
+			display: none;
+		}
+
+		.tabbar {
+			padding: 0 8px 0 12px;
+		}
+
+		.content {
+			width: 100%;
 		}
 	}
 </style>

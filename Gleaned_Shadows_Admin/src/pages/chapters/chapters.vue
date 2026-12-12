@@ -31,54 +31,54 @@
 				<text class="import-progress-text">{{ importProgress }}</text>
 			</view>
 
-			<view class="gs-card">
-				<view class="gs-table-header">
-					<text class="gs-th drag-col"></text>
-					<text class="gs-th seq-col">序号</text>
-					<text class="gs-th title-col">章节标题</text>
-					<text class="gs-th words-col">字数</text>
-					<text class="gs-th time-col">更新时间</text>
-					<text class="gs-th action-col">操作</text>
-				</view>
+			<view class="gs-card scroll-x">
 				<view v-if="chapters.length === 0" class="gs-empty">
 					<text class="empty-symbol">◌</text>
 					<text class="gs-empty-text">还没有章节</text>
 					<text class="empty-hint">可以新增章节、导入单个文件，或导入整个文件夹自动按卷分章</text>
 				</view>
-				<view v-for="group in groups" :key="group.key">
-					<view v-if="group.volume != null" class="vol-head" @click="toggleGroup(group.key)">
+				<view v-for="group in groups" :key="group.key" class="vol-group">
+					<view v-if="group.volume != null || group.key === 'loose'" class="vol-head" @click="toggleGroup(group.key)">
 						<text class="vol-toggle">{{ isExpanded(group.key) ? '▾' : '▸' }}</text>
-						<text class="vol-seq">卷 {{ group.volume.seq }}</text>
-						<text class="vol-title">{{ group.volume.title }}</text>
+						<text v-if="group.volume != null" class="vol-seq">卷 {{ group.volume.seq }}</text>
+						<text class="vol-title">{{ group.volume == null ? '未分卷' : group.volume.title }}</text>
 						<text class="vol-count">{{ group.chapters.length }} 章</text>
-						<view class="vol-actions" @click.stop>
+						<view v-if="group.volume != null" class="vol-actions" @click.stop>
 							<text class="row-link" @click="openRenameVolume(group.volume)">重命名</text>
 							<text class="row-link row-link-danger" @click="removeVolume(group.volume)">删除卷</text>
 						</view>
 					</view>
 					<view v-if="isExpanded(group.key)">
-						<view v-for="chapter in pagedChapters(group)" :key="chapter.id" :data-chapter-id="chapter.id" :class="draggingId === chapter.id ? 'gs-table-row row-dragging' : 'gs-table-row'">
-							<view class="gs-td drag-col">
-								<text class="drag-handle" :data-drag-handle="chapter.id">⠿</text>
-							</view>
-							<text class="gs-td seq-col seq-text">{{ chapter.seq }}</text>
-							<text class="gs-td title-col chapter-title">{{ chapter.title }}</text>
-							<text class="gs-td words-col seq-text">{{ formatNumber(chapter.wordCount) }}</text>
-							<text class="gs-td time-col seq-text">{{ formatDate(chapter.updatedAt) }}</text>
-							<view class="gs-td action-col">
-								<text class="row-link" @click="openEdit(chapter)">编辑</text>
-								<text v-if="canMoveUp(chapter)" class="row-link" @click="move(chapter, 'UP')">上移</text>
-								<text v-if="canMoveDown(chapter)" class="row-link" @click="move(chapter, 'DOWN')">下移</text>
-								<text class="row-link row-link-danger" @click="remove(chapter)">删除</text>
-							</view>
+						<view class="gs-table-header">
+							<text class="gs-th drag-col"></text>
+							<text class="gs-th seq-col">序号</text>
+							<text class="gs-th title-col">章节标题</text>
+							<text class="gs-th words-col">字数</text>
+							<text class="gs-th time-col">更新时间</text>
+							<text class="gs-th action-col">操作</text>
 						</view>
-						<view v-if="group.chapters.length === 0" class="vol-empty">
+						<scroll-view v-if="group.chapters.length > 0" scroll-y class="chapter-scroll" :style="scrollStyle(group)" @scrolltolower="loadMore(group)">
+							<view v-for="chapter in visibleChapters(group)" :key="chapter.id" :data-chapter-id="chapter.id" :class="draggingId === chapter.id ? 'gs-table-row row-dragging' : 'gs-table-row'">
+								<view class="gs-td drag-col">
+									<text class="drag-handle" :data-drag-handle="chapter.id">⠿</text>
+								</view>
+								<text class="gs-td seq-col seq-text">{{ chapter.seq }}</text>
+								<text class="gs-td title-col chapter-title">{{ chapter.title }}</text>
+								<text class="gs-td words-col seq-text">{{ formatNumber(chapter.wordCount) }}</text>
+								<text class="gs-td time-col seq-text">{{ formatDate(chapter.updatedAt) }}</text>
+								<view class="gs-td action-col">
+									<text class="row-link" @click="openEdit(chapter)">编辑</text>
+									<text v-if="canMoveUp(chapter)" class="row-link" @click="move(chapter, 'UP')">上移</text>
+									<text v-if="canMoveDown(chapter)" class="row-link" @click="move(chapter, 'DOWN')">下移</text>
+									<text class="row-link row-link-danger" @click="remove(chapter)">删除</text>
+								</view>
+							</view>
+							<view v-if="!allLoaded(group)" class="load-more">
+								<text class="load-more-text">已显示 {{ loadedCount(group) }} / {{ group.chapters.length }} 章，继续滚动自动加载</text>
+							</view>
+						</scroll-view>
+						<view v-else class="vol-empty">
 							<text class="vol-empty-text">该卷暂无章节</text>
-						</view>
-						<view v-if="pageTotal(group) > 1" class="pager">
-							<text :class="currentPage(group) <= 1 ? 'pager-btn pager-btn-off' : 'pager-btn'" @click="turnPage(group, -1)">上一页</text>
-							<text class="pager-info">第 {{ currentPage(group) }} / {{ pageTotal(group) }} 页 · 共 {{ group.chapters.length }} 章</text>
-							<text :class="currentPage(group) >= pageTotal(group) ? 'pager-btn pager-btn-off' : 'pager-btn'" @click="turnPage(group, 1)">下一页</text>
 						</view>
 					</view>
 				</view>
@@ -213,7 +213,7 @@
 		chapters: Chapter[]
 	}
 
-	const PAGE_SIZE = 50
+	const PAGE_SIZE = 20
 
 	const novelId = ref('')
 	const novel = ref<Novel | null>(null)
@@ -235,7 +235,7 @@
 	const importing = ref(false)
 	const importProgress = ref('')
 	const collapsedGroups = ref<Record<string, boolean>>({})
-	const groupPages = ref<Record<string, number>>({})
+	const loadedCounts = ref<Record<string, number>>({})
 	const draggingId = ref('')
 	const conflictVisible = ref(false)
 	const conflictTitle = ref('')
@@ -314,25 +314,34 @@
 		collapsedGroups.value = Object.assign({}, collapsedGroups.value, { [key]: isExpanded(key) })
 	}
 
-	function pageTotal(group: VolumeGroup): number {
-		return Math.max(1, Math.ceil(group.chapters.length / PAGE_SIZE))
+	function loadedCount(group: VolumeGroup): number {
+		const stored = loadedCounts.value[group.key]
+		const count = stored == null ? PAGE_SIZE : stored
+		return Math.min(Math.max(count, 0), group.chapters.length)
 	}
 
-	function currentPage(group: VolumeGroup): number {
-		const stored = groupPages.value[group.key]
-		const page = stored == null ? 1 : stored
-		return Math.min(Math.max(1, page), pageTotal(group))
+	function visibleChapters(group: VolumeGroup): Chapter[] {
+		return group.chapters.slice(0, loadedCount(group))
 	}
 
-	function pagedChapters(group: VolumeGroup): Chapter[] {
-		const page = currentPage(group)
-		const start = (page - 1) * PAGE_SIZE
-		return group.chapters.slice(start, start + PAGE_SIZE)
+	function allLoaded(group: VolumeGroup): boolean {
+		return loadedCount(group) >= group.chapters.length
 	}
 
-	function turnPage(group: VolumeGroup, delta: number) {
-		const target = Math.min(Math.max(1, currentPage(group) + delta), pageTotal(group))
-		groupPages.value = Object.assign({}, groupPages.value, { [group.key]: target })
+	// 滚动分页：滚到该卷章节列表底部时自动追加下一批，不点按钮翻页
+	function loadMore(group: VolumeGroup) {
+		if (allLoaded(group)) {
+			return
+		}
+		loadedCounts.value = Object.assign({}, loadedCounts.value, {
+			[group.key]: loadedCount(group) + PAGE_SIZE
+		})
+	}
+
+	// 每个卷的滚动区高度随已加载章节数增长，最多 8 行，超过后在该卷内部滚动
+	function scrollStyle(group: VolumeGroup): string {
+		const rows = Math.max(1, Math.min(visibleChapters(group).length, 8))
+		return 'height:' + rows * 44 + 'px;'
 	}
 
 	function groupKeyOf(chapter: Chapter): string {
@@ -970,6 +979,32 @@
 </script>
 
 <style>
+	.vol-group {
+		margin-bottom: 10px;
+	}
+
+	/* 每卷自己的章节滚动区：宽度撑满表格，超出 8 行的部分只在本卷内部滚动 */
+	.chapter-scroll {
+		min-width: 720px;
+	}
+
+	.chapter-scroll .gs-table-row {
+		align-items: center;
+		height: 44px;
+		box-sizing: border-box;
+	}
+
+	.load-more {
+		padding: 10px 0;
+		align-items: center;
+		justify-content: center;
+	}
+
+	.load-more-text {
+		font-size: 12px;
+		color: #b3ab9d;
+	}
+
 	.top-row {
 		flex-direction: row;
 		align-items: center;
@@ -1054,29 +1089,6 @@
 	.vol-empty-text {
 		font-size: 12px;
 		color: #b3ab9d;
-	}
-
-	.pager {
-		flex-direction: row;
-		align-items: center;
-		justify-content: flex-end;
-		padding: 10px 4px 4px 4px;
-	}
-
-	.pager-btn {
-		font-size: 12px;
-		color: #8a6420;
-		padding: 4px 8px;
-	}
-
-	.pager-btn-off {
-		color: #c9c1b2;
-	}
-
-	.pager-info {
-		font-size: 12px;
-		color: #6f685d;
-		margin: 0 10px;
 	}
 
 	.drag-col {

@@ -24,9 +24,25 @@ export function saveAuth(token: string, member: MemberInfo) {
 	uni.setStorageSync(MEMBER_KEY, member)
 }
 
+/**
+ * 刷新本地缓存的成员资料（昵称、头像等）。
+ */
+export function saveMember(member: MemberInfo) {
+	uni.setStorageSync(MEMBER_KEY, member)
+}
+
 export function clearAuth() {
 	uni.removeStorageSync(MEMBER_TOKEN_KEY)
 	uni.removeStorageSync(MEMBER_KEY)
+}
+
+let unauthorizedHandler: (() => void) | null = null
+
+/**
+ * 注册登录失效回调：请求层遇到 401 时同步内存中的登录态，避免各页面状态不一致。
+ */
+export function setUnauthorizedHandler(handler: () => void) {
+	unauthorizedHandler = handler
 }
 
 export function isLoggedIn(): boolean {
@@ -50,6 +66,9 @@ export function request<T>(method: string, path: string, data: any = null): Prom
 			success: (res: any) => {
 				if (res.statusCode === 401) {
 					clearAuth()
+					if (unauthorizedHandler != null) {
+						unauthorizedHandler()
+					}
 					reject(new ApiError('登录已过期，请重新登录', 401, null))
 					return
 				}

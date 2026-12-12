@@ -3,7 +3,8 @@ import type { ReaderSettings, ReadingProgress } from './types'
 
 const DEFAULT_SETTINGS: ReaderSettings = {
 	fontSize: 18,
-	theme: 'paper'
+	theme: 'paper',
+	mode: 'scroll'
 }
 
 export function loadSettings(): ReaderSettings {
@@ -13,9 +14,11 @@ export function loadSettings(): ReaderSettings {
 	}
 	const fontSize = typeof raw.fontSize === 'number' ? raw.fontSize : DEFAULT_SETTINGS.fontSize
 	const theme = typeof raw.theme === 'string' ? raw.theme : DEFAULT_SETTINGS.theme
+	const mode = raw.mode === 'page' ? 'page' : 'scroll'
 	return {
 		fontSize: Math.min(24, Math.max(14, fontSize)),
-		theme: theme
+		theme: theme,
+		mode: mode
 	}
 }
 

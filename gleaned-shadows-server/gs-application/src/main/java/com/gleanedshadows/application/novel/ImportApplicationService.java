@@ -8,6 +8,7 @@ import com.gleanedshadows.application.novel.dto.ImportPreviewDTO;
 import com.gleanedshadows.application.novel.port.DecodedText;
 import com.gleanedshadows.application.novel.port.FileStorage;
 import com.gleanedshadows.application.novel.port.TextEncodingDetector;
+import com.gleanedshadows.common.context.CreatorContext;
 import com.gleanedshadows.common.exception.BizException;
 import com.gleanedshadows.common.result.ErrorCode;
 import com.gleanedshadows.common.util.Ids;
@@ -203,7 +204,8 @@ public class ImportApplicationService {
             }
             long novelId = Ids.nextId();
             Novel novel = Novel.create(novelId, meta.title(), meta.authorName(), meta.coverUrl(),
-                    meta.summary(), meta.categoryId(), meta.tags(), NovelStatus.DRAFT);
+                    meta.summary(), meta.categoryId(), meta.tags(), NovelStatus.DRAFT,
+                    CreatorContext.current());
             ChapterDraft latest = drafts.get(drafts.size() - 1);
             novel.applyImport(new NovelStats(finalTotalWords, drafts.size(),
                     latest.id(), latest.seq(), latest.title()));

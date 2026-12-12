@@ -1,6 +1,6 @@
 <template>
 	<view class="cover" :class="sizeClass" :style="coverStyle">
-		<image v-if="coverUrl.length > 0" class="cover-img" :src="coverUrl" mode="aspectFill"></image>
+		<image v-if="imageSrc.length > 0" class="cover-img" :src="imageSrc" mode="aspectFill"></image>
 		<template v-else>
 			<view class="cover-spine"></view>
 			<view class="cover-frame">
@@ -15,6 +15,7 @@
 
 <script setup lang="ts">
 	import { computed } from 'vue'
+	import { resolveAssetUrl } from '../../common/config'
 
 	const props = defineProps({
 		title: {
@@ -55,6 +56,8 @@
 	})
 
 	const palette = computed(() => PALETTES[hash.value % PALETTES.length])
+
+	const imageSrc = computed(() => resolveAssetUrl(props.coverUrl))
 
 	const coverStyle = computed(() => {
 		return {

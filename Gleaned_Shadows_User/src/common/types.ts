@@ -81,6 +81,8 @@ export interface HomeData {
 export interface ReaderSettings {
 	fontSize: number
 	theme: string
+	// scroll 上下滚动；page 左右翻页
+	mode: string
 }
 
 export interface ReadingProgress {

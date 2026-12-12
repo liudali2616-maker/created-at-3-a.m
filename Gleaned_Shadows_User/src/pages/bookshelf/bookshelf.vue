@@ -110,7 +110,11 @@
 	onShow(() => {
 		if (loggedIn.value) {
 			load()
+			return
 		}
+		// 未登录或会话已失效：清掉残留的书架数据，保证与「我的」登录态一致
+		items.value = []
+		errorText.value = ''
 	})
 
 	function load() {

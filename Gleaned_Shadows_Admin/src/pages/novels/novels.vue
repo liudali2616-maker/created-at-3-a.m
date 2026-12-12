@@ -55,7 +55,7 @@
 					</view>
 				</view>
 
-				<view class="table">
+				<view class="table scroll-x">
 					<view class="gs-table-header">
 						<text class="gs-th col-title">作品</text>
 						<text class="gs-th col-author">作者</text>

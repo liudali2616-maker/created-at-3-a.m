@@ -124,6 +124,7 @@
 
 	.gs-btn {
 		height: 44px;
+		padding: 0 18px;
 		border-radius: 12px;
 		align-items: center;
 		justify-content: center;
@@ -133,6 +134,7 @@
 		background-color: var(--gs-surface-2);
 		color: var(--gs-text);
 		border: 1px solid rgba(var(--gs-text-rgb), 0.16);
+		white-space: nowrap;
 	}
 
 	.gs-btn-primary {

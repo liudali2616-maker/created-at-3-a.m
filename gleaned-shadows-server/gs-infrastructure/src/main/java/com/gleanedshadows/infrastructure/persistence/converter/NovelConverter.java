@@ -14,7 +14,8 @@ public final class NovelConverter {
     public static Novel toDomain(NovelDO record) {
         return new Novel(record.getId(), record.getTitle(), record.getAuthorName(),
                 record.getCoverUrl(), record.getSummary(), record.getCategoryId(),
-                TagCodec.decode(record.getTags()), NovelStatus.valueOf(record.getStatus()),
+                record.getAuthorMemberId(), TagCodec.decode(record.getTags()),
+                NovelStatus.valueOf(record.getStatus()),
                 nvl(record.getWordCount()), nvl(record.getChapterCount()), nvl(record.getViewCount()),
                 nvl(record.getBookshelfCount()), record.getLatestChapterId(),
                 record.getLatestChapterSeq(), record.getLatestChapterTitle(),
@@ -31,6 +32,7 @@ public final class NovelConverter {
         record.setCoverUrl(novel.coverUrl());
         record.setSummary(novel.summary());
         record.setCategoryId(novel.categoryId());
+        record.setAuthorMemberId(novel.authorMemberId());
         record.setTags(TagCodec.encode(novel.tags()));
         record.setStatus(novel.status().name());
         record.setWordCount(novel.wordCount());

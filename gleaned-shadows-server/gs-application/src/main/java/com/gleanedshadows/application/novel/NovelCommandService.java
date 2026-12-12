@@ -3,6 +3,7 @@ package com.gleanedshadows.application.novel;
 import com.gleanedshadows.application.novel.command.CreateNovelCmd;
 import com.gleanedshadows.application.novel.command.UpdateNovelCmd;
 import com.gleanedshadows.application.novel.dto.NovelDTO;
+import com.gleanedshadows.common.context.CreatorContext;
 import com.gleanedshadows.common.exception.BizException;
 import com.gleanedshadows.common.result.ErrorCode;
 import com.gleanedshadows.common.util.Ids;
@@ -40,7 +41,8 @@ public class NovelCommandService {
             throw new BizException(ErrorCode.CONFLICT, "书名已存在，请修改后再试", null);
         }
         Novel novel = Novel.create(Ids.nextId(), meta.title(), meta.authorName(), meta.coverUrl(),
-                meta.summary(), meta.categoryId(), meta.tags(), NovelStatus.DRAFT);
+                meta.summary(), meta.categoryId(), meta.tags(), NovelStatus.DRAFT,
+                CreatorContext.current());
         novelRepository.insert(novel);
         return NovelAssembler.toDTO(novel);
     }

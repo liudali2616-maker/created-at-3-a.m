@@ -394,9 +394,105 @@
 		}
 	}
 
+	@media (max-width: 900px) {
+		/* 移动端：宽表格改为横向滚动，避免列被压缩到不可读 */
+		.scroll-x {
+			overflow-x: auto;
+			-webkit-overflow-scrolling: touch;
+		}
+
+		.scroll-x .gs-table-header,
+		.scroll-x .gs-table-row {
+			min-width: 720px;
+		}
+
+		.scroll-x .gs-th,
+		.scroll-x .gs-td {
+			padding-left: 10px;
+			padding-right: 10px;
+		}
+
+		.top-row,
+		.toolbar {
+			flex-wrap: wrap;
+			gap: 10px;
+		}
+
+		.top-actions,
+		.toolbar-right {
+			flex-wrap: wrap;
+			gap: 8px;
+		}
+	}
+
 	@media (max-width: 760px) {
 		.gs-page {
-			padding: 16px;
+			padding: 14px 12px 32px;
+		}
+
+		.gs-card {
+			padding: 14px;
+			border-radius: 12px;
+		}
+
+		.gs-title {
+			font-size: 16px;
+		}
+
+		.gs-btn {
+			height: 34px;
+			padding-left: 12px;
+			padding-right: 12px;
+			font-size: 12.5px;
+		}
+
+		.gs-btn-sm {
+			height: 30px;
+			padding-left: 10px;
+			padding-right: 10px;
+		}
+
+		.gs-input {
+			height: 38px;
+			font-size: 14px;
+		}
+
+		.gs-modal {
+			padding: 18px 16px;
+		}
+
+		.gs-modal-title {
+			font-size: 16px;
+			margin-bottom: 14px;
+		}
+
+		.gs-modal-footer {
+			flex-wrap: wrap;
+			gap: 8px;
+			margin-top: 16px;
+		}
+
+		.gs-pagination {
+			justify-content: center;
+			flex-wrap: wrap;
+		}
+
+		.toolbar {
+			flex-direction: column;
+			align-items: stretch;
+		}
+
+		.toolbar-right {
+			width: 100%;
+		}
+
+		.search-box {
+			width: 100%;
+		}
+
+		.search-input-wrap {
+			width: auto;
+			flex: 1;
 		}
 	}
 </style>

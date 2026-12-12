@@ -55,7 +55,10 @@ public class ChapterQueryService {
     }
 
     /**
-     * 用户端正文：章节所属小说必须已发布，读取成功时原子递增作品阅读量。
+     * 用户端正文：章节所属小说必须已发布。
+     *
+     * <p>阅读量不在这里累加：正文接口有 Redis 缓存，命中缓存时也要计数，
+     * 因此由调用方对每次请求调用 {@link #incrementView(Long)}。</p>
      */
     public ChapterDetailDTO publicDetail(Long chapterId) {
         ChapterDetail detail = chapterRepository.findDetailById(chapterId)
@@ -63,7 +66,13 @@ public class ChapterQueryService {
         novelRepository.findById(detail.novelId())
                 .filter(novel -> novel.status() == NovelStatus.PUBLISHED)
                 .orElseThrow(() -> new BizException(ErrorCode.NOT_FOUND, "章节不存在", null));
-        novelRepository.incrementViewCount(detail.novelId());
         return NovelAssembler.toDTO(detail);
+    }
+
+    /**
+     * 阅读量 +1（仓储实现内部走 Redis 计数，定时批量回写数据库）。
+     */
+    public void incrementView(Long novelId) {
+        novelRepository.incrementViewCount(novelId);
     }
 }

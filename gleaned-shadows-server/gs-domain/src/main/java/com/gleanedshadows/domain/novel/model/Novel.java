@@ -14,6 +14,7 @@ public class Novel {
     private String coverUrl;
     private String summary;
     private Long categoryId;
+    private final Long authorMemberId;
     private List<String> tags;
     private NovelStatus status;
     private int wordCount;
@@ -30,16 +31,18 @@ public class Novel {
     private LocalDateTime updatedAt;
 
     public Novel(Long id, String title, String authorName, String coverUrl, String summary,
-                 Long categoryId, List<String> tags, NovelStatus status, int wordCount,
-                 int chapterCount, long viewCount, int bookshelfCount, Long latestChapterId,
-                 Integer latestChapterSeq, String latestChapterTitle, LocalDateTime publishedAt,
-                 int version, boolean deleted, LocalDateTime createdAt, LocalDateTime updatedAt) {
+                 Long categoryId, Long authorMemberId, List<String> tags, NovelStatus status,
+                 int wordCount, int chapterCount, long viewCount, int bookshelfCount,
+                 Long latestChapterId, Integer latestChapterSeq, String latestChapterTitle,
+                 LocalDateTime publishedAt, int version, boolean deleted,
+                 LocalDateTime createdAt, LocalDateTime updatedAt) {
         this.id = id;
         this.title = title;
         this.authorName = authorName;
         this.coverUrl = coverUrl;
         this.summary = summary;
         this.categoryId = categoryId;
+        this.authorMemberId = authorMemberId;
         this.tags = tags == null ? List.of() : List.copyOf(tags);
         this.status = status;
         this.wordCount = wordCount;
@@ -57,10 +60,11 @@ public class Novel {
     }
 
     public static Novel create(Long id, String title, String authorName, String coverUrl,
-                               String summary, Long categoryId, List<String> tags, NovelStatus status) {
+                               String summary, Long categoryId, List<String> tags, NovelStatus status,
+                               Long authorMemberId) {
         LocalDateTime now = LocalDateTime.now();
-        return new Novel(id, title, authorName, coverUrl, summary, categoryId, tags, status,
-                0, 0, 0, 0, null, null, null,
+        return new Novel(id, title, authorName, coverUrl, summary, categoryId, authorMemberId,
+                tags, status, 0, 0, 0, 0, null, null, null,
                 status == NovelStatus.PUBLISHED ? now : null, 0, false, now, now);
     }
 
@@ -131,6 +135,10 @@ public class Novel {
 
     public Long categoryId() {
         return categoryId;
+    }
+
+    public Long authorMemberId() {
+        return authorMemberId;
     }
 
     public List<String> tags() {

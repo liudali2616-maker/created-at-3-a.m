@@ -132,7 +132,7 @@
 	import { ref } from 'vue'
 	import { onShow } from '@dcloudio/uni-app'
 	import gsIcon from '../../components/gs-icon/gs-icon.vue'
-	import { requireLogin, request } from '../../common/api'
+	import { getAdmin, requireLogin, request } from '../../common/api'
 	import { formatDate, formatNumber, importStatusText } from '../../common/format'
 	import type { StatsOverview } from '../../common/types'
 
@@ -147,6 +147,12 @@
 
 	onShow(() => {
 		if (!requireLogin()) {
+			return
+		}
+		// 创作端不展示运营数据，直接进入作品列表
+		const admin = getAdmin()
+		if (admin != null && admin.role === 'CREATOR') {
+			uni.redirectTo({ url: '/pages/novels/novels' })
 			return
 		}
 		load()

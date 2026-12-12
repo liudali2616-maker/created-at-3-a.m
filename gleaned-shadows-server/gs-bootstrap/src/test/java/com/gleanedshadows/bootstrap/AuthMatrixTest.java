@@ -1,7 +1,12 @@
 package com.gleanedshadows.bootstrap;
 
+import cn.dev33.satoken.dao.SaTokenDao;
+import cn.dev33.satoken.dao.SaTokenDaoDefaultImpl;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.boot.test.context.TestConfiguration;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Primary;
 import org.springframework.boot.test.web.server.LocalServerPort;
 import org.springframework.test.context.jdbc.Sql;
 
@@ -28,6 +33,19 @@ class AuthMatrixTest {
     private static final String ADMIN_LOGIN = "/admin/v1/auth/login";
     private static final String MEMBER_LOGIN = "/api/v1/auth/wechat/login";
     private static final String BOOKSHELF = "/api/v1/bookshelf";
+
+    /**
+     * 测试环境不依赖外部 Redis：用内存版 SaTokenDao 覆盖 Redis 实现。
+     */
+    @TestConfiguration
+    static class MemorySaTokenDaoConfig {
+
+        @Bean
+        @Primary
+        SaTokenDao saTokenDao() {
+            return new SaTokenDaoDefaultImpl();
+        }
+    }
 
     private final ObjectMapper objectMapper = new ObjectMapper();
     private final HttpClient httpClient = HttpClient.newBuilder()

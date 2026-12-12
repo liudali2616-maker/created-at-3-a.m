@@ -3,6 +3,7 @@ package com.gleanedshadows.infrastructure.persistence.repository;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
 import com.baomidou.mybatisplus.core.toolkit.Wrappers;
+import com.gleanedshadows.common.context.CreatorContext;
 import com.gleanedshadows.common.util.TextUtils;
 import com.gleanedshadows.domain.novel.model.Novel;
 import com.gleanedshadows.domain.novel.model.NovelQuery;
@@ -11,6 +12,8 @@ import com.gleanedshadows.domain.novel.repository.NovelRepository;
 import com.gleanedshadows.infrastructure.persistence.converter.NovelConverter;
 import com.gleanedshadows.infrastructure.persistence.entity.NovelDO;
 import com.gleanedshadows.infrastructure.persistence.mapper.NovelMapper;
+import org.springframework.data.redis.core.StringRedisTemplate;
+import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Repository;
 
 import java.time.LocalDateTime;
@@ -19,14 +22,20 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.Set;
 
 @Repository
 public class NovelRepositoryImpl implements NovelRepository {
 
-    private final NovelMapper novelMapper;
+    private static final String VIEW_KEY_PREFIX = "gs:view:novel:";
+    private static final String VIEW_PENDING_KEY = "gs:view:pending";
 
-    public NovelRepositoryImpl(NovelMapper novelMapper) {
+    private final NovelMapper novelMapper;
+    private final StringRedisTemplate redisTemplate;
+
+    public NovelRepositoryImpl(NovelMapper novelMapper, StringRedisTemplate redisTemplate) {
         this.novelMapper = novelMapper;
+        this.redisTemplate = redisTemplate;
     }
 
     @Override
@@ -62,9 +71,14 @@ public class NovelRepositoryImpl implements NovelRepository {
 
     @Override
     public Optional<Novel> findById(Long id) {
-        NovelDO record = novelMapper.selectOne(Wrappers.<NovelDO>lambdaQuery()
+        LambdaQueryWrapper<NovelDO> wrapper = Wrappers.<NovelDO>lambdaQuery()
                 .eq(NovelDO::getId, id)
-                .eq(NovelDO::getDeleted, 0));
+                .eq(NovelDO::getDeleted, 0);
+        Long creator = CreatorContext.current();
+        if (creator != null) {
+            wrapper.eq(NovelDO::getAuthorMemberId, creator);
+        }
+        NovelDO record = novelMapper.selectOne(wrapper);
         return Optional.ofNullable(record).map(NovelConverter::toDomain);
     }
 
@@ -177,10 +191,56 @@ public class NovelRepositoryImpl implements NovelRepository {
 
     @Override
     public void incrementViewCount(Long novelId) {
+        try {
+            redisTemplate.opsForValue().increment(VIEW_KEY_PREFIX + novelId);
+            redisTemplate.opsForSet().add(VIEW_PENDING_KEY, String.valueOf(novelId));
+            return;
+        } catch (Exception ignored) {
+            // Redis 不可用时退化为直接写库，保证阅读量不丢
+        }
+        addViewCount(novelId, 1L);
+    }
+
+    @Override
+    public void addViewCount(Long novelId, long delta) {
+        if (novelId == null || delta <= 0) {
+            return;
+        }
         novelMapper.update(null, Wrappers.<NovelDO>lambdaUpdate()
                 .eq(NovelDO::getId, novelId)
                 .eq(NovelDO::getDeleted, 0)
-                .setSql("view_count = view_count + 1"));
+                .setSql("view_count = view_count + " + delta));
+    }
+
+    /**
+     * 每 30 秒把 Redis 里的阅读量增量批量回写数据库。
+     * 用 GETDEL 取增量，两个实例同时刷也不会重复累加。
+     */
+    @Scheduled(fixedDelay = 30000L, initialDelay = 15000L)
+    public void flushViewCounts() {
+        Set<String> pending;
+        try {
+            pending = redisTemplate.opsForSet().members(VIEW_PENDING_KEY);
+        } catch (Exception ignored) {
+            return;
+        }
+        if (pending == null || pending.isEmpty()) {
+            return;
+        }
+        for (String novelId : pending) {
+            try {
+                String buffered = redisTemplate.opsForValue().getAndDelete(VIEW_KEY_PREFIX + novelId);
+                if (buffered != null) {
+                    long delta = Long.parseLong(buffered);
+                    if (delta > 0) {
+                        addViewCount(Long.valueOf(novelId), delta);
+                    }
+                }
+                redisTemplate.opsForSet().remove(VIEW_PENDING_KEY, novelId);
+            } catch (Exception ignored) {
+                // 单个作品回写失败时保留待下次重试
+            }
+        }
     }
 
     @Override
@@ -209,6 +269,10 @@ public class NovelRepositoryImpl implements NovelRepository {
     private LambdaQueryWrapper<NovelDO> buildQuery(NovelQuery query) {
         LambdaQueryWrapper<NovelDO> wrapper = Wrappers.<NovelDO>lambdaQuery()
                 .eq(NovelDO::getDeleted, 0);
+        Long creator = CreatorContext.current();
+        if (creator != null) {
+            wrapper.eq(NovelDO::getAuthorMemberId, creator);
+        }
         if (query == null) {
             return wrapper;
         }

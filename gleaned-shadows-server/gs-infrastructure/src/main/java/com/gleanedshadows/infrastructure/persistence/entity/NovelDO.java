@@ -16,6 +16,7 @@ public class NovelDO {
     private String coverUrl;
     private String summary;
     private Long categoryId;
+    private Long authorMemberId;
     private String tags;
     private String status;
     private Integer wordCount;
@@ -77,6 +78,14 @@ public class NovelDO {
 
     public void setCategoryId(Long categoryId) {
         this.categoryId = categoryId;
+    }
+
+    public Long getAuthorMemberId() {
+        return authorMemberId;
+    }
+
+    public void setAuthorMemberId(Long authorMemberId) {
+        this.authorMemberId = authorMemberId;
     }
 
     public String getTags() {

@@ -1,5 +1,6 @@
 package com.gleanedshadows.infrastructure.storage;
 
+import com.gleanedshadows.application.novel.port.CoverStorage;
 import com.gleanedshadows.application.novel.port.FileStorage;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
@@ -21,5 +22,13 @@ public class StorageConfig {
             return new S3FileStorage(endpoint, region, bucket, accessKey, secretKey);
         }
         return new LocalFileStorage(localRoot);
+    }
+
+    /**
+     * 封面走本地磁盘（与导入原文同根目录），再通过接口对外提供访问。
+     */
+    @Bean
+    public CoverStorage coverStorage(@Value("${gs.storage.local-root:./data/uploads}") String localRoot) {
+        return new LocalCoverStorage(localRoot);
     }
 }
