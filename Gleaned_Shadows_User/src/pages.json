@@ -3,7 +3,7 @@
 		{
 			"path": "pages/home/home",
 			"style": {
-				"navigationBarTitleText": "凌晨三点",
+				"navigationBarTitleText": "页间拾影",
 				"navigationStyle": "custom"
 			}
 		},
@@ -52,7 +52,7 @@
 	],
 	"globalStyle": {
 		"navigationBarTextStyle": "white",
-		"navigationBarTitleText": "凌晨三点",
+		"navigationBarTitleText": "页间拾影",
 		"navigationBarBackgroundColor": "#0D1219",
 		"backgroundColor": "#0D1219"
 	},

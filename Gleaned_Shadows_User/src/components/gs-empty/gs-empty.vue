@@ -39,19 +39,19 @@
 		width: 52px;
 		height: 52px;
 		border-radius: 26px;
-		border: 1px solid rgba(201, 163, 95, 0.4);
-		background-color: rgba(201, 163, 95, 0.08);
+		border: 1px solid rgba(var(--gs-accent-rgb), 0.4);
+		background-color: rgba(var(--gs-accent-rgb), 0.08);
 		align-items: center;
 		justify-content: center;
 	}
 
 	.empty-mark-text {
 		font-size: 20px;
-		color: #C9A35F;
+		color: var(--gs-accent);
 	}
 
 	.action-text {
 		font-size: 12px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 </style>

@@ -2,7 +2,7 @@
 	<view class="cover" :class="sizeClass" :style="coverStyle">
 		<image v-if="coverUrl.length > 0" class="cover-img" :src="coverUrl" mode="aspectFill"></image>
 		<template v-else>
-			<text class="cover-mark">凌晨三点</text>
+			<text class="cover-mark">页间拾影</text>
 			<text class="cover-title gs-serif">{{ title }}</text>
 			<text v-if="author.length > 0" class="cover-author">{{ author }}</text>
 		</template>
@@ -32,7 +32,7 @@
 	})
 
 	const PALETTES = [
-		['#2B3A55', '#141B26'],
+		['#2B3A55', 'var(--gs-surface)'],
 		['#4A3348', '#1B1520'],
 		['#2E4438', '#121A16'],
 		['#4A3B2A', '#1C1710'],
@@ -107,13 +107,13 @@
 	.cover-mark {
 		font-size: 9px;
 		letter-spacing: 2px;
-		color: rgba(236, 231, 220, 0.55);
+		color: rgba(var(--gs-text-rgb), 0.55);
 	}
 
 	.cover-title {
 		font-size: 14px;
 		font-weight: 700;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		line-height: 20px;
 	}
 
@@ -134,6 +134,6 @@
 
 	.cover-author {
 		font-size: 9px;
-		color: rgba(236, 231, 220, 0.6);
+		color: rgba(var(--gs-text-rgb), 0.6);
 	}
 </style>

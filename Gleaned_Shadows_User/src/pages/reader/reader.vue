@@ -1,6 +1,6 @@
 <template>
 	<view class="reader-page" :style="{ backgroundColor: vars.bg }">
-		<view class="reader-top" :style="{ backgroundColor: vars.bar, borderBottomColor: borderColor }">
+		<view class="reader-top" :style="[TOP_INSET_STYLE, CAPSULE_AVOID_STYLE, { backgroundColor: vars.bar, borderBottomColor: borderColor }]">
 			<view class="top-btn" @click="back">
 				<text class="top-btn-text" :style="{ color: vars.text }">‹ 返回</text>
 			</view>
@@ -107,6 +107,7 @@
 	import { onLoad, onUnload } from '@dcloudio/uni-app'
 	import { request } from '../../common/api'
 	import { flushProgress, recordProgress } from '../../common/progress'
+	import { CAPSULE_AVOID_STYLE, TOP_INSET_STYLE } from '../../common/layout'
 	import { readerState, setFontSize, setTheme, themeVars } from '../../stores/reader'
 	import type { Chapter, ChapterDetail, Novel } from '../../common/types'
 

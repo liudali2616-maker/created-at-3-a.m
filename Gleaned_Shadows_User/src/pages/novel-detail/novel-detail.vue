@@ -1,5 +1,5 @@
 <template>
-	<view class="gs-page detail-page">
+	<view class="gs-page detail-page" :style="[PAGE_TOP_STYLE, themeStyle]">
 		<view class="gs-shell">
 			<view class="top-bar">
 				<view class="back" @click="back">
@@ -103,6 +103,8 @@
 	import { isLoggedIn, request } from '../../common/api'
 	import { formatNumber, formatWords } from '../../common/format'
 	import { loadProgress } from '../../common/storage'
+	import { PAGE_TOP_STYLE } from '../../common/layout'
+	import { themeStyle } from '../../stores/theme'
 	import type { Category, Chapter, Novel, PageResult, ReadingProgress } from '../../common/types'
 
 	const novelId = ref('')
@@ -259,6 +261,13 @@
 		padding: 14px 0 6px;
 	}
 
+	/* #ifdef MP-WEIXIN */
+	/* 小程序顶栏已让出状态栏，返回键与胶囊同一行 */
+	.top-bar {
+		padding: 2px 0 6px;
+	}
+	/* #endif */
+
 	.back {
 		width: 30px;
 		height: 32px;
@@ -267,13 +276,13 @@
 
 	.back-icon {
 		font-size: 26px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		line-height: 30px;
 	}
 
 	.top-title {
 		font-size: 14px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 
 	.hero {
@@ -290,13 +299,13 @@
 	.novel-title {
 		font-size: 23px;
 		font-weight: 700;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		line-height: 32px;
 	}
 
 	.novel-author {
 		font-size: 12px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-top: 8px;
 	}
 
@@ -309,28 +318,28 @@
 	.tag {
 		padding: 4px 10px;
 		border-radius: 10px;
-		background-color: rgba(201, 163, 95, 0.16);
+		background-color: rgba(var(--gs-accent-rgb), 0.16);
 		margin-right: 8px;
 		margin-bottom: 6px;
 	}
 
 	.tag-ghost {
 		background-color: transparent;
-		border: 1px solid rgba(236, 231, 220, 0.16);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.16);
 	}
 
 	.tag-text {
 		font-size: 10px;
-		color: #C9A35F;
+		color: var(--gs-accent);
 	}
 
 	.tag-ghost-text {
-		color: #98A1AE;
+		color: var(--gs-sub);
 	}
 
 	.novel-stats {
 		font-size: 10px;
-		color: #6E747D;
+		color: var(--gs-muted);
 		margin-top: 8px;
 	}
 
@@ -346,7 +355,7 @@
 	.action-primary-text {
 		font-size: 14px;
 		font-weight: 600;
-		color: #241F17;
+		color: var(--gs-accent-text);
 	}
 
 	.action-shelf {
@@ -356,7 +365,7 @@
 
 	.action-shelf-text {
 		font-size: 13px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 
 	.section {
@@ -372,13 +381,13 @@
 
 	.section-more {
 		font-size: 10px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
 	.summary-text {
 		font-size: 13px;
 		line-height: 22px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-top: 12px;
 	}
 
@@ -389,7 +398,7 @@
 
 	.empty-tip-text {
 		font-size: 12px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
 	.chapter-list {
@@ -401,19 +410,19 @@
 		flex-direction: row;
 		align-items: center;
 		padding: 13px 0;
-		border-bottom: 1px solid rgba(236, 231, 220, 0.08);
+		border-bottom: 1px solid rgba(var(--gs-text-rgb), 0.08);
 	}
 
 	.chapter-seq {
 		width: 30px;
 		font-size: 11px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
 	.chapter-title {
 		flex: 1;
 		font-size: 13px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		overflow: hidden;
 		white-space: nowrap;
 		text-overflow: ellipsis;
@@ -421,7 +430,7 @@
 
 	.chapter-words {
 		font-size: 10px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
 	.chapter-more {
@@ -430,7 +439,7 @@
 
 	.chapter-more-text {
 		font-size: 12px;
-		color: #C9A35F;
+		color: var(--gs-accent);
 	}
 
 	.reco-list {
@@ -441,7 +450,7 @@
 	.reco-row {
 		flex-direction: row;
 		padding: 12px 0;
-		border-bottom: 1px solid rgba(236, 231, 220, 0.08);
+		border-bottom: 1px solid rgba(var(--gs-text-rgb), 0.08);
 	}
 
 	.reco-info {
@@ -452,19 +461,19 @@
 
 	.reco-title {
 		font-size: 14px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 
 	.reco-author {
 		font-size: 10px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-top: 3px;
 	}
 
 	.reco-summary {
 		font-size: 11px;
 		line-height: 17px;
-		color: #6E747D;
+		color: var(--gs-muted);
 		margin-top: 6px;
 		max-height: 34px;
 		overflow: hidden;
@@ -472,6 +481,6 @@
 
 	.retry-text {
 		font-size: 12px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 </style>

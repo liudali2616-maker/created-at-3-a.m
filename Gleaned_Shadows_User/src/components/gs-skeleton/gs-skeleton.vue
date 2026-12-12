@@ -39,7 +39,7 @@
 		width: 64px;
 		height: 88px;
 		border-radius: 8px;
-		background-color: #1B2432;
+		background-color: var(--gs-surface-2);
 	}
 
 	.sk-lines {
@@ -52,7 +52,7 @@
 	.sk-line {
 		height: 12px;
 		border-radius: 6px;
-		background-color: #1B2432;
+		background-color: var(--gs-surface-2);
 		margin-bottom: 10px;
 	}
 

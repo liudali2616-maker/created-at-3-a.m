@@ -1,8 +1,9 @@
 <script setup lang="ts">
 	import { onLaunch } from '@dcloudio/uni-app'
+	import { applyTheme } from './stores/theme'
 
 	onLaunch(() => {
-		console.log('Gleaned Shadows launched')
+		applyTheme()
 	})
 </script>
 
@@ -23,14 +24,14 @@
 	/* #endif */
 
 	page {
-		background-color: #0D1219;
-		color: #ECE7DC;
+		background-color: var(--gs-bg, #0D1219);
+		color: var(--gs-text, #ECE7DC);
 		font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
 	}
 
 	.gs-page {
 		min-height: 100vh;
-		background-color: #0D1219;
+		background-color: var(--gs-bg);
 		padding: 0 20px 32px;
 		box-sizing: border-box;
 	}
@@ -62,31 +63,31 @@
 	.gs-title {
 		font-size: 22px;
 		font-weight: 700;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 
 	.gs-subtitle {
 		font-size: 12px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 	}
 
 	.gs-muted {
-		color: #98A1AE;
+		color: var(--gs-sub);
 	}
 
 	.gs-accent {
-		color: #C9A35F;
+		color: var(--gs-accent);
 	}
 
 	.gs-section-title {
 		font-size: 15px;
 		font-weight: 600;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 
 	.gs-card {
-		background-color: #141B26;
-		border: 1px solid rgba(236, 231, 220, 0.12);
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.12);
 		border-radius: 14px;
 		padding: 16px;
 		flex-direction: column;
@@ -96,25 +97,25 @@
 		height: 30px;
 		padding: 0 14px;
 		border-radius: 15px;
-		border: 1px solid rgba(236, 231, 220, 0.16);
-		background-color: #141B26;
+		border: 1px solid rgba(var(--gs-text-rgb), 0.16);
+		background-color: var(--gs-surface);
 		align-items: center;
 		justify-content: center;
 		flex-direction: row;
 	}
 
 	.gs-chip-active {
-		background-color: #C9A35F;
-		border-color: #C9A35F;
+		background-color: var(--gs-accent);
+		border-color: var(--gs-accent);
 	}
 
 	.gs-chip-text {
 		font-size: 12px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 	}
 
 	.gs-chip-active-text {
-		color: #241F17;
+		color: var(--gs-accent-text);
 		font-weight: 600;
 	}
 
@@ -126,15 +127,15 @@
 		flex-direction: row;
 		font-size: 14px;
 		font-weight: 600;
-		background-color: #1B2432;
-		color: #ECE7DC;
-		border: 1px solid rgba(236, 231, 220, 0.16);
+		background-color: var(--gs-surface-2);
+		color: var(--gs-text);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.16);
 	}
 
 	.gs-btn-primary {
-		background-color: #C9A35F;
-		border-color: #C9A35F;
-		color: #241F17;
+		background-color: var(--gs-accent);
+		border-color: var(--gs-accent);
+		color: var(--gs-accent-text);
 	}
 
 	.gs-btn-ghost {
@@ -156,13 +157,13 @@
 
 	.gs-empty-title {
 		font-size: 14px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		margin-top: 12px;
 	}
 
 	.gs-empty-text {
 		font-size: 12px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-top: 6px;
 		text-align: center;
 		line-height: 20px;
@@ -170,7 +171,7 @@
 
 	.gs-divider {
 		height: 1px;
-		background-color: rgba(236, 231, 220, 0.1);
+		background-color: rgba(var(--gs-text-rgb), 0.1);
 	}
 
 	.gs-mt4 { margin-top: 4px; }

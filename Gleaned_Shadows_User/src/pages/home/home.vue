@@ -1,9 +1,9 @@
 <template>
-	<view class="gs-page">
+	<view class="gs-page" :style="[PAGE_TOP_STYLE, themeStyle]">
 		<view class="gs-shell">
 			<view class="header">
 				<view class="brand-col">
-					<text class="brand gs-serif">凌晨三点</text>
+					<text class="brand gs-serif">页间拾影</text>
 					<text class="brand-sub">GLEANED SHADOWS</text>
 				</view>
 				<view class="search-entry" @click="goSearch">
@@ -97,7 +97,7 @@
 			</template>
 
 			<view class="footer">
-				<text class="footer-text">凌晨三点 · 在故事里等到天亮</text>
+				<text class="footer-text">页间拾影 · 在故事里等到天亮</text>
 			</view>
 		</view>
 	</view>
@@ -111,6 +111,8 @@
 	import gsSkeleton from '../../components/gs-skeleton/gs-skeleton.vue'
 	import { request } from '../../common/api'
 	import { formatNumber, formatWords } from '../../common/format'
+	import { PAGE_TOP_STYLE } from '../../common/layout'
+	import { themeStyle } from '../../stores/theme'
 	import type { Category, HomeData, Novel } from '../../common/types'
 
 	const loading = ref(true)
@@ -177,14 +179,14 @@
 	.brand {
 		font-size: 24px;
 		font-weight: 700;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		letter-spacing: 3px;
 	}
 
 	.brand-sub {
 		font-size: 9px;
 		letter-spacing: 3px;
-		color: #C9A35F;
+		color: var(--gs-accent);
 		margin-top: 3px;
 	}
 
@@ -194,24 +196,38 @@
 		height: 34px;
 		padding: 0 14px;
 		border-radius: 17px;
-		background-color: #141B26;
-		border: 1px solid rgba(236, 231, 220, 0.12);
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.12);
 	}
 
 	.search-icon {
 		font-size: 15px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-right: 6px;
 	}
 
 	.search-placeholder {
 		font-size: 12px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
+	/* #ifdef MP-WEIXIN */
+	/* 小程序顶部：品牌与胶囊同行，搜索框独占一行，既不遮挡也不留大片空白 */
+	.header {
+		padding: 4px 0 12px;
+		flex-wrap: wrap;
+	}
+
+	.search-entry {
+		width: 100%;
+		margin-top: 10px;
+		box-sizing: border-box;
+	}
+	/* #endif */
+
 	.quote-card {
-		background-color: #141B26;
-		border: 1px solid rgba(201, 163, 95, 0.24);
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-accent-rgb), 0.24);
 		border-radius: 14px;
 		padding: 18px 18px 14px;
 		flex-direction: column;
@@ -221,19 +237,19 @@
 	.quote-mark {
 		font-size: 34px;
 		line-height: 30px;
-		color: rgba(201, 163, 95, 0.45);
+		color: rgba(var(--gs-accent-rgb), 0.45);
 	}
 
 	.quote-text {
 		font-size: 15px;
 		line-height: 24px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		margin-top: 4px;
 	}
 
 	.quote-from {
 		font-size: 10px;
-		color: #8A8378;
+		color: var(--gs-muted);
 		margin-top: 12px;
 		align-self: flex-end;
 	}
@@ -251,13 +267,13 @@
 
 	.section-more {
 		font-size: 11px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 	}
 
 	.feature-card {
 		flex-direction: row;
-		background-color: #141B26;
-		border: 1px solid rgba(236, 231, 220, 0.12);
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.12);
 		border-radius: 16px;
 		padding: 16px;
 	}
@@ -270,27 +286,27 @@
 
 	.feature-tag {
 		font-size: 10px;
-		color: #C9A35F;
+		color: var(--gs-accent);
 		letter-spacing: 1px;
 	}
 
 	.feature-title {
 		font-size: 19px;
 		font-weight: 700;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		margin-top: 8px;
 	}
 
 	.feature-author {
 		font-size: 11px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-top: 4px;
 	}
 
 	.feature-summary {
 		font-size: 12px;
 		line-height: 19px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-top: 10px;
 		max-height: 57px;
 		overflow: hidden;
@@ -298,7 +314,7 @@
 
 	.feature-meta {
 		font-size: 10px;
-		color: #C9A35F;
+		color: var(--gs-accent);
 		margin-top: 10px;
 	}
 
@@ -311,8 +327,8 @@
 		width: 30%;
 		margin-right: 3%;
 		margin-bottom: 10px;
-		background-color: #141B26;
-		border: 1px solid rgba(236, 231, 220, 0.1);
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.1);
 		border-radius: 12px;
 		padding: 12px;
 		box-sizing: border-box;
@@ -321,12 +337,12 @@
 
 	.category-name {
 		font-size: 13px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 
 	.category-count {
 		font-size: 10px;
-		color: #6E747D;
+		color: var(--gs-muted);
 		margin-top: 4px;
 	}
 
@@ -347,7 +363,7 @@
 
 	.latest-title {
 		font-size: 12px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		margin-top: 8px;
 		overflow: hidden;
 		white-space: nowrap;
@@ -356,7 +372,7 @@
 
 	.latest-author {
 		font-size: 10px;
-		color: #6E747D;
+		color: var(--gs-muted);
 		margin-top: 3px;
 	}
 
@@ -368,17 +384,17 @@
 		flex-direction: row;
 		align-items: center;
 		padding: 12px 0;
-		border-bottom: 1px solid rgba(236, 231, 220, 0.08);
+		border-bottom: 1px solid rgba(var(--gs-text-rgb), 0.08);
 	}
 
 	.hot-rank {
 		width: 22px;
 		font-size: 13px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
 	.hot-rank-top {
-		color: #C9A35F;
+		color: var(--gs-accent);
 		font-weight: 700;
 	}
 
@@ -390,29 +406,29 @@
 
 	.hot-title {
 		font-size: 14px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 
 	.hot-author {
 		font-size: 10px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-top: 4px;
 	}
 
 	.hot-meta {
 		font-size: 10px;
-		color: #6E747D;
+		color: var(--gs-muted);
 		margin-top: 4px;
 	}
 
 	.hot-arrow {
 		font-size: 18px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
 	.retry-text {
 		font-size: 12px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 
 	.footer {
@@ -422,7 +438,7 @@
 
 	.footer-text {
 		font-size: 10px;
-		color: #4A525D;
+		color: var(--gs-faint);
 		letter-spacing: 1px;
 	}
 </style>

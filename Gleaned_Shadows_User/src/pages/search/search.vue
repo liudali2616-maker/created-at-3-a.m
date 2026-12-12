@@ -1,7 +1,7 @@
 <template>
-	<view class="gs-page">
+	<view class="gs-page" :style="[PAGE_TOP_STYLE, themeStyle]">
 		<view class="gs-shell">
-			<view class="search-bar">
+			<view class="search-bar" :style="CAPSULE_AVOID_STYLE">
 				<view class="back" @click="back">
 					<text class="back-icon">‹</text>
 				</view>
@@ -67,6 +67,8 @@
 	import gsSkeleton from '../../components/gs-skeleton/gs-skeleton.vue'
 	import { request } from '../../common/api'
 	import { formatWords } from '../../common/format'
+	import { CAPSULE_AVOID_STYLE, PAGE_TOP_STYLE } from '../../common/layout'
+	import { themeStyle } from '../../stores/theme'
 	import type { Novel, PageResult } from '../../common/types'
 
 	const keyword = ref('')
@@ -160,7 +162,7 @@
 
 	.back-icon {
 		font-size: 26px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		line-height: 30px;
 	}
 
@@ -170,14 +172,14 @@
 		align-items: center;
 		height: 36px;
 		border-radius: 18px;
-		background-color: #141B26;
-		border: 1px solid rgba(236, 231, 220, 0.14);
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.14);
 		padding: 0 12px;
 	}
 
 	.search-icon {
 		font-size: 15px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-right: 6px;
 	}
 
@@ -185,16 +187,16 @@
 		flex: 1;
 		height: 34px;
 		font-size: 13px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 
 	.input-placeholder {
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
 	.search-btn {
 		font-size: 13px;
-		color: #C9A35F;
+		color: var(--gs-accent);
 		margin-left: 12px;
 		font-weight: 600;
 	}
@@ -208,20 +210,20 @@
 	.hot-word {
 		padding: 7px 14px;
 		border-radius: 16px;
-		background-color: #141B26;
-		border: 1px solid rgba(236, 231, 220, 0.12);
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.12);
 		margin-right: 10px;
 		margin-bottom: 10px;
 	}
 
 	.hot-word-text {
 		font-size: 12px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 	}
 
 	.tip-card {
-		background-color: rgba(201, 163, 95, 0.08);
-		border: 1px solid rgba(201, 163, 95, 0.22);
+		background-color: rgba(var(--gs-accent-rgb), 0.08);
+		border: 1px solid rgba(var(--gs-accent-rgb), 0.22);
 		border-radius: 12px;
 		padding: 14px;
 	}
@@ -229,7 +231,7 @@
 	.tip-text {
 		font-size: 11px;
 		line-height: 18px;
-		color: #C9A35F;
+		color: var(--gs-accent);
 	}
 
 	.result-list {
@@ -239,14 +241,14 @@
 
 	.result-count {
 		font-size: 10px;
-		color: #6E747D;
+		color: var(--gs-muted);
 		margin-bottom: 8px;
 	}
 
 	.result-row {
 		flex-direction: row;
 		padding: 12px 0;
-		border-bottom: 1px solid rgba(236, 231, 220, 0.08);
+		border-bottom: 1px solid rgba(var(--gs-text-rgb), 0.08);
 	}
 
 	.result-info {
@@ -257,20 +259,20 @@
 
 	.result-title {
 		font-size: 15px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		font-weight: 600;
 	}
 
 	.result-author {
 		font-size: 10px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-top: 4px;
 	}
 
 	.result-summary {
 		font-size: 11px;
 		line-height: 17px;
-		color: #6E747D;
+		color: var(--gs-muted);
 		margin-top: 6px;
 		max-height: 34px;
 		overflow: hidden;
@@ -278,12 +280,12 @@
 
 	.result-meta {
 		font-size: 10px;
-		color: #C9A35F;
+		color: var(--gs-accent);
 		margin-top: 6px;
 	}
 
 	.retry-text {
 		font-size: 12px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 </style>

@@ -1,5 +1,5 @@
 <template>
-	<view class="gs-page">
+	<view class="gs-page" :style="[PAGE_TOP_STYLE, themeStyle]">
 		<view class="gs-shell">
 			<view class="page-head">
 				<text class="page-title gs-serif">我的</text>
@@ -46,6 +46,49 @@
 			</view>
 
 			<view class="section-card">
+				<text class="card-title gs-serif">主题</text>
+				<view class="preset-row">
+					<view
+						v-for="item in THEME_PRESETS"
+						:key="item.id"
+						:class="themeState.preset === item.id ? 'preset-chip preset-chip-active' : 'preset-chip'"
+						@click="choosePreset(item.id)"
+					>
+						<view class="preset-dot" :style="{ backgroundColor: item.tokens.bg, borderColor: item.tokens.accent }"></view>
+						<text :class="themeState.preset === item.id ? 'preset-text preset-text-active' : 'preset-text'">{{ item.name }}</text>
+					</view>
+					<view v-if="themeState.preset === 'custom'" class="preset-chip preset-chip-active">
+						<view class="preset-dot" :style="{ backgroundColor: themeState.bg, borderColor: themeState.accent }"></view>
+						<text class="preset-text preset-text-active">自定义</text>
+					</view>
+				</view>
+				<view class="setting-row">
+					<text class="setting-label">主色</text>
+					<view class="swatch-row">
+						<view
+							v-for="color in ACCENT_SWATCHES"
+							:key="color"
+							:class="themeState.accent === color ? 'swatch swatch-active' : 'swatch'"
+							:style="{ backgroundColor: color }"
+							@click="chooseAccent(color)"
+						></view>
+					</view>
+				</view>
+				<view class="setting-row">
+					<text class="setting-label">背景</text>
+					<view class="swatch-row">
+						<view
+							v-for="color in BACKGROUND_SWATCHES"
+							:key="color"
+							:class="themeState.bg === color ? 'swatch swatch-active' : 'swatch'"
+							:style="{ backgroundColor: color }"
+							@click="chooseBackground(color)"
+						></view>
+					</view>
+				</view>
+			</view>
+
+			<view class="section-card">
 				<text class="card-title gs-serif">阅读设置</text>
 				<view class="setting-row">
 					<text class="setting-label">字号</text>
@@ -58,7 +101,7 @@
 					</view>
 				</view>
 				<view class="setting-row">
-					<text class="setting-label">背景</text>
+					<text class="setting-label">纸张</text>
 					<view :class="settings.theme === 'paper' ? 'theme-chip theme-chip-active' : 'theme-chip'" @click="selectTheme('paper')">
 						<text class="theme-text">纸白</text>
 					</view>
@@ -87,7 +130,7 @@
 			</view>
 
 			<view class="about">
-				<text class="about-brand gs-serif">凌晨三点</text>
+				<text class="about-brand gs-serif">页间拾影</text>
 				<text class="about-text">有些故事，只有在深夜才肯开口。</text>
 				<text class="about-text">GLEANED SHADOWS · v1.0.0</text>
 			</view>
@@ -103,6 +146,8 @@
 	import gsLoginSheet from '../../components/gs-login-sheet/gs-login-sheet.vue'
 	import { request } from '../../common/api'
 	import { clearAllProgress } from '../../common/storage'
+	import { PAGE_TOP_STYLE } from '../../common/layout'
+	import { ACCENT_SWATCHES, BACKGROUND_SWATCHES, THEME_PRESETS, chooseAccent, chooseBackground, choosePreset, themeState, themeStyle } from '../../stores/theme'
 	import { logout, session } from '../../stores/session'
 	import { readerState, setFontSize, setTheme } from '../../stores/reader'
 	import type { ReaderSettings } from '../../common/types'
@@ -199,16 +244,23 @@
 		flex-direction: column;
 	}
 
+	/* #ifdef MP-WEIXIN */
+	/* 小程序标题已让出状态栏，这里收紧上间距，与首页品牌对齐 */
+	.page-head {
+		padding: 6px 0 16px;
+	}
+	/* #endif */
+
 	.page-title {
 		font-size: 26px;
 		font-weight: 700;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		letter-spacing: 2px;
 	}
 
 	.page-sub {
 		font-size: 11px;
-		color: #6E747D;
+		color: var(--gs-muted);
 		margin-top: 6px;
 		letter-spacing: 1px;
 	}
@@ -216,8 +268,8 @@
 	.user-card {
 		flex-direction: row;
 		align-items: center;
-		background-color: #141B26;
-		border: 1px solid rgba(236, 231, 220, 0.12);
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.12);
 		border-radius: 16px;
 		padding: 18px;
 	}
@@ -226,14 +278,14 @@
 		width: 54px;
 		height: 54px;
 		border-radius: 27px;
-		background-color: rgba(201, 163, 95, 0.2);
+		background-color: rgba(var(--gs-accent-rgb), 0.2);
 		align-items: center;
 		justify-content: center;
 		overflow: hidden;
 	}
 
 	.avatar-guest {
-		background-color: rgba(236, 231, 220, 0.08);
+		background-color: rgba(var(--gs-text-rgb), 0.08);
 	}
 
 	.avatar-img {
@@ -243,7 +295,7 @@
 
 	.avatar-text {
 		font-size: 20px;
-		color: #C9A35F;
+		color: var(--gs-accent);
 	}
 
 	.user-info {
@@ -255,26 +307,26 @@
 	.user-name {
 		font-size: 17px;
 		font-weight: 600;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 
 	.user-desc {
 		font-size: 11px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-top: 5px;
 	}
 
 	.user-arrow {
 		font-size: 20px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
 	.stats-row {
 		flex-direction: row;
 		align-items: center;
 		justify-content: space-around;
-		background-color: #141B26;
-		border: 1px solid rgba(236, 231, 220, 0.12);
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.12);
 		border-radius: 14px;
 		padding: 16px 0;
 		margin-top: 14px;
@@ -288,24 +340,24 @@
 	.stat-value {
 		font-size: 18px;
 		font-weight: 700;
-		color: #C9A35F;
+		color: var(--gs-accent);
 	}
 
 	.stat-label {
 		font-size: 10px;
-		color: #6E747D;
+		color: var(--gs-muted);
 		margin-top: 4px;
 	}
 
 	.stat-divider {
 		width: 1px;
 		height: 26px;
-		background-color: rgba(236, 231, 220, 0.1);
+		background-color: rgba(var(--gs-text-rgb), 0.1);
 	}
 
 	.section-card {
-		background-color: #141B26;
-		border: 1px solid rgba(236, 231, 220, 0.12);
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.12);
 		border-radius: 14px;
 		padding: 16px;
 		margin-top: 14px;
@@ -315,7 +367,62 @@
 	.card-title {
 		font-size: 14px;
 		font-weight: 600;
-		color: #ECE7DC;
+		color: var(--gs-text);
+	}
+
+	.preset-row {
+		flex-direction: row;
+		align-items: center;
+		margin-top: 14px;
+	}
+
+	.preset-chip {
+		flex-direction: row;
+		align-items: center;
+		padding: 6px 10px;
+		border-radius: 10px;
+		border: 1px solid rgba(var(--gs-text-rgb), 0.16);
+		margin-right: 8px;
+	}
+
+	.preset-chip-active {
+		border-color: var(--gs-accent);
+		background-color: rgba(var(--gs-accent-rgb), 0.16);
+	}
+
+	.preset-dot {
+		width: 12px;
+		height: 12px;
+		border-radius: 6px;
+		border: 1px solid rgba(var(--gs-text-rgb), 0.3);
+		margin-right: 6px;
+	}
+
+	.preset-text {
+		font-size: 12px;
+		color: var(--gs-sub);
+	}
+
+	.preset-text-active {
+		color: var(--gs-text);
+	}
+
+	.swatch-row {
+		flex-direction: row;
+		align-items: center;
+		flex-wrap: wrap;
+	}
+
+	.swatch {
+		width: 20px;
+		height: 20px;
+		border-radius: 10px;
+		border: 1px solid rgba(var(--gs-text-rgb), 0.28);
+		margin-right: 8px;
+	}
+
+	.swatch-active {
+		border: 2px solid var(--gs-text);
 	}
 
 	.setting-row {
@@ -327,50 +434,50 @@
 	.setting-label {
 		width: 50px;
 		font-size: 12px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 	}
 
 	.stepper {
 		width: 44px;
 		height: 30px;
 		border-radius: 8px;
-		border: 1px solid rgba(236, 231, 220, 0.16);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.16);
 		align-items: center;
 		justify-content: center;
 	}
 
 	.stepper-text {
 		font-size: 12px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 
 	.font-value {
 		width: 36px;
 		text-align: center;
 		font-size: 13px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 
 	.theme-chip {
 		padding: 6px 14px;
 		border-radius: 8px;
-		border: 1px solid rgba(236, 231, 220, 0.16);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.16);
 		margin-right: 10px;
 	}
 
 	.theme-chip-active {
-		border-color: #C9A35F;
-		background-color: rgba(201, 163, 95, 0.18);
+		border-color: var(--gs-accent);
+		background-color: rgba(var(--gs-accent-rgb), 0.18);
 	}
 
 	.theme-text {
 		font-size: 11px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 	}
 
 	.list-card {
-		background-color: #141B26;
-		border: 1px solid rgba(236, 231, 220, 0.12);
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.12);
 		border-radius: 14px;
 		margin-top: 14px;
 		padding: 4px 16px;
@@ -381,12 +488,12 @@
 		align-items: center;
 		justify-content: space-between;
 		padding: 15px 0;
-		border-bottom: 1px solid rgba(236, 231, 220, 0.08);
+		border-bottom: 1px solid rgba(var(--gs-text-rgb), 0.08);
 	}
 
 	.list-label {
 		font-size: 13px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 
 	.list-danger {
@@ -395,7 +502,7 @@
 
 	.list-value {
 		font-size: 11px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
 	.about {
@@ -405,13 +512,13 @@
 
 	.about-brand {
 		font-size: 17px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		letter-spacing: 3px;
 	}
 
 	.about-text {
 		font-size: 10px;
-		color: #4A525D;
+		color: var(--gs-faint);
 		margin-top: 8px;
 		letter-spacing: 1px;
 	}

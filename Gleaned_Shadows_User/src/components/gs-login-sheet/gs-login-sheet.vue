@@ -2,7 +2,7 @@
 	<view v-if="visible" class="sheet-mask" @click="close">
 		<view class="sheet" @click.stop>
 			<view class="sheet-handle"></view>
-			<text class="sheet-brand gs-serif">凌晨三点</text>
+			<text class="sheet-brand gs-serif">页间拾影</text>
 			<text class="sheet-slogan">在故事里，等到天亮</text>
 			<text class="sheet-desc">登录后可收藏作品、同步阅读进度，在任意设备接着读。</text>
 			<view class="agree-row" @click="toggleAgree">
@@ -78,46 +78,46 @@
 		right: 0;
 		top: 0;
 		bottom: 0;
-		background-color: rgba(5, 8, 12, 0.72);
+		background-color: var(--gs-mask);
 		justify-content: flex-end;
 		z-index: 200;
 	}
 
 	.sheet {
-		background-color: #141B26;
+		background-color: var(--gs-surface);
 		border-top-left-radius: 20px;
 		border-top-right-radius: 20px;
 		padding: 12px 24px 28px;
 		flex-direction: column;
 		align-items: center;
-		border-top: 1px solid rgba(236, 231, 220, 0.12);
+		border-top: 1px solid rgba(var(--gs-text-rgb), 0.12);
 	}
 
 	.sheet-handle {
 		width: 36px;
 		height: 4px;
 		border-radius: 2px;
-		background-color: rgba(236, 231, 220, 0.2);
+		background-color: rgba(var(--gs-text-rgb), 0.2);
 		margin-bottom: 22px;
 	}
 
 	.sheet-brand {
 		font-size: 24px;
 		font-weight: 700;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		letter-spacing: 4px;
 	}
 
 	.sheet-slogan {
 		font-size: 12px;
-		color: #C9A35F;
+		color: var(--gs-accent);
 		margin-top: 8px;
 		letter-spacing: 2px;
 	}
 
 	.sheet-desc {
 		font-size: 12px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-top: 18px;
 		text-align: center;
 		line-height: 20px;
@@ -133,24 +133,24 @@
 		width: 16px;
 		height: 16px;
 		border-radius: 4px;
-		border: 1px solid rgba(236, 231, 220, 0.35);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.35);
 		align-items: center;
 		justify-content: center;
 	}
 
 	.checkbox-on {
-		background-color: #C9A35F;
-		border-color: #C9A35F;
+		background-color: var(--gs-accent);
+		border-color: var(--gs-accent);
 	}
 
 	.checkbox-mark {
 		font-size: 11px;
-		color: #241F17;
+		color: var(--gs-accent-text);
 	}
 
 	.agree-text {
 		font-size: 11px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-left: 8px;
 	}
 
@@ -166,7 +166,7 @@
 	.login-btn-text {
 		font-size: 14px;
 		font-weight: 600;
-		color: #241F17;
+		color: var(--gs-accent-text);
 	}
 
 	.sheet-cancel {
@@ -176,6 +176,6 @@
 
 	.cancel-text {
 		font-size: 12px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 </style>

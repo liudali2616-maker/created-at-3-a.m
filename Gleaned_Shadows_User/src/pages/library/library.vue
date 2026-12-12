@@ -1,5 +1,5 @@
 <template>
-	<view class="gs-page">
+	<view class="gs-page" :style="[PAGE_TOP_STYLE, themeStyle]">
 		<view class="gs-shell">
 			<view class="page-head">
 				<text class="page-title gs-serif">书库</text>
@@ -80,6 +80,8 @@
 	import gsSkeleton from '../../components/gs-skeleton/gs-skeleton.vue'
 	import { request } from '../../common/api'
 	import { formatNumber } from '../../common/format'
+	import { PAGE_TOP_STYLE } from '../../common/layout'
+	import { themeStyle } from '../../stores/theme'
 	import type { Category, Novel, PageResult } from '../../common/types'
 
 	const categories = ref<Category[]>([])
@@ -201,16 +203,23 @@
 		flex-direction: column;
 	}
 
+	/* #ifdef MP-WEIXIN */
+	/* 小程序标题已让出状态栏，这里收紧上间距，与首页品牌对齐 */
+	.page-head {
+		padding: 6px 0 16px;
+	}
+	/* #endif */
+
 	.page-title {
 		font-size: 26px;
 		font-weight: 700;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		letter-spacing: 2px;
 	}
 
 	.page-sub {
 		font-size: 11px;
-		color: #6E747D;
+		color: var(--gs-muted);
 		margin-top: 6px;
 		letter-spacing: 1px;
 	}
@@ -221,19 +230,19 @@
 		height: 38px;
 		padding: 0 14px;
 		border-radius: 19px;
-		background-color: #141B26;
-		border: 1px solid rgba(236, 231, 220, 0.12);
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.12);
 	}
 
 	.search-icon {
 		font-size: 15px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-right: 6px;
 	}
 
 	.search-placeholder {
 		font-size: 12px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
 	.chip-scroll {
@@ -264,22 +273,22 @@
 	}
 
 	.sort-item-active {
-		border-bottom-color: #C9A35F;
+		border-bottom-color: var(--gs-accent);
 	}
 
 	.sort-text {
 		font-size: 13px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
 	.sort-text-active {
-		color: #ECE7DC;
+		color: var(--gs-text);
 		font-weight: 600;
 	}
 
 	.total-text {
 		font-size: 10px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
 	.grid {
@@ -302,7 +311,7 @@
 
 	.book-title {
 		font-size: 14px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 		margin-top: 8px;
 		overflow: hidden;
 		white-space: nowrap;
@@ -311,13 +320,13 @@
 
 	.book-author {
 		font-size: 10px;
-		color: #98A1AE;
+		color: var(--gs-sub);
 		margin-top: 3px;
 	}
 
 	.book-meta {
 		font-size: 10px;
-		color: #6E747D;
+		color: var(--gs-muted);
 		margin-top: 3px;
 	}
 
@@ -328,11 +337,11 @@
 
 	.load-text {
 		font-size: 11px;
-		color: #6E747D;
+		color: var(--gs-muted);
 	}
 
 	.retry-text {
 		font-size: 12px;
-		color: #ECE7DC;
+		color: var(--gs-text);
 	}
 </style>
