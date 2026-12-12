@@ -1,0 +1,87 @@
+name: gleaned-shadows
+
+# 2GB 内存服务器轻量部署：不启用 Redis / MinIO，导入文件落本地卷；
+# Nginx 仅监听 127.0.0.1:8080，由宿主机 Nginx 反代对外。
+services:
+  mysql:
+    image: mysql:8.0.32
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?请在 .env 设置 MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: gleaned_shadows
+      MYSQL_USER: gs
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?请在 .env 设置 MYSQL_PASSWORD}
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+      - --innodb-buffer-pool-size=64M
+      - --innodb-buffer-pool-instances=1
+      - --innodb-log-buffer-size=4M
+      - --performance-schema=OFF
+      - --max-connections=30
+      - --table-open-cache=32
+      - --key-buffer-size=8M
+      - --tmp-table-size=16M
+      - --max-heap-table-size=16M
+      - --skip-name-resolve
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+      start_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  server:
+    build:
+      context: .
+      dockerfile: Dockerfile.server
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
+      SPRING_PROFILES_ACTIVE: prod
+      JAVA_OPTS: "-Xms64m -Xmx256m -XX:MaxMetaspaceSize=160m -XX:MaxDirectMemorySize=32m -XX:ReservedCodeCacheSize=64m -XX:+UseSerialGC -Xss512k"
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/gleaned_shadows?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+      SPRING_DATASOURCE_USERNAME: gs
+      SPRING_DATASOURCE_PASSWORD: ${MYSQL_PASSWORD}
+      MANAGEMENT_HEALTH_REDIS_ENABLED: "false"
+      GS_STORAGE_TYPE: local
+      GS_STORAGE_ROOT: /app/data/uploads
+      GS_WX_MOCK: "true"
+    volumes:
+      - server-data:/app/data
+    depends_on:
+      mysql:
+        condition: service_healthy
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  nginx:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:80"
+    volumes:
+      - ./console:/usr/share/nginx/html/console:ro
+      - ../nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - server
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  mysql-data:
+  server-data:

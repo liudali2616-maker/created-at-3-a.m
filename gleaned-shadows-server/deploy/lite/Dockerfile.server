@@ -1,0 +1,10 @@
+FROM eclipse-temurin:25-jre
+
+WORKDIR /app
+ENV TZ=Asia/Shanghai \
+    JAVA_OPTS="-Xms64m -Xmx256m -XX:MaxMetaspaceSize=160m -XX:MaxDirectMemorySize=32m -XX:ReservedCodeCacheSize=64m -XX:+UseSerialGC -Xss512k"
+
+COPY app.jar app.jar
+EXPOSE 8080
+
+ENTRYPOINT ["sh", "-c", "java $JAVA_OPTS -jar app.jar --server.port=8080"]

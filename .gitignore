@@ -60,6 +60,7 @@ replay_pid*
 /data/
 gleaned-shadows-server/data/
 gleaned-shadows-server/deploy/backups/
+gleaned-shadows-server/deploy/lite/console/
 *.sql.gz
 .trae-html-share-packages/
 
