@@ -241,13 +241,14 @@
 	}
 
 	.row-link {
-		font-size: 12px;
-		color: #8a6420;
-		margin-right: 14px;
+		font-size: 13px;
+		color: var(--gold-deep);
+		letter-spacing: 0.03em;
+		margin-right: 16px;
 	}
 
 	.row-link-danger {
-		color: #a5463a;
+		color: var(--danger);
 	}
 
 	.empty-symbol {
@@ -267,8 +268,11 @@
 	}
 
 	.label {
-		font-size: 12px;
-		color: #6f685d;
+		font-family: var(--font-mono);
+		font-size: 9px;
+		letter-spacing: 1.4px;
+		text-transform: uppercase;
+		color: var(--muted);
 		margin-bottom: 8px;
 	}
 
@@ -280,11 +284,11 @@
 		height: 34px;
 		padding-left: 18px;
 		padding-right: 18px;
-		border-radius: 8px;
+		border-radius: 3px;
 		border-width: 1px;
 		border-style: solid;
-		border-color: #ddd6c9;
-		background-color: #ffffff;
+		border-color: var(--line-strong);
+		background-color: transparent;
 		align-items: center;
 		justify-content: center;
 		flex-direction: row;
@@ -292,8 +296,8 @@
 	}
 
 	.status-chip-on {
-		background-color: #1d1b17;
-		border-color: #1d1b17;
+		background-color: var(--ink);
+		border-color: var(--gold);
 	}
 
 	.status-chip-text {
@@ -302,7 +306,7 @@
 	}
 
 	.status-chip-text-on {
-		color: #f7f1e3;
+		color: var(--gold-soft);
 	}
 
 	.modal-actions {
