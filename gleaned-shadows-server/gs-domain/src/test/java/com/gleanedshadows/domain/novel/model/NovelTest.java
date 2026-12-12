@@ -32,6 +32,7 @@ class NovelTest {
         novel.offline();
         assertThat(novel.status()).isEqualTo(NovelStatus.OFFLINE);
         assertThat(novel.status().isVisible()).isFalse();
+        assertThat(novel.canDelete()).isTrue();
 
         novel.publish();
         assertThat(novel.status()).isEqualTo(NovelStatus.PUBLISHED);

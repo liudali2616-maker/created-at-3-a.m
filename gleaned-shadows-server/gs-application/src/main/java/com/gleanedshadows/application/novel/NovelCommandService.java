@@ -61,7 +61,7 @@ public class NovelCommandService {
     public void delete(Long id) {
         Novel novel = getOrThrow(id);
         if (!novel.canDelete()) {
-            throw new BizException(ErrorCode.CONFLICT, "仅草稿状态可删除，已发布小说请先下线", null);
+            throw new BizException(ErrorCode.CONFLICT, "仅草稿或已下线状态可删除，已发布小说请先下线", null);
         }
         chapterRepository.deleteByNovelId(id);
         novelRepository.deleteById(id);

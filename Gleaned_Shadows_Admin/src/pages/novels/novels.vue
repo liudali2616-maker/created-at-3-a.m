@@ -95,7 +95,7 @@
 							<text class="row-link" @click="openChapters(novel.id)">章节</text>
 							<text v-if="novel.status === 'PUBLISHED'" class="row-link" @click="offline(novel)">下线</text>
 							<text v-else class="row-link" @click="publish(novel)">发布</text>
-							<text v-if="novel.status === 'DRAFT'" class="row-link row-link-danger" @click="remove(novel)">删除</text>
+							<text v-if="novel.status !== 'PUBLISHED'" class="row-link row-link-danger" @click="remove(novel)">删除</text>
 						</view>
 					</view>
 				</view>
@@ -259,8 +259,8 @@
 
 	function remove(novel: Novel) {
 		uni.showModal({
-			title: '删除草稿',
-			content: '删除后不可恢复，确定删除《' + novel.title + '》吗？',
+			title: '删除作品',
+			content: '删除后不可恢复，章节会一并清除。确定删除《' + novel.title + '》吗？',
 			success: (res: any) => {
 				if (!res.confirm) {
 					return

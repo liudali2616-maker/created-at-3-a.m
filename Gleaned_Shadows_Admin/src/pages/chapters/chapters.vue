@@ -47,6 +47,15 @@
 		</view>
 
 		<gs-modal :visible="modalVisible" :title="editingId == null ? '新增章节' : '编辑章节'" @close="closeModal">
+			<view v-if="editingId == null" class="field">
+				<text class="label">从文件导入</text>
+				<view class="import-row">
+					<view class="gs-btn gs-btn-sm" @click="pickFile">
+						<text class="btn-text">选择 TXT / MD</text>
+					</view>
+					<text class="import-hint">{{ importHint }}</text>
+				</view>
+			</view>
 			<view class="field">
 				<text class="label">章节标题</text>
 				<input class="gs-input" v-model="formTitle" maxlength="120" placeholder="例如：第一章 雨夜来客" />
@@ -86,6 +95,7 @@
 	const formContent = ref('')
 	const saving = ref(false)
 	const errorText = ref('')
+	const importHint = ref('')
 
 	onLoad((options: any) => {
 		if (!requireLogin()) {
@@ -120,7 +130,87 @@
 		formTitle.value = ''
 		formContent.value = ''
 		errorText.value = ''
+		importHint.value = ''
 		modalVisible.value = true
+	}
+
+	function pickFile() {
+		// #ifdef H5
+		const chooseFile = (uni as any).chooseFile
+		if (typeof chooseFile !== 'function') {
+			importHint.value = '当前环境不支持选择本地文件'
+			return
+		}
+		chooseFile({
+			count: 1,
+			type: 'all',
+			extension: ['.txt', '.md', '.markdown'],
+			success: (res: any) => {
+				const file = res == null || res.tempFiles == null ? null : res.tempFiles[0]
+				if (file != null) {
+					readDocument(file)
+				}
+			},
+			fail: () => {
+				importHint.value = ''
+			}
+		})
+		// #endif
+	}
+
+	function readDocument(file: any) {
+		if (typeof file.arrayBuffer !== 'function') {
+			importHint.value = '无法读取该文件'
+			return
+		}
+		file.arrayBuffer().then((buffer: ArrayBuffer) => {
+			const parsed = parseDocument(decodeText(buffer), file.name == null ? '' : file.name)
+			if (parsed.content.length === 0) {
+				importHint.value = '文件里没有正文内容'
+				return
+			}
+			if (parsed.title.length > 0) {
+				formTitle.value = parsed.title
+			}
+			formContent.value = parsed.content
+			importHint.value = '已填入「' + formTitle.value + '」· 正文 ' + parsed.content.length + ' 字'
+		}).catch(() => {
+			importHint.value = '文件读取失败'
+		})
+	}
+
+	function decodeText(buffer: ArrayBuffer): string {
+		try {
+			return new TextDecoder('utf-8', { fatal: true }).decode(buffer)
+		} catch (error) {
+			return new TextDecoder('gb18030').decode(buffer)
+		}
+	}
+
+	function parseDocument(text: string, fileName: string) {
+		const lines = text.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').split('\n')
+		const chapterPattern = /^(第[0-9零一二三四五六七八九十百千两]+[章回节卷]|序章|楔子|尾声|后记)/
+		let title = ''
+		let bodyStart = 0
+		for (let index = 0; index < lines.length; index++) {
+			const line = lines[index].trim()
+			if (line.length === 0) {
+				continue
+			}
+			const heading = line.match(/^#{1,6}\s+(.+?)\s*#*$/)
+			if (heading != null) {
+				title = heading[1].trim()
+				bodyStart = index + 1
+			} else if (chapterPattern.test(line)) {
+				title = line
+				bodyStart = index + 1
+			} else {
+				title = fileName.replace(/\.[^.]+$/, '').replace(/-/g, ' ').trim()
+			}
+			break
+		}
+		const content = lines.slice(bodyStart).join('\n').trim()
+		return { title: title, content: content }
 	}
 
 	function openEdit(chapter: Chapter) {
@@ -300,6 +390,18 @@
 		font-size: 12px;
 		color: #6f685d;
 		margin-bottom: 8px;
+	}
+
+	.import-row {
+		flex-direction: row;
+		align-items: center;
+	}
+
+	.import-hint {
+		flex: 1;
+		font-size: 12px;
+		color: #8a6420;
+		margin-left: 12px;
 	}
 
 	.content-area {

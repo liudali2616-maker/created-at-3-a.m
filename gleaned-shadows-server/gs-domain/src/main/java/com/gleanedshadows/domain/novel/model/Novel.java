@@ -106,7 +106,7 @@ public class Novel {
     }
 
     public boolean canDelete() {
-        return status == NovelStatus.DRAFT;
+        return status == NovelStatus.DRAFT || status == NovelStatus.OFFLINE;
     }
 
     public Long id() {
