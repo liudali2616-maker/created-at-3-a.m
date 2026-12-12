@@ -33,49 +33,97 @@
 			@touchcancel="onPagerTouchEnd">
 			<view :class="landscape ? 'book-stage book-landscape' : 'book-stage'">
 				<view class="book-board" :style="boardStyle">
+					<!-- 横屏装订铁圈：层级严格置于纸页之上 -->
 					<view v-if="landscape" class="book-rings">
-						<view v-for="ring in ringList" :key="ring" class="book-ring"></view>
+						<view v-for="ring in ringList" :key="ring" class="book-ring">
+							<view class="book-ring-hole book-ring-hole-l"></view>
+							<view class="book-ring-wire"></view>
+							<view class="book-ring-hole book-ring-hole-r"></view>
+						</view>
 					</view>
 					<view v-if="landscape" class="book-spine"></view>
 
-					<!-- 下一屏：翻页过程中从下方露出 -->
+					<!-- 下一屏底层：翻页过程中从下方露出 -->
 					<view class="book-spread book-under" :style="paperStyle">
-						<view v-for="(page, pageIdx) in nextScreenPages" :key="'n' + pageIdx" class="book-page" :style="pageStyle">
-							<text v-for="(paragraph, pIdx) in page" :key="pIdx" class="paragraph gs-serif"
-								:style="paragraphStyle">{{ paragraph }}</text>
+						<view v-for="(page, pageIdx) in underScreenPages" :key="'u' + pageIdx" class="book-page" :style="pageStyle">
+							<template v-if="isUnderInlineEnd && pageIdx === 1">
+								<view class="book-inline-end">
+									<text class="chapter-end-text" :style="{ color: vars.sub }">— 本章完 —</text>
+									<view class="end-nav">
+										<view v-if="hasPrev" class="end-btn" :style="{ borderColor: borderColor }" @click.stop="prevChapter">
+											<text class="end-btn-text" :style="{ color: vars.text }">上一章</text>
+										</view>
+										<view v-if="hasNext" class="end-btn end-btn-next" @click.stop="nextChapter">
+											<text class="end-btn-next-text">下一章</text>
+										</view>
+									</view>
+								</view>
+							</template>
+							<template v-else>
+								<text v-for="(paragraph, pIdx) in page" :key="pIdx" class="paragraph gs-serif"
+									:style="paragraphStyle">{{ paragraph }}</text>
+							</template>
 						</view>
+						<view v-if="isFlipping" class="book-under-shadow" :style="underShadowStyle"></view>
 					</view>
 
-					<!-- 横屏：左页保持不动，只有右页翻起 -->
+					<!-- 横屏左页：保持实体不淡出，由翻过中缝的右页背面物理覆盖 -->
 					<view v-if="landscape" class="book-spread book-static-left" :style="staticLeftStyle">
 						<view class="book-page" :style="pageStyle">
 							<text v-for="(paragraph, pIdx) in staticLeftPage" :key="pIdx" class="paragraph gs-serif"
 								:style="paragraphStyle">{{ paragraph }}</text>
 						</view>
+						<view v-if="isFlipping" class="book-left-shadow" :style="leftShadowStyle"></view>
 					</view>
 
-					<!-- 当前纸页：绕书脊 3D 翻转，背面是下一屏内容 -->
-					<view class="book-sheet" :style="sheetStyle">
-						<view class="book-spread book-front" :style="sheetPaperStyle">
-							<view v-for="(page, pageIdx) in sheetFrontPages" :key="'c' + pageIdx" class="book-page" :style="pageStyle">
-								<text v-for="(paragraph, pIdx) in page" :key="pIdx" class="paragraph gs-serif"
-									:style="paragraphStyle">{{ paragraph }}</text>
+					<!-- 翻页舞台：静止态单层直出（零额外 DOM），翻页态切换为 10 段 3D 曲面折带 -->
+					<view class="book-sheet" :style="sheetContainerStyle">
+						<template v-if="!isFlipping">
+							<view class="book-spread book-static-front" :style="sheetPaperStyle">
+								<template v-if="isCurrentInlineEnd">
+									<view class="book-inline-end">
+										<text class="chapter-end-text" :style="{ color: vars.sub }">— 本章完 —</text>
+										<view class="end-nav">
+											<view v-if="hasPrev" class="end-btn" :style="{ borderColor: borderColor }" @click.stop="prevChapter">
+												<text class="end-btn-text" :style="{ color: vars.text }">上一章</text>
+											</view>
+											<view v-if="hasNext" class="end-btn end-btn-next" @click.stop="nextChapter">
+												<text class="end-btn-next-text">下一章</text>
+											</view>
+										</view>
+									</view>
+								</template>
+								<template v-else>
+									<view v-for="(page, pageIdx) in sheetFrontPages" :key="'sf' + pageIdx" class="book-page" :style="pageStyle">
+										<text v-for="(paragraph, pIdx) in page" :key="pIdx" class="paragraph gs-serif"
+											:style="paragraphStyle">{{ paragraph }}</text>
+									</view>
+								</template>
 							</view>
-							<view class="book-curl" :style="curlStyle"></view>
-						</view>
-						<!-- 右缘折边：翻起时纸张边缘先卷 -->
-						<view class="book-fold" :style="foldStyle">
-							<view class="book-fold-inner" :style="foldInnerStyle">
-								<view v-for="(page, pageIdx) in sheetFrontPages" :key="'f' + pageIdx" class="book-page" :style="pageStyle">
-									<text v-for="(paragraph, pIdx) in page" :key="pIdx" class="paragraph gs-serif"
-										:style="paragraphStyle">{{ paragraph }}</text>
+						</template>
+
+						<view v-else class="book-strips">
+							<view v-for="strip in stripModels" :key="strip.idx" class="book-strip" :style="strip.style">
+								<!-- 折带正面（当前页切片） -->
+								<view class="strip-face strip-front" :style="stripFaceStyle">
+									<view class="strip-slice" :style="strip.frontSliceStyle">
+										<view class="book-page" :style="pageStyle">
+											<text v-for="(paragraph, pIdx) in sheetFrontSinglePage" :key="pIdx" class="paragraph gs-serif"
+												:style="paragraphStyle">{{ paragraph }}</text>
+										</view>
+									</view>
+									<view class="strip-shade" :style="strip.frontShadeStyle"></view>
 								</view>
-							</view>
-						</view>
-						<view class="book-spread book-back" :style="sheetPaperStyle">
-							<view v-for="(page, pageIdx) in sheetBackPages" :key="'b' + pageIdx" class="book-page" :style="pageStyle">
-								<text v-for="(paragraph, pIdx) in page" :key="pIdx" class="paragraph gs-serif"
-									:style="paragraphStyle">{{ paragraph }}</text>
+								<!-- 折带背面（下一页/新左页切片，镜像对齐） -->
+								<view class="strip-face strip-back" :style="stripFaceStyle">
+									<view class="strip-slice" :style="strip.backSliceStyle">
+										<view class="book-page" :style="pageStyle">
+											<text v-for="(paragraph, pIdx) in sheetBackSinglePage" :key="pIdx" class="paragraph gs-serif"
+												:style="paragraphStyle">{{ paragraph }}</text>
+										</view>
+									</view>
+									<view class="strip-shade" :style="strip.backShadeStyle"></view>
+								</view>
 							</view>
 						</view>
 					</view>
@@ -281,6 +329,13 @@
 	const ringList = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
 
 	// 翻页模式：段落按页宽与可用高度切成单页，横屏时两页并排成一屏
+	const STRIP_COUNT = 10
+	const STRIP_OVERLAP = 1.5
+	const PERSPECTIVE_PX = 1600
+	const FLIP_DURATION_MS = 420
+	const CANCEL_DURATION_MS = 260
+	const MOVE_THROTTLE_MS = 22
+
 	const pagerPages = ref<string[][]>([])
 	const pagerIndex = ref(0)
 	const pagerWidth = ref(375)
@@ -290,7 +345,8 @@
 	const pagerUsable = ref(520)
 	const flipProgress = ref(0)
 	const flipAnimating = ref(false)
-	const flipDirection = ref('next')
+	const flipDirection = ref<'next' | 'prev'>('next')
+	let flipTimer: ReturnType<typeof setInterval> | null = null
 
 	const columns = computed(() => (landscape.value ? 2 : 1))
 	const measureWidth = computed(() => {
@@ -298,10 +354,48 @@
 		const padding = landscape.value ? 24 : 44
 		return Math.max(180, (pagerWidth.value - padding - gap) / columns.value)
 	})
-	const screenTotal = computed(() => Math.max(1, Math.ceil(pagerPages.value.length / columns.value) + 1))
-	const currentScreenPages = computed(() => screenPagesAt(pagerIndex.value))
-	const nextScreenPages = computed(() => screenPagesAt(pagerIndex.value + 1))
-	const isEndScreen = computed(() => pagerIndex.value * columns.value >= pagerPages.value.length)
+	// 横屏奇数页时，最后一屏右页直接内嵌「本章完」，不再多出一张空右页与独立完页
+	const hasInlineLandscapeEnd = computed(() => {
+		return landscape.value && pagerPages.value.length > 0 && pagerPages.value.length % 2 === 1
+	})
+	const screenTotal = computed(() => {
+		const len = pagerPages.value.length
+		if (len === 0) {
+			return 1
+		}
+		if (hasInlineLandscapeEnd.value) {
+			return Math.ceil(len / 2)
+		}
+		return Math.ceil(len / columns.value) + 1
+	})
+	const isEndScreen = computed(() => {
+		return !hasInlineLandscapeEnd.value && pagerIndex.value * columns.value >= pagerPages.value.length
+	})
+	const canFlipNext = computed(() => pagerIndex.value < screenTotal.value - 1)
+	const isFlipping = computed(() => {
+		if (flipAnimating.value) {
+			return true
+		}
+		return flipDirection.value === 'next' ? flipProgress.value > 0.001 : flipProgress.value < 0.999
+	})
+
+	// 双向翻页统一映射到 [fromIdx -> toIdx]：next 为 0->1，prev 为 1->0
+	const activeFromIndex = computed(() => {
+		if (flipDirection.value === 'prev' && pagerIndex.value > 0) {
+			return pagerIndex.value - 1
+		}
+		return pagerIndex.value
+	})
+	const activeToIndex = computed(() => activeFromIndex.value + 1)
+
+	const fromScreenPages = computed(() => screenPagesAt(activeFromIndex.value))
+	const underScreenPages = computed(() => screenPagesAt(activeToIndex.value))
+	const isCurrentInlineEnd = computed(() => {
+		return hasInlineLandscapeEnd.value && activeFromIndex.value === screenTotal.value - 1
+	})
+	const isUnderInlineEnd = computed(() => {
+		return hasInlineLandscapeEnd.value && activeToIndex.value === screenTotal.value - 1
+	})
 
 	const paragraphStyle = computed(() => ({
 		color: vars.value.text,
@@ -320,74 +414,148 @@
 		height: '100%',
 		backgroundColor: vars.value.bg
 	}))
-	// 翻起的那张纸在横屏时只有右页宽
 	const sheetPaperStyle = computed(() => ({
 		width: measureWidth.value + 'px',
 		height: '100%',
 		backgroundColor: vars.value.bg
 	}))
-	// 横屏只翻右页，左页固定不动
+	const sheetContainerStyle = computed(() => ({
+		perspective: PERSPECTIVE_PX + 'px',
+		perspectiveOrigin: (landscape.value ? '0%' : '18%') + ' ' + touchOriginY.value + '%'
+	}))
 	const sheetFrontPages = computed(() => {
 		if (landscape.value) {
-			const right = currentScreenPages.value[1]
+			const right = fromScreenPages.value[1]
 			return [right == null ? [] : right]
 		}
-		return currentScreenPages.value
+		return fromScreenPages.value
 	})
-	const sheetBackPages = computed(() => {
-		if (landscape.value) {
-			const left = nextScreenPages.value[0]
-			return [left == null ? [] : left]
-		}
-		return nextScreenPages.value
+	const sheetFrontSinglePage = computed(() => {
+		const page = sheetFrontPages.value[0]
+		return page == null ? [] : page
+	})
+	const sheetBackSinglePage = computed(() => {
+		const page = underScreenPages.value[0]
+		return page == null ? [] : page
 	})
 	const staticLeftPage = computed(() => {
-		const left = currentScreenPages.value[0]
+		const left = fromScreenPages.value[0]
 		return left == null ? [] : left
 	})
+	// 横屏左页保持实体不淡出，由翻过中缝的右页背面物理覆盖
 	const staticLeftStyle = computed(() => ({
 		width: measureWidth.value + 'px',
 		height: '100%',
 		backgroundColor: vars.value.bg,
-		// 右页翻过中缝后，左页才淡出给新内容让位，避免闪烁
-		opacity: Math.max(0, Math.min(1, 1 - (flipProgress.value - 0.35) / 0.3)),
-		transition: flipAnimating.value ? 'opacity 0.25s linear' : 'none'
+		opacity: 1
 	}))
 	const endStyle = computed(() => ({
 		width: (measureWidth.value * columns.value + (landscape.value ? 26 : 0)) + 'px',
 		height: '100%',
 		backgroundColor: vars.value.bg
 	}))
-	const sheetStyle = computed(() => {
-		const degree = -180 * flipProgress.value
-		const originY = touchOriginY.value
-		const wave = Math.sin(Math.PI * Math.min(1, Math.max(0, flipProgress.value)))
-		const tilt = (0.5 - originY / 100) * 10 * wave
-		return {
-			// 竖屏绕左边缘书脊翻；横屏右页绕中缝（sheet 左边缘）翻
-			transformOrigin: '0% ' + originY + '%',
-			transform: 'perspective(1700px) rotateY(' + degree + 'deg) rotateX(' + tilt + 'deg) skewY(' + (-wave * 2.4) + 'deg) scale(' + (1 - wave * 0.014) + ')',
-			transition: flipAnimating.value ? 'transform 0.5s cubic-bezier(0.22,0.75,0.25,1)' : 'none'
-		}
-	})
-	const curlStyle = computed(() => {
-		const wave = Math.sin(Math.PI * Math.min(1, Math.max(0, flipProgress.value)))
-		return { opacity: wave * 0.9 }
-	})
-	// 纸张右缘的折边：比主体多转一个角度，模拟软纸被手指卷起
-	const foldWidth = computed(() => measureWidth.value * 0.24)
-	const foldStyle = computed(() => {
-		const wave = Math.sin(Math.PI * Math.min(1, Math.max(0, flipProgress.value)))
-		return {
-			width: foldWidth.value + 'px',
-			transformOrigin: '0% 50%',
-			transform: 'translateZ(1px) rotateY(' + (-wave * 34) + 'deg)'
-		}
-	})
-	const foldInnerStyle = computed(() => ({
-		width: measureWidth.value + 'px',
-		marginLeft: (-(measureWidth.value - foldWidth.value)) + 'px'
+
+	const stripWidth = computed(() => measureWidth.value / STRIP_COUNT)
+	const stripFaceStyle = computed(() => ({
+		backgroundColor: vars.value.bg
 	}))
+
+	// 10 段曲面折带 3D 弧面运动学与光影计算
+	const stripComputation = computed(() => {
+		const t = Math.min(1, Math.max(0, flipProgress.value))
+		const wave = Math.sin(Math.PI * t)
+		const originY = touchOriginY.value
+		const fy = originY / 100
+		// 手指纵向偏心率：按上半部 ecc > 0，按下半部 ecc < 0
+		const ecc = (0.5 - fy) * 2
+		const w = stripWidth.value
+		const renderW = w + STRIP_OVERLAP
+		// 中心按压最大卷曲 38°，靠近上下角增至 50°
+		const curlMax = 38 + Math.abs(ecc) * 14
+		const isNight = theme.value === 'night'
+
+		const items: any[] = []
+		let cumX = 0
+		let cumZ = 0
+
+		for (let i = 0; i < STRIP_COUNT; i++) {
+			const u = (i + 0.5) / STRIP_COUNT
+			const rawDeg = -180 * t - curlMax * wave * Math.pow(u, 1.65)
+			const deg = Math.max(-180, Math.min(0, rawDeg))
+			const rad = (deg * Math.PI) / 180
+			const tiltX = ecc * 11 * wave * u
+			const skewY = -ecc * 3.4 * wave * u
+
+			const frontOffset = -(i * w)
+			// 背面经 180° 翻转后左右顺序倒置，按 (N - 1 - i) 切片保证文字正立衔接
+			const backOffset = -((STRIP_COUNT - 1 - i) * w)
+
+			// 卷峰高光与书脊压暗
+			const crest = Math.max(0, 1 - Math.abs(deg + 88) / 58) * wave
+			const spineDark = Math.max(0, 1 - u / 0.3) * wave * (isNight ? 0.24 : 0.14)
+			const frontHighlight = crest * (isNight ? 0.09 : 0.26)
+			const frontShadeBg = frontHighlight > spineDark
+				? 'rgba(255,255,255,' + frontHighlight.toFixed(3) + ')'
+				: 'rgba(0,0,0,' + spineDark.toFixed(3) + ')'
+
+			const backDark = Math.max(0, (1 - t) * 0.22 + crest * 0.12) * (isNight ? 1.1 : 0.85)
+			const backShadeBg = 'rgba(0,0,0,' + Math.min(0.32, backDark).toFixed(3) + ')'
+
+			items.push({
+				idx: i,
+				style: {
+					width: renderW.toFixed(2) + 'px',
+					transformOrigin: '0% ' + originY.toFixed(1) + '%',
+					transform: 'translate3d(' + cumX.toFixed(2) + 'px, 0px, ' + cumZ.toFixed(2) + 'px)'
+						+ ' rotateY(' + deg.toFixed(2) + 'deg)'
+						+ ' rotateX(' + tiltX.toFixed(2) + 'deg)'
+						+ ' skewY(' + skewY.toFixed(2) + 'deg)'
+				},
+				frontSliceStyle: {
+					width: measureWidth.value + 'px',
+					marginLeft: frontOffset.toFixed(2) + 'px'
+				},
+				backSliceStyle: {
+					width: measureWidth.value + 'px',
+					marginLeft: backOffset.toFixed(2) + 'px'
+				},
+				frontShadeStyle: {
+					backgroundColor: frontShadeBg
+				},
+				backShadeStyle: {
+					backgroundColor: backShadeBg
+				}
+			})
+
+			cumX += w * Math.cos(rad)
+			cumZ += -w * Math.sin(rad)
+		}
+
+		return { items, edgeX: cumX, wave, t }
+	})
+
+	const stripModels = computed(() => stripComputation.value.items)
+
+	// 底页随翻页前缘移动的柔和落影
+	const underShadowStyle = computed(() => {
+		const { edgeX, wave, t } = stripComputation.value
+		const baseLeft = landscape.value ? measureWidth.value + 26 : 0
+		const clampedX = Math.max(0, Math.min(measureWidth.value, edgeX))
+		const opacity = t < 0.65 ? wave * 0.42 : Math.max(0, (1 - t) / 0.35) * 0.25
+		return {
+			left: (baseLeft + Math.max(0, clampedX - 42)).toFixed(1) + 'px',
+			opacity: opacity.toFixed(3)
+		}
+	})
+
+	// 横屏左页被翻过纸张覆盖时的压暗投影
+	const leftShadowStyle = computed(() => {
+		const { t, wave } = stripComputation.value
+		const opacity = t > 0.35 ? wave * 0.36 : 0
+		return {
+			opacity: opacity.toFixed(3)
+		}
+	})
 
 	function screenPagesAt(index: number): string[][] {
 		const start = index * columns.value
@@ -397,6 +565,13 @@
 			result.push(page == null ? [] : page)
 		}
 		return result
+	}
+
+	function stopFlipTimer() {
+		if (flipTimer != null) {
+			clearInterval(flipTimer)
+			flipTimer = null
+		}
 	}
 
 	function refreshPagerSize(windowWidth: number, windowHeight: number) {
@@ -419,6 +594,10 @@
 		if (res == null || res.size == null) {
 			return
 		}
+		stopFlipTimer()
+		flipAnimating.value = false
+		flipDirection.value = 'next'
+		flipProgress.value = 0
 		refreshPagerSize(res.size.windowWidth, res.size.windowHeight)
 		pagerPages.value = []
 		pagerIndex.value = 0
@@ -465,6 +644,9 @@
 			if (page.length > 0) {
 				pages.push(page)
 			}
+			stopFlipTimer()
+			flipAnimating.value = false
+			flipDirection.value = 'next'
 			pagerPages.value = pages
 			pagerIndex.value = 0
 			flipProgress.value = 0
@@ -474,6 +656,7 @@
 	let touchStartX = 0
 	let touchStartY = 0
 	let touchStartAt = 0
+	let lastMoveAt = 0
 	let ignoreTouch = false
 	const touchOriginY = ref(50)
 
@@ -485,8 +668,9 @@
 		touchStartX = touch.clientX
 		touchStartY = touch.clientY
 		touchStartAt = Date.now()
-		// 翻页轴心跟随手指高度，形成从指下卷起的感觉
-		touchOriginY.value = Math.min(90, Math.max(10, (touch.clientY / pagerHeight.value) * 100))
+		lastMoveAt = 0
+		// 翻页轴心与弯曲形态跟随手指高度
+		touchOriginY.value = Math.min(88, Math.max(12, (touch.clientY / pagerHeight.value) * 100))
 		// 顶部栏、底部栏与设置面板区域内不参与翻页，点击交给按钮自己处理
 		const inTopBar = touch.clientY < 120
 		const panelHeight = settingsVisible.value ? 360 : 140
@@ -494,9 +678,13 @@
 		ignoreTouch = (chromeVisible.value || settingsVisible.value) && (inTopBar || inBottomBar)
 	}
 
-	// 手指跟手翻起纸页
+	// 手指跟手翻起纸页（带 22ms 节流与进度增量过滤，降低小程序 setData 频率）
 	function onPagerTouchMove(event: any) {
-		if (ignoreTouch) {
+		if (ignoreTouch || flipAnimating.value) {
+			return
+		}
+		const now = Date.now()
+		if (now - lastMoveAt < MOVE_THROTTLE_MS) {
 			return
 		}
 		const touch = event.touches == null ? null : event.touches[0]
@@ -508,12 +696,28 @@
 		if (Math.abs(movedX) < 8 || Math.abs(movedX) < Math.abs(movedY)) {
 			return
 		}
+		const dragRange = pagerWidth.value * 0.72
 		if (movedX < 0) {
-			if (isEndScreen.value) {
+			if (!canFlipNext.value) {
 				return
 			}
+			const nextProgress = Math.min(1, -movedX / dragRange)
+			if (flipDirection.value === 'next' && Math.abs(nextProgress - flipProgress.value) < 0.012) {
+				return
+			}
+			lastMoveAt = now
 			flipDirection.value = 'next'
-			flipProgress.value = Math.min(1, -movedX / (pagerWidth.value * 0.72))
+			flipProgress.value = nextProgress
+			return
+		}
+		if (movedX > 0 && pagerIndex.value > 0) {
+			const nextProgress = Math.max(0, 1 - movedX / dragRange)
+			if (flipDirection.value === 'prev' && Math.abs(nextProgress - flipProgress.value) < 0.012) {
+				return
+			}
+			lastMoveAt = now
+			flipDirection.value = 'prev'
+			flipProgress.value = nextProgress
 		}
 	}
 
@@ -555,11 +759,25 @@
 			return
 		}
 		if (movedX > 0) {
-			if (Math.abs(movedX) / pagerWidth.value > 0.18) {
-				previousScreen()
+			if (pagerIndex.value <= 0) {
+				if (Math.abs(movedX) / pagerWidth.value > 0.22) {
+					prevChapter()
+				}
 				return
 			}
-			cancelFlip()
+			const prevProgress = 1 - flipProgress.value
+			const passedPrev = prevProgress > 0.28 || Math.abs(movedX) / pagerWidth.value > 0.22
+			if (passedPrev) {
+				completeFlipPrev()
+				return
+			}
+			cancelFlipPrev()
+			return
+		}
+		if (!canFlipNext.value) {
+			if (Math.abs(movedX) / pagerWidth.value > 0.22) {
+				nextChapter()
+			}
 			return
 		}
 		const passed = flipProgress.value > 0.28 || Math.abs(movedX) / pagerWidth.value > 0.22
@@ -570,32 +788,88 @@
 		cancelFlip()
 	}
 
+	// 帧步进缓动推进 flipProgress，确保 10 段折带每一帧都在真实三角圆弧上，无 CSS 直线插值错缝
+	function animateFlipTo(target: number, duration: number, onDone: () => void) {
+		stopFlipTimer()
+		const startVal = flipProgress.value
+		const delta = target - startVal
+		if (Math.abs(delta) < 0.005) {
+			flipProgress.value = target
+			flipAnimating.value = false
+			onDone()
+			return
+		}
+		flipAnimating.value = true
+		const startTime = Date.now()
+		const scaledDuration = Math.max(120, Math.round(duration * Math.max(0.35, Math.abs(delta))))
+		flipTimer = setInterval(() => {
+			const elapsed = Date.now() - startTime
+			const raw = Math.min(1, elapsed / scaledDuration)
+			// easeOutCubic：起势轻快、落纸柔和
+			const eased = 1 - Math.pow(1 - raw, 3)
+			flipProgress.value = startVal + delta * eased
+			if (raw >= 1) {
+				stopFlipTimer()
+				flipProgress.value = target
+				flipAnimating.value = false
+				onDone()
+			}
+		}, 20)
+	}
+
 	function completeFlip() {
 		if (flipAnimating.value) {
 			return
 		}
-		flipAnimating.value = true
-		flipProgress.value = 1
-		setTimeout(() => {
-			flipAnimating.value = false
-			flipProgress.value = 0
-			if ((pagerIndex.value + 1) * columns.value >= pagerPages.value.length) {
-				nextChapter()
-				return
-			}
+		if (!canFlipNext.value) {
+			nextChapter()
+			return
+		}
+		flipDirection.value = 'next'
+		animateFlipTo(1, FLIP_DURATION_MS, () => {
 			pagerIndex.value = pagerIndex.value + 1
-		}, 470)
+			flipProgress.value = 0
+		})
 	}
 
 	function cancelFlip() {
 		if (flipAnimating.value) {
 			return
 		}
-		flipAnimating.value = true
-		flipProgress.value = 0
-		setTimeout(() => {
-			flipAnimating.value = false
-		}, 320)
+		flipDirection.value = 'next'
+		animateFlipTo(0, CANCEL_DURATION_MS, () => {
+			flipProgress.value = 0
+		})
+	}
+
+	function completeFlipPrev() {
+		if (flipAnimating.value) {
+			return
+		}
+		if (pagerIndex.value <= 0) {
+			prevChapter()
+			return
+		}
+		if (flipDirection.value !== 'prev') {
+			flipDirection.value = 'prev'
+			flipProgress.value = 1
+		}
+		animateFlipTo(0, FLIP_DURATION_MS, () => {
+			pagerIndex.value = pagerIndex.value - 1
+			flipDirection.value = 'next'
+			flipProgress.value = 0
+		})
+	}
+
+	function cancelFlipPrev() {
+		if (flipAnimating.value) {
+			return
+		}
+		flipDirection.value = 'prev'
+		animateFlipTo(1, CANCEL_DURATION_MS, () => {
+			flipDirection.value = 'next'
+			flipProgress.value = 0
+		})
 	}
 
 	function previousScreen() {
@@ -603,20 +877,16 @@
 			prevChapter()
 			return
 		}
-		pagerIndex.value = pagerIndex.value - 1
+		completeFlipPrev()
 	}
 
 	function turnPage(delta: number) {
-		if (isEndScreen.value) {
-			if (delta > 0) {
-				nextChapter()
-			} else {
-				previousScreen()
-			}
-			return
-		}
 		if (delta < 0) {
 			previousScreen()
+			return
+		}
+		if (!canFlipNext.value) {
+			nextChapter()
 			return
 		}
 		completeFlip()
@@ -697,6 +967,7 @@
 	})
 
 	onUnload(() => {
+		stopFlipTimer()
 		flushProgress()
 	})
 
@@ -730,6 +1001,10 @@
 	}
 
 	function loadChapter(id: string) {
+		stopFlipTimer()
+		flipAnimating.value = false
+		flipDirection.value = 'next'
+		flipProgress.value = 0
 		loading.value = true
 		errorText.value = ''
 		request<ChapterDetail>('GET', '/api/v1/chapters/' + id)
@@ -1030,65 +1305,103 @@
 
 	.book-static-left {
 		position: absolute;
-		left: 0;
+		left: 13px;
 		top: 0;
 		z-index: 2;
+		height: 100%;
 	}
 
 	.book-sheet {
 		position: absolute;
 		left: 0;
 		top: 0;
-		z-index: 3;
+		z-index: 6;
 		width: 100%;
+		height: 100%;
+		transform-style: preserve-3d;
+	}
+
+	.book-static-front {
+		position: absolute;
+		left: 0;
+		top: 0;
+		height: 100%;
+		border-radius: 6px;
+	}
+
+	.book-strips {
+		position: absolute;
+		left: 0;
+		top: 0;
+		width: 100%;
+		height: 100%;
+		transform-style: preserve-3d;
+	}
+
+	.book-strip {
+		position: absolute;
+		left: 0;
+		top: 0;
 		height: 100%;
 		transform-style: preserve-3d;
 		will-change: transform;
 	}
 
-	.book-front,
-	.book-back {
+	.strip-face {
 		position: absolute;
 		left: 0;
 		top: 0;
+		width: 100%;
 		height: 100%;
-		backface-visibility: hidden;
-		-webkit-backface-visibility: hidden;
-		border-radius: 6px;
-	}
-
-	.book-back {
-		transform: rotateY(180deg);
-	}
-
-	/* 折边层：位于纸张右缘，翻起时比主体多转一个角度，形成卷边 */
-	.book-fold {
-		position: absolute;
-		top: 0;
-		bottom: 0;
-		right: 0;
 		overflow: hidden;
 		backface-visibility: hidden;
 		-webkit-backface-visibility: hidden;
-		border-radius: 0 6px 6px 0;
 	}
 
-	.book-fold-inner {
+	.strip-back {
+		transform: rotateY(180deg);
+	}
+
+	.strip-slice {
 		height: 100%;
+		overflow: hidden;
 	}
 
-	/* 翻起时贴着手指的卷曲光影，跟随翻页进度淡入 */
-	.book-curl {
+	.strip-shade {
 		position: absolute;
 		left: 0;
 		top: 0;
 		right: 0;
 		bottom: 0;
-		z-index: 9;
-		opacity: 0;
 		pointer-events: none;
-		border-radius: 6px;
-		background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.16), rgba(0, 0, 0, 0.02) 24%, rgba(0, 0, 0, 0) 50%, rgba(255, 255, 255, 0.3) 100%);
+	}
+
+	.book-under-shadow {
+		position: absolute;
+		top: 0;
+		bottom: 0;
+		width: 72px;
+		z-index: 4;
+		pointer-events: none;
+		background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.1) 48%, rgba(0, 0, 0, 0));
+	}
+
+	.book-left-shadow {
+		position: absolute;
+		top: 0;
+		bottom: 0;
+		right: 0;
+		width: 68%;
+		z-index: 4;
+		pointer-events: none;
+		background-image: linear-gradient(270deg, rgba(0, 0, 0, 0.22), rgba(0, 0, 0, 0.06) 55%, rgba(0, 0, 0, 0));
+	}
+
+	.book-inline-end {
+		width: 100%;
+		height: 100%;
+		align-items: center;
+		justify-content: center;
 	}
 
 	.book-landscape .book-sheet {
@@ -1100,7 +1413,7 @@
 		position: absolute;
 		left: 0;
 		top: 0;
-		z-index: 5;
+		z-index: 12;
 		height: 100%;
 		align-items: center;
 		justify-content: center;
@@ -1114,19 +1427,20 @@
 		bottom: 0;
 		width: 26px;
 		margin-left: -13px;
-		z-index: 4;
-		background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.16), rgba(0, 0, 0, 0.03) 42%, rgba(0, 0, 0, 0.02) 58%, rgba(0, 0, 0, 0.16));
+		z-index: 14;
+		background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.14), rgba(0, 0, 0, 0.02) 44%, rgba(0, 0, 0, 0.02) 56%, rgba(0, 0, 0, 0.14));
 		pointer-events: none;
 	}
 
+	/* 铁圈层级严格位于纸页(.book-sheet z-index: 6)与书脊之上 */
 	.book-rings {
 		position: absolute;
 		left: 50%;
-		top: 8px;
-		bottom: 8px;
-		width: 26px;
-		margin-left: -13px;
-		z-index: 7;
+		top: 10px;
+		bottom: 10px;
+		width: 30px;
+		margin-left: -15px;
+		z-index: 20;
 		flex-direction: column;
 		justify-content: space-between;
 		align-items: center;
@@ -1134,12 +1448,34 @@
 	}
 
 	.book-ring {
-		width: 22px;
-		height: 11px;
+		width: 30px;
+		height: 12px;
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
+		position: relative;
+	}
+
+	.book-ring-hole {
+		width: 5px;
+		height: 5px;
+		border-radius: 50%;
+		background-color: rgba(24, 20, 15, 0.36);
+		box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.45);
+	}
+
+	.book-ring-wire {
+		position: absolute;
+		left: 3px;
+		right: 3px;
+		top: 1px;
+		height: 9px;
 		border-radius: 6px;
 		border: 2px solid #9A8B74;
-		border-top-color: transparent;
+		border-bottom-color: #6E604C;
+		border-top-color: #C7B9A2;
 		background-color: transparent;
+		box-shadow: 0 2px 3px rgba(0, 0, 0, 0.18);
 	}
 
 	.pager-hud {
