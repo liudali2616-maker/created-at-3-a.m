@@ -37,6 +37,11 @@ export interface FlipConfig {
 	landscape: boolean
 	fontSize: number
 	dpr: number
+	// 纸面左右内边距与顶部内边距：让纸张铺满全屏的同时文字不贴边
+	// 翻页纹理倍率（由用户画质设置决定），越高越清晰、内存与生成耗时越大
+	renderScale?: number
+	padX?: number
+	padTop?: number
 	palette: FlipThemePalette
 }
 
@@ -45,7 +50,90 @@ import { createScopedThreejs } from 'threejs-miniprogram'
 const SEG_X = 32
 const SEG_Y = 20
 const FOV_DEG = 32
-const MAX_TEX_CACHE = 8
+// 同时驻留 5 张页纹理：一次翻页最多用到 4 张（正/背/底/左页），留 1 张给下一次翻页复用
+const MAX_TEX_CACHE = 5
+// 纹理长边上限：真机普遍支持 4096，1600 在清晰度与显存之间折中
+const MAX_TEX_SIZE = 2048
+// 纸面纹理放大上限，超过 1.8 倍肉眼看不出差别，却要多占一半显存
+const MAX_TEX_SCALE = 3
+
+const PAGE_VERTEX_SHADER = `
+varying vec2 vUv;
+varying vec3 vNrm;
+
+void main() {
+	vUv = uv;
+	vNrm = normalize(normalMatrix * normal);
+	gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+}
+`
+
+// 纸张着色：法线明暗 + 卷边高光 + 外缘透光 + 纸纤维颗粒
+const PAGE_FRAGMENT_SHADER = `
+uniform sampler2D uMap;
+uniform sampler2D uNoise;
+uniform float uWave;
+uniform float uBack;
+uniform float uNight;
+uniform float uGrain;
+
+varying vec2 vUv;
+varying vec3 vNrm;
+
+void main() {
+	vec4 tex = texture2D(uMap, vUv);
+	vec3 color = tex.rgb;
+
+	// 背面法线朝外，翻转后朝镜头，取反后光照才连续
+	vec3 n = normalize(vNrm);
+	if (uBack > 0.5) {
+		n = -n;
+	}
+
+	// 主光来自右上前方；平坦态严格归一到 1.0，静止时与 DOM 页面完全一致不闪
+	vec3 L = normalize(vec3(0.42, 0.34, 0.84));
+	float diff = clamp(dot(n, L), 0.0, 1.0);
+	float lit = 1.0 + (diff - L.z) * 0.42;
+
+	// 法线越偏离镜头说明越贴近卷边：卷峰提亮、折谷压低
+	float tilt = 1.0 - clamp(abs(n.z), 0.0, 1.0);
+	float crest = smoothstep(0.12, 0.52, tilt) * (1.0 - smoothstep(0.74, 0.98, tilt));
+	float bleed = smoothstep(0.68, 1.0, tilt);
+	lit += crest * uWave * (uBack > 0.5 ? 0.05 : 0.17);
+	lit -= bleed * uWave * (uBack > 0.5 ? 0.0 : 0.10);
+
+	// 纸张外缘透光：薄纸翻起时边缘会被光透亮
+	float rim = smoothstep(0.90, 1.0, vUv.x);
+	lit += rim * uWave * (uBack > 0.5 ? 0.05 : 0.13);
+
+	// 纸纤维颗粒：均值居中，只做极轻微明暗扰动
+	float grain = texture2D(uNoise, vUv * vec2(64.0, 132.0)).r;
+	lit += (grain - 0.5) * uGrain;
+
+	color *= lit;
+	color *= uNight > 0.5 ? 0.94 : 1.0;
+
+	gl_FragColor = vec4(color, tex.a);
+}
+`
+
+// 背面镜像：WebGL1 下非 2 的幂纹理不能开 RepeatWrapping，直接在像素数据上水平翻转
+function mirrorRgbaHorizontal(src: any, width: number, height: number): Uint8Array {
+	const out = new Uint8Array(src.length)
+	const stride = width * 4
+	for (let y = 0; y < height; y++) {
+		const rowStart = y * stride
+		for (let x = 0; x < width; x++) {
+			const from = rowStart + x * 4
+			const to = rowStart + (width - 1 - x) * 4
+			out[to] = src[from]
+			out[to + 1] = src[from + 1]
+			out[to + 2] = src[from + 2]
+			out[to + 3] = src[from + 3]
+		}
+	}
+	return out
+}
 
 function createOffscreen2D(width: number, height: number): { canvas: any; ctx: any } | null {
 	try {
@@ -83,7 +171,9 @@ function drawPageToRgba(
 	pageH: number,
 	fontSize: number,
 	palette: FlipThemePalette,
-	scale: number
+	scale: number,
+	padX: number,
+	padTop: number
 ): { data: Uint8Array; width: number; height: number } | null {
 	const texW = Math.max(64, Math.round(pageW * scale))
 	const texH = Math.max(64, Math.round(pageH * scale))
@@ -108,13 +198,13 @@ function drawPageToRgba(
 	} else if (page.paragraphs.length > 0) {
 		const lineHeight = fontSize + 13
 		const paragraphGap = 16
-		const maxLineW = pageW - 2
+		const maxLineW = pageW - 2 * padX - 2
 		ctx.fillStyle = palette.text
 		ctx.font = '400 ' + fontSize + 'px "Noto Serif SC", "Songti SC", "PingFang SC", serif'
 		ctx.textAlign = 'left'
 		ctx.textBaseline = 'top'
 
-		let y = 2
+		let y = padTop + 2
 		for (let p = 0; p < page.paragraphs.length; p++) {
 			const text = page.paragraphs[p]
 			let line = ''
@@ -122,7 +212,7 @@ function drawPageToRgba(
 				const ch = text[idx]
 				const test = line + ch
 				if (line.length > 0 && ctx.measureText(test).width > maxLineW) {
-					ctx.fillText(line, 0, y)
+					ctx.fillText(line, padX + 2, y)
 					y += lineHeight
 					line = ch
 					if (y > pageH) {
@@ -133,7 +223,7 @@ function drawPageToRgba(
 				}
 			}
 			if (line.length > 0 && y <= pageH) {
-				ctx.fillText(line, 0, y)
+				ctx.fillText(line, padX + 2, y)
 				y += lineHeight
 			}
 			y += paragraphGap
@@ -162,6 +252,8 @@ export class ThreePageFlipEngine {
 	private frontMesh: any = null
 	private backMesh: any = null
 	private turningGeo: any = null
+	private maxTexSize = 960
+	private noiseTex: any = null
 	private underMesh: any = null
 	private staticLeftMesh: any = null
 	private shadowMesh: any = null
@@ -202,12 +294,18 @@ export class ThreePageFlipEngine {
 			const renderer = new THREE.WebGLRenderer({
 				canvas: this.canvas,
 				antialias: true,
-				alpha: true
+				alpha: true,
+				// 小程序 canvas 合成时不做预乘，避免透明区域在翻页瞬间泛白
+				premultipliedAlpha: false
 			})
 			renderer.setPixelRatio(dpr)
 			renderer.setSize(w, h, false)
 			renderer.setClearColor(0x000000, 0)
 			this.renderer = renderer
+			// 纹理长边不超过设备上限，避免开发者工具（maxTextureSize 偏小）报 Image too big
+			const maxTextureSize = renderer.capabilities == null ? 2048 : (renderer.capabilities.maxTextureSize || 2048)
+			this.maxTexSize = Math.min(MAX_TEX_SIZE, maxTextureSize)
+			this.noiseTex = this.createPaperNoiseTexture()
 
 			const scene = new THREE.Scene()
 			this.scene = scene
@@ -269,14 +367,14 @@ export class ThreePageFlipEngine {
 		const landscape = this.config.landscape
 
 		// 1. 底层露出的下一页
-		const underGeo = new THREE.PlaneGeometry(pw, ph, 1, 1)
+		const underGeo = new THREE.PlaneBufferGeometry(pw, ph, 1, 1)
 		const underMat = new THREE.MeshBasicMaterial({ color: 0xffffff })
 		this.underMesh = new THREE.Mesh(underGeo, underMat)
 		this.underMesh.position.set(landscape ? pw / 2 : 0, 0, -0.8)
 		this.scene.add(this.underMesh)
 
 		// 2. 横屏左侧静止页
-		const leftGeo = new THREE.PlaneGeometry(pw, ph, 1, 1)
+		const leftGeo = new THREE.PlaneBufferGeometry(pw, ph, 1, 1)
 		const leftMat = new THREE.MeshBasicMaterial({ color: 0xffffff })
 		this.staticLeftMesh = new THREE.Mesh(leftGeo, leftMat)
 		this.staticLeftMesh.position.set(-pw / 2, 0, -0.5)
@@ -285,7 +383,7 @@ export class ThreePageFlipEngine {
 
 		// 3. 底页动态落影（随翻页前缘移动）
 		const shadowTex = this.createShadowGradientTexture(false)
-		const shadowGeo = new THREE.PlaneGeometry(86, ph, 1, 1)
+		const shadowGeo = new THREE.PlaneBufferGeometry(86, ph, 1, 1)
 		const shadowMat = new THREE.MeshBasicMaterial({
 			map: shadowTex,
 			transparent: true,
@@ -298,7 +396,7 @@ export class ThreePageFlipEngine {
 
 		// 4. 横屏左页被覆盖时的阴影
 		const leftShadowTex = this.createShadowGradientTexture(true)
-		const leftShadowGeo = new THREE.PlaneGeometry(pw * 0.65, ph, 1, 1)
+		const leftShadowGeo = new THREE.PlaneBufferGeometry(pw * 0.65, ph, 1, 1)
 		const leftShadowMat = new THREE.MeshBasicMaterial({
 			map: leftShadowTex,
 			transparent: true,
@@ -311,19 +409,56 @@ export class ThreePageFlipEngine {
 		this.scene.add(this.leftShadowMesh)
 
 		// 5. 32x20 细分翻页曲面网格（正面 + 背面共享同一几何体）
-		this.turningGeo = new THREE.PlaneGeometry(pw, ph, SEG_X, SEG_Y)
-		const frontMat = new THREE.MeshLambertMaterial({
-			color: 0xffffff,
-			side: THREE.FrontSide
-		})
-		const backMat = new THREE.MeshLambertMaterial({
-			color: 0xffffff,
-			side: THREE.BackSide
-		})
-		this.frontMesh = new THREE.Mesh(this.turningGeo, frontMat)
-		this.backMesh = new THREE.Mesh(this.turningGeo, backMat)
+		this.turningGeo = new THREE.PlaneBufferGeometry(pw, ph, SEG_X, SEG_Y)
+		this.frontMesh = new THREE.Mesh(this.turningGeo, this.createPageMaterial(0))
+		this.backMesh = new THREE.Mesh(this.turningGeo, this.createPageMaterial(1))
 		this.scene.add(this.frontMesh)
 		this.scene.add(this.backMesh)
+	}
+
+	private createPageMaterial(back: number): any {
+		const THREE = this.THREE
+		return new THREE.ShaderMaterial({
+			uniforms: {
+				uMap: { value: null },
+				uNoise: { value: this.noiseTex },
+				uWave: { value: 0 },
+				uBack: { value: back },
+				uNight: { value: this.config.palette.isNight ? 1 : 0 },
+				uGrain: { value: 0.07 }
+			},
+			vertexShader: PAGE_VERTEX_SHADER,
+			fragmentShader: PAGE_FRAGMENT_SHADER,
+			side: back === 1 ? THREE.BackSide : THREE.FrontSide
+		})
+	}
+
+	// 64x64 可平铺的纸纤维噪点：三种频率叠加，避免规则网格感
+	private createPaperNoiseTexture(): any {
+		const THREE = this.THREE
+		const size = 64
+		const data = new Uint8Array(size * size * 4)
+		let seed = 20240101
+		const rand = () => {
+			seed = (seed * 1664525 + 1013904223) & 0x7fffffff
+			return seed / 0x7fffffff
+		}
+		for (let i = 0; i < size * size; i++) {
+			const v = 0.5 * rand() + 0.32 * rand() + 0.18 * rand()
+			const g = Math.round(70 + v * 120)
+			data[i * 4] = g
+			data[i * 4 + 1] = g
+			data[i * 4 + 2] = g
+			data[i * 4 + 3] = 255
+		}
+		const tex = new THREE.DataTexture(data, size, size, THREE.RGBAFormat)
+		tex.wrapS = THREE.RepeatWrapping
+		tex.wrapT = THREE.RepeatWrapping
+		tex.minFilter = THREE.LinearFilter
+		tex.magFilter = THREE.LinearFilter
+		tex.generateMipmaps = false
+		tex.needsUpdate = true
+		return tex
 	}
 
 	private rebuildMeshes() {
@@ -373,7 +508,11 @@ export class ThreePageFlipEngine {
 	private getOrCreateTexture(page: FlipPageData, flipX: boolean): any {
 		const THREE = this.THREE
 		const { pageWidth, pageHeight, fontSize, palette, dpr } = this.config
-		const scale = Math.min(2, Math.max(1.25, dpr), 960 / Math.max(pageWidth, pageHeight))
+		const longEdge = Math.max(pageWidth, pageHeight)
+		const capBySize = this.maxTexSize / longEdge
+		const safeDpr = typeof dpr === 'number' && isFinite(dpr) && dpr > 0 ? dpr : 2
+		const userQuality = typeof this.config.renderScale === 'number' && this.config.renderScale > 0 ? this.config.renderScale : 2
+		const scale = Math.max(0.5, Math.min(MAX_TEX_SCALE, userQuality, capBySize))
 		const cacheKey = [
 			page.key,
 			page.isEnd ? 'E' : 'T',
@@ -389,19 +528,18 @@ export class ThreePageFlipEngine {
 			return cached
 		}
 
-		const rgba = drawPageToRgba(page, pageWidth, pageHeight, fontSize, palette, scale)
+		const rgba = drawPageToRgba(page, pageWidth, pageHeight, fontSize, palette, scale, this.config.padX || 0, this.config.padTop || 0)
 		if (rgba == null) {
 			return null
 		}
-		const tex = new THREE.DataTexture(rgba.data, rgba.width, rgba.height, THREE.RGBAFormat)
+		const pixels = flipX ? mirrorRgbaHorizontal(rgba.data, rgba.width, rgba.height) : rgba.data
+		const tex = new THREE.DataTexture(pixels, rgba.width, rgba.height, THREE.RGBAFormat)
 		tex.flipY = true
+		tex.wrapS = THREE.ClampToEdgeWrapping
+		tex.wrapT = THREE.ClampToEdgeWrapping
 		tex.minFilter = THREE.LinearFilter
 		tex.magFilter = THREE.LinearFilter
-		if (flipX) {
-			tex.wrapS = THREE.RepeatWrapping
-			tex.repeat.x = -1
-			tex.offset.x = 1
-		}
+		tex.generateMipmaps = false
 		tex.needsUpdate = true
 
 		if (this.texCache.size >= MAX_TEX_CACHE) {
@@ -428,10 +566,8 @@ export class ThreePageFlipEngine {
 		if (frontTex == null || backTex == null || underTex == null) {
 			return false
 		}
-		this.frontMesh.material.map = frontTex
-		this.frontMesh.material.needsUpdate = true
-		this.backMesh.material.map = backTex
-		this.backMesh.material.needsUpdate = true
+		this.frontMesh.material.uniforms.uMap.value = frontTex
+		this.backMesh.material.uniforms.uMap.value = backTex
 		this.underMesh.material.map = underTex
 		this.underMesh.material.needsUpdate = true
 
@@ -523,6 +659,13 @@ export class ThreePageFlipEngine {
 		const landscape = this.config.landscape
 		const t = this.progress
 		const wave = Math.sin(Math.PI * t)
+		const night = this.config.palette.isNight ? 1 : 0
+		const frontUniforms = this.frontMesh.material.uniforms
+		const backUniforms = this.backMesh.material.uniforms
+		frontUniforms.uWave.value = wave
+		frontUniforms.uNight.value = night
+		backUniforms.uWave.value = wave
+		backUniforms.uNight.value = night
 
 		// GL 坐标系：Y 向上为正，所以将屏幕 originY(上0~下100) 转为 fy(下0~上1)
 		const fy = 1 - this.originY / 100
@@ -600,6 +743,10 @@ export class ThreePageFlipEngine {
 		this.disposed = true
 		this.ready = false
 		this.clearTexCache()
+		if (this.noiseTex != null && typeof this.noiseTex.dispose === 'function') {
+			this.noiseTex.dispose()
+			this.noiseTex = null
+		}
 		if (this.renderer && typeof this.renderer.dispose === 'function') {
 			this.renderer.dispose()
 		}

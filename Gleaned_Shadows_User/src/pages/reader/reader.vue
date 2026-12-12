@@ -239,6 +239,18 @@
 				</view>
 			</view>
 			<view class="setting-row">
+				<text class="setting-label" :style="{ color: vars.sub }">画质</text>
+				<view :class="quality === 1.5 ? 'theme-chip theme-chip-active' : 'theme-chip'" @click="selectQuality(1.5)">
+					<text class="theme-text">标准</text>
+				</view>
+				<view :class="quality === 2 ? 'theme-chip theme-chip-active' : 'theme-chip'" @click="selectQuality(2)">
+					<text class="theme-text">高清</text>
+				</view>
+				<view :class="quality === 3 ? 'theme-chip theme-chip-active' : 'theme-chip'" @click="selectQuality(3)">
+					<text class="theme-text">极清</text>
+				</view>
+			</view>
+			<view class="setting-row">
 				<text class="setting-label" :style="{ color: vars.sub }">纸张</text>
 				<view :class="theme === 'paper' ? 'theme-chip theme-chip-active' : 'theme-chip'" @click="selectTheme('paper')">
 					<text class="theme-text">纸白</text>
@@ -276,12 +288,12 @@
 </template>
 
 <script setup lang="ts">
-	import { computed, nextTick, ref, watch } from 'vue'
+	import { computed, getCurrentInstance, nextTick, ref, watch } from 'vue'
 	import { onLoad, onUnload } from '@dcloudio/uni-app'
 	import { request } from '../../common/api'
 	import { flushProgress, recordProgress } from '../../common/progress'
 	import { CAPSULE_AVOID_STYLE, TOP_INSET_STYLE } from '../../common/layout'
-	import { readerState, setFontSize, setMode, setTheme, themeVars } from '../../stores/reader'
+	import { readerState, setFontSize, setMode, setQuality, setTheme, themeVars } from '../../stores/reader'
 	import { ThreePageFlipEngine } from '../../common/page-flip-gl'
 	import type { FlipConfig, FlipPageData, FlipScenePages } from '../../common/page-flip-gl'
 	import type { Chapter, ChapterDetail, Novel, Volume } from '../../common/types'
@@ -332,6 +344,7 @@
 	})
 
 	const mode = computed(() => readerState.mode)
+	const quality = computed(() => readerState.quality)
 
 	// 横屏阅读：auto 跟随手机方向，portrait 锁竖屏，landscape 锁横屏
 	const landscape = ref(false)
@@ -359,11 +372,13 @@
 	let flipTimer: ReturnType<typeof setInterval> | null = null
 
 	const columns = computed(() => (landscape.value ? 2 : 1))
-	const measureWidth = computed(() => {
+	const padX = computed(() => (landscape.value ? 16 : 22))
+	// 纸面宽度铺满屏幕，文字宽 = 纸面宽 - 左右内边距
+	const pageWidth = computed(() => {
 		const gap = landscape.value ? 26 : 0
-		const padding = landscape.value ? 24 : 44
-		return Math.max(180, (pagerWidth.value - padding - gap) / columns.value)
+		return Math.max(180, (pagerWidth.value - gap) / columns.value)
 	})
+	const measureWidth = computed(() => Math.max(160, pageWidth.value - padX.value * 2))
 	// 横屏奇数页时，最后一屏右页直接内嵌「本章完」，不再多出一张空右页与独立完页
 	const hasInlineLandscapeEnd = computed(() => {
 		return landscape.value && pagerPages.value.length > 0 && pagerPages.value.length % 2 === 1
@@ -413,19 +428,23 @@
 		lineHeight: (fontSize.value + 13) + 'px'
 	}))
 	const boardStyle = computed(() => ({
-		width: (measureWidth.value * columns.value + (landscape.value ? 26 : 0)) + 'px',
-		height: pagerUsable.value + 'px'
+		width: (pageWidth.value * columns.value + (landscape.value ? 26 : 0)) + 'px',
+		height: pagerHeight.value + 'px'
 	}))
 	const pageStyle = computed(() => ({
-		width: measureWidth.value + 'px'
+		width: pageWidth.value + 'px',
+		paddingLeft: padX.value + 'px',
+		paddingRight: padX.value + 'px',
+		paddingTop: pagerTop.value + 'px',
+		boxSizing: 'border-box'
 	}))
 	const paperStyle = computed(() => ({
-		width: (measureWidth.value * columns.value + (landscape.value ? 26 : 0)) + 'px',
+		width: (pageWidth.value * columns.value + (landscape.value ? 26 : 0)) + 'px',
 		height: '100%',
 		backgroundColor: vars.value.bg
 	}))
 	const sheetPaperStyle = computed(() => ({
-		width: measureWidth.value + 'px',
+		width: pageWidth.value + 'px',
 		height: '100%',
 		backgroundColor: vars.value.bg
 	}))
@@ -454,18 +473,18 @@
 	})
 	// 横屏左页保持实体不淡出，由翻过中缝的右页背面物理覆盖
 	const staticLeftStyle = computed(() => ({
-		width: measureWidth.value + 'px',
+		width: pageWidth.value + 'px',
 		height: '100%',
 		backgroundColor: vars.value.bg,
 		opacity: 1
 	}))
 	const endStyle = computed(() => ({
-		width: (measureWidth.value * columns.value + (landscape.value ? 26 : 0)) + 'px',
+		width: (pageWidth.value * columns.value + (landscape.value ? 26 : 0)) + 'px',
 		height: '100%',
 		backgroundColor: vars.value.bg
 	}))
 
-	const stripWidth = computed(() => measureWidth.value / STRIP_COUNT)
+	const stripWidth = computed(() => pageWidth.value / STRIP_COUNT)
 	const stripFaceStyle = computed(() => ({
 		backgroundColor: vars.value.bg
 	}))
@@ -596,16 +615,19 @@
 	let devicePixelRatio = 2
 
 	function getGlConfig(): FlipConfig {
-		const boardW = measureWidth.value * columns.value + (landscape.value ? 26 : 0)
-		const boardH = pagerUsable.value
+		const boardW = pageWidth.value * columns.value + (landscape.value ? 26 : 0)
+		const boardH = pagerHeight.value
 		return {
 			boardWidth: boardW,
 			boardHeight: boardH,
-			pageWidth: measureWidth.value,
+			pageWidth: pageWidth.value,
 			pageHeight: boardH,
 			landscape: landscape.value,
 			fontSize: fontSize.value,
 			dpr: devicePixelRatio,
+			renderScale: quality.value,
+			padX: padX.value,
+			padTop: pagerTop.value,
 			palette: {
 				bg: vars.value.bg,
 				text: vars.value.text,
@@ -622,15 +644,18 @@
 			glInitRunning = false
 			if (ok && glEngine === engine) {
 				glReady.value = true
+				console.log('[reader] WebGL 翻页引擎已就绪')
 				return
 			}
+			console.warn('[reader] WebGL 翻页引擎初始化失败，降级为 CSS 3D 折带')
 			if (glEngine === engine) {
 				engine.dispose()
 				glEngine = null
 				glReady.value = false
 			}
-		}).catch(() => {
+		}).catch((error: any) => {
 			glInitRunning = false
+			console.warn('[reader] WebGL 翻页引擎初始化异常，降级为 CSS 3D 折带', error)
 			if (glEngine === engine) {
 				engine.dispose()
 				glEngine = null
@@ -649,13 +674,17 @@
 		}
 		glInitRunning = true
 		// #ifdef MP-WEIXIN
-		const query = uni.createSelectorQuery()
+		const instance = getCurrentInstance()
+		const query = instance == null
+			? uni.createSelectorQuery()
+			: uni.createSelectorQuery().in(instance.proxy)
 		query.select('#flipGlCanvas').fields({ node: true, size: true }, () => {})
 		query.exec((res: any[]) => {
 			const item = res == null ? null : res[0]
 			const canvas = item == null ? null : item.node
 			if (canvas == null) {
 				glInitRunning = false
+				console.warn('[reader] 未获取到 WebGL canvas 节点，翻页降级为 CSS 3D 折带', res)
 				return
 			}
 			bootGlEngine(canvas)
@@ -706,6 +735,26 @@
 			key: chapterId.value + ':' + screenIdx + ':' + colIdx + (isEnd ? ':end' : ''),
 			paragraphs: list == null ? [] : list,
 			isEnd
+		}
+	}
+
+	// 预热：在用户开始拖动前完成纹理生成与一帧渲染，消除首次翻页的首帧抖动
+	function warmupGlScene() {
+		if (mode.value !== 'page' || !glReady.value || glEngine == null || glSceneReady) {
+			return
+		}
+		if (pagerPages.value.length === 0) {
+			return
+		}
+		try {
+			const ok = glEngine.setPages(buildScenePages(pagerIndex.value))
+			if (!ok) {
+				return
+			}
+			glSceneReady = true
+			glEngine.renderState(0, 0.5)
+		} catch (e) {
+			glSceneReady = false
 		}
 	}
 
@@ -828,7 +877,11 @@
 				glEngine.clearTexCache()
 				syncGlConfig()
 			} else {
-				nextTick(() => initGlEngine())
+				nextTick(() => {
+					initGlEngine()
+					// 静止时预热一帧：提前完成着色器编译与当前/下一屏纹理生成，避免首次翻页首帧卡顿
+					setTimeout(warmupGlScene, 500)
+				})
 			}
 		})
 	}
@@ -1455,6 +1508,19 @@
 		setTheme(value)
 	}
 
+	// 画质：1.5 标准 / 2 高清 / 3 极清，切换后重建纹理并重新预热
+	function selectQuality(value: number) {
+		if (quality.value === value) {
+			return
+		}
+		setQuality(value)
+		if (glEngine != null && glReady.value) {
+			glEngine.clearTexCache()
+			glSceneReady = false
+			warmupGlScene()
+		}
+	}
+
 	function back() {
 		uni.navigateBack({
 			fail: () => {
@@ -1636,14 +1702,15 @@
 
 	.book-board {
 		position: relative;
-		border-radius: 6px;
+		border-radius: 0;
 	}
 
 	.book-spread {
 		flex-direction: row;
-		justify-content: center;
+		/* 横屏两页贴左右两侧，中间留出书脊/铁圈的中缝，避免文字压到装订区 */
+		justify-content: space-between;
 		overflow: hidden;
-		border-radius: 6px;
+		border-radius: 0;
 	}
 
 	.book-page {
@@ -1681,16 +1748,19 @@
 		top: 0;
 		z-index: 8;
 		pointer-events: none;
+		background-color: transparent;
+		/* canvas 缓冲区是 CSS 尺寸 × dpr，显示尺寸必须锁回 100%，否则会被放大 dpr 倍导致发虚、颗粒感 */
+		width: 100%;
+		height: 100%;
 	}
 
 	.book-gl-idle {
 		opacity: 0;
-		transform: translate3d(-200vw, 0, 0);
+		pointer-events: none;
 	}
 
 	.book-gl-active {
 		opacity: 1;
-		transform: translate3d(0, 0, 0);
 	}
 
 	.book-sheet {

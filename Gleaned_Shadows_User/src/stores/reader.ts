@@ -7,17 +7,24 @@ const initial = loadSettings()
 export const readerState = reactive<ReaderSettings>({
 	fontSize: initial.fontSize,
 	theme: initial.theme,
-	mode: initial.mode
+	mode: initial.mode,
+	quality: initial.quality
 })
 
 export const FONT_SIZES = [14, 16, 18, 20, 22, 24]
 
 function persist() {
-	saveSettings({ fontSize: readerState.fontSize, theme: readerState.theme, mode: readerState.mode })
+	saveSettings({ fontSize: readerState.fontSize, theme: readerState.theme, mode: readerState.mode, quality: readerState.quality })
 }
 
 export function setFontSize(size: number) {
 	readerState.fontSize = Math.min(24, Math.max(14, size))
+	persist()
+}
+
+// 翻页纹理倍率：1.5 标准 / 2 高清 / 3 极清
+export function setQuality(value: number) {
+	readerState.quality = Math.min(3, Math.max(1.25, value))
 	persist()
 }
 
