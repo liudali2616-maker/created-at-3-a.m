@@ -6,6 +6,7 @@ import com.gleanedshadows.domain.bookshelf.model.ReadingProgress;
 import com.gleanedshadows.domain.bookshelf.repository.ReadingProgressRepository;
 import com.gleanedshadows.infrastructure.persistence.entity.ReadingProgressDO;
 import com.gleanedshadows.infrastructure.persistence.mapper.ReadingProgressMapper;
+import org.springframework.dao.DuplicateKeyException;
 import org.springframework.stereotype.Repository;
 
 import java.time.LocalDateTime;
@@ -54,11 +55,16 @@ public class ReadingProgressRepositoryImpl implements ReadingProgressRepository 
             data.setPercent(progress.percent());
             data.setCreatedAt(now);
             data.setUpdatedAt(now);
-            readingProgressMapper.insert(data);
-            return;
+            try {
+                readingProgressMapper.insert(data);
+                return;
+            } catch (DuplicateKeyException ignored) {
+                // 并发首次上报触发唯一键冲突时退化为更新
+            }
         }
         readingProgressMapper.update(null, Wrappers.<ReadingProgressDO>lambdaUpdate()
-                .eq(ReadingProgressDO::getId, existing.getId())
+                .eq(ReadingProgressDO::getMemberId, progress.memberId())
+                .eq(ReadingProgressDO::getNovelId, progress.novelId())
                 .set(ReadingProgressDO::getChapterId, progress.chapterId())
                 .set(ReadingProgressDO::getChapterSeq, progress.chapterSeq())
                 .set(ReadingProgressDO::getPercent, progress.percent())

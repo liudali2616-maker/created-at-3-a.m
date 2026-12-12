@@ -1,8 +1,11 @@
-package com.gleanedshadows.interfaces.admin;
+package com.gleanedshadows.interfaces.admin.request;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
+/**
+ * 管理员登录请求体。
+ */
 public record AdminLoginRequest(
         @NotBlank(message = "请输入账号")
         @Size(max = 32, message = "账号长度不能超过 32")

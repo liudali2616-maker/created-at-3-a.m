@@ -26,6 +26,16 @@ public interface ChapterRepository {
 
     List<Chapter> findByNovelId(Long novelId);
 
+    /**
+     * 仅查询章节元数据（不加载正文大字段）。
+     */
+    Optional<Chapter> findMetaById(Long chapterId);
+
+    /**
+     * 按小说与序号查询单章元数据，用于上下移动查找相邻章节。
+     */
+    Optional<Chapter> findByNovelIdAndSeq(Long novelId, int seq);
+
     Optional<ChapterDetail> findDetailById(Long chapterId);
 
     Optional<String> findContentById(Long chapterId);

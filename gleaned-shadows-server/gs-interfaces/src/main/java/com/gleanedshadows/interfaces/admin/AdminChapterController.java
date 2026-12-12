@@ -9,6 +9,7 @@ import com.gleanedshadows.application.novel.dto.ChapterDetailDTO;
 import com.gleanedshadows.common.result.Result;
 import com.gleanedshadows.interfaces.admin.request.ChapterRequest;
 import com.gleanedshadows.interfaces.admin.request.MoveChapterRequest;
+import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -20,6 +21,9 @@ import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
 
+/**
+ * 管理端章节管理与排序接口。
+ */
 @RestController
 @RequestMapping("/admin/v1/novels/{novelId}/chapters")
 public class AdminChapterController {
@@ -46,7 +50,7 @@ public class AdminChapterController {
 
     @PostMapping
     public Result<ChapterDetailDTO> create(@PathVariable Long novelId,
-                                           @RequestBody ChapterRequest request) {
+                                           @Valid @RequestBody ChapterRequest request) {
         return Result.ok(chapterCommandService.create(novelId,
                 new CreateChapterCmd(request.title(), request.content())));
     }
@@ -54,7 +58,7 @@ public class AdminChapterController {
     @PutMapping("/{chapterId}")
     public Result<ChapterDetailDTO> update(@PathVariable Long novelId,
                                            @PathVariable Long chapterId,
-                                           @RequestBody ChapterRequest request) {
+                                           @Valid @RequestBody ChapterRequest request) {
         return Result.ok(chapterCommandService.update(novelId, chapterId,
                 new UpdateChapterCmd(request.title(), request.content())));
     }
@@ -67,7 +71,7 @@ public class AdminChapterController {
 
     @PostMapping("/{chapterId}/move")
     public Result<Void> move(@PathVariable Long novelId, @PathVariable Long chapterId,
-                             @RequestBody MoveChapterRequest request) {
+                             @Valid @RequestBody MoveChapterRequest request) {
         chapterCommandService.move(novelId, chapterId, request.direction());
         return Result.ok();
     }

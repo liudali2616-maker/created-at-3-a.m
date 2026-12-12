@@ -8,6 +8,7 @@ import com.gleanedshadows.application.novel.dto.NovelDTO;
 import com.gleanedshadows.common.result.PageResult;
 import com.gleanedshadows.common.result.Result;
 import com.gleanedshadows.interfaces.admin.request.NovelRequest;
+import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -18,6 +19,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
+/**
+ * 管理端小说 CRUD 与上下线接口。
+ */
 @RestController
 @RequestMapping("/admin/v1/novels")
 public class AdminNovelController {
@@ -42,7 +46,7 @@ public class AdminNovelController {
     }
 
     @PostMapping
-    public Result<NovelDTO> create(@RequestBody NovelRequest request) {
+    public Result<NovelDTO> create(@Valid @RequestBody NovelRequest request) {
         return Result.ok(novelCommandService.create(new CreateNovelCmd(
                 request.title(), request.authorName(), request.coverUrl(), request.summary(),
                 request.categoryId(), request.tags())));
@@ -54,7 +58,7 @@ public class AdminNovelController {
     }
 
     @PutMapping("/{id}")
-    public Result<NovelDTO> update(@PathVariable Long id, @RequestBody NovelRequest request) {
+    public Result<NovelDTO> update(@PathVariable Long id, @Valid @RequestBody NovelRequest request) {
         return Result.ok(novelCommandService.update(id, new UpdateNovelCmd(
                 request.title(), request.authorName(), request.coverUrl(), request.summary(),
                 request.categoryId(), request.tags())));

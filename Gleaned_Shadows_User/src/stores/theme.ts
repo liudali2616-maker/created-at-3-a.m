@@ -22,68 +22,68 @@ export type ThemePreset = {
 	tokens: ThemeTokens
 }
 
-const NIGHT: ThemeTokens = {
-	bg: '#0D1219',
-	surface: '#141B26',
-	surface2: '#1B2432',
-	text: '#ECE7DC',
-	sub: '#98A1AE',
-	muted: '#6E747D',
-	faint: '#4A525D',
-	accent: '#C9A35F',
-	accentText: '#241F17',
-	mask: 'rgba(5,8,12,0.72)'
+const PAPER: ThemeTokens = {
+	bg: '#F7F5F0',
+	surface: '#FFFFFF',
+	surface2: '#EFECE5',
+	text: '#1C1A17',
+	sub: '#625C53',
+	muted: '#8C857A',
+	faint: '#B5AEA3',
+	accent: '#A67534',
+	accentText: '#FFFFFF',
+	mask: 'rgba(28,26,23,0.42)'
 }
 
 const MOON: ThemeTokens = {
-	bg: '#171208',
-	surface: '#201A0E',
-	surface2: '#2A2213',
-	text: '#EADFC6',
-	sub: '#A99A7E',
-	muted: '#7C7059',
-	faint: '#554C3C',
-	accent: '#D9AE55',
-	accentText: '#201808',
-	mask: 'rgba(10,8,4,0.72)'
+	bg: '#F2EBD9',
+	surface: '#FAF5E8',
+	surface2: '#E9DFC8',
+	text: '#2B241B',
+	sub: '#6B5E4C',
+	muted: '#8F806B',
+	faint: '#B6A891',
+	accent: '#9E6B2B',
+	accentText: '#FFFDF8',
+	mask: 'rgba(43,36,27,0.45)'
 }
 
-const PAPER: ThemeTokens = {
-	bg: '#EFE7D6',
-	surface: '#FAF5EA',
-	surface2: '#F2EAD9',
-	text: '#2C2620',
-	sub: '#5E564B',
-	muted: '#7A7060',
-	faint: '#9A8F7C',
-	accent: '#A67432',
-	accentText: '#FFF8EC',
-	mask: 'rgba(44,38,32,0.45)'
+const NIGHT: ThemeTokens = {
+	bg: '#111317',
+	surface: '#1A1D24',
+	surface2: '#232832',
+	text: '#EBE6DC',
+	sub: '#9CA3AF',
+	muted: '#6D7480',
+	faint: '#4A515E',
+	accent: '#CDA663',
+	accentText: '#1A1610',
+	mask: 'rgba(6,8,12,0.74)'
 }
 
 const MOSS: ThemeTokens = {
-	bg: '#0E1512',
-	surface: '#15201B',
-	surface2: '#1C2921',
-	text: '#E4EDE6',
-	sub: '#9CB2A6',
-	muted: '#6F8579',
-	faint: '#4A5A50',
-	accent: '#C9A35F',
-	accentText: '#241F17',
-	mask: 'rgba(4,8,6,0.74)'
+	bg: '#0F1613',
+	surface: '#17221D',
+	surface2: '#202E27',
+	text: '#E6EFE8',
+	sub: '#9CB0A5',
+	muted: '#6E8277',
+	faint: '#485950',
+	accent: '#CDA663',
+	accentText: '#1A1610',
+	mask: 'rgba(5,10,8,0.74)'
 }
 
 export const THEME_PRESETS: ThemePreset[] = [
-	{ id: 'night', name: '深夜', tokens: NIGHT },
-	{ id: 'moon', name: '月黄', tokens: MOON },
 	{ id: 'paper', name: '纸白', tokens: PAPER },
+	{ id: 'moon', name: '暖页', tokens: MOON },
+	{ id: 'night', name: '深夜', tokens: NIGHT },
 	{ id: 'moss', name: '墨绿', tokens: MOSS }
 ]
 
-export const ACCENT_SWATCHES = ['#C9A35F', '#D9AE55', '#C07A6E', '#6FA98F', '#6E93C7', '#A97FB8', '#B9BDC4', '#C08A5E']
+export const ACCENT_SWATCHES = ['#A67534', '#CDA663', '#B85D4E', '#4E8A6E', '#4E73A8', '#7D639A']
 
-export const BACKGROUND_SWATCHES = ['#0D1219', '#08090C', '#101826', '#0E1512', '#1C1710', '#171208', '#16121C', '#EFE7D6']
+export const BACKGROUND_SWATCHES = ['#F7F5F0', '#F2EBD9', '#111317', '#0F1613']
 
 const CUSTOM_ID = 'custom'
 const THEME_KEY = 'gs_theme'
@@ -96,7 +96,7 @@ interface ThemeState {
 
 function loadTheme(): ThemeState {
 	const raw: any = uni.getStorageSync(THEME_KEY)
-	const fallback: ThemeState = { preset: 'night', accent: NIGHT.accent, bg: NIGHT.bg }
+	const fallback: ThemeState = { preset: 'paper', accent: PAPER.accent, bg: PAPER.bg }
 	if (raw == null || typeof raw !== 'object') {
 		return fallback
 	}

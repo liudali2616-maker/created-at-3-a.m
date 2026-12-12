@@ -10,11 +10,14 @@ import com.gleanedshadows.common.result.Result;
 import com.gleanedshadows.interfaces.config.StpAdminUtil;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.dao.DuplicateKeyException;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
 import org.springframework.web.bind.MethodArgumentNotValidException;
+import org.springframework.web.bind.MissingServletRequestParameterException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
+import org.springframework.web.method.annotation.MethodArgumentTypeMismatchException;
 import org.springframework.web.multipart.MaxUploadSizeExceededException;
 import org.springframework.web.servlet.resource.NoResourceFoundException;
 
@@ -49,16 +52,31 @@ public class GlobalExceptionHandler {
     public ResponseEntity<Result<Void>> handleValidation(MethodArgumentNotValidException exception) {
         String message = exception.getBindingResult().getFieldErrors().stream()
                 .findFirst()
-                .map(error -> error.getField() + ": " + error.getDefaultMessage())
+                .map(error -> error.getDefaultMessage() != null
+                        ? error.getDefaultMessage()
+                        : error.getField() + " 参数不合法")
                 .orElse(ErrorCode.BAD_REQUEST.message());
         return ResponseEntity.status(ErrorCode.BAD_REQUEST.httpStatus())
                 .body(Result.fail(ErrorCode.BAD_REQUEST, message));
+    }
+
+    @ExceptionHandler({MissingServletRequestParameterException.class, MethodArgumentTypeMismatchException.class})
+    public ResponseEntity<Result<Void>> handleParamError(Exception exception) {
+        return ResponseEntity.status(ErrorCode.BAD_REQUEST.httpStatus())
+                .body(Result.fail(ErrorCode.BAD_REQUEST, "请求参数缺失或类型不正确"));
     }
 
     @ExceptionHandler(HttpMessageNotReadableException.class)
     public ResponseEntity<Result<Void>> handleUnreadable(HttpMessageNotReadableException exception) {
         return ResponseEntity.status(ErrorCode.BAD_REQUEST.httpStatus())
                 .body(Result.fail(ErrorCode.BAD_REQUEST, "请求体格式不正确"));
+    }
+
+    @ExceptionHandler(DuplicateKeyException.class)
+    public ResponseEntity<Result<Void>> handleDuplicateKey(DuplicateKeyException exception) {
+        log.warn("Duplicate key conflict: {}", exception.getMessage());
+        return ResponseEntity.status(ErrorCode.CONFLICT.httpStatus())
+                .body(Result.fail(ErrorCode.CONFLICT, "数据已存在，请勿重复提交"));
     }
 
     @ExceptionHandler(MaxUploadSizeExceededException.class)

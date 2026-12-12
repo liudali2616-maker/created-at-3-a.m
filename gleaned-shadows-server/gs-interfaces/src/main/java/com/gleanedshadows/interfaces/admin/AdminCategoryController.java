@@ -2,11 +2,10 @@ package com.gleanedshadows.interfaces.admin;
 
 import com.gleanedshadows.application.category.CategoryCommandService;
 import com.gleanedshadows.application.category.CategoryQueryService;
-import com.gleanedshadows.common.exception.BizException;
-import com.gleanedshadows.common.result.ErrorCode;
 import com.gleanedshadows.common.result.Result;
 import com.gleanedshadows.interfaces.admin.request.CategoryRequest;
 import com.gleanedshadows.interfaces.admin.request.StatusRequest;
+import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -18,6 +17,9 @@ import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
 
+/**
+ * 管理端分类管理接口。
+ */
 @RestController
 @RequestMapping("/admin/v1/categories")
 public class AdminCategoryController {
@@ -37,24 +39,21 @@ public class AdminCategoryController {
     }
 
     @PostMapping
-    public Result<CategoryQueryService.CategoryDTO> create(@RequestBody CategoryRequest request) {
+    public Result<CategoryQueryService.CategoryDTO> create(@Valid @RequestBody CategoryRequest request) {
         return Result.ok(categoryCommandService.create(request.name(), request.sort(),
                 request.status()));
     }
 
     @PutMapping("/{id}")
     public Result<CategoryQueryService.CategoryDTO> update(@PathVariable Long id,
-                                                           @RequestBody CategoryRequest request) {
+                                                           @Valid @RequestBody CategoryRequest request) {
         return Result.ok(categoryCommandService.update(id, request.name(), request.sort(),
                 request.status()));
     }
 
     @PostMapping("/{id}/status")
     public Result<CategoryQueryService.CategoryDTO> changeStatus(@PathVariable Long id,
-                                                                 @RequestBody StatusRequest request) {
-        if (request.status() == null) {
-            throw new BizException(ErrorCode.BAD_REQUEST, "status 不能为空", null);
-        }
+                                                                 @Valid @RequestBody StatusRequest request) {
         return Result.ok(categoryCommandService.changeStatus(id, request.status()));
     }
 

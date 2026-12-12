@@ -8,7 +8,7 @@
 						<text class="gs-subtitle">共 {{ categories.length }} 个分类</text>
 					</view>
 					<view class="gs-btn gs-btn-gold" @click="openAdd">
-						<text class="btn-text-dark">+ 新建分类</text>
+						<text class="btn-text-light">+ 新建分类</text>
 					</view>
 				</view>
 
@@ -20,7 +20,7 @@
 					<text class="gs-th action-col">操作</text>
 				</view>
 				<view v-if="categories.length === 0" class="gs-empty">
-					<text class="empty-symbol">◌</text>
+					<gs-icon name="folder" :size="30" color="#ccc5b8"></gs-icon>
 					<text class="gs-empty-text">还没有分类</text>
 					<text class="empty-hint">新建分类后即可在导入与编辑小说时选择</text>
 				</view>
@@ -80,6 +80,7 @@
 <script setup lang="ts">
 	import { ref } from 'vue'
 	import { onShow } from '@dcloudio/uni-app'
+	import gsIcon from '../../components/gs-icon/gs-icon.vue'
 	import { requireLogin, request } from '../../common/api'
 	import type { Category } from '../../common/types'
 

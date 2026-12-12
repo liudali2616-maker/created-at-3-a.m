@@ -1,5 +1,6 @@
 package com.gleanedshadows.application.identity;
 
+import com.gleanedshadows.application.identity.dto.AdminUserDTO;
 import com.gleanedshadows.common.exception.BizException;
 import com.gleanedshadows.common.result.ErrorCode;
 import com.gleanedshadows.common.util.TextUtils;
@@ -7,6 +8,9 @@ import com.gleanedshadows.domain.identity.model.AdminUser;
 import com.gleanedshadows.domain.identity.repository.AdminUserRepository;
 import org.springframework.stereotype.Service;
 
+/**
+ * 管理员认证应用服务。
+ */
 @Service
 public class AdminAuthService {
 
@@ -18,7 +22,7 @@ public class AdminAuthService {
         this.passwordHasher = passwordHasher;
     }
 
-    public AdminUser authenticate(String username, String rawPassword) {
+    public AdminUserDTO authenticate(String username, String rawPassword) {
         if (TextUtils.isBlank(username) || TextUtils.isBlank(rawPassword)) {
             throw new BizException(ErrorCode.ADMIN_UNAUTHORIZED, "账号或密码不正确", null);
         }
@@ -30,11 +34,12 @@ public class AdminAuthService {
         if (!passwordHasher.matches(rawPassword, admin.passwordHash())) {
             throw new BizException(ErrorCode.ADMIN_UNAUTHORIZED, "账号或密码不正确", null);
         }
-        return admin;
+        return AdminUserDTO.from(admin);
     }
 
-    public AdminUser getById(long id) {
+    public AdminUserDTO getById(long id) {
         return adminUserRepository.findById(id)
+                .map(AdminUserDTO::from)
                 .orElseThrow(() -> new BizException(ErrorCode.ADMIN_UNAUTHORIZED, "管理员不存在", null));
     }
 }

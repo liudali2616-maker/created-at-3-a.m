@@ -1,6 +1,7 @@
 <template>
 	<view class="gs-page detail-page" :style="[PAGE_TOP_STYLE, themeStyle]">
-		<view class="gs-shell">
+		<view class="ambient-bg"></view>
+		<view class="gs-shell detail-shell">
 			<view class="top-bar">
 				<view class="back" @click="back">
 					<text class="back-icon">‹</text>
@@ -35,28 +36,37 @@
 								<text class="tag-text tag-ghost-text">{{ tag }}</text>
 							</view>
 						</view>
-						<text class="novel-stats">{{ novel.chapterCount }} 章 · {{ formatWords(novel.wordCount) }} · {{ formatNumber(novel.viewCount) }} 阅读</text>
 					</view>
 				</view>
 
-				<view class="action-row">
-					<view class="gs-btn gs-btn-primary action-main" @click="read">
-						<text class="action-primary-text">{{ progress == null ? '开始阅读' : '续读 第' + progress.chapterSeq + ' 章' }}</text>
+				<view class="stats-strip">
+					<view class="stat-cell">
+						<text class="stat-val">{{ formatWords(novel.wordCount) }}</text>
+						<text class="stat-lbl">总字数</text>
 					</view>
-					<view class="gs-btn action-shelf" @click="addToShelf">
-						<text class="action-shelf-text">{{ inShelf ? '已在书架' : '加入书架' }}</text>
+					<view class="stat-sep"></view>
+					<view class="stat-cell">
+						<text class="stat-val">{{ novel.chapterCount }} 章</text>
+						<text class="stat-lbl">已更新</text>
+					</view>
+					<view class="stat-sep"></view>
+					<view class="stat-cell">
+						<text class="stat-val">{{ formatNumber(novel.viewCount) }}</text>
+						<text class="stat-lbl">人阅读</text>
 					</view>
 				</view>
 
 				<view class="section">
 					<text class="gs-section-title gs-serif">简介</text>
-					<text class="summary-text">{{ novel.summary.length > 0 ? novel.summary : '作者还没有写下简介，翻开正文看看吧。' }}</text>
+					<view class="summary-card">
+						<text class="summary-text">{{ novel.summary.length > 0 ? novel.summary : '作者还没有写下简介，翻开正文看看吧。' }}</text>
+					</view>
 				</view>
 
 				<view class="section">
 					<view class="section-head">
 						<text class="gs-section-title gs-serif">目录</text>
-						<text class="section-more">{{ chapters.length }} 章</text>
+						<text class="section-more">共 {{ chapters.length }} 章</text>
 					</view>
 					<view v-if="chapters.length === 0" class="empty-tip">
 						<text class="empty-tip-text">暂无章节</text>
@@ -67,14 +77,14 @@
 							<text class="chapter-title">{{ chapter.title }}</text>
 							<text class="chapter-words">{{ chapter.wordCount }} 字</text>
 						</view>
-						<view v-if="chapters.length > 6" class="chapter-row chapter-more" @click="showAll = !showAll">
-							<text class="chapter-more-text">{{ showAll ? '收起目录' : '查看全部 ' + chapters.length + ' 章' }}</text>
+						<view v-if="chapters.length > 6" class="chapter-more" @click="showAll = !showAll">
+							<text class="chapter-more-text">{{ showAll ? '收起目录' : '展开全部 ' + chapters.length + ' 章' }}</text>
 						</view>
 					</view>
 				</view>
 
 				<view v-if="recommendations.length > 0" class="section">
-					<text class="gs-section-title gs-serif">也许你会喜欢</text>
+					<text class="gs-section-title gs-serif">相似推荐</text>
 					<view class="reco-list">
 						<view v-for="item in recommendations" :key="item.id" class="reco-row" @click="openNovel(item)">
 							<gs-book-cover :title="item.title" :author="item.authorName" :cover-url="item.coverUrl" size="sm"></gs-book-cover>
@@ -89,6 +99,17 @@
 			</template>
 		</view>
 
+		<view v-if="novel != null" class="sticky-bar" :style="themeStyle">
+			<view class="sticky-inner">
+				<view :class="inShelf ? 'shelf-btn shelf-btn-active' : 'shelf-btn'" @click="addToShelf">
+					<text :class="inShelf ? 'shelf-btn-text shelf-btn-text-active' : 'shelf-btn-text'">{{ inShelf ? '已在书架' : '+ 加入书架' }}</text>
+				</view>
+				<view class="read-btn" @click="read">
+					<text class="read-btn-text">{{ progress == null ? '开始阅读' : '续读 第 ' + progress.chapterSeq + ' 章' }}</text>
+				</view>
+			</view>
+		</view>
+
 		<gs-login-sheet :visible="loginVisible" @close="loginVisible = false" @success="onLoginSuccess"></gs-login-sheet>
 	</view>
 </template>
@@ -97,7 +118,6 @@
 	import { computed, ref } from 'vue'
 	import { onLoad } from '@dcloudio/uni-app'
 	import gsBookCover from '../../components/gs-book-cover/gs-book-cover.vue'
-	import gsEmpty from '../../components/gs-empty/gs-empty.vue'
 	import gsLoginSheet from '../../components/gs-login-sheet/gs-login-sheet.vue'
 	import gsSkeleton from '../../components/gs-skeleton/gs-skeleton.vue'
 	import { isLoggedIn, request } from '../../common/api'
@@ -117,7 +137,6 @@
 	const errorText = ref('')
 	const loginVisible = ref(false)
 	const showAll = ref(false)
-
 	const inShelf = ref(false)
 
 	const categoryName = computed(() => {
@@ -224,7 +243,7 @@
 		request<any>('POST', '/api/v1/bookshelf/' + novelId.value)
 			.then(() => {
 				inShelf.value = true
-				uni.showToast({ title: '已加入书架', icon: 'none' })
+				uni.showToast({ title: '已加入书架', icon: 'success' })
 			})
 			.catch((error: any) => {
 				uni.showToast({ title: error.message, icon: 'none' })
@@ -234,6 +253,7 @@
 	function onLoginSuccess() {
 		loginVisible.value = false
 		syncShelfStatus()
+		addToShelf()
 	}
 
 	function openNovel(item: Novel) {
@@ -241,70 +261,86 @@
 	}
 
 	function back() {
-		uni.navigateBack({
-			fail: () => {
-				uni.switchTab({ url: '/pages/home/home' })
-			}
-		})
+		const pages = getCurrentPages()
+		if (pages.length > 1) {
+			uni.navigateBack()
+		} else {
+			uni.switchTab({ url: '/pages/home/home' })
+		}
 	}
 </script>
 
 <style>
 	.detail-page {
-		padding-bottom: 40px;
+		position: relative;
+		padding-bottom: 108px;
+	}
+
+	.ambient-bg {
+		position: absolute;
+		left: 0;
+		right: 0;
+		top: 0;
+		height: 260px;
+		background-image: radial-gradient(360px 220px at 30% 10%, rgba(var(--gs-accent-rgb), 0.16), transparent 72%);
+		pointer-events: none;
+	}
+
+	.detail-shell {
+		position: relative;
+		z-index: 2;
 	}
 
 	.top-bar {
 		flex-direction: row;
 		align-items: center;
 		justify-content: space-between;
-		padding: 14px 0 6px;
+		height: 44px;
 	}
-
-	/* #ifdef MP-WEIXIN */
-	/* 小程序顶栏已让出状态栏，返回键与胶囊同一行 */
-	.top-bar {
-		padding: 2px 0 6px;
-	}
-	/* #endif */
 
 	.back {
-		width: 30px;
-		height: 32px;
+		width: 36px;
+		height: 36px;
+		border-radius: 50%;
+		align-items: center;
 		justify-content: center;
 	}
 
 	.back-icon {
 		font-size: 26px;
+		line-height: 26px;
 		color: var(--gs-text);
-		line-height: 30px;
 	}
 
 	.top-title {
-		font-size: 14px;
+		font-size: 15px;
+		font-weight: 600;
 		color: var(--gs-text);
 	}
 
 	.hero {
 		flex-direction: row;
-		margin-top: 18px;
+		align-items: flex-start;
+		margin-top: 14px;
 	}
 
 	.hero-info {
 		flex: 1;
+		min-width: 0;
+		margin-left: 18px;
+		padding-top: 4px;
 		flex-direction: column;
-		padding-left: 18px;
 	}
 
 	.novel-title {
-		font-size: 23px;
+		font-size: 22px;
 		font-weight: 700;
 		color: var(--gs-text);
-		line-height: 32px;
+		line-height: 1.32;
 	}
 
 	.novel-author {
-		font-size: 12px;
+		font-size: 13.5px;
 		color: var(--gs-sub);
 		margin-top: 8px;
 	}
@@ -312,171 +348,261 @@
 	.tag-row {
 		flex-direction: row;
 		flex-wrap: wrap;
-		margin-top: 12px;
+		gap: 8px;
+		margin-top: 14px;
 	}
 
 	.tag {
 		padding: 4px 10px;
-		border-radius: 10px;
-		background-color: rgba(var(--gs-accent-rgb), 0.16);
-		margin-right: 8px;
-		margin-bottom: 6px;
-	}
-
-	.tag-ghost {
-		background-color: transparent;
-		border: 1px solid rgba(var(--gs-text-rgb), 0.16);
+		border-radius: 999px;
+		background-color: rgba(var(--gs-accent-rgb), 0.14);
 	}
 
 	.tag-text {
-		font-size: 10px;
+		font-size: 11px;
+		font-weight: 500;
 		color: var(--gs-accent);
+	}
+
+	.tag-ghost {
+		background-color: var(--gs-surface-2);
 	}
 
 	.tag-ghost-text {
 		color: var(--gs-sub);
 	}
 
-	.novel-stats {
-		font-size: 10px;
-		color: var(--gs-muted);
-		margin-top: 8px;
-	}
-
-	.action-row {
+	.stats-strip {
+		margin-top: 22px;
+		padding: 16px 12px;
+		border-radius: 16px;
+		background-color: var(--gs-surface);
 		flex-direction: row;
-		margin-top: 24px;
+		align-items: center;
+		box-shadow: 0 6px 20px -10px rgba(0, 0, 0, 0.07);
 	}
 
-	.action-main {
+	.stat-cell {
 		flex: 1;
+		align-items: center;
+		flex-direction: column;
 	}
 
-	.action-primary-text {
-		font-size: 14px;
-		font-weight: 600;
-		color: var(--gs-accent-text);
-	}
-
-	.action-shelf {
-		width: 112px;
-		margin-left: 12px;
-	}
-
-	.action-shelf-text {
-		font-size: 13px;
+	.stat-val {
+		font-size: 16px;
+		font-weight: 700;
 		color: var(--gs-text);
 	}
 
+	.stat-lbl {
+		font-size: 11px;
+		color: var(--gs-muted);
+		margin-top: 3px;
+	}
+
+	.stat-sep {
+		width: 1px;
+		height: 24px;
+		background-color: rgba(var(--gs-text-rgb), 0.08);
+	}
+
 	.section {
-		margin-top: 28px;
-		flex-direction: column;
+		margin-top: 26px;
 	}
 
 	.section-head {
 		flex-direction: row;
 		align-items: center;
 		justify-content: space-between;
+		margin-bottom: 12px;
 	}
 
 	.section-more {
-		font-size: 10px;
-		color: var(--gs-muted);
-	}
-
-	.summary-text {
-		font-size: 13px;
-		line-height: 22px;
-		color: var(--gs-sub);
-		margin-top: 12px;
-	}
-
-	.empty-tip {
-		padding: 20px 0;
-		align-items: center;
-	}
-
-	.empty-tip-text {
 		font-size: 12px;
 		color: var(--gs-muted);
 	}
 
+	.summary-card {
+		margin-top: 12px;
+		padding: 16px 18px;
+		border-radius: 16px;
+		background-color: var(--gs-surface);
+		box-shadow: 0 4px 16px -8px rgba(0, 0, 0, 0.06);
+	}
+
+	.summary-text {
+		font-size: 14px;
+		line-height: 1.78;
+		color: var(--gs-sub);
+	}
+
+	.empty-tip {
+		padding: 24px 0;
+		align-items: center;
+	}
+
+	.empty-tip-text {
+		font-size: 13px;
+		color: var(--gs-muted);
+	}
+
 	.chapter-list {
-		flex-direction: column;
-		margin-top: 10px;
+		background-color: var(--gs-surface);
+		border-radius: 16px;
+		padding: 4px 16px;
+		box-shadow: 0 4px 16px -8px rgba(0, 0, 0, 0.06);
 	}
 
 	.chapter-row {
 		flex-direction: row;
 		align-items: center;
 		padding: 13px 0;
-		border-bottom: 1px solid rgba(var(--gs-text-rgb), 0.08);
+		border-bottom: 1px solid rgba(var(--gs-text-rgb), 0.06);
+	}
+
+	.chapter-row:last-child {
+		border-bottom-width: 0;
 	}
 
 	.chapter-seq {
-		width: 30px;
-		font-size: 11px;
+		width: 28px;
+		font-size: 12px;
 		color: var(--gs-muted);
 	}
 
 	.chapter-title {
 		flex: 1;
-		font-size: 13px;
+		font-size: 13.5px;
 		color: var(--gs-text);
 		overflow: hidden;
-		white-space: nowrap;
 		text-overflow: ellipsis;
+		white-space: nowrap;
 	}
 
 	.chapter-words {
-		font-size: 10px;
+		font-size: 11.5px;
 		color: var(--gs-muted);
+		margin-left: 8px;
 	}
 
 	.chapter-more {
-		justify-content: center;
+		padding: 14px 0;
+		align-items: center;
 	}
 
 	.chapter-more-text {
-		font-size: 12px;
+		font-size: 12.5px;
+		font-weight: 500;
 		color: var(--gs-accent);
 	}
 
 	.reco-list {
-		flex-direction: column;
-		margin-top: 8px;
+		margin-top: 12px;
+		background-color: var(--gs-surface);
+		border-radius: 16px;
+		padding: 6px 16px;
+		box-shadow: 0 4px 16px -8px rgba(0, 0, 0, 0.06);
 	}
 
 	.reco-row {
 		flex-direction: row;
+		align-items: center;
 		padding: 12px 0;
-		border-bottom: 1px solid rgba(var(--gs-text-rgb), 0.08);
+		border-bottom: 1px solid rgba(var(--gs-text-rgb), 0.06);
+	}
+
+	.reco-row:last-child {
+		border-bottom-width: 0;
 	}
 
 	.reco-info {
 		flex: 1;
+		min-width: 0;
+		margin-left: 14px;
 		flex-direction: column;
-		margin-left: 12px;
 	}
 
 	.reco-title {
-		font-size: 14px;
+		font-size: 14.5px;
+		font-weight: 600;
 		color: var(--gs-text);
 	}
 
 	.reco-author {
-		font-size: 10px;
+		font-size: 12px;
 		color: var(--gs-sub);
 		margin-top: 3px;
 	}
 
 	.reco-summary {
-		font-size: 11px;
-		line-height: 17px;
+		font-size: 12px;
 		color: var(--gs-muted);
-		margin-top: 6px;
-		max-height: 34px;
+		margin-top: 4px;
 		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
+	.sticky-bar {
+		position: fixed;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		z-index: 30;
+		padding: 12px 20px calc(14px + env(safe-area-inset-bottom));
+		background-color: var(--gs-surface);
+		border-top: 1px solid rgba(var(--gs-text-rgb), 0.08);
+		box-shadow: 0 -8px 24px -12px rgba(0, 0, 0, 0.1);
+	}
+
+	.sticky-inner {
+		width: 100%;
+		max-width: 560px;
+		margin: 0 auto;
+		flex-direction: row;
+		align-items: center;
+		gap: 12px;
+	}
+
+	.shelf-btn {
+		height: 46px;
+		padding: 0 20px;
+		border-radius: 23px;
+		background-color: var(--gs-surface-2);
+		align-items: center;
+		justify-content: center;
+		flex-direction: row;
+	}
+
+	.shelf-btn-active {
+		background-color: rgba(var(--gs-accent-rgb), 0.14);
+	}
+
+	.shelf-btn-text {
+		font-size: 14px;
+		font-weight: 600;
+		color: var(--gs-text);
+	}
+
+	.shelf-btn-text-active {
+		color: var(--gs-accent);
+	}
+
+	.read-btn {
+		flex: 1;
+		height: 46px;
+		border-radius: 23px;
+		background-color: var(--gs-accent);
+		align-items: center;
+		justify-content: center;
+		flex-direction: row;
+		box-shadow: 0 8px 18px -6px rgba(var(--gs-accent-rgb), 0.45);
+	}
+
+	.read-btn-text {
+		font-size: 15px;
+		font-weight: 600;
+		color: var(--gs-accent-text);
 	}
 
 	.retry-text {

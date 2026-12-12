@@ -30,9 +30,33 @@ public class ChapterRepositoryImpl implements ChapterRepository {
 
     @Override
     public void insertAll(Long novelId, List<ChapterDraft> drafts) {
-        for (ChapterDraft draft : drafts) {
-            insert(novelId, draft);
+        if (drafts == null || drafts.isEmpty()) {
+            return;
         }
+        LocalDateTime now = LocalDateTime.now();
+        List<ChapterDO> chapters = drafts.stream().map(draft -> {
+            ChapterDO chapter = new ChapterDO();
+            chapter.setId(draft.id());
+            chapter.setNovelId(novelId);
+            chapter.setSeq(draft.seq());
+            chapter.setTitle(draft.title());
+            chapter.setWordCount(draft.wordCount());
+            chapter.setStatus("PUBLISHED");
+            chapter.setCreatedAt(now);
+            chapter.setUpdatedAt(now);
+            return chapter;
+        }).toList();
+        List<ChapterContentDO> contents = drafts.stream().map(draft -> {
+            ChapterContentDO content = new ChapterContentDO();
+            content.setChapterId(draft.id());
+            content.setNovelId(novelId);
+            content.setContent(draft.content());
+            content.setCreatedAt(now);
+            content.setUpdatedAt(now);
+            return content;
+        }).toList();
+        chapterMapper.insert(chapters, 200);
+        chapterContentMapper.insert(contents, 200);
     }
 
     @Override
@@ -100,6 +124,20 @@ public class ChapterRepositoryImpl implements ChapterRepository {
                 .stream()
                 .map(ChapterConverter::toDomain)
                 .toList();
+    }
+
+    @Override
+    public Optional<Chapter> findMetaById(Long chapterId) {
+        ChapterDO chapter = chapterMapper.selectById(chapterId);
+        return Optional.ofNullable(chapter).map(ChapterConverter::toDomain);
+    }
+
+    @Override
+    public Optional<Chapter> findByNovelIdAndSeq(Long novelId, int seq) {
+        ChapterDO chapter = chapterMapper.selectOne(Wrappers.<ChapterDO>lambdaQuery()
+                .eq(ChapterDO::getNovelId, novelId)
+                .eq(ChapterDO::getSeq, seq));
+        return Optional.ofNullable(chapter).map(ChapterConverter::toDomain);
     }
 
     @Override

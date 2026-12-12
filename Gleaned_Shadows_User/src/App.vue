@@ -24,15 +24,16 @@
 	/* #endif */
 
 	page {
-		background-color: var(--gs-bg, #0D1219);
-		color: var(--gs-text, #ECE7DC);
-		font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+		background-color: var(--gs-bg, #F7F5F0);
+		color: var(--gs-text, #1C1A17);
+		font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei', sans-serif;
+		-webkit-font-smoothing: antialiased;
 	}
 
 	.gs-page {
 		min-height: 100vh;
 		background-color: var(--gs-bg);
-		padding: 0 20px 32px;
+		padding: 0 20px 40px;
 		box-sizing: border-box;
 	}
 
@@ -44,7 +45,7 @@
 	}
 
 	.gs-serif {
-		font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'SimSun', serif;
+		font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
 	}
 
 	.gs-row {
@@ -80,24 +81,26 @@
 	}
 
 	.gs-section-title {
-		font-size: 15px;
-		font-weight: 600;
+		font-size: 17px;
+		font-weight: 700;
 		color: var(--gs-text);
+		letter-spacing: 0.02em;
 	}
 
 	.gs-card {
 		background-color: var(--gs-surface);
-		border: 1px solid rgba(var(--gs-text-rgb), 0.12);
-		border-radius: 14px;
-		padding: 16px;
+		border: 1px solid rgba(var(--gs-text-rgb), 0.06);
+		border-radius: 16px;
+		padding: 18px;
 		flex-direction: column;
+		box-shadow: 0 4px 16px -6px rgba(0, 0, 0, 0.06);
 	}
 
 	.gs-chip {
-		height: 30px;
+		height: 32px;
 		padding: 0 14px;
-		border-radius: 15px;
-		border: 1px solid rgba(var(--gs-text-rgb), 0.16);
+		border-radius: 16px;
+		border: 1px solid rgba(var(--gs-text-rgb), 0.08);
 		background-color: var(--gs-surface);
 		align-items: center;
 		justify-content: center;

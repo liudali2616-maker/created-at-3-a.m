@@ -26,7 +26,7 @@ import com.gleanedshadows.domain.novel.service.SplitChapter;
 import com.gleanedshadows.domain.novel.service.SplitOptions;
 import com.gleanedshadows.domain.novel.service.SplitResult;
 import org.springframework.stereotype.Service;
-import org.springframework.transaction.annotation.Transactional;
+import org.springframework.transaction.support.TransactionTemplate;
 
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
@@ -41,6 +41,9 @@ import java.util.Set;
 
 /**
  * 导入用例：预览只解析并暂存原文，确认时按 fileKey 重解析后入库，保证前后一致。
+ *
+ * <p>事务边界约束：SHA-256 哈希、编码探测、全文分章及对象存储 I/O 均在事务外执行，
+ * 仅数据库写入阶段通过 {@link TransactionTemplate} 开启短事务，避免长事务占满连接池。</p>
  */
 @Service
 public class ImportApplicationService {
@@ -55,13 +58,15 @@ public class ImportApplicationService {
     private final NovelRepository novelRepository;
     private final ChapterRepository chapterRepository;
     private final CategoryRepository categoryRepository;
+    private final TransactionTemplate transactionTemplate;
 
     public ImportApplicationService(FileStorage fileStorage, TextEncodingDetector encodingDetector,
                                     ChapterSplitter chapterSplitter,
                                     ImportTaskRepository importTaskRepository,
                                     NovelRepository novelRepository,
                                     ChapterRepository chapterRepository,
-                                    CategoryRepository categoryRepository) {
+                                    CategoryRepository categoryRepository,
+                                    TransactionTemplate transactionTemplate) {
         this.fileStorage = fileStorage;
         this.encodingDetector = encodingDetector;
         this.chapterSplitter = chapterSplitter;
@@ -69,19 +74,20 @@ public class ImportApplicationService {
         this.novelRepository = novelRepository;
         this.chapterRepository = chapterRepository;
         this.categoryRepository = categoryRepository;
+        this.transactionTemplate = transactionTemplate;
     }
 
-    @Transactional
     public ImportPreviewDTO preview(String originalFileName, byte[] content, Long createdBy) {
         String fileName = safeFileName(originalFileName);
         validateFile(fileName, content);
         String fileKey = sha256(content);
 
-        Optional<ImportTask> existing = importTaskRepository.findByFileKey(fileKey);
-        if (existing.isPresent() && existing.get().isSuccess()) {
-            throw duplicate(existing.get().novelId());
+        Optional<ImportTask> existingBefore = importTaskRepository.findByFileKey(fileKey);
+        if (existingBefore.isPresent() && existingBefore.get().isSuccess()) {
+            throw duplicate(existingBefore.get().novelId());
         }
 
+        // 解码、分章与文件暂存均在事务外完成
         DecodedText decoded = encodingDetector.decode(content);
         SplitResult splitResult = chapterSplitter.split(decoded.text(), SplitOptions.defaults());
         if (splitResult.chapters().isEmpty()) {
@@ -90,17 +96,23 @@ public class ImportApplicationService {
         }
         fileStorage.store(fileKey, content);
 
-        ImportTask task;
-        if (existing.isPresent()) {
-            task = existing.get();
-            task.reparse(fileName, content.length, decoded.encoding(), splitResult.chapters().size());
-            importTaskRepository.update(task);
-        } else {
-            task = ImportTask.parsed(Ids.nextId(), fileKey, fileName, content.length,
-                    decoded.encoding(), createdBy);
-            task.markParsed(splitResult.chapters().size());
-            importTaskRepository.insert(task);
-        }
+        // 仅任务记录落库开启短事务
+        transactionTemplate.executeWithoutResult(status -> {
+            Optional<ImportTask> current = importTaskRepository.findByFileKey(fileKey);
+            if (current.isPresent()) {
+                ImportTask task = current.get();
+                if (task.isSuccess()) {
+                    throw duplicate(task.novelId());
+                }
+                task.reparse(fileName, content.length, decoded.encoding(), splitResult.chapters().size());
+                importTaskRepository.update(task);
+            } else {
+                ImportTask task = ImportTask.parsed(Ids.nextId(), fileKey, fileName, content.length,
+                        decoded.encoding(), createdBy);
+                task.markParsed(splitResult.chapters().size());
+                importTaskRepository.insert(task);
+            }
+        });
 
         List<ImportChapterPreviewDTO> chapters = splitResult.chapters().stream()
                 .map(chapter -> new ImportChapterPreviewDTO(chapter.tempId(), chapter.title(),
@@ -113,7 +125,6 @@ public class ImportApplicationService {
                 splitResult.warnings(), chapters);
     }
 
-    @Transactional
     public ImportConfirmResult confirm(ImportConfirmCmd cmd, Long createdBy) {
         if (TextUtils.isBlank(cmd.fileKey())) {
             throw new BizException(ErrorCode.BAD_REQUEST, "fileKey 不能为空", null);
@@ -140,6 +151,7 @@ public class ImportApplicationService {
             throw new BizException(ErrorCode.CONFLICT, "书名已存在，请修改后再试", null);
         }
 
+        // 文件读取与重解析在事务外执行，不占用数据库连接
         byte[] content;
         try {
             content = fileStorage.read(task.fileKey());
@@ -184,25 +196,31 @@ public class ImportApplicationService {
                     "未选择任何章节，无法导入", null);
         }
 
-        long novelId = Ids.nextId();
-        Novel novel = Novel.create(novelId, meta.title(), meta.authorName(), meta.coverUrl(),
-                meta.summary(), meta.categoryId(), meta.tags(), NovelStatus.DRAFT);
-        ChapterDraft latest = drafts.get(drafts.size() - 1);
-        novel.applyImport(new NovelStats(totalWords, drafts.size(),
-                latest.id(), latest.seq(), latest.title()));
-        if (cmd.publish()) {
-            novel.publish();
-        }
-        novelRepository.insert(novel);
-        chapterRepository.insertAll(novelId, drafts);
+        final int finalTotalWords = totalWords;
+        return transactionTemplate.execute(status -> {
+            if (novelRepository.existsByTitle(meta.title())) {
+                throw new BizException(ErrorCode.CONFLICT, "书名已存在，请修改后再试", null);
+            }
+            long novelId = Ids.nextId();
+            Novel novel = Novel.create(novelId, meta.title(), meta.authorName(), meta.coverUrl(),
+                    meta.summary(), meta.categoryId(), meta.tags(), NovelStatus.DRAFT);
+            ChapterDraft latest = drafts.get(drafts.size() - 1);
+            novel.applyImport(new NovelStats(finalTotalWords, drafts.size(),
+                    latest.id(), latest.seq(), latest.title()));
+            if (cmd.publish()) {
+                novel.publish();
+            }
+            novelRepository.insert(novel);
+            chapterRepository.insertAll(novelId, drafts);
 
-        if (!importTaskRepository.markSuccessIfParsed(task.id(), novelId, drafts.size())) {
-            Long winnerNovelId = importTaskRepository.findByFileKey(task.fileKey())
-                    .map(ImportTask::novelId)
-                    .orElse(null);
-            throw duplicate(winnerNovelId);
-        }
-        return new ImportConfirmResult(novelId, drafts.size(), totalWords, novel.status().name());
+            if (!importTaskRepository.markSuccessIfParsed(task.id(), novelId, drafts.size())) {
+                Long winnerNovelId = importTaskRepository.findByFileKey(task.fileKey())
+                        .map(ImportTask::novelId)
+                        .orElse(null);
+                throw duplicate(winnerNovelId);
+            }
+            return new ImportConfirmResult(novelId, drafts.size(), finalTotalWords, novel.status().name());
+        });
     }
 
     private void validateFile(String fileName, byte[] content) {

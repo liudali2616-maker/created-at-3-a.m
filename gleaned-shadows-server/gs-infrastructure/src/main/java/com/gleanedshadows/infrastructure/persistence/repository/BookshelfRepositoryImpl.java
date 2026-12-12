@@ -5,6 +5,7 @@ import com.gleanedshadows.domain.bookshelf.model.BookshelfEntry;
 import com.gleanedshadows.domain.bookshelf.repository.BookshelfRepository;
 import com.gleanedshadows.infrastructure.persistence.entity.BookshelfDO;
 import com.gleanedshadows.infrastructure.persistence.mapper.BookshelfMapper;
+import org.springframework.dao.DuplicateKeyException;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;
@@ -36,21 +37,25 @@ public class BookshelfRepositoryImpl implements BookshelfRepository {
     }
 
     @Override
-    public void insert(BookshelfEntry entry) {
+    public boolean insert(BookshelfEntry entry) {
         BookshelfDO data = new BookshelfDO();
         data.setId(entry.id());
         data.setMemberId(entry.memberId());
         data.setNovelId(entry.novelId());
         data.setCreatedAt(entry.createdAt());
         data.setUpdatedAt(entry.updatedAt());
-        bookshelfMapper.insert(data);
+        try {
+            return bookshelfMapper.insert(data) > 0;
+        } catch (DuplicateKeyException ignored) {
+            return false;
+        }
     }
 
     @Override
-    public void delete(Long memberId, Long novelId) {
-        bookshelfMapper.delete(Wrappers.<BookshelfDO>lambdaQuery()
+    public boolean delete(Long memberId, Long novelId) {
+        return bookshelfMapper.delete(Wrappers.<BookshelfDO>lambdaQuery()
                 .eq(BookshelfDO::getMemberId, memberId)
-                .eq(BookshelfDO::getNovelId, novelId));
+                .eq(BookshelfDO::getNovelId, novelId)) > 0;
     }
 
     private BookshelfEntry toDomain(BookshelfDO data) {

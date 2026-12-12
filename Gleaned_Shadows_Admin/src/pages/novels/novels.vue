@@ -1,27 +1,56 @@
 <template>
 	<gs-shell title="小说管理" subtitle="书库内容与发布状态" active="novels">
-		<view class="gs-page">
+		<view class="gs-page" @click="closeMenus">
 			<view class="gs-card">
 				<view class="toolbar">
 					<view class="search-box">
-						<input class="gs-input search-input" v-model="keyword" placeholder="搜索书名、作者或简介" @confirm="search" />
+						<view class="search-input-wrap">
+							<gs-icon name="search" :size="15" color="#9a948a"></gs-icon>
+							<input class="search-raw-input" v-model="keyword" placeholder="搜索书名、作者或简介" @confirm="search" />
+						</view>
 						<view class="gs-btn gs-btn-primary gs-ml8" @click="search">
 							<text class="btn-text-light">搜索</text>
 						</view>
 					</view>
+
 					<view class="toolbar-right">
-						<picker :range="categoryLabels" :value="categoryIndex" @change="onCategoryChange">
+						<view class="dropdown-wrap" @click.stop="toggleMenu('category')">
 							<view class="filter-chip">
 								<text class="filter-text">{{ categoryLabels[categoryIndex] }}</text>
+								<gs-icon name="chevron-down" :size="14" color="#7b766d"></gs-icon>
 							</view>
-						</picker>
-						<picker :range="statusLabels" :value="statusIndex" @change="onStatusChange">
+							<view v-if="openMenu === 'category'" class="dropdown-menu">
+								<view
+									v-for="(label, idx) in categoryLabels"
+									:key="label"
+									:class="idx === categoryIndex ? 'dropdown-item dropdown-item-active' : 'dropdown-item'"
+									@click.stop="selectCategory(idx)"
+								>
+									<text class="dropdown-item-text">{{ label }}</text>
+								</view>
+							</view>
+						</view>
+
+						<view class="dropdown-wrap" @click.stop="toggleMenu('status')">
 							<view class="filter-chip">
 								<text class="filter-text">{{ statusLabels[statusIndex] }}</text>
+								<gs-icon name="chevron-down" :size="14" color="#7b766d"></gs-icon>
 							</view>
-						</picker>
+							<view v-if="openMenu === 'status'" class="dropdown-menu">
+								<view
+									v-for="(label, idx) in statusLabels"
+									:key="label"
+									:class="idx === statusIndex ? 'dropdown-item dropdown-item-active' : 'dropdown-item'"
+									@click.stop="selectStatus(idx)"
+								>
+									<text class="dropdown-item-text">{{ label }}</text>
+								</view>
+							</view>
+						</view>
+
 						<view class="gs-btn gs-btn-gold" @click="createNovel">
-							<text class="btn-text-dark">+ 新建小说</text>
+							<gs-icon name="plus" :size="15" color="#ffffff"></gs-icon>
+							<text class="btn-text-light gs-ml6">新建小说</text>
 						</view>
 					</view>
 				</view>
@@ -38,14 +67,15 @@
 						<text class="gs-th col-actions">操作</text>
 					</view>
 					<view v-if="novels.length === 0" class="gs-empty">
-						<text class="empty-symbol">◌</text>
-						<text class="gs-empty-text">没有找到小说</text>
-						<text class="empty-hint">试试调整筛选条件，或导入一本新小说</text>
+						<gs-icon name="book" :size="32" color="#ccc5b8"></gs-icon>
+						<text class="gs-empty-text">没有找到匹配的小说</text>
+						<text class="empty-hint">调整筛选条件，或点击右上角新建与导入</text>
 					</view>
 					<view v-for="novel in novels" :key="novel.id" class="gs-table-row">
 						<view class="gs-td col-title">
 							<view class="cover">
-								<text class="cover-text">{{ novel.title.substring(0, 1) }}</text>
+								<image v-if="novel.coverUrl && novel.coverUrl.length > 0" class="cover-img" :src="novel.coverUrl" mode="aspectFill"></image>
+								<text v-else class="cover-text gs-serif">{{ novel.title.substring(0, 1) }}</text>
 							</view>
 							<view class="title-box">
 								<text class="novel-title">{{ novel.title }}</text>
@@ -54,12 +84,12 @@
 						</view>
 						<text class="gs-td col-author">{{ novel.authorName }}</text>
 						<text class="gs-td col-category">{{ categoryName(novel.categoryId) }}</text>
-						<text class="gs-td col-num">{{ novel.chapterCount }}</text>
-						<text class="gs-td col-num">{{ formatNumber(novel.wordCount) }}</text>
+						<text class="gs-td col-num gs-num">{{ novel.chapterCount }}</text>
+						<text class="gs-td col-num gs-num">{{ formatNumber(novel.wordCount) }}</text>
 						<view class="gs-td col-status">
 							<text :class="statusClass(novel.status)">{{ statusText(novel.status) }}</text>
 						</view>
-						<text class="gs-td col-time">{{ formatDate(novel.updatedAt) }}</text>
+						<text class="gs-td col-time gs-num">{{ formatDate(novel.updatedAt) }}</text>
 						<view class="gs-td col-actions">
 							<text class="row-link" @click="editNovel(novel.id)">编辑</text>
 							<text class="row-link" @click="openChapters(novel.id)">章节</text>
@@ -79,6 +109,7 @@
 <script setup lang="ts">
 	import { ref } from 'vue'
 	import { onShow } from '@dcloudio/uni-app'
+	import gsIcon from '../../components/gs-icon/gs-icon.vue'
 	import { requireLogin, request } from '../../common/api'
 	import { formatDate, formatNumber, statusClass, statusText } from '../../common/format'
 	import type { Category, Novel, PageResult } from '../../common/types'
@@ -92,6 +123,7 @@
 	const keyword = ref('')
 	const categoryIndex = ref(0)
 	const statusIndex = ref(0)
+	const openMenu = ref('')
 	const statusValues = ['', 'PUBLISHED', 'DRAFT', 'OFFLINE']
 	const statusLabels = ['全部状态', '已发布', '草稿', '已下线']
 	const categoryLabels = ref<string[]>(['全部分类'])
@@ -103,6 +135,28 @@
 		loadCategories()
 		load()
 	})
+
+	function toggleMenu(name: string) {
+		openMenu.value = openMenu.value === name ? '' : name
+	}
+
+	function closeMenus() {
+		openMenu.value = ''
+	}
+
+	function selectCategory(idx: number) {
+		categoryIndex.value = idx
+		openMenu.value = ''
+		page.value = 1
+		load()
+	}
+
+	function selectStatus(idx: number) {
+		statusIndex.value = idx
+		openMenu.value = ''
+		page.value = 1
+		load()
+	}
 
 	function loadCategories() {
 		request<Category[]>('GET', '/admin/v1/categories').then((list) => {
@@ -141,18 +195,6 @@
 	}
 
 	function search() {
-		page.value = 1
-		load()
-	}
-
-	function onCategoryChange(event: any) {
-		categoryIndex.value = Number(event.detail.value)
-		page.value = 1
-		load()
-	}
-
-	function onStatusChange(event: any) {
-		statusIndex.value = Number(event.detail.value)
 		page.value = 1
 		load()
 	}
@@ -240,137 +282,195 @@
 		align-items: center;
 		justify-content: space-between;
 		margin-bottom: 18px;
+		gap: 12px;
 	}
 
 	.search-box {
 		flex-direction: row;
 		align-items: center;
 		flex: 1;
-		margin-right: 16px;
 	}
 
-	.search-input {
+	.search-input-wrap {
 		width: 300px;
+		height: 36px;
+		padding-left: 12px;
+		padding-right: 12px;
+		border: 1px solid var(--line-strong);
+		border-radius: var(--radius-sm);
+		background-color: var(--paper-card);
+		flex-direction: row;
+		align-items: center;
+		gap: 8px;
+	}
+
+	.search-raw-input {
+		flex: 1;
+		height: 34px;
+		font-size: 13.5px;
+		color: var(--ink);
 	}
 
 	.toolbar-right {
 		flex-direction: row;
 		align-items: center;
+		gap: 10px;
+	}
+
+	.dropdown-wrap {
+		position: relative;
 	}
 
 	.filter-chip {
-		height: 34px;
+		height: 36px;
 		padding-left: 12px;
-		padding-right: 12px;
-		border-radius: 8px;
-		border-width: 1px;
-		border-style: solid;
-		border-color: #ddd6c9;
-		background-color: #ffffff;
+		padding-right: 10px;
+		border-radius: var(--radius-sm);
+		border: 1px solid var(--line-strong);
+		background-color: var(--paper-card);
 		align-items: center;
 		justify-content: center;
 		flex-direction: row;
-		margin-right: 10px;
+		gap: 8px;
+		cursor: pointer;
+		transition: border-color 0.15s ease, background-color 0.15s ease;
+	}
+
+	.filter-chip:hover {
+		border-color: #c7bfb2;
+		background-color: #faf9f6;
 	}
 
 	.filter-text {
-		font-size: 12px;
-		color: #4a443b;
+		font-size: 13px;
+		color: var(--ink-soft);
+	}
+
+	.dropdown-menu {
+		position: absolute;
+		top: 42px;
+		right: 0;
+		min-width: 148px;
+		padding: 6px;
+		border-radius: 10px;
+		background-color: #ffffff;
+		border: 1px solid var(--line);
+		box-shadow: var(--shadow-md);
+		z-index: 40;
+	}
+
+	.dropdown-item {
+		padding: 8px 10px;
+		border-radius: 6px;
+		cursor: pointer;
+	}
+
+	.dropdown-item:hover {
+		background-color: #f4f2ee;
+	}
+
+	.dropdown-item-active {
+		background-color: var(--gold-soft);
+	}
+
+	.dropdown-item-text {
+		font-size: 13px;
+		color: var(--ink);
 	}
 
 	.btn-text-light {
 		font-size: 13px;
-		color: #f7f1e3;
+		font-weight: 500;
+		color: #ffffff;
 	}
 
-	.btn-text-dark {
-		font-size: 13px;
-		color: #241f17;
+	.gs-ml6 {
+		margin-left: 6px;
 	}
 
 	.table {
 		flex-direction: column;
 	}
 
-	.col-title {
-		flex: 2.4;
-	}
-
-	.col-author {
-		flex: 1;
-	}
-
-	.col-category {
-		flex: 0.8;
-	}
-
-	.col-num {
-		flex: 0.7;
-	}
-
-	.col-status {
-		flex: 0.8;
-	}
-
-	.col-time {
-		flex: 1.2;
-	}
-
-	.col-actions {
-		flex: 1.6;
-	}
+	.col-title { flex: 2.5; min-width: 0; }
+	.col-author { flex: 1; }
+	.col-category { flex: 0.8; }
+	.col-num { flex: 0.7; }
+	.col-status { flex: 0.85; }
+	.col-time { flex: 1.25; }
+	.col-actions { flex: 1.6; }
 
 	.cover {
-		width: 38px;
-		height: 50px;
+		width: 36px;
+		height: 48px;
 		border-radius: 5px;
-		background-color: #241f18;
+		overflow: hidden;
+		background: linear-gradient(145deg, #2b2722, #181613);
 		align-items: center;
 		justify-content: center;
-		margin-right: 10px;
+		margin-right: 12px;
+		flex-shrink: 0;
+		box-shadow: 0 2px 6px rgba(24, 23, 21, 0.14);
+	}
+
+	.cover-img {
+		width: 100%;
+		height: 100%;
 	}
 
 	.cover-text {
-		font-size: 16px;
-		color: #d8c39a;
-		font-weight: 700;
+		font-size: 15px;
+		color: #e7d4b3;
+		font-weight: 600;
 	}
 
 	.title-box {
 		flex-direction: column;
 		flex: 1;
+		min-width: 0;
 	}
 
 	.novel-title {
-		font-size: 13px;
+		font-size: 13.5px;
 		font-weight: 600;
-		color: #1d1b17;
+		color: var(--ink);
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
 	}
 
 	.novel-sub {
-		font-size: 11px;
-		color: #a39b8e;
-		margin-top: 4px;
+		font-size: 12px;
+		color: var(--faint);
+		margin-top: 3px;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
 	}
 
 	.row-link {
-		font-size: 12px;
-		color: #8a6420;
+		font-size: 12.5px;
+		font-weight: 500;
+		color: var(--gold-deep);
 		margin-right: 12px;
+		cursor: pointer;
+	}
+
+	.row-link:hover {
+		color: var(--ink);
 	}
 
 	.row-link-danger {
-		color: #a5463a;
+		color: var(--danger);
 	}
 
-	.empty-symbol {
-		font-size: 32px;
-		color: #d3cbbc;
+	.row-link-danger:hover {
+		opacity: 0.8;
 	}
 
 	.empty-hint {
-		font-size: 12px;
-		color: #b3ab9d;
-		margin-top: 6px;
+		font-size: 12.5px;
+		color: var(--faint);
+		margin-top: 4px;
 	}
 </style>

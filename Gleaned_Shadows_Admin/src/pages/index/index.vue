@@ -1,38 +1,56 @@
 <template>
-	<gs-shell title="数据概览" subtitle="内容运营状态一览" active="dashboard">
+	<gs-shell title="数据概览" subtitle="内容运营与书库状态" active="dashboard">
 		<view class="gs-page">
 			<view class="metric-grid">
 				<view class="metric-card">
-					<text class="metric-label">小说总数</text>
-					<text class="metric-value">{{ formatNumber(overview.novelTotal) }}</text>
-					<text class="metric-note">含草稿与已下线</text>
+					<view class="metric-top">
+						<text class="metric-label">小说总数</text>
+						<view class="metric-icon">
+							<gs-icon name="book" :size="16" color="#7b766d"></gs-icon>
+						</view>
+					</view>
+					<text class="metric-value gs-num">{{ formatNumber(overview.novelTotal) }}</text>
+					<text class="metric-note">含草稿与已下线作品</text>
 				</view>
 				<view class="metric-card">
-					<text class="metric-label">已发布</text>
-					<text class="metric-value accent">{{ formatNumber(overview.publishedTotal) }}</text>
-					<text class="metric-note">读者可见作品</text>
+					<view class="metric-top">
+						<text class="metric-label">已发布</text>
+						<view class="metric-icon metric-icon-gold">
+							<gs-icon name="check-circle" :size="16" color="#855c24"></gs-icon>
+						</view>
+					</view>
+					<text class="metric-value accent gs-num">{{ formatNumber(overview.publishedTotal) }}</text>
+					<text class="metric-note">读者端当前可见</text>
 				</view>
 				<view class="metric-card">
-					<text class="metric-label">章节总数</text>
-					<text class="metric-value">{{ formatNumber(overview.chapterTotal) }}</text>
+					<view class="metric-top">
+						<text class="metric-label">章节总数</text>
+						<view class="metric-icon">
+							<gs-icon name="file-text" :size="16" color="#7b766d"></gs-icon>
+						</view>
+					</view>
+					<text class="metric-value gs-num">{{ formatNumber(overview.chapterTotal) }}</text>
 					<text class="metric-note">全站累计章节</text>
 				</view>
 				<view class="metric-card">
-					<text class="metric-label">累计阅读</text>
-					<text class="metric-value">{{ formatNumber(overview.viewTotal) }}</text>
-					<text class="metric-note">浏览量统计</text>
+					<view class="metric-top">
+						<text class="metric-label">累计阅读</text>
+						<view class="metric-icon">
+							<gs-icon name="eye" :size="16" color="#7b766d"></gs-icon>
+						</view>
+					</view>
+					<text class="metric-value gs-num">{{ formatNumber(overview.viewTotal) }}</text>
+					<text class="metric-note">章节正文打开次数</text>
 				</view>
 			</view>
 
 			<view class="main-grid">
 				<view class="gs-card import-card">
 					<view class="card-head">
-						<view class="card-heading">
-							<text class="card-kicker">RECENT IMPORTS / 01</text>
-							<text class="card-title">最近导入</text>
-						</view>
+						<text class="card-title">最近导入</text>
 						<view class="card-link" @click="goImport">
-							<text class="gs-link">导入新小说 →</text>
+							<text class="gs-link">导入新小说</text>
+							<gs-icon name="arrow-right" :size="14" color="#855c24"></gs-icon>
 						</view>
 					</view>
 					<view v-if="overview.recentImports.length === 0" class="gs-empty">
@@ -41,7 +59,7 @@
 					<view v-for="item in overview.recentImports" :key="item.id" class="import-row">
 						<view class="import-left">
 							<text class="import-name">{{ item.fileName }}</text>
-							<text class="import-meta">{{ item.totalChapters }} 章 · {{ formatDate(item.createdAt) }}</text>
+							<text class="import-meta gs-num">{{ item.totalChapters }} 章 · {{ formatDate(item.createdAt) }}</text>
 						</view>
 						<text :class="importBadge(item.status)">{{ importStatusText(item.status) }}</text>
 					</view>
@@ -49,23 +67,21 @@
 
 				<view class="gs-card hot-card">
 					<view class="card-head">
-						<view class="card-heading">
-							<text class="card-kicker">TRENDING NOW / 02</text>
-							<text class="card-title">热门小说</text>
-						</view>
+						<text class="card-title">热门小说</text>
 						<view class="card-link" @click="goNovels">
-							<text class="gs-link">全部小说 →</text>
+							<text class="gs-link">全部小说</text>
+							<gs-icon name="arrow-right" :size="14" color="#855c24"></gs-icon>
 						</view>
 					</view>
 					<view v-if="overview.hotNovels.length === 0" class="gs-empty">
 						<text class="gs-empty-text">暂时还没有已发布作品</text>
 					</view>
 					<view v-for="(item, index) in overview.hotNovels" :key="item.id" class="hot-row">
-						<text class="hot-rank">{{ index + 1 }}</text>
+						<text :class="index === 0 ? 'hot-rank hot-rank-top gs-num' : 'hot-rank gs-num'">{{ index + 1 }}</text>
 						<view class="hot-info">
 							<view class="hot-line">
 								<text class="hot-title">{{ item.title }}</text>
-								<text class="hot-count">{{ formatNumber(item.viewCount) }} 阅读</text>
+								<text class="hot-count gs-num">{{ formatNumber(item.viewCount) }} 阅读</text>
 							</view>
 							<view class="hot-bar-bg">
 								<view class="hot-bar" :style="{ width: hotWidth(item.viewCount) }"></view>
@@ -77,30 +93,33 @@
 			</view>
 
 			<view class="gs-card action-card">
-				<view class="card-heading">
-					<text class="card-kicker">QUICK ACTIONS / 03</text>
-					<text class="card-title">快捷操作</text>
-				</view>
+				<text class="card-title">快捷操作</text>
 				<view class="action-row">
 					<view class="action-item" @click="goImport">
-						<text class="action-icon">入</text>
+						<view class="action-icon action-icon-gold">
+							<gs-icon name="upload" :size="18" color="#855c24"></gs-icon>
+						</view>
 						<view class="action-text">
 							<text class="action-title">导入小说</text>
-							<text class="action-desc">TXT / Markdown 自动分章</text>
+							<text class="action-desc">上传 TXT / Markdown 自动分章</text>
 						</view>
 					</view>
 					<view class="action-item" @click="goCreateNovel">
-						<text class="action-icon action-icon-outline">写</text>
+						<view class="action-icon">
+							<gs-icon name="pen" :size="18" color="#3d3a35"></gs-icon>
+						</view>
 						<view class="action-text">
 							<text class="action-title">新建小说</text>
-							<text class="action-desc">手动创建与章节管理</text>
+							<text class="action-desc">手动录入作品信息与章节</text>
 						</view>
 					</view>
 					<view class="action-item" @click="goCategories">
-						<text class="action-icon action-icon-outline">类</text>
+						<view class="action-icon">
+							<gs-icon name="folder" :size="18" color="#3d3a35"></gs-icon>
+						</view>
 						<view class="action-text">
 							<text class="action-title">分类管理</text>
-							<text class="action-desc">维护书库分类与排序</text>
+							<text class="action-desc">维护书库分类与前台排序</text>
 						</view>
 					</view>
 				</view>
@@ -112,6 +131,7 @@
 <script setup lang="ts">
 	import { ref } from 'vue'
 	import { onShow } from '@dcloudio/uni-app'
+	import gsIcon from '../../components/gs-icon/gs-icon.vue'
 	import { requireLogin, request } from '../../common/api'
 	import { formatDate, formatNumber, importStatusText } from '../../common/format'
 	import type { StatsOverview } from '../../common/types'
@@ -185,79 +205,56 @@
 		display: grid;
 		grid-template-columns: repeat(4, minmax(0, 1fr));
 		gap: 16px;
-		margin-bottom: 16px;
+		margin-bottom: 18px;
 	}
 
 	.metric-card {
-		position: relative;
-		overflow: hidden;
-		min-height: 154px;
-		padding: 24px 22px 20px;
+		padding: 20px 22px;
 		box-sizing: border-box;
 		flex-direction: column;
-		background: linear-gradient(160deg, #fffdf8, #faf5ea);
-		border-width: 1px;
-		border-style: solid;
-		border-color: var(--line);
-		border-radius: 6px;
-		box-shadow:
-			inset 0 1px 0 rgba(255, 255, 255, 0.9),
-			inset 0 2px 0 rgba(198, 161, 94, 0.32),
-			0 24px 44px -40px rgba(22, 19, 14, 0.55);
-		transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+		background-color: var(--paper-card);
+		border: 1px solid var(--line);
+		border-radius: var(--radius-lg);
+		box-shadow: var(--shadow-xs);
+		transition: border-color 0.16s ease, box-shadow 0.16s ease;
 	}
 
 	.metric-card:hover {
-		transform: translateY(-3px);
-		border-color: rgba(198, 161, 94, 0.48);
-		box-shadow:
-			inset 0 1px 0 rgba(255, 255, 255, 0.9),
-			inset 0 2px 0 rgba(198, 161, 94, 0.55),
-			0 30px 50px -38px rgba(22, 19, 14, 0.55);
+		border-color: var(--line-strong);
+		box-shadow: var(--shadow-sm);
 	}
 
-	.metric-card::after {
-		position: absolute;
-		right: 16px;
-		top: 10px;
-		font-family: var(--font-display);
-		font-size: 38px;
-		line-height: 1;
-		color: rgba(198, 161, 94, 0.16);
-	}
-
-	.metric-card:nth-child(1)::after {
-		content: "01";
-	}
-
-	.metric-card:nth-child(2)::after {
-		content: "02";
-	}
-
-	.metric-card:nth-child(3)::after {
-		content: "03";
-	}
-
-	.metric-card:nth-child(4)::after {
-		content: "04";
+	.metric-top {
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
 	}
 
 	.metric-label {
-		font-family: var(--font-mono);
-		font-size: 9px;
+		font-size: 13px;
+		font-weight: 500;
 		color: var(--muted);
-		letter-spacing: 1.6px;
-		text-transform: uppercase;
+	}
+
+	.metric-icon {
+		width: 32px;
+		height: 32px;
+		border-radius: 8px;
+		background-color: #f4f2ee;
+		align-items: center;
+		justify-content: center;
+	}
+
+	.metric-icon-gold {
+		background-color: var(--gold-soft);
 	}
 
 	.metric-value {
-		font-family: var(--font-display);
-		font-variant-numeric: tabular-nums;
-		font-size: 42px;
+		font-size: 32px;
 		font-weight: 700;
 		color: var(--ink);
-		margin-top: 18px;
-		line-height: 1;
+		margin-top: 14px;
+		line-height: 1.1;
 		letter-spacing: -0.02em;
 	}
 
@@ -266,67 +263,51 @@
 	}
 
 	.metric-note {
-		font-size: 10px;
-		color: #a39b8e;
-		margin-top: 14px;
-		letter-spacing: 0.04em;
+		font-size: 12px;
+		color: var(--faint);
+		margin-top: 8px;
 	}
 
 	.main-grid {
 		display: grid;
 		grid-template-columns: 1.15fr 1fr;
-		gap: 16px;
+		gap: 18px;
 	}
 
 	.import-card,
 	.hot-card {
-		min-height: 318px;
+		min-height: 300px;
 	}
 
 	.card-head {
 		flex-direction: row;
-		align-items: flex-start;
+		align-items: center;
 		justify-content: space-between;
-		margin-bottom: 8px;
+		margin-bottom: 10px;
 		padding-bottom: 14px;
-		border-bottom-width: 1px;
-		border-bottom-style: solid;
-		border-bottom-color: var(--line);
-	}
-
-	.card-heading {
-		flex-direction: column;
-	}
-
-	.card-kicker {
-		font-family: var(--font-mono);
-		font-size: 8px;
-		color: var(--gold-deep);
-		letter-spacing: 2px;
-		margin-bottom: 6px;
+		border-bottom: 1px solid var(--line);
 	}
 
 	.card-title {
-		font-family: var(--font-display);
-		font-size: 19px;
-		font-weight: 700;
+		font-size: 15.5px;
+		font-weight: 600;
 		color: var(--ink);
-		letter-spacing: 0.03em;
 	}
 
 	.card-link {
-		padding-top: 4px;
+		flex-direction: row;
+		align-items: center;
+		gap: 4px;
+		cursor: pointer;
 	}
 
 	.import-row {
 		flex-direction: row;
 		align-items: center;
 		justify-content: space-between;
-		padding-top: 15px;
-		padding-bottom: 15px;
-		border-bottom-width: 1px;
-		border-bottom-style: solid;
-		border-bottom-color: rgba(22, 19, 14, 0.06);
+		padding-top: 14px;
+		padding-bottom: 14px;
+		border-bottom: 1px solid #f2efe9;
 	}
 
 	.import-row:last-child {
@@ -336,31 +317,31 @@
 	.import-left {
 		flex-direction: column;
 		flex: 1;
-		margin-right: 10px;
+		min-width: 0;
+		margin-right: 12px;
 	}
 
 	.import-name {
-		font-size: 13px;
-		color: #3a352d;
+		font-size: 13.5px;
+		color: var(--ink);
 		font-weight: 500;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
 	}
 
 	.import-meta {
-		font-family: var(--font-mono);
-		font-size: 9px;
-		color: #a39b8e;
-		margin-top: 5px;
-		letter-spacing: 0.04em;
+		font-size: 12px;
+		color: var(--faint);
+		margin-top: 4px;
 	}
 
 	.hot-row {
 		flex-direction: row;
 		align-items: flex-start;
-		padding-top: 14px;
-		padding-bottom: 14px;
-		border-bottom-width: 1px;
-		border-bottom-style: solid;
-		border-bottom-color: rgba(22, 19, 14, 0.06);
+		padding-top: 13px;
+		padding-bottom: 13px;
+		border-bottom: 1px solid #f2efe9;
 	}
 
 	.hot-row:last-child {
@@ -368,20 +349,27 @@
 	}
 
 	.hot-rank {
-		width: 34px;
-		font-family: var(--font-display);
-		font-size: 24px;
-		color: rgba(198, 161, 94, 0.55);
-		line-height: 1;
+		width: 24px;
+		height: 24px;
+		border-radius: 6px;
+		background-color: #f4f2ee;
+		font-size: 12px;
+		font-weight: 600;
+		color: var(--muted);
+		text-align: center;
+		line-height: 24px;
 		margin-right: 12px;
+		flex-shrink: 0;
 	}
 
-	.hot-row:first-child .hot-rank {
+	.hot-rank-top {
+		background-color: var(--gold-soft);
 		color: var(--gold-deep);
 	}
 
 	.hot-info {
 		flex: 1;
+		min-width: 0;
 		flex-direction: column;
 	}
 
@@ -392,86 +380,80 @@
 	}
 
 	.hot-title {
-		font-size: 13px;
-		color: #3a352d;
+		font-size: 13.5px;
+		color: var(--ink);
 		font-weight: 500;
 	}
 
 	.hot-count {
-		font-family: var(--font-mono);
-		font-size: 9px;
-		color: #a39b8e;
-		letter-spacing: 0.04em;
+		font-size: 12px;
+		color: var(--muted);
 	}
 
 	.hot-bar-bg {
-		height: 2px;
-		background-color: rgba(22, 19, 14, 0.08);
-		margin-top: 9px;
+		height: 4px;
+		border-radius: 999px;
+		background-color: #f1eee8;
+		margin-top: 8px;
+		overflow: hidden;
 		flex-direction: row;
 	}
 
 	.hot-bar {
-		height: 2px;
+		height: 4px;
+		border-radius: 999px;
 		background-color: var(--gold);
-		transition: width 0.6s ease;
+		transition: width 0.5s ease;
 	}
 
 	.hot-author {
-		font-size: 10px;
-		color: #b3ab9d;
-		margin-top: 7px;
-		letter-spacing: 0.04em;
+		font-size: 12px;
+		color: var(--faint);
+		margin-top: 6px;
 	}
 
 	.action-card {
-		margin-top: 16px;
+		margin-top: 18px;
 	}
 
 	.action-row {
 		display: grid;
 		grid-template-columns: repeat(3, minmax(0, 1fr));
-		gap: 12px;
-		margin-top: 18px;
+		gap: 14px;
+		margin-top: 16px;
 	}
 
 	.action-item {
 		flex-direction: row;
 		align-items: center;
-		padding: 18px 16px;
-		border-width: 1px;
-		border-style: solid;
-		border-color: var(--line);
-		border-radius: 4px;
-		background-color: rgba(255, 255, 255, 0.38);
-		transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+		padding: 16px;
+		border: 1px solid var(--line);
+		border-radius: var(--radius-md);
+		background-color: #fbfaf8;
+		cursor: pointer;
+		transition: border-color 0.16s ease, background-color 0.16s ease;
 	}
 
 	.action-item:hover {
-		border-color: rgba(198, 161, 94, 0.5);
-		background-color: rgba(198, 161, 94, 0.06);
-		transform: translateY(-1px);
+		border-color: var(--line-strong);
+		background-color: #f4f2ee;
 	}
 
 	.action-icon {
-		width: 38px;
-		height: 38px;
-		border-width: 1px;
-		border-style: solid;
-		border-color: rgba(198, 161, 94, 0.45);
-		color: var(--gold-deep);
-		font-family: var(--font-display);
-		font-size: 16px;
+		width: 40px;
+		height: 40px;
+		border-radius: 10px;
+		background-color: #ffffff;
+		border: 1px solid var(--line);
 		align-items: center;
 		justify-content: center;
-		margin-right: 13px;
-		background-color: rgba(198, 161, 94, 0.06);
+		margin-right: 14px;
+		flex-shrink: 0;
 	}
 
-	.action-icon-outline {
-		background-color: transparent;
-		color: var(--ink-soft);
-		border-color: var(--line-strong);
+	.action-icon-gold {
+		background-color: var(--gold-soft);
+		border-color: rgba(169, 123, 58, 0.25);
 	}
 
 	.action-text {
@@ -479,17 +461,15 @@
 	}
 
 	.action-title {
-		font-size: 13px;
+		font-size: 14px;
 		font-weight: 600;
 		color: var(--ink);
-		letter-spacing: 0.02em;
 	}
 
 	.action-desc {
-		font-size: 10px;
-		color: #a39b8e;
-		margin-top: 5px;
-		letter-spacing: 0.03em;
+		font-size: 12px;
+		color: var(--muted);
+		margin-top: 3px;
 	}
 
 	@media (max-width: 1280px) {
@@ -503,10 +483,7 @@
 	}
 
 	@media (max-width: 760px) {
-		.metric-grid {
-			grid-template-columns: 1fr;
-		}
-
+		.metric-grid,
 		.action-row {
 			grid-template-columns: 1fr;
 		}

@@ -51,16 +51,16 @@
 		}
 	],
 	"globalStyle": {
-		"navigationBarTextStyle": "white",
+		"navigationBarTextStyle": "black",
 		"navigationBarTitleText": "页间拾影",
-		"navigationBarBackgroundColor": "#0D1219",
-		"backgroundColor": "#0D1219"
+		"navigationBarBackgroundColor": "#F7F5F0",
+		"backgroundColor": "#F7F5F0"
 	},
 	"tabBar": {
-		"color": "#98A1AE",
-		"selectedColor": "#C9A35F",
-		"backgroundColor": "#141B26",
-		"borderStyle": "black",
+		"color": "#8C857A",
+		"selectedColor": "#A67534",
+		"backgroundColor": "#FFFFFF",
+		"borderStyle": "white",
 		"list": [
 			{
 				"pagePath": "pages/home/home",

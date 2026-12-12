@@ -3,7 +3,7 @@ import type { ReaderSettings, ReadingProgress } from './types'
 
 const DEFAULT_SETTINGS: ReaderSettings = {
 	fontSize: 18,
-	theme: 'moon'
+	theme: 'paper'
 }
 
 export function loadSettings(): ReaderSettings {

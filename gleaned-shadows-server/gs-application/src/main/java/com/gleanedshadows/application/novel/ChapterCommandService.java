@@ -88,7 +88,7 @@ public class ChapterCommandService {
     @Transactional
     public void delete(Long novelId, Long chapterId) {
         Novel novel = getNovel(novelId);
-        getDetailOrThrow(novelId, chapterId);
+        getMetaOrThrow(novelId, chapterId);
         chapterRepository.deleteById(chapterId);
         chapterRepository.renumber(novelId);
         refreshStats(novel);
@@ -97,17 +97,15 @@ public class ChapterCommandService {
     @Transactional
     public void move(Long novelId, Long chapterId, String direction) {
         Novel novel = getNovel(novelId);
-        ChapterDetail detail = getDetailOrThrow(novelId, chapterId);
+        Chapter current = getMetaOrThrow(novelId, chapterId);
         String safeDirection = TextUtils.trimToEmpty(direction).toUpperCase(Locale.ROOT);
         int delta = switch (safeDirection) {
             case "UP" -> -1;
             case "DOWN" -> 1;
             default -> throw new BizException(ErrorCode.BAD_REQUEST, "direction 仅支持 UP / DOWN", null);
         };
-        int neighbourSeq = detail.seq() + delta;
-        Chapter neighbour = chapterRepository.findByNovelId(novelId).stream()
-                .filter(chapter -> chapter.seq() == neighbourSeq)
-                .findFirst()
+        int neighbourSeq = current.seq() + delta;
+        Chapter neighbour = chapterRepository.findByNovelIdAndSeq(novelId, neighbourSeq)
                 .orElseThrow(() -> new BizException(ErrorCode.BAD_REQUEST,
                         delta < 0 ? "已经是第一章" : "已经是最后一章", null));
         chapterRepository.swapSeq(novelId, chapterId, neighbour.id());
@@ -137,6 +135,12 @@ public class ChapterCommandService {
     private Novel getNovel(Long novelId) {
         return novelRepository.findById(novelId)
                 .orElseThrow(() -> new BizException(ErrorCode.NOT_FOUND, "小说不存在", null));
+    }
+
+    private Chapter getMetaOrThrow(Long novelId, Long chapterId) {
+        return chapterRepository.findMetaById(chapterId)
+                .filter(chapter -> chapter.novelId().equals(novelId))
+                .orElseThrow(() -> new BizException(ErrorCode.NOT_FOUND, "章节不存在", null));
     }
 
     private ChapterDetail getDetailOrThrow(Long novelId, Long chapterId) {

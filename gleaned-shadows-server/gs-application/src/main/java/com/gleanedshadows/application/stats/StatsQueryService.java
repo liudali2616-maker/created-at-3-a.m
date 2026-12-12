@@ -1,6 +1,5 @@
 package com.gleanedshadows.application.stats;
 
-import com.gleanedshadows.application.novel.dto.NovelDTO;
 import com.gleanedshadows.domain.novel.model.ImportTask;
 import com.gleanedshadows.domain.novel.model.Novel;
 import com.gleanedshadows.domain.novel.model.NovelStatus;

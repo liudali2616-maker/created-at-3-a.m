@@ -19,7 +19,7 @@
 					<text class="gs-th time-col">注册时间</text>
 				</view>
 				<view v-if="members.length === 0" class="gs-empty">
-					<text class="empty-symbol">◌</text>
+					<gs-icon name="users" :size="30" color="#ccc5b8"></gs-icon>
 					<text class="gs-empty-text">还没有成员</text>
 					<text class="empty-hint">读者通过微信登录后会自动出现在这里</text>
 				</view>
@@ -52,6 +52,7 @@
 <script setup lang="ts">
 	import { ref } from 'vue'
 	import { onShow } from '@dcloudio/uni-app'
+	import gsIcon from '../../components/gs-icon/gs-icon.vue'
 	import { requireLogin, request } from '../../common/api'
 	import { formatDate } from '../../common/format'
 	import type { Member, PageResult } from '../../common/types'

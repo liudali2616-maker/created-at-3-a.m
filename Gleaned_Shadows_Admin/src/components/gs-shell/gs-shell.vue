@@ -2,46 +2,55 @@
 	<view class="shell">
 		<view class="sidebar">
 			<view class="brand">
-				<view class="brand-top">
-					<view class="brand-mark">
-						<text class="brand-mark-text">拾</text>
-					</view>
-					<view class="brand-text">
-						<text class="brand-title">页间拾影</text>
-						<text class="brand-sub">GLEANED SHADOWS</text>
-					</view>
+				<view class="brand-mark">
+					<text class="brand-mark-text gs-serif">拾</text>
 				</view>
-				<text class="brand-meta">STUDIO CONSOLE · 03:00</text>
+				<view class="brand-text">
+					<text class="brand-title gs-serif">页间拾影</text>
+					<text class="brand-sub">内容管理台</text>
+				</view>
 			</view>
+
 			<view class="nav">
-				<view v-for="(item, index) in items" :key="item.key" :class="item.key === active ? 'nav-item nav-item-active' : 'nav-item'" @click="go(item.url)">
-					<text :class="item.key === active ? 'nav-index nav-index-active' : 'nav-index'">{{ item.no }}</text>
+				<view
+					v-for="item in items"
+					:key="item.key"
+					:class="item.key === active ? 'nav-item nav-item-active' : 'nav-item'"
+					@click="go(item.url)"
+				>
+					<gs-icon
+						:name="item.icon"
+						:size="16"
+						:color="item.key === active ? '#181715' : '#7b766d'"
+					></gs-icon>
 					<text :class="item.key === active ? 'nav-label nav-label-active' : 'nav-label'">{{ item.label }}</text>
 				</view>
 			</view>
+
 			<view class="sidebar-bottom">
-				<view class="admin-box">
-					<text class="admin-name">{{ adminName }}</text>
-					<text class="admin-role">ADMINISTRATOR</text>
-				</view>
-				<view class="logout-btn" @click="onLogout">
-					<text class="logout-text">退出登录</text>
+				<view class="admin-row">
+					<view class="admin-avatar">
+						<text class="admin-avatar-text">{{ adminName.substring(0, 1) }}</text>
+					</view>
+					<view class="admin-box">
+						<text class="admin-name">{{ adminName }}</text>
+						<text class="admin-role">管理员</text>
+					</view>
+					<view class="logout-icon-btn" title="退出登录" @click="onLogout">
+						<gs-icon name="logout" :size="15" color="#7b766d"></gs-icon>
+					</view>
 				</view>
 			</view>
 		</view>
+
 		<view class="main">
 			<view class="header">
 				<view class="header-left">
-					<text class="header-eyebrow">STUDIO / CONTENT OPERATIONS</text>
 					<text class="header-title">{{ title }}</text>
 					<text v-if="subtitle.length > 0" class="header-subtitle">{{ subtitle }}</text>
 				</view>
 				<view class="header-right">
-					<view class="header-tag">
-						<view class="header-tag-dot"></view>
-						<text class="header-tag-text">内部系统</text>
-					</view>
-					<text class="header-date">{{ today }}</text>
+					<text class="header-date gs-num">{{ today }}</text>
 				</view>
 			</view>
 			<scroll-view class="content" scroll-y="true">
@@ -52,9 +61,10 @@
 </template>
 
 <script setup lang="ts">
+	import gsIcon from '../gs-icon/gs-icon.vue'
 	import { getAdmin, logout } from '../../common/api'
 
-	const props = defineProps({
+	defineProps({
 		title: {
 			type: String,
 			default: ''
@@ -70,11 +80,11 @@
 	})
 
 	const items = [
-		{ key: 'dashboard', no: '01', label: '数据概览', url: '/pages/index/index' },
-		{ key: 'novels', no: '02', label: '小说管理', url: '/pages/novels/novels' },
-		{ key: 'import', no: '03', label: '导入小说', url: '/pages/import/import' },
-		{ key: 'categories', no: '04', label: '分类管理', url: '/pages/categories/categories' },
-		{ key: 'members', no: '05', label: '成员列表', url: '/pages/members/members' }
+		{ key: 'dashboard', icon: 'dashboard', label: '数据概览', url: '/pages/index/index' },
+		{ key: 'novels', icon: 'book', label: '小说管理', url: '/pages/novels/novels' },
+		{ key: 'import', icon: 'upload', label: '导入小说', url: '/pages/import/import' },
+		{ key: 'categories', icon: 'folder', label: '分类管理', url: '/pages/categories/categories' },
+		{ key: 'members', icon: 'users', label: '成员列表', url: '/pages/members/members' }
 	]
 
 	const admin = getAdmin()
@@ -107,193 +117,157 @@
 	}
 
 	.sidebar {
-		position: relative;
-		width: 268px;
+		width: 240px;
 		height: 100vh;
-		padding: 30px 18px 24px;
+		padding: 22px 14px 18px;
 		box-sizing: border-box;
 		flex-direction: column;
-		background-color: #12100c;
-		background-image:
-			radial-gradient(420px 280px at 0% 0%, rgba(198, 161, 94, 0.14), transparent 68%),
-			linear-gradient(180deg, #14110c 0%, #1b1710 52%, #100e0a 100%),
-			repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.012) 0 1px, transparent 1px 3px);
-		border-right-width: 1px;
-		border-right-style: solid;
-		border-right-color: rgba(198, 161, 94, 0.16);
-		box-shadow: 12px 0 40px -32px rgba(0, 0, 0, 0.85);
+		background-color: #fbfaf8;
+		border-right: 1px solid var(--line);
+		flex-shrink: 0;
 	}
 
 	.brand {
-		padding-left: 10px;
-		padding-right: 10px;
-		padding-bottom: 26px;
-		border-bottom-width: 1px;
-		border-bottom-style: solid;
-		border-bottom-color: rgba(198, 161, 94, 0.16);
-		flex-direction: column;
-	}
-
-	.brand-top {
 		flex-direction: row;
 		align-items: center;
+		padding: 4px 10px 22px;
+		border-bottom: 1px solid var(--line);
 	}
 
 	.brand-mark {
-		width: 42px;
-		height: 42px;
-		border-width: 1px;
-		border-style: solid;
-		border-color: rgba(198, 161, 94, 0.52);
-		border-radius: 2px;
-		background-color: rgba(198, 161, 94, 0.07);
+		width: 34px;
+		height: 34px;
+		border-radius: 9px;
+		background-color: var(--ink);
 		align-items: center;
 		justify-content: center;
+		flex-shrink: 0;
 	}
 
 	.brand-mark-text {
-		display: block;
-		width: 40px;
-		line-height: 40px;
-		text-align: center;
-		font-family: var(--font-display);
-		font-size: 19px;
-		color: var(--gold-soft);
+		font-size: 16px;
+		color: #f7f1e3;
+		line-height: 1;
 	}
 
 	.brand-text {
-		margin-left: 12px;
+		margin-left: 11px;
 		flex-direction: column;
 	}
 
 	.brand-title {
-		font-family: var(--font-display);
-		font-size: 22px;
+		font-size: 16px;
 		font-weight: 700;
-		color: #f4ebd9;
-		letter-spacing: 3px;
+		color: var(--ink);
+		letter-spacing: 0.04em;
+		line-height: 1.2;
 	}
 
 	.brand-sub {
-		font-family: var(--font-mono);
-		font-size: 8px;
-		color: #8a7f6c;
-		letter-spacing: 2.4px;
-		margin-top: 5px;
-	}
-
-	.brand-meta {
-		font-family: var(--font-mono);
-		font-size: 8px;
-		color: rgba(198, 161, 94, 0.55);
-		letter-spacing: 1.8px;
-		margin-top: 16px;
+		font-size: 11px;
+		color: var(--muted);
+		margin-top: 2px;
 	}
 
 	.nav {
-		margin-top: 24px;
+		margin-top: 18px;
 		flex: 1;
 		flex-direction: column;
+		gap: 3px;
 	}
 
 	.nav-item {
-		position: relative;
-		height: 46px;
-		border-left-width: 2px;
-		border-left-style: solid;
-		border-left-color: transparent;
+		height: 38px;
 		padding-left: 12px;
 		padding-right: 12px;
-		margin-bottom: 4px;
+		border-radius: 8px;
 		flex-direction: row;
 		align-items: center;
-		transition: background-color 0.2s ease, border-color 0.2s ease;
+		cursor: pointer;
+		transition: background-color 0.15s ease, color 0.15s ease;
 	}
 
 	.nav-item:hover {
-		background-color: rgba(255, 255, 255, 0.035);
+		background-color: #f1efe9;
 	}
 
 	.nav-item-active {
-		background-image: linear-gradient(90deg, rgba(198, 161, 94, 0.16), rgba(198, 161, 94, 0.02) 82%, transparent);
-		border-left-color: var(--gold);
-	}
-
-	.nav-index {
-		width: 28px;
-		font-family: var(--font-mono);
-		font-size: 9px;
-		color: #6f6656;
-		letter-spacing: 1px;
-		margin-right: 10px;
-	}
-
-	.nav-index-active {
-		color: var(--gold);
+		background-color: #eeebe4;
 	}
 
 	.nav-label {
+		margin-left: 10px;
 		font-size: 13.5px;
-		color: #a69c8b;
-		letter-spacing: 0.06em;
+		color: #5c574f;
+		font-weight: 500;
 	}
 
 	.nav-label-active {
-		color: #f4ebd9;
+		color: var(--ink);
 		font-weight: 600;
 	}
 
 	.sidebar-bottom {
-		border-top-width: 1px;
-		border-top-style: solid;
-		border-top-color: rgba(198, 161, 94, 0.14);
-		padding-top: 18px;
-		flex-direction: column;
+		border-top: 1px solid var(--line);
+		padding-top: 14px;
+	}
+
+	.admin-row {
+		flex-direction: row;
+		align-items: center;
+		padding: 6px 8px;
+		border-radius: 8px;
+	}
+
+	.admin-avatar {
+		width: 32px;
+		height: 32px;
+		border-radius: 50%;
+		background-color: var(--gold-soft);
+		align-items: center;
+		justify-content: center;
+		flex-shrink: 0;
+	}
+
+	.admin-avatar-text {
+		font-size: 13px;
+		font-weight: 600;
+		color: var(--gold-deep);
 	}
 
 	.admin-box {
-		padding-left: 12px;
+		margin-left: 10px;
+		flex: 1;
+		min-width: 0;
 		flex-direction: column;
 	}
 
 	.admin-name {
-		font-family: var(--font-display);
-		font-size: 15px;
-		color: #e6dcc9;
-		letter-spacing: 0.04em;
+		font-size: 13px;
+		font-weight: 600;
+		color: var(--ink);
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
 	}
 
 	.admin-role {
-		font-family: var(--font-mono);
-		font-size: 8px;
-		color: #7c7363;
-		letter-spacing: 1.6px;
-		margin-top: 4px;
+		font-size: 11px;
+		color: var(--muted);
 	}
 
-	.logout-btn {
-		margin-top: 14px;
-		height: 34px;
-		border-radius: 3px;
-		border-width: 1px;
-		border-style: solid;
-		border-color: rgba(198, 161, 94, 0.2);
-		background-color: rgba(255, 255, 255, 0.02);
+	.logout-icon-btn {
+		width: 30px;
+		height: 30px;
+		border-radius: 6px;
 		align-items: center;
 		justify-content: center;
-		flex-direction: row;
-		transition: border-color 0.2s ease, background-color 0.2s ease;
+		cursor: pointer;
+		transition: background-color 0.15s ease;
 	}
 
-	.logout-btn:hover {
-		border-color: rgba(198, 161, 94, 0.55);
-		background-color: rgba(198, 161, 94, 0.08);
-	}
-
-	.logout-text {
-		font-size: 12px;
-		color: #a69c8b;
-		letter-spacing: 0.08em;
+	.logout-icon-btn:hover {
+		background-color: #efece6;
 	}
 
 	.main {
@@ -304,44 +278,34 @@
 	}
 
 	.header {
-		height: 94px;
-		padding-left: 40px;
-		padding-right: 40px;
-		background-color: rgba(251, 247, 238, 0.84);
-		border-bottom-width: 1px;
-		border-bottom-style: solid;
-		border-bottom-color: var(--line);
+		height: 68px;
+		padding-left: 36px;
+		padding-right: 36px;
+		background-color: rgba(255, 255, 255, 0.86);
+		border-bottom: 1px solid var(--line);
 		flex-direction: row;
 		align-items: center;
 		justify-content: space-between;
-		backdrop-filter: blur(14px);
+		backdrop-filter: blur(10px);
+		flex-shrink: 0;
 	}
 
 	.header-left {
-		flex-direction: column;
-	}
-
-	.header-eyebrow {
-		font-family: var(--font-mono);
-		font-size: 9px;
-		color: var(--gold-deep);
-		letter-spacing: 2.2px;
-		margin-bottom: 6px;
+		flex-direction: row;
+		align-items: baseline;
+		gap: 12px;
 	}
 
 	.header-title {
-		font-family: var(--font-display);
-		font-size: 26px;
-		font-weight: 700;
+		font-size: 18px;
+		font-weight: 600;
 		color: var(--ink);
-		letter-spacing: 0.02em;
+		letter-spacing: -0.01em;
 	}
 
 	.header-subtitle {
-		font-size: 12px;
+		font-size: 13px;
 		color: var(--muted);
-		letter-spacing: 0.04em;
-		margin-top: 4px;
 	}
 
 	.header-right {
@@ -349,39 +313,12 @@
 		align-items: center;
 	}
 
-	.header-tag {
-		height: 24px;
-		padding-left: 9px;
-		padding-right: 9px;
-		border-width: 1px;
-		border-style: solid;
-		border-color: rgba(198, 161, 94, 0.3);
-		border-radius: 3px;
-		flex-direction: row;
-		align-items: center;
-		margin-right: 18px;
-	}
-
-	.header-tag-dot {
-		width: 4px;
-		height: 4px;
-		border-radius: 2px;
-		background-color: var(--gold);
-		margin-right: 6px;
-	}
-
-	.header-tag-text {
-		font-family: var(--font-mono);
-		font-size: 9px;
-		color: var(--gold-deep);
-		letter-spacing: 1.4px;
-	}
-
 	.header-date {
-		font-family: var(--font-mono);
-		font-size: 10px;
+		font-size: 12px;
 		color: var(--muted);
-		letter-spacing: 1.2px;
+		padding: 4px 10px;
+		border-radius: 999px;
+		background-color: #f4f2ee;
 	}
 
 	.content {
@@ -391,14 +328,12 @@
 
 	@media (max-width: 1180px) {
 		.sidebar {
-			width: 232px;
-			padding-left: 12px;
-			padding-right: 12px;
+			width: 210px;
 		}
 
 		.header {
-			padding-left: 26px;
-			padding-right: 26px;
+			padding-left: 22px;
+			padding-right: 22px;
 		}
 	}
 </style>

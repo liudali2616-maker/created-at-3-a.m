@@ -55,7 +55,7 @@ public class ChapterQueryService {
     }
 
     /**
-     * 用户端正文：章节所属小说必须已发布。
+     * 用户端正文：章节所属小说必须已发布，读取成功时原子递增作品阅读量。
      */
     public ChapterDetailDTO publicDetail(Long chapterId) {
         ChapterDetail detail = chapterRepository.findDetailById(chapterId)
@@ -63,6 +63,7 @@ public class ChapterQueryService {
         novelRepository.findById(detail.novelId())
                 .filter(novel -> novel.status() == NovelStatus.PUBLISHED)
                 .orElseThrow(() -> new BizException(ErrorCode.NOT_FOUND, "章节不存在", null));
+        novelRepository.incrementViewCount(detail.novelId());
         return NovelAssembler.toDTO(detail);
     }
 }

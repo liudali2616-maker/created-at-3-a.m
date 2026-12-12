@@ -3,7 +3,10 @@ package com.gleanedshadows.interfaces.app;
 import com.gleanedshadows.application.bookshelf.BookshelfService;
 import com.gleanedshadows.application.bookshelf.ReadingProgressService;
 import com.gleanedshadows.common.result.Result;
+import com.gleanedshadows.interfaces.app.request.SaveProgressRequest;
+import com.gleanedshadows.interfaces.app.vo.ShelfStatusVO;
 import com.gleanedshadows.interfaces.config.StpMemberUtil;
+import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -14,6 +17,9 @@ import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
 
+/**
+ * 小程序书架与阅读进度接口（需成员登录）。
+ */
 @RestController
 @RequestMapping("/api/v1/bookshelf")
 public class AppBookshelfController {
@@ -51,15 +57,9 @@ public class AppBookshelfController {
     }
 
     @PostMapping("/progress")
-    public Result<Void> saveProgress(@RequestBody SaveProgressRequest request) {
+    public Result<Void> saveProgress(@Valid @RequestBody SaveProgressRequest request) {
         readingProgressService.save(StpMemberUtil.getLoginIdAsLong(),
                 request.novelId(), request.chapterId());
         return Result.ok();
-    }
-
-    public record SaveProgressRequest(Long novelId, Long chapterId) {
-    }
-
-    public record ShelfStatusVO(boolean inShelf) {
     }
 }

@@ -46,70 +46,26 @@
 			</view>
 
 			<view class="section-card">
-				<text class="card-title gs-serif">主题</text>
+				<text class="card-title gs-serif">外观与阅读</text>
 				<view class="preset-row">
 					<view
 						v-for="item in THEME_PRESETS"
 						:key="item.id"
 						:class="themeState.preset === item.id ? 'preset-chip preset-chip-active' : 'preset-chip'"
-						@click="choosePreset(item.id)"
+						@click="onChoosePreset(item.id)"
 					>
 						<view class="preset-dot" :style="{ backgroundColor: item.tokens.bg, borderColor: item.tokens.accent }"></view>
 						<text :class="themeState.preset === item.id ? 'preset-text preset-text-active' : 'preset-text'">{{ item.name }}</text>
 					</view>
-					<view v-if="themeState.preset === 'custom'" class="preset-chip preset-chip-active">
-						<view class="preset-dot" :style="{ backgroundColor: themeState.bg, borderColor: themeState.accent }"></view>
-						<text class="preset-text preset-text-active">自定义</text>
-					</view>
 				</view>
 				<view class="setting-row">
-					<text class="setting-label">主色</text>
-					<view class="swatch-row">
-						<view
-							v-for="color in ACCENT_SWATCHES"
-							:key="color"
-							:class="themeState.accent === color ? 'swatch swatch-active' : 'swatch'"
-							:style="{ backgroundColor: color }"
-							@click="chooseAccent(color)"
-						></view>
-					</view>
-				</view>
-				<view class="setting-row">
-					<text class="setting-label">背景</text>
-					<view class="swatch-row">
-						<view
-							v-for="color in BACKGROUND_SWATCHES"
-							:key="color"
-							:class="themeState.bg === color ? 'swatch swatch-active' : 'swatch'"
-							:style="{ backgroundColor: color }"
-							@click="chooseBackground(color)"
-						></view>
-					</view>
-				</view>
-			</view>
-
-			<view class="section-card">
-				<text class="card-title gs-serif">阅读设置</text>
-				<view class="setting-row">
-					<text class="setting-label">字号</text>
+					<text class="setting-label">正文字号</text>
 					<view class="stepper" @click="decreaseFont">
 						<text class="stepper-text">A−</text>
 					</view>
 					<text class="font-value">{{ settings.fontSize }}</text>
 					<view class="stepper" @click="increaseFont">
 						<text class="stepper-text">A＋</text>
-					</view>
-				</view>
-				<view class="setting-row">
-					<text class="setting-label">纸张</text>
-					<view :class="settings.theme === 'paper' ? 'theme-chip theme-chip-active' : 'theme-chip'" @click="selectTheme('paper')">
-						<text class="theme-text">纸白</text>
-					</view>
-					<view :class="settings.theme === 'moon' ? 'theme-chip theme-chip-active' : 'theme-chip'" @click="selectTheme('moon')">
-						<text class="theme-text">月黄</text>
-					</view>
-					<view :class="settings.theme === 'night' ? 'theme-chip theme-chip-active' : 'theme-chip'" @click="selectTheme('night')">
-						<text class="theme-text">夜间</text>
 					</view>
 				</view>
 			</view>
@@ -147,7 +103,7 @@
 	import { request } from '../../common/api'
 	import { clearAllProgress } from '../../common/storage'
 	import { PAGE_TOP_STYLE } from '../../common/layout'
-	import { ACCENT_SWATCHES, BACKGROUND_SWATCHES, THEME_PRESETS, chooseAccent, chooseBackground, choosePreset, themeState, themeStyle } from '../../stores/theme'
+	import { THEME_PRESETS, choosePreset, themeState, themeStyle } from '../../stores/theme'
 	import { logout, session } from '../../stores/session'
 	import { readerState, setFontSize, setTheme } from '../../stores/reader'
 	import type { ReaderSettings } from '../../common/types'
@@ -198,8 +154,10 @@
 		setFontSize(settings.value.fontSize - 2)
 	}
 
-	function selectTheme(theme: string) {
-		setTheme(theme)
+	function onChoosePreset(id: string) {
+		choosePreset(id)
+		// 同步阅读器纸张主题：深夜/墨绿对应夜间阅读，暖页对应暖色纸张，纸白对应纸白
+		setTheme(id === 'night' || id === 'moss' ? 'night' : id === 'moon' ? 'moon' : 'paper')
 	}
 
 	function clearCache() {

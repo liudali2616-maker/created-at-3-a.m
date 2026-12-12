@@ -11,6 +11,7 @@ import com.gleanedshadows.common.result.Result;
 import com.gleanedshadows.interfaces.admin.request.ImportChapterOverrideRequest;
 import com.gleanedshadows.interfaces.admin.request.ImportConfirmRequest;
 import com.gleanedshadows.interfaces.config.StpAdminUtil;
+import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -21,6 +22,9 @@ import org.springframework.web.multipart.MultipartFile;
 import java.io.IOException;
 import java.util.List;
 
+/**
+ * 管理端小说文件导入接口（上传预览与确认入库）。
+ */
 @RestController
 @RequestMapping("/admin/v1/novels/import")
 public class AdminImportController {
@@ -44,7 +48,7 @@ public class AdminImportController {
     }
 
     @PostMapping("/confirm")
-    public Result<ImportConfirmResult> confirm(@RequestBody ImportConfirmRequest request) {
+    public Result<ImportConfirmResult> confirm(@Valid @RequestBody ImportConfirmRequest request) {
         List<ImportChapterOverride> chapters = request.chapters() == null
                 ? List.of()
                 : request.chapters().stream()

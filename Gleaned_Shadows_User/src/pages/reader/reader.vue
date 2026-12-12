@@ -1,6 +1,9 @@
 <template>
 	<view class="reader-page" :style="{ backgroundColor: vars.bg }">
-		<view class="reader-top" :style="[TOP_INSET_STYLE, CAPSULE_AVOID_STYLE, { backgroundColor: vars.bar, borderBottomColor: borderColor }]">
+		<view
+			:class="chromeVisible ? 'reader-top' : 'reader-top reader-top-hidden'"
+			:style="[TOP_INSET_STYLE, CAPSULE_AVOID_STYLE, { backgroundColor: vars.bar, borderBottomColor: borderColor }]"
+		>
 			<view class="top-btn" @click="back">
 				<text class="top-btn-text" :style="{ color: vars.text }">‹ 返回</text>
 			</view>
@@ -25,22 +28,33 @@
 			</view>
 		</view>
 
-		<view v-else class="reader-body">
+		<view v-else class="reader-body" @click="toggleChrome">
 			<view class="content-wrap">
 				<text class="chapter-heading gs-serif" :style="{ color: vars.text }">{{ chapterTitle }}</text>
 				<view class="chapter-meta" :style="{ borderBottomColor: borderColor }">
 					<text class="chapter-meta-text" :style="{ color: vars.sub }">{{ wordCount }} 字 · 第 {{ currentIndex + 1 }} / {{ chapters.length }} 章</text>
 				</view>
 				<view class="paragraphs">
-					<text v-for="(paragraph, index) in paragraphs" :key="index" class="paragraph gs-serif" :style="{ color: vars.text, fontSize: fontSize + 'px', lineHeight: (fontSize + 11) + 'px' }">{{ paragraph }}</text>
+					<text v-for="(paragraph, index) in paragraphs" :key="index" class="paragraph gs-serif" :style="{ color: vars.text, fontSize: fontSize + 'px', lineHeight: (fontSize + 13) + 'px' }">{{ paragraph }}</text>
 				</view>
-				<view class="chapter-end">
+				<view class="chapter-end" @click.stop>
 					<text class="chapter-end-text" :style="{ color: vars.sub }">— 本章完 —</text>
+					<view class="end-nav">
+						<view v-if="hasPrev" class="end-btn" :style="{ borderColor: borderColor }" @click="prevChapter">
+							<text class="end-btn-text" :style="{ color: vars.text }">上一章</text>
+						</view>
+						<view v-if="hasNext" class="end-btn end-btn-next" @click="nextChapter">
+							<text class="end-btn-next-text">下一章</text>
+						</view>
+					</view>
 				</view>
 			</view>
 		</view>
 
-		<view class="reader-bottom" :style="{ backgroundColor: vars.bar, borderTopColor: borderColor }">
+		<view
+			:class="chromeVisible ? 'reader-bottom' : 'reader-bottom reader-bottom-hidden'"
+			:style="{ backgroundColor: vars.bar, borderTopColor: borderColor }"
+		>
 			<view class="progress-track" :style="{ backgroundColor: trackColor }">
 				<view class="progress-fill" :style="{ width: progressPercent + '%' }"></view>
 			</view>
@@ -60,7 +74,7 @@
 			</view>
 		</view>
 
-		<view v-if="settingsVisible" class="settings-panel" :style="{ backgroundColor: vars.bar }">
+		<view v-if="settingsVisible && chromeVisible" class="settings-panel" :style="{ backgroundColor: vars.bar }">
 			<view class="setting-row">
 				<text class="setting-label" :style="{ color: vars.sub }">字号</text>
 				<view class="stepper" :style="{ borderColor: borderColor }" @click="decreaseFont">
@@ -72,15 +86,15 @@
 				</view>
 			</view>
 			<view class="setting-row">
-				<text class="setting-label" :style="{ color: vars.sub }">背景</text>
+				<text class="setting-label" :style="{ color: vars.sub }">纸张</text>
 				<view :class="theme === 'paper' ? 'theme-chip theme-chip-active' : 'theme-chip'" @click="selectTheme('paper')">
 					<text class="theme-text">纸白</text>
 				</view>
 				<view :class="theme === 'moon' ? 'theme-chip theme-chip-active' : 'theme-chip'" @click="selectTheme('moon')">
-					<text class="theme-text">月黄</text>
+					<text class="theme-text">暖页</text>
 				</view>
 				<view :class="theme === 'night' ? 'theme-chip theme-chip-active' : 'theme-chip'" @click="selectTheme('night')">
-					<text class="theme-text">夜间</text>
+					<text class="theme-text">深夜</text>
 				</view>
 			</view>
 		</view>
@@ -93,8 +107,8 @@
 				</view>
 				<scroll-view class="catalog-list" scroll-y="true">
 					<view v-for="(item, index) in chapters" :key="item.id" :class="index === currentIndex ? 'catalog-row catalog-row-active' : 'catalog-row'" :style="{ borderBottomColor: borderColor }" @click="jumpTo(index)">
-						<text class="catalog-seq" :style="{ color: index === currentIndex ? '#C9A35F' : vars.sub }">{{ item.seq }}</text>
-						<text :class="index === currentIndex ? 'catalog-title-text catalog-title-active' : 'catalog-title-text'" :style="index === currentIndex ? { color: '#C9A35F' } : { color: vars.text }">{{ item.title }}</text>
+						<text class="catalog-seq" :style="{ color: index === currentIndex ? '#A67534' : vars.sub }">{{ item.seq }}</text>
+						<text :class="index === currentIndex ? 'catalog-title-text catalog-title-active' : 'catalog-title-text'" :style="index === currentIndex ? { color: '#A67534' } : { color: vars.text }">{{ item.title }}</text>
 					</view>
 				</scroll-view>
 			</view>
@@ -123,6 +137,7 @@
 	const errorText = ref('')
 	const settingsVisible = ref(false)
 	const catalogVisible = ref(false)
+	const chromeVisible = ref(false)
 
 	const fontSize = computed(() => readerState.fontSize)
 	const theme = computed(() => readerState.theme)
@@ -250,7 +265,16 @@
 		catalogVisible.value = true
 	}
 
+	function toggleChrome() {
+		if (settingsVisible.value) {
+			settingsVisible.value = false
+			return
+		}
+		chromeVisible.value = !chromeVisible.value
+	}
+
 	function toggleSettings() {
+		chromeVisible.value = true
 		settingsVisible.value = !settingsVisible.value
 	}
 
@@ -282,12 +306,68 @@
 	}
 
 	.reader-top {
+		position: fixed;
+		left: 0;
+		right: 0;
+		top: 0;
+		z-index: 25;
 		flex-direction: row;
 		align-items: center;
 		justify-content: space-between;
 		padding: 12px 14px;
 		border-bottom-width: 1px;
 		border-bottom-style: solid;
+		transition: transform 0.24s ease, opacity 0.24s ease;
+	}
+
+	.reader-top-hidden {
+		transform: translateY(-100%);
+		opacity: 0;
+		pointer-events: none;
+	}
+
+	.reader-bottom {
+		transition: transform 0.24s ease, opacity 0.24s ease;
+	}
+
+	.reader-bottom-hidden {
+		transform: translateY(100%);
+		opacity: 0;
+		pointer-events: none;
+	}
+
+	.end-nav {
+		flex-direction: row;
+		align-items: center;
+		justify-content: center;
+		gap: 14px;
+		margin-top: 22px;
+	}
+
+	.end-btn {
+		height: 40px;
+		padding: 0 24px;
+		border-radius: 20px;
+		border: 1px solid;
+		align-items: center;
+		justify-content: center;
+		flex-direction: row;
+	}
+
+	.end-btn-text {
+		font-size: 13.5px;
+		font-weight: 500;
+	}
+
+	.end-btn-next {
+		background-color: #A67534;
+		border-color: #A67534;
+	}
+
+	.end-btn-next-text {
+		font-size: 13.5px;
+		font-weight: 600;
+		color: #FFFFFF;
 	}
 
 	.top-btn {

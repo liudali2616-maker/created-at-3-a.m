@@ -4,15 +4,19 @@ import com.gleanedshadows.common.exception.BizException;
 import com.gleanedshadows.common.result.ErrorCode;
 import com.gleanedshadows.domain.bookshelf.model.ReadingProgress;
 import com.gleanedshadows.domain.bookshelf.repository.ReadingProgressRepository;
-import com.gleanedshadows.domain.novel.model.ChapterDetail;
+import com.gleanedshadows.domain.novel.model.Chapter;
 import com.gleanedshadows.domain.novel.model.Novel;
 import com.gleanedshadows.domain.novel.model.NovelStatus;
 import com.gleanedshadows.domain.novel.repository.ChapterRepository;
 import com.gleanedshadows.domain.novel.repository.NovelRepository;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.time.LocalDateTime;
 
+/**
+ * 阅读进度服务。percent 以千分比（0-1000）存储，避免浮点精度误差。
+ */
 @Service
 public class ReadingProgressService {
 
@@ -28,11 +32,12 @@ public class ReadingProgressService {
         this.chapterRepository = chapterRepository;
     }
 
+    @Transactional
     public void save(Long memberId, Long novelId, Long chapterId) {
         Novel novel = novelRepository.findById(novelId)
                 .filter(item -> item.status() == NovelStatus.PUBLISHED)
                 .orElseThrow(() -> new BizException(ErrorCode.NOT_FOUND, "小说不存在", null));
-        ChapterDetail chapter = chapterRepository.findDetailById(chapterId)
+        Chapter chapter = chapterRepository.findMetaById(chapterId)
                 .filter(item -> item.novelId().equals(novel.id()))
                 .orElseThrow(() -> new BizException(ErrorCode.NOT_FOUND, "章节不存在", null));
         int percent = novel.chapterCount() <= 0

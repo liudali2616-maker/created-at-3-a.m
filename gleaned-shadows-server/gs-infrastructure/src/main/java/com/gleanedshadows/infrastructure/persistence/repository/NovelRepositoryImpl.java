@@ -14,6 +14,8 @@ import com.gleanedshadows.infrastructure.persistence.mapper.NovelMapper;
 import org.springframework.stereotype.Repository;
 
 import java.time.LocalDateTime;
+import java.util.Collection;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
@@ -67,6 +69,19 @@ public class NovelRepositoryImpl implements NovelRepository {
     }
 
     @Override
+    public List<Novel> findByIds(Collection<Long> ids) {
+        if (ids == null || ids.isEmpty()) {
+            return List.of();
+        }
+        return novelMapper.selectList(Wrappers.<NovelDO>lambdaQuery()
+                        .in(NovelDO::getId, ids)
+                        .eq(NovelDO::getDeleted, 0))
+                .stream()
+                .map(NovelConverter::toDomain)
+                .toList();
+    }
+
+    @Override
     public Optional<Novel> findByTitle(String title) {
         List<NovelDO> records = novelMapper.selectList(Wrappers.<NovelDO>lambdaQuery()
                 .eq(NovelDO::getTitle, title)
@@ -116,6 +131,29 @@ public class NovelRepositoryImpl implements NovelRepository {
     }
 
     @Override
+    public Map<Long, Long> countGroupByCategory(NovelStatus status) {
+        QueryWrapper<NovelDO> wrapper = new QueryWrapper<NovelDO>()
+                .select("category_id AS categoryId", "COUNT(*) AS total")
+                .eq("deleted", 0)
+                .groupBy("category_id");
+        if (status != null) {
+            wrapper.eq("status", status.name());
+        }
+        List<Map<String, Object>> rows = novelMapper.selectMaps(wrapper);
+        Map<Long, Long> result = new HashMap<>();
+        for (Map<String, Object> row : rows) {
+            Object catVal = row.get("categoryId") != null ? row.get("categoryId") : row.get("CATEGORYID");
+            Object totalVal = row.get("total") != null ? row.get("total") : row.get("TOTAL");
+            if (catVal != null && totalVal != null) {
+                long catId = catVal instanceof Number n ? n.longValue() : Long.parseLong(catVal.toString());
+                long cnt = totalVal instanceof Number n ? n.longValue() : Long.parseLong(totalVal.toString());
+                result.put(catId, cnt);
+            }
+        }
+        return result;
+    }
+
+    @Override
     public long sumChapterCount() {
         return sum("COALESCE(SUM(chapter_count),0)");
     }
@@ -135,6 +173,28 @@ public class NovelRepositoryImpl implements NovelRepository {
                 .stream()
                 .map(NovelConverter::toDomain)
                 .toList();
+    }
+
+    @Override
+    public void incrementViewCount(Long novelId) {
+        novelMapper.update(null, Wrappers.<NovelDO>lambdaUpdate()
+                .eq(NovelDO::getId, novelId)
+                .eq(NovelDO::getDeleted, 0)
+                .setSql("view_count = view_count + 1"));
+    }
+
+    @Override
+    public void adjustBookshelfCount(Long novelId, int delta) {
+        if (delta == 0) {
+            return;
+        }
+        String expr = delta > 0
+                ? "bookshelf_count = bookshelf_count + " + delta
+                : "bookshelf_count = CASE WHEN bookshelf_count > " + (-delta) + " THEN bookshelf_count - " + (-delta) + " ELSE 0 END";
+        novelMapper.update(null, Wrappers.<NovelDO>lambdaUpdate()
+                .eq(NovelDO::getId, novelId)
+                .eq(NovelDO::getDeleted, 0)
+                .setSql(expr));
     }
 
     @Override
