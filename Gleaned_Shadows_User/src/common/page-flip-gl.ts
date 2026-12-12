@@ -237,7 +237,8 @@ function drawPageToRgba(
 				const ch = text[idx]
 				const test = line + ch
 				if (line.length > 0 && ctx.measureText(test).width > maxLineW) {
-					drawJustifiedLine(ctx, line, padX, y + lineHeight * 0.5, maxLineW)
+					// 与 DOM 一致：不做两端对齐，避免浏览器标点压缩造成的字距差异
+					ctx.fillText(line, padX, y + lineHeight * 0.5)
 					y += lineHeight
 					line = ch
 					if (y > pageH) {

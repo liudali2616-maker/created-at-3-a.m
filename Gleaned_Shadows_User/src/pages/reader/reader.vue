@@ -43,8 +43,8 @@
 					</view>
 					<view v-if="landscape" class="book-spine"></view>
 
-					<!-- 下一屏底层：翻页过程中从下方露出 -->
-					<view class="book-spread book-under" :style="paperStyle">
+					<!-- 下一屏底层：翻页过程中从下方露出（WebGL 模式下由画布绘制） -->
+					<view v-if="!glReady" class="book-spread book-under" :style="paperStyle">
 						<view v-for="(page, pageIdx) in underScreenPages" :key="'u' + pageIdx" class="book-page" :style="pageStyle">
 							<template v-if="isUnderInlineEnd && pageIdx === 1">
 								<view class="book-inline-end">
@@ -68,7 +68,7 @@
 					</view>
 
 					<!-- 横屏左页：保持实体不淡出，由翻过中缝的右页背面物理覆盖 -->
-					<view v-if="landscape" class="book-spread book-static-left" :style="staticLeftStyle">
+					<view v-if="landscape && !glReady" class="book-spread book-static-left" :style="staticLeftStyle">
 						<view class="book-page" :style="pageStyle">
 							<text v-for="(paragraph, pIdx) in staticLeftPage" :key="pIdx" class="paragraph gs-serif"
 								:style="paragraphStyle">{{ paragraph }}</text>
@@ -80,13 +80,13 @@
 					<canvas
 						type="webgl"
 						id="flipGlCanvas"
-						:class="glActive ? 'book-gl-canvas book-gl-active' : 'book-gl-canvas book-gl-idle'"
+						:class="glReady ? 'book-gl-canvas book-gl-active' : 'book-gl-canvas book-gl-idle'"
 						:style="boardStyle"
 					></canvas>
 
 					<!-- 翻页舞台：静止态单层直出（零额外 DOM），WebGL 不可用时自动降级为 10 段 CSS 3D 曲面折带 -->
 					<view class="book-sheet" :style="sheetContainerStyle">
-						<template v-if="!isFlipping || glReady">
+						<template v-if="!glReady || isCurrentInlineEnd">
 							<view class="book-spread book-static-front" :style="sheetPaperStyle">
 								<template v-if="isCurrentInlineEnd">
 									<view class="book-inline-end">
@@ -830,7 +830,15 @@
 
 	watch([theme, fontSize], () => {
 		if (mode.value === 'page' && glReady.value) {
-			nextTick(() => syncGlConfig())
+			nextTick(() => {
+				syncGlConfig()
+				// 纸张配色变化后纹理需要重建，否则静止画布仍是旧底色
+				if (glEngine != null) {
+					glEngine.clearTexCache()
+				}
+				glSceneReady = false
+				setTimeout(warmupGlScene, 60)
+			})
 		}
 	})
 
@@ -875,6 +883,9 @@
 			if (glEngine != null && glReady.value) {
 				glEngine.clearTexCache()
 				syncGlConfig()
+				// 静止页也由画布渲染：章节/字号/横竖屏变化后必须重建场景，否则会停在旧页面
+				glSceneReady = false
+				setTimeout(warmupGlScene, 60)
 			} else {
 				nextTick(() => {
 					initGlEngine()
@@ -1736,7 +1747,8 @@
 	.book-page .paragraph {
 		display: block;
 		margin-bottom: 16px;
-		text-align: justify;
+		/* 不做两端对齐：浏览器 justify 会压缩中文标点间距，与 canvas 排版不一致，翻页时文字会跳 */
+		text-align: left;
 	}
 
 	.book-under {
