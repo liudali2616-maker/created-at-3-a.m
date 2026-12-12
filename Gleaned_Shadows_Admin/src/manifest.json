@@ -1,7 +1,7 @@
 {
-  "name": "凌晨三点管理后台",
+  "name": "页间拾影管理后台",
   "appid": "",
-  "description": "凌晨三点内容管理后台",
+  "description": "页间拾影内容管理后台",
   "versionName": "1.0.0",
   "versionCode": "100",
   "vueVersion": "3",
@@ -13,7 +13,7 @@
     "usingComponents": true
   },
   "h5": {
-    "title": "凌晨三点 · 管理后台",
+    "title": "页间拾影 · 管理后台",
     "router": {
       "mode": "hash",
       "base": "/console/"

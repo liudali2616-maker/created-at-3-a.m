@@ -59,7 +59,7 @@
 	],
 	"globalStyle": {
 		"navigationBarTextStyle": "black",
-		"navigationBarTitleText": "凌晨三点管理后台",
+		"navigationBarTitleText": "页间拾影管理后台",
 		"navigationBarBackgroundColor": "#F8F8F8",
 		"backgroundColor": "#f5f3ee"
 	},
