@@ -337,8 +337,8 @@
 	}
 
 	.filter-chip:hover {
-		border-color: #c7bfb2;
-		background-color: #faf9f6;
+		border-color: var(--gold);
+		background-color: var(--hover-bg);
 	}
 
 	.filter-text {
@@ -353,7 +353,7 @@
 		min-width: 148px;
 		padding: 6px;
 		border-radius: 10px;
-		background-color: #ffffff;
+		background-color: var(--paper-card);
 		border: 1px solid var(--line);
 		box-shadow: var(--shadow-md);
 		z-index: 40;
@@ -366,7 +366,7 @@
 	}
 
 	.dropdown-item:hover {
-		background-color: #f4f2ee;
+		background-color: var(--hover-bg);
 	}
 
 	.dropdown-item-active {

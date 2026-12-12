@@ -1,8 +1,9 @@
 <script setup lang="ts">
 	import { onLaunch } from '@dcloudio/uni-app'
+	import { applyAdminTheme } from './stores/layout'
 
 	onLaunch(() => {
-		console.log('Gleaned Shadows Admin launched')
+		applyAdminTheme()
 	})
 </script>
 
@@ -22,35 +23,43 @@
 	/* #endif */
 
 	page {
-		--ink: #181715;
-		--ink-soft: #3d3a35;
-		--paper: #f7f6f3;
-		--paper-soft: #fbfaf8;
+		--ink: #111827;
+		--ink-soft: #374151;
+		--paper: #f3f4f6;
+		--paper-soft: #f9fafb;
 		--paper-card: #ffffff;
 		--gold: #a97b3a;
 		--gold-soft: #f5ecdc;
 		--gold-deep: #855c24;
-		--muted: #7b766d;
-		--faint: #a8a298;
-		--line: #eae6df;
-		--line-strong: #dcd6cc;
-		--danger: #b84238;
-		--danger-soft: #fdf2f1;
-		--success: #2f724d;
-		--success-soft: #eff8f2;
+		--accent-contrast: #ffffff;
+		--muted: #6b7280;
+		--faint: #9ca3af;
+		--line: #e5e7eb;
+		--line-strong: #d1d5db;
+		--hover-bg: #f3f4f6;
+		--table-head-bg: #f9fafb;
+		--danger: #dc2626;
+		--danger-soft: #fef2f2;
+		--success: #15803d;
+		--success-soft: #ecfdf5;
+		--gs-page-pad: 24px 32px 44px;
+		--gs-card-pad: 22px;
+		--gs-cell-py: 13px;
+		--gs-gap: 16px;
+		--gs-font-base: 14px;
 		--font-display: "Noto Serif SC", "Songti SC", "STSong", serif;
 		--font-ui: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", sans-serif;
 		--font-mono: "SFMono-Regular", ui-monospace, "Cascadia Mono", Consolas, monospace;
 		--radius-sm: 6px;
 		--radius-md: 10px;
 		--radius-lg: 14px;
-		--shadow-xs: 0 1px 2px rgba(24, 23, 21, 0.04);
-		--shadow-sm: 0 2px 8px -2px rgba(24, 23, 21, 0.06), 0 1px 2px rgba(24, 23, 21, 0.03);
-		--shadow-md: 0 16px 40px -12px rgba(24, 23, 21, 0.14);
+		--shadow-xs: 0 1px 2px rgba(17, 24, 39, 0.04);
+		--shadow-sm: 0 2px 10px -2px rgba(17, 24, 39, 0.06);
+		--shadow-md: 0 18px 42px -12px rgba(17, 24, 39, 0.16);
 		min-height: 100vh;
 		color: var(--ink);
 		font-family: var(--font-ui);
-		font-size: 14px;
+		font-size: var(--gs-font-base);
 		background-color: var(--paper);
 		-webkit-font-smoothing: antialiased;
 	}
@@ -69,9 +78,9 @@
 
 	.gs-page {
 		width: 100%;
-		max-width: 1380px;
+		max-width: 1400px;
 		margin: 0 auto;
-		padding: 28px 36px 52px;
+		padding: var(--gs-page-pad);
 		box-sizing: border-box;
 	}
 
@@ -80,7 +89,7 @@
 		background-color: var(--paper-card);
 		border: 1px solid var(--line);
 		border-radius: var(--radius-lg);
-		padding: 24px;
+		padding: var(--gs-card-pad);
 		flex-direction: column;
 		box-shadow: var(--shadow-xs);
 	}
@@ -234,7 +243,7 @@
 
 	.gs-table-header {
 		flex-direction: row;
-		background-color: #faf9f6;
+		background-color: var(--table-head-bg);
 		border-top: 1px solid var(--line);
 		border-bottom: 1px solid var(--line);
 		border-radius: 8px 8px 0 0;
@@ -243,25 +252,25 @@
 	.gs-table-row {
 		position: relative;
 		flex-direction: row;
-		border-bottom: 1px solid #f1eee8;
+		border-bottom: 1px solid var(--line);
 		transition: background-color 0.14s ease;
 	}
 
 	.gs-table-row:hover {
-		background-color: #faf9f7;
+		background-color: var(--hover-bg);
 	}
 
 	.gs-th {
 		font-size: 12px;
 		color: var(--muted);
 		font-weight: 500;
-		padding: 11px 14px;
+		padding: 10px 14px;
 	}
 
 	.gs-td {
 		font-size: 13.5px;
 		color: var(--ink-soft);
-		padding: 14px;
+		padding: var(--gs-cell-py) 14px;
 		align-items: center;
 		flex-direction: row;
 	}
