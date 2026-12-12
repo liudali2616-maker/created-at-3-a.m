@@ -68,6 +68,9 @@ gleaned-shadows-server/deploy/lite/console/
 .env
 .env.*
 !.env.example
+!.env.development
+!.env.pre
+!.env.production
 application-local.yml
 application-local.yaml
 

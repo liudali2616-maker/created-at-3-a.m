@@ -1,7 +1,7 @@
 # API 说明（一期）
 
 - 开发地址：`http://localhost:9200`
-- 生产同域：`https://<domain>/api/v1/**`、`https://<domain>/admin/v1/**`
+- 生产同域：`https://3am.liudali.icu/api/v1/**`、`https://3am.liudali.icu/admin/v1/**`
 - 认证：`Authorization: Bearer <token>`（Sa-Token，成员与管理员为两套会话）
 - ID：所有 `id` / `xxxId` 字段为 **字符串**（雪花 ID 防止 JS 精度丢失）
 - 统一响应：`{ "code": 0, "message": "ok", "data": ..., "traceId": "..." }`

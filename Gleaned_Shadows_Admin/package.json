@@ -3,10 +3,14 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev:h5": "uni",
-    "build:h5": "uni build",
-    "dev:mp-weixin": "uni -p mp-weixin",
-    "build:mp-weixin": "uni build -p mp-weixin"
+    "dev:h5": "uni --mode development",
+    "dev:pre:h5": "uni --mode pre",
+    "build:h5": "uni build --mode production",
+    "build:pre:h5": "uni build --mode pre",
+    "dev:mp-weixin": "uni -p mp-weixin --mode development",
+    "dev:pre:mp-weixin": "uni -p mp-weixin --mode pre",
+    "build:mp-weixin": "uni build -p mp-weixin --mode production",
+    "build:pre:mp-weixin": "uni build -p mp-weixin --mode pre"
   },
   "dependencies": {
     "@dcloudio/uni-app": "3.0.0-5030420261029002",
