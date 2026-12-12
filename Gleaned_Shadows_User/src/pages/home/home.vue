@@ -4,14 +4,21 @@
 			<view class="header">
 				<view class="brand-col">
 					<text class="brand gs-serif">页间拾影</text>
+					<text class="brand-sub">GLEANED SHADOWS</text>
 				</view>
 				<view class="search-entry" @click="goSearch">
-					<view class="search-lens"></view>
+					<text class="search-icon">⌕</text>
 					<text class="search-placeholder">搜索书名、作者</text>
 				</view>
 			</view>
 
-			<view v-if="loading" class="gs-mt12">
+			<view class="quote-card">
+				<text class="quote-mark">“</text>
+				<text class="quote-text gs-serif">{{ quote }}</text>
+				<text class="quote-from">— 今日寄语</text>
+			</view>
+
+			<view v-if="loading">
 				<gs-skeleton :count="3"></gs-skeleton>
 			</view>
 
@@ -24,45 +31,38 @@
 			</view>
 
 			<template v-else>
-				<view v-if="featured.length > 0" class="hero-card" @click="openNovel(featured[0])">
-					<view class="hero-glow"></view>
-					<view class="hero-body">
+				<view v-if="featured.length > 0" class="section">
+					<view class="section-head">
+						<text class="gs-section-title gs-serif">精选</text>
+						<text class="section-more" @click="goLibrary('')">全部作品 ›</text>
+					</view>
+					<view class="feature-card" @click="openNovel(featured[0])">
 						<gs-book-cover :title="featured[0].title" :author="featured[0].authorName" :cover-url="featured[0].coverUrl" size="lg"></gs-book-cover>
-						<view class="hero-info">
-							<view class="hero-pill">
-								<text class="hero-pill-text">编辑精选</text>
-							</view>
-							<text class="hero-title gs-serif">{{ featured[0].title }}</text>
-							<text class="hero-author">{{ featured[0].authorName }}</text>
-							<text class="hero-summary">{{ featured[0].summary || '翻开第一页，进入这个故事。' }}</text>
-							<view class="hero-bottom">
-								<text class="hero-meta">{{ featured[0].chapterCount }} 章 · {{ formatWords(featured[0].wordCount) }}</text>
-								<view class="hero-cta">
-									<text class="hero-cta-text">阅读</text>
-								</view>
-							</view>
+						<view class="feature-info">
+							<text class="feature-tag">夜深了，读点什么</text>
+							<text class="feature-title gs-serif">{{ featured[0].title }}</text>
+							<text class="feature-author">{{ featured[0].authorName }}</text>
+							<text class="feature-summary">{{ featured[0].summary }}</text>
+							<text class="feature-meta">{{ featured[0].chapterCount }} 章 · {{ formatWords(featured[0].wordCount) }}</text>
 						</view>
 					</view>
 				</view>
 
-				<view v-if="categories.length > 0" class="category-bar">
-					<scroll-view class="cat-scroll" scroll-x="true" :show-scrollbar="false">
-						<view class="cat-row">
-							<view class="cat-pill cat-pill-all" @click="goLibrary('')">
-								<text class="cat-pill-text">全部书库</text>
-							</view>
-							<view v-for="item in categories" :key="item.id" class="cat-pill" @click="goLibrary(item.id)">
-								<text class="cat-pill-text">{{ item.name }}</text>
-								<text class="cat-pill-count">{{ item.novelCount }}</text>
-							</view>
+				<view v-if="categories.length > 0" class="section">
+					<view class="section-head">
+						<text class="gs-section-title gs-serif">分类</text>
+					</view>
+					<view class="category-grid">
+						<view v-for="item in categories" :key="item.id" class="category-item" @click="goLibrary(item.id)">
+							<text class="category-name">{{ item.name }}</text>
+							<text class="category-count">{{ item.novelCount }} 本</text>
 						</view>
-					</scroll-view>
+					</view>
 				</view>
 
 				<view v-if="latest.length > 0" class="section">
 					<view class="section-head">
 						<text class="gs-section-title gs-serif">最近上架</text>
-						<text class="section-more" @click="goLibrary('')">全部作品 ›</text>
 					</view>
 					<scroll-view class="latest-scroll" scroll-x="true" :show-scrollbar="false">
 						<view class="latest-row">
@@ -78,28 +78,26 @@
 				<view v-if="hot.length > 0" class="section">
 					<view class="section-head">
 						<text class="gs-section-title gs-serif">热门在读</text>
-						<text class="section-more" @click="goLibrary('')">榜单 ›</text>
 					</view>
 					<view class="hot-list">
 						<view v-for="(item, index) in hot" :key="item.id" class="hot-row" @click="openNovel(item)">
-							<view :class="index < 3 ? 'hot-rank-badge hot-rank-top' : 'hot-rank-badge'">
-								<text :class="index < 3 ? 'hot-rank-num hot-rank-num-top' : 'hot-rank-num'">{{ index + 1 }}</text>
-							</view>
+							<text :class="index < 3 ? 'hot-rank hot-rank-top' : 'hot-rank'">{{ index + 1 }}</text>
 							<gs-book-cover :title="item.title" :author="item.authorName" :cover-url="item.coverUrl" size="sm"></gs-book-cover>
 							<view class="hot-info">
 								<text class="hot-title">{{ item.title }}</text>
 								<text class="hot-author">{{ item.authorName }}</text>
 								<text class="hot-meta">{{ formatNumber(item.viewCount) }} 阅读 · {{ item.chapterCount }} 章</text>
 							</view>
+							<text class="hot-arrow">›</text>
 						</view>
 					</view>
 				</view>
 
-				<gs-empty v-if="isEmpty" title="书库还空着" text="第一本故事正在路上，稍后再来看看吧" action-text="去书库" @action="goLibrary('')"></gs-empty>
+				<gs-empty v-if="isEmpty" title="书架还空着" text="第一本故事正在路上，先去书库逛逛吧" action-text="去书库" @action="goLibrary('')"></gs-empty>
 			</template>
 
 			<view class="footer">
-				<text class="footer-text">页间拾影 · 静心阅读每一页</text>
+				<text class="footer-text">页间拾影 · 在故事里等到天亮</text>
 			</view>
 		</view>
 	</view>
@@ -123,6 +121,8 @@
 	const featured = ref<Novel[]>([])
 	const latest = ref<Novel[]>([])
 	const hot = ref<Novel[]>([])
+
+	const quote = ref('有些故事，只有在深夜才肯开口。')
 
 	const isEmpty = computed(() => {
 		return categories.value.length === 0 && latest.value.length === 0 && hot.value.length === 0
@@ -169,61 +169,50 @@
 		flex-direction: row;
 		align-items: center;
 		justify-content: space-between;
-		padding: 16px 0 14px;
-		gap: 14px;
+		padding: 18px 0 14px;
 	}
 
 	.brand-col {
 		flex-direction: column;
-		flex-shrink: 0;
 	}
 
 	.brand {
-		font-size: 22px;
+		font-size: 24px;
 		font-weight: 700;
 		color: var(--gs-text);
-		letter-spacing: 2px;
+		letter-spacing: 3px;
+	}
+
+	.brand-sub {
+		font-size: 9px;
+		letter-spacing: 3px;
+		color: var(--gs-accent);
+		margin-top: 3px;
 	}
 
 	.search-entry {
-		flex: 1;
-		max-width: 240px;
 		flex-direction: row;
 		align-items: center;
-		height: 36px;
+		height: 34px;
 		padding: 0 14px;
-		border-radius: 18px;
+		border-radius: 17px;
 		background-color: var(--gs-surface);
-		box-shadow: 0 2px 10px -4px rgba(0, 0, 0, 0.07);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.12);
 	}
 
-	.search-lens {
-		width: 11px;
-		height: 11px;
-		border-radius: 50%;
-		border: 1.5px solid var(--gs-muted);
-		margin-right: 8px;
-		position: relative;
-		flex-shrink: 0;
-	}
-
-	.search-lens::after {
-		content: "";
-		position: absolute;
-		width: 5px;
-		height: 1.5px;
-		background-color: var(--gs-muted);
-		right: -4px;
-		bottom: -2px;
-		transform: rotate(45deg);
+	.search-icon {
+		font-size: 15px;
+		color: var(--gs-sub);
+		margin-right: 6px;
 	}
 
 	.search-placeholder {
-		font-size: 12.5px;
+		font-size: 12px;
 		color: var(--gs-muted);
 	}
 
 	/* #ifdef MP-WEIXIN */
+	/* 小程序顶部：品牌与胶囊同行，搜索框独占一行，既不遮挡也不留大片空白 */
 	.header {
 		padding: 4px 0 12px;
 		flex-wrap: wrap;
@@ -231,166 +220,42 @@
 
 	.search-entry {
 		width: 100%;
-		max-width: none;
 		margin-top: 10px;
 		box-sizing: border-box;
 	}
 	/* #endif */
 
-	.hero-card {
-		position: relative;
-		overflow: hidden;
-		border-radius: 20px;
+	.quote-card {
 		background-color: var(--gs-surface);
-		padding: 20px;
-		margin-top: 4px;
-		box-shadow: 0 12px 30px -12px rgba(28, 26, 23, 0.12);
-	}
-
-	.hero-glow {
-		position: absolute;
-		right: -40px;
-		top: -50px;
-		width: 180px;
-		height: 180px;
-		border-radius: 50%;
-		background-color: rgba(var(--gs-accent-rgb), 0.12);
-		filter: blur(36px);
-	}
-
-	.hero-body {
-		position: relative;
-		z-index: 2;
-		flex-direction: row;
-		align-items: stretch;
-	}
-
-	.hero-info {
-		flex: 1;
-		min-width: 0;
-		margin-left: 16px;
-		flex-direction: column;
-		justify-content: space-between;
-	}
-
-	.hero-pill {
-		align-self: flex-start;
-		padding: 3px 9px;
-		border-radius: 999px;
-		background-color: rgba(var(--gs-accent-rgb), 0.14);
-	}
-
-	.hero-pill-text {
-		font-size: 10.5px;
-		font-weight: 600;
-		color: var(--gs-accent);
-		letter-spacing: 0.04em;
-	}
-
-	.hero-title {
-		font-size: 19px;
-		font-weight: 700;
-		color: var(--gs-text);
-		margin-top: 8px;
-		line-height: 1.3;
-		display: -webkit-box;
-		-webkit-line-clamp: 2;
-		-webkit-box-orient: vertical;
-		overflow: hidden;
-	}
-
-	.hero-author {
-		font-size: 12px;
-		color: var(--gs-sub);
-		margin-top: 4px;
-	}
-
-	.hero-summary {
-		font-size: 12.5px;
-		color: var(--gs-muted);
-		line-height: 1.55;
-		margin-top: 8px;
-		display: -webkit-box;
-		-webkit-line-clamp: 2;
-		-webkit-box-orient: vertical;
-		overflow: hidden;
-	}
-
-	.hero-bottom {
-		flex-direction: row;
-		align-items: center;
-		justify-content: space-between;
-		margin-top: 12px;
-	}
-
-	.hero-meta {
-		font-size: 11px;
-		color: var(--gs-muted);
-	}
-
-	.hero-cta {
-		height: 28px;
-		padding: 0 14px;
+		border: 1px solid rgba(var(--gs-accent-rgb), 0.24);
 		border-radius: 14px;
-		background-color: var(--gs-accent);
-		align-items: center;
-		justify-content: center;
-		flex-direction: row;
+		padding: 18px 18px 14px;
+		flex-direction: column;
+		position: relative;
 	}
 
-	.hero-cta-text {
-		font-size: 12px;
-		font-weight: 600;
-		color: var(--gs-accent-text);
+	.quote-mark {
+		font-size: 34px;
+		line-height: 30px;
+		color: rgba(var(--gs-accent-rgb), 0.45);
 	}
 
-	.category-bar {
-		margin-top: 20px;
-	}
-
-	.cat-scroll {
-		width: 100%;
-	}
-
-	.cat-row {
-		flex-direction: row;
-		gap: 10px;
-		padding-bottom: 4px;
-	}
-
-	.cat-pill {
-		flex-shrink: 0;
-		height: 34px;
-		padding: 0 14px;
-		border-radius: 17px;
-		background-color: var(--gs-surface);
-		flex-direction: row;
-		align-items: center;
-		gap: 6px;
-		box-shadow: 0 2px 8px -4px rgba(0, 0, 0, 0.06);
-	}
-
-	.cat-pill-all {
-		background-color: var(--gs-text);
-	}
-
-	.cat-pill-all .cat-pill-text {
-		color: var(--gs-bg);
-	}
-
-	.cat-pill-text {
-		font-size: 12.5px;
-		font-weight: 500;
+	.quote-text {
+		font-size: 15px;
+		line-height: 24px;
 		color: var(--gs-text);
+		margin-top: 4px;
 	}
 
-	.cat-pill-count {
-		font-size: 11px;
+	.quote-from {
+		font-size: 10px;
 		color: var(--gs-muted);
+		margin-top: 12px;
+		align-self: flex-end;
 	}
 
 	.section {
-		margin-top: 28px;
+		margin-top: 26px;
 	}
 
 	.section-head {
@@ -401,131 +266,179 @@
 	}
 
 	.section-more {
-		font-size: 12.5px;
+		font-size: 11px;
+		color: var(--gs-sub);
+	}
+
+	.feature-card {
+		flex-direction: row;
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.12);
+		border-radius: 16px;
+		padding: 16px;
+	}
+
+	.feature-info {
+		flex: 1;
+		flex-direction: column;
+		padding-left: 16px;
+	}
+
+	.feature-tag {
+		font-size: 10px;
+		color: var(--gs-accent);
+		letter-spacing: 1px;
+	}
+
+	.feature-title {
+		font-size: 19px;
+		font-weight: 700;
+		color: var(--gs-text);
+		margin-top: 8px;
+	}
+
+	.feature-author {
+		font-size: 11px;
+		color: var(--gs-sub);
+		margin-top: 4px;
+	}
+
+	.feature-summary {
+		font-size: 12px;
+		line-height: 19px;
+		color: var(--gs-sub);
+		margin-top: 10px;
+		max-height: 57px;
+		overflow: hidden;
+	}
+
+	.feature-meta {
+		font-size: 10px;
+		color: var(--gs-accent);
+		margin-top: 10px;
+	}
+
+	.category-grid {
+		flex-direction: row;
+		flex-wrap: wrap;
+	}
+
+	.category-item {
+		width: 30%;
+		margin-right: 3%;
+		margin-bottom: 10px;
+		background-color: var(--gs-surface);
+		border: 1px solid rgba(var(--gs-text-rgb), 0.1);
+		border-radius: 12px;
+		padding: 12px;
+		box-sizing: border-box;
+		flex-direction: column;
+	}
+
+	.category-name {
+		font-size: 13px;
+		color: var(--gs-text);
+	}
+
+	.category-count {
+		font-size: 10px;
 		color: var(--gs-muted);
+		margin-top: 4px;
 	}
 
 	.latest-scroll {
 		width: 100%;
+		white-space: nowrap;
 	}
 
 	.latest-row {
 		flex-direction: row;
-		gap: 14px;
-		padding: 2px 2px 8px;
 	}
 
 	.latest-item {
-		width: 102px;
-		flex-shrink: 0;
+		width: 108px;
+		margin-right: 14px;
 		flex-direction: column;
 	}
 
 	.latest-title {
-		font-size: 13px;
-		font-weight: 600;
+		font-size: 12px;
 		color: var(--gs-text);
-		margin-top: 9px;
-		line-height: 1.35;
-		display: -webkit-box;
-		-webkit-line-clamp: 1;
-		-webkit-box-orient: vertical;
+		margin-top: 8px;
 		overflow: hidden;
+		white-space: nowrap;
+		text-overflow: ellipsis;
 	}
 
 	.latest-author {
-		font-size: 11px;
+		font-size: 10px;
 		color: var(--gs-muted);
 		margin-top: 3px;
-		overflow: hidden;
-		text-overflow: ellipsis;
-		white-space: nowrap;
 	}
 
 	.hot-list {
-		background-color: var(--gs-surface);
-		border-radius: 18px;
-		padding: 6px 16px;
-		box-shadow: 0 6px 20px -10px rgba(0, 0, 0, 0.07);
+		flex-direction: column;
 	}
 
 	.hot-row {
 		flex-direction: row;
 		align-items: center;
-		padding: 14px 0;
-		border-bottom: 1px solid rgba(var(--gs-text-rgb), 0.06);
+		padding: 12px 0;
+		border-bottom: 1px solid rgba(var(--gs-text-rgb), 0.08);
 	}
 
-	.hot-row:last-child {
-		border-bottom-width: 0;
-	}
-
-	.hot-rank-badge {
-		width: 24px;
-		height: 24px;
-		border-radius: 7px;
-		background-color: var(--gs-surface-2);
-		align-items: center;
-		justify-content: center;
-		margin-right: 12px;
-		flex-shrink: 0;
-	}
-
-	.hot-rank-top {
-		background-color: rgba(var(--gs-accent-rgb), 0.16);
-	}
-
-	.hot-rank-num {
-		font-size: 12px;
-		font-weight: 700;
+	.hot-rank {
+		width: 22px;
+		font-size: 13px;
 		color: var(--gs-muted);
 	}
 
-	.hot-rank-num-top {
+	.hot-rank-top {
 		color: var(--gs-accent);
+		font-weight: 700;
 	}
 
 	.hot-info {
 		flex: 1;
-		min-width: 0;
-		margin-left: 14px;
 		flex-direction: column;
+		margin-left: 12px;
 	}
 
 	.hot-title {
-		font-size: 15px;
-		font-weight: 600;
+		font-size: 14px;
 		color: var(--gs-text);
-		overflow: hidden;
-		text-overflow: ellipsis;
-		white-space: nowrap;
 	}
 
 	.hot-author {
-		font-size: 12px;
+		font-size: 10px;
 		color: var(--gs-sub);
 		margin-top: 4px;
 	}
 
 	.hot-meta {
-		font-size: 11px;
+		font-size: 10px;
 		color: var(--gs-muted);
-		margin-top: 6px;
+		margin-top: 4px;
 	}
 
-	.footer {
-		padding: 36px 0 18px;
-		align-items: center;
-	}
-
-	.footer-text {
-		font-size: 11.5px;
-		color: var(--gs-faint);
-		letter-spacing: 0.08em;
+	.hot-arrow {
+		font-size: 18px;
+		color: var(--gs-muted);
 	}
 
 	.retry-text {
 		font-size: 12px;
 		color: var(--gs-text);
+	}
+
+	.footer {
+		align-items: center;
+		padding: 36px 0 12px;
+	}
+
+	.footer-text {
+		font-size: 10px;
+		color: var(--gs-faint);
+		letter-spacing: 1px;
 	}
 </style>
