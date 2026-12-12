@@ -7,6 +7,7 @@ import com.gleanedshadows.application.novel.command.UpdateChapterCmd;
 import com.gleanedshadows.application.novel.dto.ChapterDTO;
 import com.gleanedshadows.application.novel.dto.ChapterDetailDTO;
 import com.gleanedshadows.common.result.Result;
+import com.gleanedshadows.interfaces.admin.request.ChapterOrderRequest;
 import com.gleanedshadows.interfaces.admin.request.ChapterRequest;
 import com.gleanedshadows.interfaces.admin.request.MoveChapterRequest;
 import jakarta.validation.Valid;
@@ -66,6 +67,13 @@ public class AdminChapterController {
     @DeleteMapping("/{chapterId}")
     public Result<Void> delete(@PathVariable Long novelId, @PathVariable Long chapterId) {
         chapterCommandService.delete(novelId, chapterId);
+        return Result.ok();
+    }
+
+    @PutMapping("/order")
+    public Result<Void> reorder(@PathVariable Long novelId,
+                                @Valid @RequestBody ChapterOrderRequest request) {
+        chapterCommandService.reorder(novelId, request.ids());
         return Result.ok();
     }
 

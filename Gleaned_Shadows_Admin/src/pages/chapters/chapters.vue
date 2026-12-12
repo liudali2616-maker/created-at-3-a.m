@@ -15,6 +15,9 @@
 					<view class="gs-btn gs-btn-sm gs-ml8" @click="openAddVolume">
 						<text class="btn-text">+ 新增卷</text>
 					</view>
+					<view class="gs-btn gs-btn-sm gs-ml8" @click="openSmartSort">
+						<text class="btn-text">智能排序</text>
+					</view>
 					<view class="gs-btn gs-btn-sm gs-ml8" @click="pickFolder">
 						<text class="btn-text">导入文件夹</text>
 					</view>
@@ -30,6 +33,7 @@
 
 			<view class="gs-card">
 				<view class="gs-table-header">
+					<text class="gs-th drag-col"></text>
 					<text class="gs-th seq-col">序号</text>
 					<text class="gs-th title-col">章节标题</text>
 					<text class="gs-th words-col">字数</text>
@@ -42,29 +46,40 @@
 					<text class="empty-hint">可以新增章节、导入单个文件，或导入整个文件夹自动按卷分章</text>
 				</view>
 				<view v-for="group in groups" :key="group.key">
-					<view v-if="group.volume != null" class="vol-head">
+					<view v-if="group.volume != null" class="vol-head" @click="toggleGroup(group.key)">
+						<text class="vol-toggle">{{ isExpanded(group.key) ? '▾' : '▸' }}</text>
 						<text class="vol-seq">卷 {{ group.volume.seq }}</text>
 						<text class="vol-title">{{ group.volume.title }}</text>
 						<text class="vol-count">{{ group.chapters.length }} 章</text>
-						<view class="vol-actions">
+						<view class="vol-actions" @click.stop>
 							<text class="row-link" @click="openRenameVolume(group.volume)">重命名</text>
 							<text class="row-link row-link-danger" @click="removeVolume(group.volume)">删除卷</text>
 						</view>
 					</view>
-					<view v-for="chapter in group.chapters" :key="chapter.id" class="gs-table-row">
-						<text class="gs-td seq-col seq-text">{{ chapter.seq }}</text>
-						<text class="gs-td title-col chapter-title">{{ chapter.title }}</text>
-						<text class="gs-td words-col seq-text">{{ formatNumber(chapter.wordCount) }}</text>
-						<text class="gs-td time-col seq-text">{{ formatDate(chapter.updatedAt) }}</text>
-						<view class="gs-td action-col">
-							<text class="row-link" @click="openEdit(chapter)">编辑</text>
-							<text v-if="canMoveUp(chapter)" class="row-link" @click="move(chapter, 'UP')">上移</text>
-							<text v-if="canMoveDown(chapter)" class="row-link" @click="move(chapter, 'DOWN')">下移</text>
-							<text class="row-link row-link-danger" @click="remove(chapter)">删除</text>
+					<view v-if="isExpanded(group.key)">
+						<view v-for="chapter in pagedChapters(group)" :key="chapter.id" :data-chapter-id="chapter.id" :class="draggingId === chapter.id ? 'gs-table-row row-dragging' : 'gs-table-row'">
+							<view class="gs-td drag-col">
+								<text class="drag-handle" :data-drag-handle="chapter.id">⠿</text>
+							</view>
+							<text class="gs-td seq-col seq-text">{{ chapter.seq }}</text>
+							<text class="gs-td title-col chapter-title">{{ chapter.title }}</text>
+							<text class="gs-td words-col seq-text">{{ formatNumber(chapter.wordCount) }}</text>
+							<text class="gs-td time-col seq-text">{{ formatDate(chapter.updatedAt) }}</text>
+							<view class="gs-td action-col">
+								<text class="row-link" @click="openEdit(chapter)">编辑</text>
+								<text v-if="canMoveUp(chapter)" class="row-link" @click="move(chapter, 'UP')">上移</text>
+								<text v-if="canMoveDown(chapter)" class="row-link" @click="move(chapter, 'DOWN')">下移</text>
+								<text class="row-link row-link-danger" @click="remove(chapter)">删除</text>
+							</view>
 						</view>
-					</view>
-					<view v-if="group.volume != null && group.chapters.length === 0" class="vol-empty">
-						<text class="vol-empty-text">该卷暂无章节</text>
+						<view v-if="group.chapters.length === 0" class="vol-empty">
+							<text class="vol-empty-text">该卷暂无章节</text>
+						</view>
+						<view v-if="pageTotal(group) > 1" class="pager">
+							<text :class="currentPage(group) <= 1 ? 'pager-btn pager-btn-off' : 'pager-btn'" @click="turnPage(group, -1)">上一页</text>
+							<text class="pager-info">第 {{ currentPage(group) }} / {{ pageTotal(group) }} 页 · 共 {{ group.chapters.length }} 章</text>
+							<text :class="currentPage(group) >= pageTotal(group) ? 'pager-btn pager-btn-off' : 'pager-btn'" @click="turnPage(group, 1)">下一页</text>
+						</view>
 					</view>
 				</view>
 			</view>
@@ -134,11 +149,59 @@
 				</view>
 			</view>
 		</gs-modal>
+
+		<gs-modal :visible="sortVisible" title="智能排序预览" @close="sortVisible = false">
+			<view class="field">
+				<text class="conflict-text">将按标题中的章节号在每卷内重排，共 {{ sortTotalMoved }} 章位置会变化。</text>
+				<text class="conflict-hint">卷的先后顺序不变，确认后全章序号重排为 1 至 {{ chapters.length }}，小程序目录按新顺序展示。</text>
+			</view>
+			<view class="sort-list">
+				<view v-for="(item, index) in sortPreview" :key="index" class="sort-row">
+					<text class="sort-from">{{ item.from }}</text>
+					<text class="sort-arrow">→</text>
+					<text class="sort-to">{{ item.to }}</text>
+					<text class="sort-title">{{ item.title }}</text>
+				</view>
+				<text v-if="sortTotalMoved > sortPreview.length" class="sort-more">…另有 {{ sortTotalMoved - sortPreview.length }} 章位置变化</text>
+			</view>
+			<view class="modal-actions">
+				<view class="gs-btn" @click="sortVisible = false">
+					<text class="btn-text">取消</text>
+				</view>
+				<view :class="sorting ? 'gs-btn gs-btn-primary gs-ml8 btn-disabled' : 'gs-btn gs-btn-primary gs-ml8'" @click="applySmartSort">
+					<text class="btn-text-light">{{ sorting ? '排序中…' : '确认排序' }}</text>
+				</view>
+			</view>
+		</gs-modal>
+
+		<gs-modal :visible="conflictVisible" title="存在同名章节" @close="resolveConflict('cancel')">
+			<view class="field">
+				<text class="conflict-text">当前卷下已存在章节「{{ conflictTitle }}」。</text>
+				<text class="conflict-hint">覆盖会用导入文件的内容替换原章节，跳过则保留原章节。</text>
+			</view>
+			<view class="check-row" @click="conflictApplyAll = !conflictApplyAll">
+				<view :class="conflictApplyAll ? 'checkbox checkbox-on' : 'checkbox'">
+					<text v-if="conflictApplyAll" class="checkbox-mark">✓</text>
+				</view>
+				<text class="check-text">后续同名章节都按本次选择处理</text>
+			</view>
+			<view class="modal-actions">
+				<view class="gs-btn" @click="resolveConflict('cancel')">
+					<text class="btn-text">取消导入</text>
+				</view>
+				<view class="gs-btn gs-ml8" @click="resolveConflict('skip')">
+					<text class="btn-text">跳过</text>
+				</view>
+				<view class="gs-btn gs-btn-primary gs-ml8" @click="resolveConflict('overwrite')">
+					<text class="btn-text-light">覆盖</text>
+				</view>
+			</view>
+		</gs-modal>
 	</gs-shell>
 </template>
 
 <script setup lang="ts">
-	import { computed, ref } from 'vue'
+	import { computed, onMounted, ref } from 'vue'
 	import { onLoad } from '@dcloudio/uni-app'
 	import { requireLogin, request } from '../../common/api'
 	import { formatDate, formatNumber, statusClass, statusText } from '../../common/format'
@@ -149,6 +212,8 @@
 		volume: Volume | null
 		chapters: Chapter[]
 	}
+
+	const PAGE_SIZE = 50
 
 	const novelId = ref('')
 	const novel = ref<Novel | null>(null)
@@ -169,6 +234,20 @@
 	const volumeError = ref('')
 	const importing = ref(false)
 	const importProgress = ref('')
+	const collapsedGroups = ref<Record<string, boolean>>({})
+	const groupPages = ref<Record<string, number>>({})
+	const draggingId = ref('')
+	const conflictVisible = ref(false)
+	const conflictTitle = ref('')
+	const conflictApplyAll = ref(false)
+	const sortVisible = ref(false)
+	const sorting = ref(false)
+	const sortPreview = ref<{ from: number; to: number; title: string }[]>([])
+	const sortTotalMoved = ref(0)
+	const sortTargetIds = ref<string[]>([])
+
+	let conflictResolver: ((action: string) => void) | null = null
+	let conflictAutoAction = ''
 
 	const groups = computed<VolumeGroup[]>(() => {
 		if (volumes.value.length === 0) {
@@ -192,6 +271,12 @@
 		}
 		novelId.value = options == null || options.novelId == null ? '' : String(options.novelId)
 		loadAll()
+	})
+
+	onMounted(() => {
+		// #ifdef H5
+		document.addEventListener('mousedown', onDocumentMouseDown)
+		// #endif
 	})
 
 	function loadAll() {
@@ -221,22 +306,263 @@
 			})
 	}
 
+	function isExpanded(key: string): boolean {
+		return collapsedGroups.value[key] !== true
+	}
+
+	function toggleGroup(key: string) {
+		collapsedGroups.value = Object.assign({}, collapsedGroups.value, { [key]: isExpanded(key) })
+	}
+
+	function pageTotal(group: VolumeGroup): number {
+		return Math.max(1, Math.ceil(group.chapters.length / PAGE_SIZE))
+	}
+
+	function currentPage(group: VolumeGroup): number {
+		const stored = groupPages.value[group.key]
+		const page = stored == null ? 1 : stored
+		return Math.min(Math.max(1, page), pageTotal(group))
+	}
+
+	function pagedChapters(group: VolumeGroup): Chapter[] {
+		const page = currentPage(group)
+		const start = (page - 1) * PAGE_SIZE
+		return group.chapters.slice(start, start + PAGE_SIZE)
+	}
+
+	function turnPage(group: VolumeGroup, delta: number) {
+		const target = Math.min(Math.max(1, currentPage(group) + delta), pageTotal(group))
+		groupPages.value = Object.assign({}, groupPages.value, { [group.key]: target })
+	}
+
+	function groupKeyOf(chapter: Chapter): string {
+		return chapter.volumeId == null ? '' : chapter.volumeId
+	}
+
 	function globalIndex(chapter: Chapter): number {
 		return chapters.value.findIndex((item) => item.id === chapter.id)
 	}
 
-	function sameVolume(first: Chapter, second: Chapter): boolean {
-		return (first.volumeId == null ? '' : first.volumeId) === (second.volumeId == null ? '' : second.volumeId)
-	}
-
 	function canMoveUp(chapter: Chapter): boolean {
 		const index = globalIndex(chapter)
-		return index > 0 && sameVolume(chapters.value[index - 1], chapter)
+		return index > 0 && groupKeyOf(chapters.value[index - 1]) === groupKeyOf(chapter)
 	}
 
 	function canMoveDown(chapter: Chapter): boolean {
 		const index = globalIndex(chapter)
-		return index >= 0 && index < chapters.value.length - 1 && sameVolume(chapters.value[index + 1], chapter)
+		return index >= 0 && index < chapters.value.length - 1
+			&& groupKeyOf(chapters.value[index + 1]) === groupKeyOf(chapter)
+	}
+
+	let draggedId = ''
+	let orderChanged = false
+
+	function onDocumentMouseDown(event: any) {
+		const target = event == null ? null : event.target
+		if (target == null || typeof target.closest !== 'function') {
+			return
+		}
+		const handle = target.closest('[data-drag-handle]')
+		if (handle == null) {
+			return
+		}
+		const chapterId = handle.getAttribute('data-drag-handle')
+		if (chapterId == null || chapterId.length === 0) {
+			return
+		}
+		if (event.preventDefault != null) {
+			event.preventDefault()
+		}
+		draggedId = chapterId
+		draggingId.value = chapterId
+		orderChanged = false
+		document.addEventListener('mousemove', onDragMove)
+		document.addEventListener('mouseup', onDragEnd)
+	}
+
+	function onDragMove(event: any) {
+		if (draggedId.length === 0) {
+			return
+		}
+		const element = document.elementFromPoint(event.clientX, event.clientY) as any
+		if (element == null || typeof element.closest !== 'function') {
+			return
+		}
+		const row = element.closest('[data-chapter-id]')
+		if (row == null) {
+			return
+		}
+		const targetId = row.getAttribute('data-chapter-id')
+		if (targetId == null || targetId === draggedId) {
+			return
+		}
+		const from = chapters.value.findIndex((item) => item.id === draggedId)
+		const to = chapters.value.findIndex((item) => item.id === targetId)
+		if (from < 0 || to < 0 || from === to) {
+			return
+		}
+		if (groupKeyOf(chapters.value[from]) !== groupKeyOf(chapters.value[to])) {
+			return
+		}
+		const list = chapters.value.slice()
+		const moved = list.splice(from, 1)[0]
+		list.splice(to, 0, moved)
+		chapters.value = list
+		orderChanged = true
+	}
+
+	function onDragEnd() {
+		document.removeEventListener('mousemove', onDragMove)
+		document.removeEventListener('mouseup', onDragEnd)
+		const chapterId = draggedId
+		draggedId = ''
+		draggingId.value = ''
+		if (!orderChanged || chapterId.length === 0) {
+			return
+		}
+		saveOrder()
+	}
+
+	function saveOrder() {
+		const ids = chapters.value.map((item) => item.id)
+		importProgress.value = '正在保存新顺序…'
+		request<any>('PUT', '/admin/v1/novels/' + novelId.value + '/chapters/order', { ids: ids })
+			.then(() => {
+				uni.showToast({ title: '顺序已保存', icon: 'success' })
+				importProgress.value = ''
+				loadAll()
+			})
+			.catch((error: any) => {
+				uni.showToast({ title: error.message, icon: 'none' })
+				importProgress.value = ''
+				loadAll()
+			})
+	}
+
+	const CN_DIGITS: Record<string, number> = {
+		零: 0, 〇: 0, 一: 1, 二: 2, 两: 2, 三: 3, 四: 4,
+		五: 5, 六: 6, 七: 7, 八: 8, 九: 9
+	}
+	const CN_UNITS: Record<string, number> = { 十: 10, 百: 100, 千: 1000 }
+	const CN_CHARS = '零〇一二三四五六七八九十百千两'
+
+	function parseChineseNumber(text: string): number {
+		let total = 0
+		let current = 0
+		for (const char of text) {
+			if (CN_DIGITS[char] != null) {
+				current = CN_DIGITS[char]
+			} else if (CN_UNITS[char] != null) {
+				total += (current === 0 ? 1 : current) * CN_UNITS[char]
+				current = 0
+			} else {
+				return -1
+			}
+		}
+		return total + current
+	}
+
+	function parseChapterNumber(title: string): number {
+		const text = title.replace(/[０-９]/g, (char) => String.fromCharCode(char.charCodeAt(0) - 65248)).trim()
+		if (text.length === 0) {
+			return Number.NaN
+		}
+		if (/^(序章|序言|序|楔子|引子|前言|开篇)/.test(text)) {
+			return 0
+		}
+		if (/^(尾声|后记|终章|大结局|番外)/.test(text)) {
+			return 999999
+		}
+		const digitPattern = text.match(new RegExp('第\\s*([0-9]+)\\s*[章回节篇]'))
+		if (digitPattern != null) {
+			return Number(digitPattern[1])
+		}
+		const cnPattern = text.match(new RegExp('第\\s*([' + CN_CHARS + ']+)\\s*[章回节篇]'))
+		if (cnPattern != null) {
+			const parsed = parseChineseNumber(cnPattern[1])
+			if (parsed >= 0) {
+				return parsed
+			}
+		}
+		const englishPattern = text.match(/[Cc]hapter\s*([0-9]+)/)
+		if (englishPattern != null) {
+			return Number(englishPattern[1])
+		}
+		const leadingDigit = text.match(/^\s*([0-9]{1,6})(?=\s|[.、,，:：_\-—]|$)/)
+		if (leadingDigit != null) {
+			return Number(leadingDigit[1])
+		}
+		const leadingCn = text.match(new RegExp('^\\s*([' + CN_CHARS + ']+)\\s*[、.\\s]'))
+		if (leadingCn != null) {
+			const parsed = parseChineseNumber(leadingCn[1])
+			if (parsed >= 0) {
+				return parsed
+			}
+		}
+		return Number.NaN
+	}
+
+	function smartOrderKey(chapter: Chapter): number {
+		const parsed = parseChapterNumber(chapter.title)
+		return Number.isNaN(parsed) ? chapter.seq : parsed
+	}
+
+	function openSmartSort() {
+		if (chapters.value.length < 2) {
+			uni.showToast({ title: '章节太少，无需排序', icon: 'none' })
+			return
+		}
+		const ordered: Chapter[] = []
+		for (const group of groups.value) {
+			const sortedGroup = group.chapters.slice().sort((first, second) => {
+				const diff = smartOrderKey(first) - smartOrderKey(second)
+				return diff === 0 ? first.seq - second.seq : diff
+			})
+			for (const chapter of sortedGroup) {
+				ordered.push(chapter)
+			}
+		}
+		const covered: Record<string, boolean> = {}
+		for (const chapter of ordered) {
+			covered[chapter.id] = true
+		}
+		for (const chapter of chapters.value) {
+			if (covered[chapter.id] !== true) {
+				ordered.push(chapter)
+			}
+		}
+		const moved = ordered.filter((chapter, index) => chapter.id !== chapters.value[index].id)
+		if (moved.length === 0) {
+			uni.showToast({ title: '当前已是正确顺序', icon: 'none' })
+			return
+		}
+		sortTargetIds.value = ordered.map((chapter) => chapter.id)
+		sortTotalMoved.value = moved.length
+		sortPreview.value = moved.slice(0, 8).map((chapter) => ({
+			from: chapter.seq,
+			to: ordered.findIndex((item) => item.id === chapter.id) + 1,
+			title: chapter.title
+		}))
+		sortVisible.value = true
+	}
+
+	function applySmartSort() {
+		if (sorting.value || sortTargetIds.value.length === 0) {
+			return
+		}
+		sorting.value = true
+		request<any>('PUT', '/admin/v1/novels/' + novelId.value + '/chapters/order', { ids: sortTargetIds.value })
+			.then(() => {
+				uni.showToast({ title: '已按章节号排序', icon: 'success' })
+				sortVisible.value = false
+				loadAll()
+			})
+			.catch((error: any) => {
+				uni.showToast({ title: error.message, icon: 'none' })
+			})
+			.finally(() => {
+				sorting.value = false
+			})
 	}
 
 	function openAdd() {
@@ -349,11 +675,57 @@
 		// #endif
 	}
 
+	function askConflict(title: string): Promise<string> {
+		if (conflictAutoAction.length > 0) {
+			return Promise.resolve(conflictAutoAction)
+		}
+		conflictTitle.value = title
+		conflictApplyAll.value = false
+		conflictVisible.value = true
+		return new Promise<string>((resolve) => {
+			conflictResolver = (action: string) => {
+				conflictVisible.value = false
+				if (conflictApplyAll.value && action !== 'cancel') {
+					conflictAutoAction = action
+				}
+				resolve(action)
+			}
+		})
+	}
+
+	function resolveConflict(action: string) {
+		const resolver = conflictResolver
+		conflictResolver = null
+		if (resolver != null) {
+			resolver(action)
+		}
+	}
+
+	function noteFileNumber(fileName: string): number {
+		const stem = fileName.replace(/\.[^.]+$/, '')
+		const parsed = parseChapterNumber(stem)
+		return Number.isNaN(parsed) ? Number.MAX_SAFE_INTEGER : parsed
+	}
+
 	async function importFolder(files: any[]) {
 		const docs = files
 			.filter((file) => file.name != null && /\.(txt|md|markdown)$/i.test(file.name))
 			.filter((file) => typeof file.webkitRelativePath === 'string' && file.webkitRelativePath.indexOf('/') >= 0)
-			.sort((first, second) => first.webkitRelativePath.localeCompare(second.webkitRelativePath))
+			.sort((first, second) => {
+				const firstPath: string = first.webkitRelativePath
+				const secondPath: string = second.webkitRelativePath
+				const firstDir = firstPath.substring(0, firstPath.lastIndexOf('/'))
+				const secondDir = secondPath.substring(0, secondPath.lastIndexOf('/'))
+				if (firstDir !== secondDir) {
+					return firstDir.localeCompare(secondDir)
+				}
+				const firstKey = noteFileNumber(first.name)
+				const secondKey = noteFileNumber(second.name)
+				if (firstKey !== secondKey) {
+					return firstKey - secondKey
+				}
+				return firstPath.localeCompare(secondPath)
+			})
 		if (docs.length === 0) {
 			uni.showToast({ title: '文件夹里没有 TXT / MD 文件', icon: 'none' })
 			return
@@ -361,40 +733,83 @@
 		const folderName = docs[0].webkitRelativePath.split('/')[0].trim().slice(0, 60)
 		const volumeName = folderName.length === 0 ? '导入卷' : folderName
 		importing.value = true
+		conflictAutoAction = ''
 		importProgress.value = '准备导入「' + volumeName + '」，共 ' + docs.length + ' 个文件…'
 		try {
 			let volume = volumes.value.find((item) => item.title === volumeName)
 			if (volume == null) {
 				volume = await request<Volume>('POST', '/admin/v1/novels/' + novelId.value + '/volumes', { title: volumeName })
 			}
-			let ok = 0
+			const existing: Record<string, Chapter> = {}
+			for (const chapter of chapters.value) {
+				if (chapter.volumeId === volume.id) {
+					existing[chapter.title.trim().toLowerCase()] = chapter
+				}
+			}
+			let created = 0
+			let overwritten = 0
+			let skipped = 0
 			let failed = 0
+			let cancelled = false
 			for (let index = 0; index < docs.length; index++) {
 				const file = docs[index]
 				importProgress.value = '正在导入 ' + (index + 1) + '/' + docs.length + '：' + file.name
 				const parsed = parseDocument(decodeText(await file.arrayBuffer()), file.name)
-				const title = parsed.title.length === 0 ? file.name.replace(/\.[^.]+$/, '') : parsed.title
+				const title = (parsed.title.length === 0 ? file.name.replace(/\.[^.]+$/, '') : parsed.title).trim()
 				if (parsed.content.length === 0) {
 					failed++
 					continue
 				}
+				const key = title.toLowerCase()
+				const hit = existing[key]
+				if (hit != null) {
+					const action = await askConflict(title)
+					if (action === 'cancel') {
+						cancelled = true
+						break
+					}
+					if (action === 'skip') {
+						skipped++
+						continue
+					}
+					try {
+						await request('PUT', '/admin/v1/novels/' + novelId.value + '/chapters/' + hit.id, {
+							title: title,
+							content: parsed.content
+						})
+						overwritten++
+					} catch (error) {
+						failed++
+					}
+					continue
+				}
 				try {
-					await request('POST', '/admin/v1/novels/' + novelId.value + '/chapters', {
+					const saved = await request<Chapter>('POST', '/admin/v1/novels/' + novelId.value + '/chapters', {
 						title: title,
 						content: parsed.content,
 						volumeId: volume.id
 					})
-					ok++
+					existing[key] = saved
+					created++
 				} catch (error) {
 					failed++
 				}
 			}
-			importProgress.value = '「' + volumeName + '」导入完成：成功 ' + ok + ' 章，失败 ' + failed + ' 章'
+			let summary = '「' + volumeName + '」'
+			if (cancelled) {
+				summary += '已取消；'
+			}
+			summary += '新增 ' + created + ' 章，覆盖 ' + overwritten + ' 章，跳过 ' + skipped + ' 章'
+			if (failed > 0) {
+				summary += '，失败 ' + failed + ' 章'
+			}
+			importProgress.value = summary
 			loadAll()
 		} catch (error: any) {
 			importProgress.value = '导入失败：' + error.message
 		} finally {
 			importing.value = false
+			conflictAutoAction = ''
 		}
 	}
 
@@ -602,6 +1017,12 @@
 		margin: 10px 0 6px 0;
 	}
 
+	.vol-toggle {
+		width: 18px;
+		font-size: 12px;
+		color: #8a6420;
+	}
+
 	.vol-seq {
 		font-size: 11px;
 		color: #8a6420;
@@ -635,8 +1056,48 @@
 		color: #b3ab9d;
 	}
 
+	.pager {
+		flex-direction: row;
+		align-items: center;
+		justify-content: flex-end;
+		padding: 10px 4px 4px 4px;
+	}
+
+	.pager-btn {
+		font-size: 12px;
+		color: #8a6420;
+		padding: 4px 8px;
+	}
+
+	.pager-btn-off {
+		color: #c9c1b2;
+	}
+
+	.pager-info {
+		font-size: 12px;
+		color: #6f685d;
+		margin: 0 10px;
+	}
+
+	.drag-col {
+		width: 34px;
+		align-items: center;
+		justify-content: center;
+	}
+
+	.drag-handle {
+		font-size: 14px;
+		color: #b3ab9d;
+		padding: 4px 6px;
+		cursor: move;
+	}
+
+	.row-dragging {
+		background-color: #f5efdf;
+	}
+
 	.seq-col {
-		width: 70px;
+		width: 60px;
 	}
 
 	.title-col {
@@ -644,7 +1105,7 @@
 	}
 
 	.words-col {
-		width: 90px;
+		width: 80px;
 	}
 
 	.time-col {
@@ -652,7 +1113,7 @@
 	}
 
 	.action-col {
-		width: 220px;
+		width: 200px;
 	}
 
 	.seq-text {
@@ -712,6 +1173,98 @@
 	.hint-text {
 		font-size: 12px;
 		color: #b3ab9d;
+	}
+
+	.conflict-text {
+		font-size: 13px;
+		color: #1d1b17;
+		margin-bottom: 8px;
+	}
+
+	.conflict-hint {
+		font-size: 12px;
+		color: #6f685d;
+	}
+
+	.sort-list {
+		flex-direction: column;
+		background-color: #f7f3ea;
+		border-radius: 8px;
+		padding: 8px 12px;
+		max-height: 240px;
+	}
+
+	.sort-row {
+		flex-direction: row;
+		align-items: center;
+		padding: 5px 0;
+	}
+
+	.sort-from {
+		width: 34px;
+		font-size: 12px;
+		color: #b3ab9d;
+	}
+
+	.sort-arrow {
+		width: 22px;
+		font-size: 12px;
+		color: #8a6420;
+	}
+
+	.sort-to {
+		width: 34px;
+		font-size: 12px;
+		font-weight: 700;
+		color: #8a6420;
+	}
+
+	.sort-title {
+		flex: 1;
+		font-size: 12px;
+		color: #1d1b17;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
+	.sort-more {
+		font-size: 12px;
+		color: #6f685d;
+		margin-top: 8px;
+	}
+
+	.check-row {
+		flex-direction: row;
+		align-items: center;
+		margin-bottom: 12px;
+	}
+
+	.checkbox {
+		width: 16px;
+		height: 16px;
+		border-radius: 4px;
+		border-width: 1px;
+		border-style: solid;
+		border-color: #ded6c6;
+		align-items: center;
+		justify-content: center;
+		margin-right: 8px;
+	}
+
+	.checkbox-on {
+		border-color: #8a6420;
+		background-color: #f5efdf;
+	}
+
+	.checkbox-mark {
+		font-size: 11px;
+		color: #8a6420;
+	}
+
+	.check-text {
+		font-size: 12px;
+		color: #4a443b;
 	}
 
 	.chip-row {

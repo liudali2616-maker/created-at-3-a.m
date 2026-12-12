@@ -20,8 +20,10 @@ import com.gleanedshadows.domain.novel.service.WordCounter;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
+import java.util.Set;
 
 @Service
 public class ChapterCommandService {
@@ -104,6 +106,28 @@ public class ChapterCommandService {
         getMetaOrThrow(novelId, chapterId);
         chapterRepository.deleteById(chapterId);
         chapterRepository.renumber(novelId);
+        refreshStats(novel);
+    }
+
+    /**
+     * 拖拽排序：ids 必须是该小说全部章节的一个排列。
+     */
+    @Transactional
+    public void reorder(Long novelId, List<Long> orderedChapterIds) {
+        Novel novel = getNovel(novelId);
+        List<Chapter> chapters = chapterRepository.findByNovelId(novelId);
+        if (chapters.isEmpty() || orderedChapterIds == null || orderedChapterIds.isEmpty()) {
+            throw new BizException(ErrorCode.BAD_REQUEST, "排序列表不能为空", null);
+        }
+        Set<Long> expected = new HashSet<>();
+        for (Chapter chapter : chapters) {
+            expected.add(chapter.id());
+        }
+        Set<Long> actual = new HashSet<>(orderedChapterIds);
+        if (actual.size() != orderedChapterIds.size() || !expected.equals(actual)) {
+            throw new BizException(ErrorCode.BAD_REQUEST, "排序列表与当前章节不一致，请刷新后重试", null);
+        }
+        chapterRepository.reorder(novelId, orderedChapterIds);
         refreshStats(novel);
     }
 

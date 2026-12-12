@@ -58,6 +58,11 @@ public interface ChapterRepository {
     void renumber(Long novelId);
 
     /**
+     * 按给定章节顺序把序号重排为 1..N，用于拖拽排序；ids 必须覆盖该小说全部章节。
+     */
+    void reorder(Long novelId, List<Long> orderedChapterIds);
+
+    /**
      * 交换两章序号，用于上下移动。实现需规避 (novel_id, seq) 唯一约束冲突。
      */
     void swapSeq(Long novelId, Long firstChapterId, Long secondChapterId);

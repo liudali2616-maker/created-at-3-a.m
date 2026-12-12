@@ -199,6 +199,23 @@ public class ChapterRepositoryImpl implements ChapterRepository {
     }
 
     @Override
+    public void reorder(Long novelId, List<Long> orderedChapterIds) {
+        // 先把序号整体取负，避免 (novel_id, seq) 唯一约束在重排过程中冲突
+        chapterMapper.update(null, Wrappers.<ChapterDO>lambdaUpdate()
+                .eq(ChapterDO::getNovelId, novelId)
+                .setSql("seq = -seq"));
+        int seq = 1;
+        LocalDateTime now = LocalDateTime.now();
+        for (Long chapterId : orderedChapterIds) {
+            chapterMapper.update(null, Wrappers.<ChapterDO>lambdaUpdate()
+                    .eq(ChapterDO::getId, chapterId)
+                    .set(ChapterDO::getSeq, seq)
+                    .set(ChapterDO::getUpdatedAt, now));
+            seq++;
+        }
+    }
+
+    @Override
     public void swapSeq(Long novelId, Long firstChapterId, Long secondChapterId) {
         ChapterDO first = chapterMapper.selectById(firstChapterId);
         ChapterDO second = chapterMapper.selectById(secondChapterId);
