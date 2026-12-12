@@ -100,8 +100,10 @@ function loadTheme(): ThemeState {
 	if (raw == null || typeof raw !== 'object') {
 		return fallback
 	}
+	const storedPreset = typeof raw.preset === 'string' ? raw.preset : fallback.preset
+	const known = storedPreset === CUSTOM_ID || THEME_PRESETS.some((item) => item.id === storedPreset)
 	return {
-		preset: typeof raw.preset === 'string' ? raw.preset : fallback.preset,
+		preset: known ? storedPreset : fallback.preset,
 		accent: typeof raw.accent === 'string' ? raw.accent : fallback.accent,
 		bg: typeof raw.bg === 'string' ? raw.bg : fallback.bg
 	}
@@ -171,7 +173,7 @@ export function resolveTokens(): ThemeTokens {
 		return buildCustomTokens(themeState.bg, themeState.accent)
 	}
 	const preset = THEME_PRESETS.find((item) => item.id === themeState.preset)
-	return preset == null ? NIGHT : preset.tokens
+	return preset == null ? PAPER : preset.tokens
 }
 
 function buildStyle(tokens: ThemeTokens): Record<string, string> {

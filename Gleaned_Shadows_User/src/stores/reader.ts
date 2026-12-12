@@ -22,11 +22,12 @@ export function setTheme(theme: string) {
 }
 
 export function themeVars(): any {
-	if (readerState.theme === 'paper') {
-		return { bg: '#F2ECDF', text: '#2C2620', sub: '#7A7164', bar: '#E9E1D1' }
-	}
 	if (readerState.theme === 'night') {
 		return { bg: '#14171C', text: '#B9BDC4', sub: '#6E747D', bar: '#1C2129' }
 	}
-	return { bg: '#EFE3C8', text: '#3A3227', sub: '#8A7E68', bar: '#E5D7B9' }
+	if (readerState.theme === 'moon') {
+		return { bg: '#EFE3C8', text: '#3A3227', sub: '#8A7E68', bar: '#E5D7B9' }
+	}
+	// 默认纸白
+	return { bg: '#F7F5F0', text: '#241F17', sub: '#6E6559', bar: '#FFFFFF' }
 }
